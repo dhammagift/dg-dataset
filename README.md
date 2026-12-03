@@ -80,7 +80,7 @@ The glossary is filled in gradually. Terms without a definition yet have empty l
 
 Dhamma.Gift. *Dhamma.Gift: the Suttas read by the Suttas' own definitions* (dataset). Zenodo. https://doi.org/10.5281/zenodo.23491473 (all versions).
 
-All the translations here are a work in progress ([Principles of Translation, 1](https://dhamma.gift/docs/principles/)). When a translation is finalized, it will be marked as finalized. Mistakes are corrected as they are found: the data is rebuilt every week, and every quarter a release gets its own DOI. To cite the exact text you used, give that release's DOI; for the current text, the DOI above (all versions). A mistake found in an older release may already be corrected in the current one.
+All the materials here (translations, glossary, texts) are a work in progress ([Principles of Translation, 1](https://dhamma.gift/docs/principles/)). When something is finalized, it will be marked as finalized. Mistakes are corrected as they are found: the data is rebuilt every week, and every quarter a release gets its own DOI. To cite the exact text you used, give that release's DOI; for the current text, the DOI above (all versions). A mistake found in an older release may already be corrected in the current one.
 
 ## Sources and license
 
