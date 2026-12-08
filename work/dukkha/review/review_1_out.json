@@ -1,0 +1,618 @@
+[
+ {
+  "id": "an10.143:1.1",
+  "edition": "PTS",
+  "category": "alignment",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "PTS line starts mid-sentence at \"vo\"; dukkhudrayañca likely in heading line"
+ },
+ {
+  "id": "an10.144:1.1",
+  "edition": "PTS",
+  "category": "alignment",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "PTS line starts mid-sentence at \"vo\"; dukkhavipākañca likely in heading line"
+ },
+ {
+  "id": "an10.187:1.1",
+  "edition": "PTS",
+  "category": "alignment",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "PTS line starts mid-sentence at \"vo\"; dukkhudrayañca likely in heading line"
+ },
+ {
+  "id": "an10.188:0.3",
+  "edition": "VRI",
+  "category": "title",
+  "main_reading": "dukkhavipāka suttaṃ",
+  "edition_reading": "Vipākasuttaṃ",
+  "note": "Sutta title differs only"
+ },
+ {
+  "id": "an10.188:1.1",
+  "edition": "PTS",
+  "category": "alignment",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "PTS line starts mid-sentence at \"vo\"; dukkhavipākañca likely in heading line"
+ },
+ {
+  "id": "an10.217:34.5",
+  "edition": "BJT",
+  "category": "missing_word",
+  "main_reading": "appaṭisaṃviditvā",
+  "edition_reading": "appaṭisaṃviditvā dukkhassa antakiriyaṃ vadāmīti",
+  "note": "SR line ends without the phrase; no next line; edition has it"
+ },
+ {
+  "id": "an10.217:34.5",
+  "edition": "VRI",
+  "category": "missing_word",
+  "main_reading": "appaṭisaṃviditvā",
+  "edition_reading": "appaṭisaṃviditvā dukkhassa antakiriyaṃ vadāmīti",
+  "note": "SR line ends without the phrase; no next line; edition has it"
+ },
+ {
+  "id": "an10.217:34.5",
+  "edition": "MS05",
+  "category": "missing_word",
+  "main_reading": "appaṭisaṃviditvā",
+  "edition_reading": "appaṭisaṃviditvā dukkhassa antakiriyaṃ vadāmīti",
+  "note": "SR line ends without the phrase; no next line; edition has it"
+ },
+ {
+  "id": "an10.217:34.5",
+  "edition": "PTS",
+  "category": "missing_word",
+  "main_reading": "appaṭisaṃviditvā",
+  "edition_reading": "appaṭisaṃviditvā dukkhassa antakiriyaṃ vadāmīti",
+  "note": "SR line ends without the phrase; no next line; edition has it"
+ },
+ {
+  "id": "an10.217:34.5",
+  "edition": "MS",
+  "category": "missing_word",
+  "main_reading": "appaṭisaṃviditvā",
+  "edition_reading": "appaṭisaṃviditvā dukkhassa antakiriyaṃ vadāmīti",
+  "note": "SR line ends without the phrase; no next line; edition has it"
+ },
+ {
+  "id": "an10.30:11.1",
+  "edition": "BJT",
+  "category": "missing_word",
+  "main_reading": "amutra udapādiṃ … evaṃsukhadukkhapaṭisaṃvedī …",
+  "edition_reading": "—",
+  "note": "SR prints the second-birth clause with sukhadukkha; BJT omits it"
+ },
+ {
+  "id": "an2.1:4.3",
+  "edition": "VRI",
+  "category": "missing_word",
+  "main_reading": "pāpako vipāko",
+  "edition_reading": "pāpako dukkho vipāko",
+  "note": "Edition has dukkho three times; SR lacks it"
+ },
+ {
+  "id": "an2.1:4.3",
+  "edition": "MS05",
+  "category": "missing_word",
+  "main_reading": "pāpako vipāko",
+  "edition_reading": "pāpako dukkho vipāko",
+  "note": "Edition has dukkho three times; SR lacks it"
+ },
+ {
+  "id": "an2.1:4.3",
+  "edition": "MS",
+  "category": "missing_word",
+  "main_reading": "pāpako vipāko",
+  "edition_reading": "pāpako dukkho vipāko",
+  "note": "Edition has dukkho three times; SR lacks it"
+ },
+ {
+  "id": "an3.11:1.1",
+  "edition": "VRI",
+  "category": "other_word",
+  "main_reading": "bahujanāsukhāya",
+  "edition_reading": "bahujanadukkhāya",
+  "note": "asukha vs dukkha in same slot"
+ },
+ {
+  "id": "an3.11:1.1",
+  "edition": "MS05",
+  "category": "other_word",
+  "main_reading": "bahujanāsukhāya",
+  "edition_reading": "bahujanadukkhāya",
+  "note": "asukha vs dukkha in same slot"
+ },
+ {
+  "id": "an3.11:1.1",
+  "edition": "MS",
+  "category": "other_word",
+  "main_reading": "bahujanāsukhāya",
+  "edition_reading": "bahujanadukkhāya",
+  "note": "asukha vs dukkha in same slot"
+ },
+ {
+  "id": "an3.11:1.4",
+  "edition": "VRI",
+  "category": "other_word",
+  "main_reading": "bahujanāsukhāya",
+  "edition_reading": "bahujanadukkhāya",
+  "note": "asukha vs dukkha in same slot"
+ },
+ {
+  "id": "an3.11:1.4",
+  "edition": "MS05",
+  "category": "other_word",
+  "main_reading": "bahujanāsukhāya",
+  "edition_reading": "bahujanadukkhāya",
+  "note": "asukha vs dukkha in same slot"
+ },
+ {
+  "id": "an3.11:1.4",
+  "edition": "MS",
+  "category": "other_word",
+  "main_reading": "bahujanāsukhāya",
+  "edition_reading": "bahujanadukkhāya",
+  "note": "asukha vs dukkha in same slot"
+ },
+ {
+  "id": "an3.61:14.2",
+  "edition": "BJT",
+  "category": "missing_word",
+  "main_reading": "appiyehi sampayogo dukkho piyehi vippayogo dukkho",
+  "edition_reading": "vyādhipi dukkho",
+  "note": "SR has appiya/piya clauses (not vyādhi); edition has vyādhi, lacks them"
+ },
+ {
+  "id": "an3.61:14.2",
+  "edition": "PTS",
+  "category": "missing_word",
+  "main_reading": "appiyehi sampayogo dukkho piyehi vippayogo dukkho",
+  "edition_reading": "vyādhipi dukkho",
+  "note": "SR has appiya/piya clauses (not vyādhi); edition has vyādhi, lacks them"
+ },
+ {
+  "id": "an4.49:1.4",
+  "edition": "PTS",
+  "category": "other_word",
+  "main_reading": "dukkhe … sukhanti",
+  "edition_reading": "adukkhe … dukkhan ti",
+  "note": "PTS inverts the pair; likely PTS error"
+ },
+ {
+  "id": "an5.128:0.3",
+  "edition": "VRI",
+  "category": "title",
+  "main_reading": "samaṇadukkha - sukha suttaṃ",
+  "edition_reading": "Samaṇasukhasuttaṃ",
+  "note": "Sutta title differs only"
+ },
+ {
+  "id": "an6.2:4.1",
+  "edition": "PTS",
+  "category": "missing_word",
+  "main_reading": "amutra udapādiṃ … evaṃsukhadukkhappaṭisaṃvedī …",
+  "edition_reading": "—",
+  "note": "SR prints the second-birth clause with sukhadukkha; PTS omits it"
+ },
+ {
+  "id": "an6.45:12.2",
+  "edition": "BJT",
+  "category": "other_word",
+  "main_reading": "evaṃdukkhaṃ",
+  "edition_reading": "evaṃkaṭukaṃ",
+  "note": "kaṭuka vs dukkha"
+ },
+ {
+  "id": "an6.45:12.2",
+  "edition": "VRI",
+  "category": "other_word",
+  "main_reading": "evaṃdukkhaṃ",
+  "edition_reading": "evaṃkaṭukaṃ",
+  "note": "kaṭuka vs dukkha"
+ },
+ {
+  "id": "an6.45:12.2",
+  "edition": "MS05",
+  "category": "other_word",
+  "main_reading": "evaṃdukkhaṃ",
+  "edition_reading": "evaṃkaṭukaṃ",
+  "note": "kaṭuka vs dukkha"
+ },
+ {
+  "id": "an6.45:12.2",
+  "edition": "PTS",
+  "category": "other_word",
+  "main_reading": "evaṃdukkhaṃ",
+  "edition_reading": "evaṃkaṭukaṃ",
+  "note": "kaṭuka vs dukkha"
+ },
+ {
+  "id": "an6.45:12.2",
+  "edition": "MS",
+  "category": "other_word",
+  "main_reading": "evaṃdukkhaṃ",
+  "edition_reading": "evaṃkaṭukaṃ",
+  "note": "kaṭuka vs dukkha"
+ },
+ {
+  "id": "an9.13:2.1",
+  "edition": "VRI",
+  "category": "alignment",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "Question order differs; VRI 2.1 text is SR 3.1"
+ },
+ {
+  "id": "an9.13:3.1",
+  "edition": "BJT",
+  "category": "other_word",
+  "main_reading": "dukkhavedaniyaṃ",
+  "edition_reading": "sukhavedaniyaṃ",
+  "note": "BJT sukha→sukha, likely BJT error"
+ },
+ {
+  "id": "an9.13:13.1",
+  "edition": "BJT",
+  "category": "other_word",
+  "main_reading": "dukkhavedanīyaṃ",
+  "edition_reading": "sukhavedanīyaṃ",
+  "note": "BJT sukha→sukha again, likely BJT error"
+ },
+ {
+  "id": "dn22:18.2",
+  "edition": "PTS",
+  "category": "missing_word",
+  "main_reading": "appiyehi sampayogopi dukkho piyehi vippayogopi dukkho",
+  "edition_reading": "[vyādhi pi dukkhā]",
+  "note": "SR has appiya/piya clauses; PTS has bracketed vyādhi, lacks them"
+ },
+ {
+  "id": "dn24:1.20.5",
+  "edition": "PTS",
+  "category": "other_word",
+  "main_reading": "tiṇḍukakhānu",
+  "edition_reading": "Tindukkhānu",
+  "note": "Place-name spelling; false dukkh match, not a dukkha word"
+ },
+ {
+  "id": "dn24:1.20.7",
+  "edition": "PTS",
+  "category": "other_word",
+  "main_reading": "tiṇḍukakhānu",
+  "edition_reading": "Tindukkhānu",
+  "note": "Place-name spelling; false dukkh match, not a dukkha word"
+ },
+ {
+  "id": "dn24:1.20.9",
+  "edition": "PTS",
+  "category": "other_word",
+  "main_reading": "tiṇḍukakhānu",
+  "edition_reading": "Tindukkhānu",
+  "note": "Place-name spelling; false dukkh match, not a dukkha word"
+ },
+ {
+  "id": "dn24:1.21.1",
+  "edition": "PTS",
+  "category": "other_word",
+  "main_reading": "tiṇḍukakhānu",
+  "edition_reading": "Tindukkhānu",
+  "note": "Place-name spelling; false dukkh match, not a dukkha word"
+ },
+ {
+  "id": "dn24:2.1.4",
+  "edition": "PTS",
+  "category": "other_word",
+  "main_reading": "tiṇḍukakhānu",
+  "edition_reading": "Tindukkhānu",
+  "note": "Place-name spelling; false dukkh match, not a dukkha word"
+ },
+ {
+  "id": "dn24:2.4.4",
+  "edition": "PTS",
+  "category": "other_word",
+  "main_reading": "tiṇḍukakhānu",
+  "edition_reading": "Tindukkhānu",
+  "note": "Place-name spelling; false dukkh match, not a dukkha word"
+ },
+ {
+  "id": "iti8:4.4",
+  "edition": "BJT",
+  "category": "other_word",
+  "main_reading": "sabbaṃ ganthaṃ",
+  "edition_reading": "sabbadukkhaṃ",
+  "note": "gantha vs dukkha"
+ },
+ {
+  "id": "iti8:4.4",
+  "edition": "VRI",
+  "category": "other_word",
+  "main_reading": "sabbaṃ ganthaṃ",
+  "edition_reading": "sabbadukkhaṃ",
+  "note": "gantha vs dukkha"
+ },
+ {
+  "id": "iti8:4.4",
+  "edition": "MS05",
+  "category": "other_word",
+  "main_reading": "sabbaṃ ganthaṃ",
+  "edition_reading": "sabbadukkhaṃ",
+  "note": "gantha vs dukkha"
+ },
+ {
+  "id": "iti8:4.4",
+  "edition": "PTS",
+  "category": "other_word",
+  "main_reading": "sabbaṃ ganthaṃ",
+  "edition_reading": "sabbadukkhaṃ",
+  "note": "gantha vs dukkha"
+ },
+ {
+  "id": "iti8:4.4",
+  "edition": "MS",
+  "category": "other_word",
+  "main_reading": "sabbaṃ ganthaṃ",
+  "edition_reading": "sabbadukkhaṃ",
+  "note": "gantha vs dukkha"
+ },
+ {
+  "id": "ja423:5.1",
+  "edition": "BJT",
+  "category": "other_word",
+  "main_reading": "dakkhaṃ",
+  "edition_reading": "dukkhaṃ",
+  "note": "dakkha (skilled) vs dukkha"
+ },
+ {
+  "id": "ja423:5.1",
+  "edition": "PTS",
+  "category": "other_word",
+  "main_reading": "dakkhaṃ",
+  "edition_reading": "dukkhaṃ",
+  "note": "dakkha (skilled) vs dukkha"
+ },
+ {
+  "id": "ja524:12.3",
+  "edition": "BJT",
+  "category": "other_word",
+  "main_reading": "dakkho",
+  "edition_reading": "dukkho",
+  "note": "dakkha vs dukkha; SR probably misprint"
+ },
+ {
+  "id": "ja524:12.3",
+  "edition": "VRI",
+  "category": "other_word",
+  "main_reading": "dakkho",
+  "edition_reading": "dukkho",
+  "note": "dakkha vs dukkha; SR probably misprint"
+ },
+ {
+  "id": "ja524:12.3",
+  "edition": "MS05",
+  "category": "other_word",
+  "main_reading": "dakkho",
+  "edition_reading": "dukkho",
+  "note": "dakkha vs dukkha; SR probably misprint"
+ },
+ {
+  "id": "ja524:12.3",
+  "edition": "PTS",
+  "category": "other_word",
+  "main_reading": "dakkho",
+  "edition_reading": "dukkho",
+  "note": "dakkha vs dukkha; SR probably misprint"
+ },
+ {
+  "id": "ja524:12.3",
+  "edition": "MS",
+  "category": "other_word",
+  "main_reading": "dakkho",
+  "edition_reading": "dukkho",
+  "note": "dakkha vs dukkha; SR probably misprint"
+ },
+ {
+  "id": "ja528:35.6",
+  "edition": "BJT",
+  "category": "other_word",
+  "main_reading": "dukkhanto",
+  "edition_reading": "dukkaṭo",
+  "note": "dukkhanta vs dukkaṭa"
+ },
+ {
+  "id": "ja528:38.6",
+  "edition": "BJT",
+  "category": "other_word",
+  "main_reading": "dukkhanto",
+  "edition_reading": "dukkaṭo",
+  "note": "dukkhanta vs dukkaṭa"
+ },
+ {
+  "id": "ja528:40.6",
+  "edition": "BJT",
+  "category": "other_word",
+  "main_reading": "dukkhanto",
+  "edition_reading": "dukkaṭo",
+  "note": "dukkhanta vs dukkaṭa"
+ },
+ {
+  "id": "ja536:55.2",
+  "edition": "BJT",
+  "category": "typo",
+  "main_reading": "dukkhena",
+  "edition_reading": "dukekhana",
+  "note": "BJT misprint of dukkhena"
+ },
+ {
+  "id": "pv13:13.4",
+  "edition": "VRI",
+  "category": "other_word",
+  "main_reading": "dukkhitaṃ",
+  "edition_reading": "duggataṃ",
+  "note": "dukkhita vs duggata"
+ },
+ {
+  "id": "pv13:13.4",
+  "edition": "MS05",
+  "category": "other_word",
+  "main_reading": "dukkhitaṃ",
+  "edition_reading": "duggataṃ",
+  "note": "dukkhita vs duggata"
+ },
+ {
+  "id": "pv13:13.4",
+  "edition": "MS",
+  "category": "other_word",
+  "main_reading": "dukkhitaṃ",
+  "edition_reading": "duggataṃ",
+  "note": "dukkhita vs duggata"
+ },
+ {
+  "id": "pv3:2.1",
+  "edition": "BJT",
+  "category": "other_word",
+  "main_reading": "dukkhavāco",
+  "edition_reading": "duṭṭhavāco / atiduṭṭhavāco",
+  "note": "dukkha vs duṭṭha"
+ },
+ {
+  "id": "pv3:2.1",
+  "edition": "VRI",
+  "category": "other_word",
+  "main_reading": "dukkhavāco",
+  "edition_reading": "duṭṭhavāco / atiduṭṭhavāco",
+  "note": "dukkha vs duṭṭha"
+ },
+ {
+  "id": "pv3:2.1",
+  "edition": "MS05",
+  "category": "other_word",
+  "main_reading": "dukkhavāco",
+  "edition_reading": "duṭṭhavāco / atiduṭṭhavāco",
+  "note": "dukkha vs duṭṭha"
+ },
+ {
+  "id": "pv3:2.1",
+  "edition": "PTS",
+  "category": "other_word",
+  "main_reading": "dukkhavāco",
+  "edition_reading": "duṭṭhavāco / atiduṭṭhavāco",
+  "note": "dukkha vs duṭṭha"
+ },
+ {
+  "id": "pv3:2.1",
+  "edition": "MS",
+  "category": "other_word",
+  "main_reading": "dukkhavāco",
+  "edition_reading": "duṭṭhavāco / atiduṭṭhavāco",
+  "note": "dukkha vs duṭṭha"
+ },
+ {
+  "id": "pv42:11.1",
+  "edition": "PTS",
+  "category": "other_word",
+  "main_reading": "bahuvassāni",
+  "edition_reading": "bahudukkhāni",
+  "note": "vassa vs dukkha; next line also differs (bahuṃ dukhaṃ)"
+ },
+ {
+  "id": "tha-ap430:23.3",
+  "edition": "PTS",
+  "category": "typo",
+  "main_reading": "dukkhaṃ",
+  "edition_reading": "dukkaṃ",
+  "note": "PTS misprint, missing h"
+ },
+ {
+  "id": "tha-ap433:6.3",
+  "edition": "BJT",
+  "category": "other_word",
+  "main_reading": "mahādukkhā",
+  "edition_reading": "mahāduggā",
+  "note": "dukkha vs dugga"
+ },
+ {
+  "id": "tha-ap433:6.3",
+  "edition": "VRI",
+  "category": "other_word",
+  "main_reading": "mahādukkhā",
+  "edition_reading": "mahāduggā",
+  "note": "dukkha vs dugga"
+ },
+ {
+  "id": "tha-ap433:6.3",
+  "edition": "MS05",
+  "category": "other_word",
+  "main_reading": "mahādukkhā",
+  "edition_reading": "mahāduggā",
+  "note": "dukkha vs dugga"
+ },
+ {
+  "id": "tha-ap433:6.3",
+  "edition": "PTS",
+  "category": "other_word",
+  "main_reading": "mahādukkhā",
+  "edition_reading": "mahāduggā",
+  "note": "dukkha vs dugga"
+ },
+ {
+  "id": "tha-ap433:6.3",
+  "edition": "MS",
+  "category": "other_word",
+  "main_reading": "mahādukkhā",
+  "edition_reading": "mahāduggā",
+  "note": "dukkha vs dugga"
+ },
+ {
+  "id": "tha-ap487:10.2",
+  "edition": "PTS",
+  "category": "typo",
+  "main_reading": "dukkhassantakaro",
+  "edition_reading": "dukkass' antakaro",
+  "note": "PTS misprint, missing h"
+ },
+ {
+  "id": "thag16.2:6.4",
+  "edition": "BJT",
+  "category": "other_word",
+  "main_reading": "dukkhā",
+  "edition_reading": "mukkhā",
+  "note": "mukkhā vs dukkhā"
+ },
+ {
+  "id": "thag16.2:15.2",
+  "edition": "BJT",
+  "category": "other_word",
+  "main_reading": "dakkho",
+  "edition_reading": "dukkho",
+  "note": "dakkha (skilled) vs dukkha; BJT probably wrong"
+ },
+ {
+  "id": "thi-ap17:24.2",
+  "edition": "BJT",
+  "category": "typo",
+  "main_reading": "dukkhahetu",
+  "edition_reading": "dukakhahetu",
+  "note": "BJT misprint"
+ },
+ {
+  "id": "thi-ap19:6.3",
+  "edition": "PTS",
+  "category": "typo",
+  "main_reading": "dukkaraṃ",
+  "edition_reading": "dukkharaṃ",
+  "note": "PTS misspells dukkara; not a dukkha word"
+ },
+ {
+  "id": "thi-ap19:66.1",
+  "edition": "PTS",
+  "category": "typo",
+  "main_reading": "dukkhaṃ",
+  "edition_reading": "du*kkhaṃ",
+  "note": "PTS asterisk markup inside word; same reading"
+ }
+]

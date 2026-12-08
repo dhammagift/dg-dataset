@@ -1,0 +1,722 @@
+[
+ {
+  "id": "sn24.96:3.16",
+  "edition": "BJT",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "Edition starts at vipariṇāmadhammaṃ; preceding question elided (pe / empty prev)"
+ },
+ {
+  "id": "sn24.96:3.16",
+  "edition": "PTS",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "Edition starts at vipariṇāmadhammaṃ; preceding question elided (pe / empty prev)"
+ },
+ {
+  "id": "sn35.121:31.1",
+  "edition": "PTS",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "PTS starts at vipariṇāmadhammaṃ; preceding question elided"
+ },
+ {
+  "id": "sn35.130:1.8",
+  "edition": "BJT",
+  "category": "missing_word",
+  "main_reading": "dukkhavedaniyaṃ ca dukkhavedaniyaṃ (phassaṃ)",
+  "edition_reading": "dukkhavedaniyañca (phassaṃ)",
+  "note": "SR repeats dukkhavedaniyaṃ before phassaṃ; edition has it once"
+ },
+ {
+  "id": "sn35.130:1.8",
+  "edition": "VRI",
+  "category": "missing_word",
+  "main_reading": "dukkhavedaniyaṃ ca dukkhavedaniyaṃ (phassaṃ)",
+  "edition_reading": "dukkhavedaniyañca (phassaṃ)",
+  "note": "SR repeats dukkhavedaniyaṃ before phassaṃ; edition has it once"
+ },
+ {
+  "id": "sn35.130:1.8",
+  "edition": "MS05",
+  "category": "missing_word",
+  "main_reading": "dukkhavedaniyaṃ ca dukkhavedaniyaṃ (phassaṃ)",
+  "edition_reading": "dukkhavedaniyañca (phassaṃ)",
+  "note": "SR repeats dukkhavedaniyaṃ before phassaṃ; edition has it once"
+ },
+ {
+  "id": "sn35.130:1.8",
+  "edition": "MS",
+  "category": "missing_word",
+  "main_reading": "dukkhavedaniyaṃ ca dukkhavedaniyaṃ (phassaṃ)",
+  "edition_reading": "dukkhavedaniyañca (phassaṃ)",
+  "note": "SR repeats dukkhavedaniyaṃ before phassaṃ; edition has it once"
+ },
+ {
+  "id": "sn35.130:1.10",
+  "edition": "BJT",
+  "category": "missing_word",
+  "main_reading": "adukkhamasukhavedaniyaṃ ca adukkhamasukhavedaniyaṃ (phassaṃ)",
+  "edition_reading": "adukkhamasukhavedaniyañca (phassaṃ)",
+  "note": "SR repeats adukkhamasukhavedaniyaṃ before phassaṃ; edition has it once"
+ },
+ {
+  "id": "sn35.130:1.10",
+  "edition": "VRI",
+  "category": "missing_word",
+  "main_reading": "adukkhamasukhavedaniyaṃ ca adukkhamasukhavedaniyaṃ (phassaṃ)",
+  "edition_reading": "adukkhamasukhavedaniyañca (phassaṃ)",
+  "note": "SR repeats adukkhamasukhavedaniyaṃ before phassaṃ; edition has it once"
+ },
+ {
+  "id": "sn35.130:1.10",
+  "edition": "MS05",
+  "category": "missing_word",
+  "main_reading": "adukkhamasukhavedaniyaṃ ca adukkhamasukhavedaniyaṃ (phassaṃ)",
+  "edition_reading": "adukkhamasukhavedaniyañca (phassaṃ)",
+  "note": "SR repeats adukkhamasukhavedaniyaṃ before phassaṃ; edition has it once"
+ },
+ {
+  "id": "sn35.130:1.10",
+  "edition": "MS",
+  "category": "missing_word",
+  "main_reading": "adukkhamasukhavedaniyaṃ ca adukkhamasukhavedaniyaṃ (phassaṃ)",
+  "edition_reading": "adukkhamasukhavedaniyañca (phassaṃ)",
+  "note": "SR repeats adukkhamasukhavedaniyaṃ before phassaṃ; edition has it once"
+ },
+ {
+  "id": "sn35.130:2.7",
+  "edition": "BJT",
+  "category": "missing_word",
+  "main_reading": "dukkhavedaniyaṃ ca dukkhavedaniyaṃ (phassaṃ)",
+  "edition_reading": "dukkhavedaniyañca (phassaṃ)",
+  "note": "SR repeats dukkhavedaniyaṃ before phassaṃ; edition has it once"
+ },
+ {
+  "id": "sn35.130:2.7",
+  "edition": "VRI",
+  "category": "missing_word",
+  "main_reading": "dukkhavedaniyaṃ ca dukkhavedaniyaṃ (phassaṃ)",
+  "edition_reading": "dukkhavedaniyañca (phassaṃ)",
+  "note": "SR repeats dukkhavedaniyaṃ before phassaṃ; edition has it once"
+ },
+ {
+  "id": "sn35.130:2.7",
+  "edition": "MS05",
+  "category": "missing_word",
+  "main_reading": "dukkhavedaniyaṃ ca dukkhavedaniyaṃ (phassaṃ)",
+  "edition_reading": "dukkhavedaniyañca (phassaṃ)",
+  "note": "SR repeats dukkhavedaniyaṃ before phassaṃ; edition has it once"
+ },
+ {
+  "id": "sn35.130:2.7",
+  "edition": "MS",
+  "category": "missing_word",
+  "main_reading": "dukkhavedaniyaṃ ca dukkhavedaniyaṃ (phassaṃ)",
+  "edition_reading": "dukkhavedaniyañca (phassaṃ)",
+  "note": "SR repeats dukkhavedaniyaṃ before phassaṃ; edition has it once"
+ },
+ {
+  "id": "sn35.130:2.9",
+  "edition": "BJT",
+  "category": "missing_word",
+  "main_reading": "adukkhamasukhavedaniyaṃ ca adukkhamasukhavedaniyaṃ (phassaṃ)",
+  "edition_reading": "adukkhamasukhavedaniyañca (phassaṃ)",
+  "note": "SR repeats adukkhamasukhavedaniyaṃ before phassaṃ; edition has it once"
+ },
+ {
+  "id": "sn35.130:2.9",
+  "edition": "VRI",
+  "category": "missing_word",
+  "main_reading": "adukkhamasukhavedaniyaṃ ca adukkhamasukhavedaniyaṃ (phassaṃ)",
+  "edition_reading": "adukkhamasukhavedaniyañca (phassaṃ)",
+  "note": "SR repeats adukkhamasukhavedaniyaṃ before phassaṃ; edition has it once"
+ },
+ {
+  "id": "sn35.130:2.9",
+  "edition": "MS05",
+  "category": "missing_word",
+  "main_reading": "adukkhamasukhavedaniyaṃ ca adukkhamasukhavedaniyaṃ (phassaṃ)",
+  "edition_reading": "adukkhamasukhavedaniyañca (phassaṃ)",
+  "note": "SR repeats adukkhamasukhavedaniyaṃ before phassaṃ; edition has it once"
+ },
+ {
+  "id": "sn35.130:2.9",
+  "edition": "MS",
+  "category": "missing_word",
+  "main_reading": "adukkhamasukhavedaniyaṃ ca adukkhamasukhavedaniyaṃ (phassaṃ)",
+  "edition_reading": "adukkhamasukhavedaniyañca (phassaṃ)",
+  "note": "SR repeats adukkhamasukhavedaniyaṃ before phassaṃ; edition has it once"
+ },
+ {
+  "id": "sn35.141:1.5",
+  "edition": "PTS",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "PTS omits \"sopi dukkho, dukkhasambhūtā\" in repetition series"
+ },
+ {
+  "id": "sn35.148:1.6",
+  "edition": "PTS",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "PTS abbreviates \"dukkhanti passati\" items to bare nouns"
+ },
+ {
+  "id": "sn35.163:1.15",
+  "edition": "PTS",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "PTS abbreviates \"sukhaṃ vā dukkhaṃ vā...\" with dash"
+ },
+ {
+  "id": "sn35.22:0.3",
+  "edition": "VRI",
+  "category": "title",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "Sutta title: BJT dutiya uppādasuttaṃ vs Dutiyadukkhuppādasuttaṃ"
+ },
+ {
+  "id": "sn35.22:0.3",
+  "edition": "MS05",
+  "category": "title",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "Sutta title: BJT dutiya uppādasuttaṃ vs Dutiyadukkhuppādasuttaṃ"
+ },
+ {
+  "id": "sn35.22:0.3",
+  "edition": "MS",
+  "category": "title",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "Sutta title: BJT dutiya uppādasuttaṃ vs Dutiyadukkhuppādasuttaṃ"
+ },
+ {
+  "id": "sn35.22:1.6",
+  "edition": "PTS",
+  "category": "typo",
+  "main_reading": "dukkhasseso uppādo (once)",
+  "edition_reading": "dukkhasseso uppādo ... repeated",
+  "note": "PTS repeats phrase (dittography), not a variant reading"
+ },
+ {
+  "id": "sn35.28:1.15",
+  "edition": "PTS",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "PTS abbreviates \"vedayitaṃ- -tasmim\""
+ },
+ {
+  "id": "sn35.29:1.6",
+  "edition": "PTS",
+  "category": "typo",
+  "main_reading": "sukhaṃ vā dukkhaṃ vā",
+  "edition_reading": "sukkhaṃ vā bukkhaṃ vā",
+  "note": "PTS misprint bukkhaṃ for dukkhaṃ"
+ },
+ {
+  "id": "sn35.32:18.4",
+  "edition": "BJT",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates following question with pe; BJT prints it in full"
+ },
+ {
+  "id": "sn35.62:12.1",
+  "edition": "PTS",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "PTS abbreviates \"vedayitaṃ-niccaṃ\""
+ },
+ {
+  "id": "sn35.73:11.1",
+  "edition": "PTS",
+  "category": "typo",
+  "main_reading": "dukkhaṃ vā",
+  "edition_reading": "dukkhaṃ dukkhaṃ vā",
+  "note": "PTS doubles dukkhaṃ (dittography)"
+ },
+ {
+  "id": "sn4.6:7.1",
+  "edition": "PTS",
+  "category": "missing_word",
+  "main_reading": "dukkhī dummano",
+  "edition_reading": "—",
+  "note": "SR has \"dukkhī dummano\"; PTS lacks both words"
+ },
+ {
+  "id": "sn4.8:4.1",
+  "edition": "PTS",
+  "category": "missing_word",
+  "main_reading": "dukkhī dummano",
+  "edition_reading": "—",
+  "note": "SR has \"dukkhī dummano\"; PTS lacks both words"
+ },
+ {
+  "id": "sn42.11:2.6",
+  "edition": "VRI",
+  "category": "alignment",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR puts sokaparidevadukkha... at start of next line"
+ },
+ {
+  "id": "sn42.11:2.6",
+  "edition": "MS05",
+  "category": "alignment",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR puts sokaparidevadukkha... at start of next line"
+ },
+ {
+  "id": "sn42.11:2.6",
+  "edition": "MS",
+  "category": "alignment",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR puts sokaparidevadukkha... at start of next line"
+ },
+ {
+  "id": "sn42.13:29.4",
+  "edition": "PTS",
+  "category": "other_word",
+  "main_reading": "sukatadukkaṭānaṃ",
+  "edition_reading": "sukaṭadukkhaṭānaṃ",
+  "note": "PTS spelling dukkhaṭa for dukkaṭa (ill-done), not dukkha"
+ },
+ {
+  "id": "sn48.40:1.8",
+  "edition": "BJT",
+  "category": "missing_word",
+  "main_reading": "dukkhindriyasamudayañca pajānāti",
+  "edition_reading": "—",
+  "note": "SR has \"dukkhindriyasamudayañca pajānāti\"; BJT lacks it"
+ },
+ {
+  "id": "sn55.26:3.1",
+  "edition": "PTS",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "PTS abbreviates \"ābā- duk- bāla-\""
+ },
+ {
+  "id": "sn56.11:4.2",
+  "edition": "PTS",
+  "category": "missing_word",
+  "main_reading": "—",
+  "edition_reading": "sokaparidevadukkhadomanassupāyāsā pi dukkhā",
+  "note": "PTS adds soka... phrase in First Noble Truth; SR lacks"
+ },
+ {
+  "id": "sn56.11:5.3",
+  "edition": "VRI",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "sn56.11:5.3",
+  "edition": "MS05",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "sn56.11:5.3",
+  "edition": "MS",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "sn56.11:6.3",
+  "edition": "VRI",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "sn56.11:6.3",
+  "edition": "MS05",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "sn56.11:6.3",
+  "edition": "MS",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "sn56.11:8.3",
+  "edition": "BJT",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "sn56.11:8.3",
+  "edition": "VRI",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "sn56.11:8.3",
+  "edition": "MS05",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "sn56.11:8.3",
+  "edition": "MS",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "sn56.12:1.3",
+  "edition": "VRI",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "sn56.12:1.3",
+  "edition": "MS05",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "sn56.12:1.3",
+  "edition": "MS",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "sn56.12:2.3",
+  "edition": "VRI",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "sn56.12:2.3",
+  "edition": "MS05",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "sn56.12:2.3",
+  "edition": "MS",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "sn56.12:3.3",
+  "edition": "VRI",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "sn56.12:3.3",
+  "edition": "MS05",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "sn56.12:3.3",
+  "edition": "MS",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "sn56.12:4.3",
+  "edition": "VRI",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "sn56.12:4.3",
+  "edition": "MS05",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "sn56.12:4.3",
+  "edition": "MS",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "sn56.15:2.6",
+  "edition": "PTS",
+  "category": "alignment",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "PTS places dukkhanirodhagāminipaṭipadaṃ at end of previous line"
+ },
+ {
+  "id": "sn56.39:1.2",
+  "edition": "PTS",
+  "category": "typo",
+  "main_reading": "dukkhanirodhagāminī",
+  "edition_reading": "dukkanirodhagāminī",
+  "note": "PTS misprint dukka- for dukkha-"
+ },
+ {
+  "id": "sn56.42:3.3",
+  "edition": "PTS",
+  "category": "typo",
+  "main_reading": "sokaparidevadukkhadomanassupāyāsa-",
+  "edition_reading": "sokaparidevadukkadomanassupāyāsa-",
+  "note": "PTS misprint dukka- in first compound"
+ },
+ {
+  "id": "sn56.46:3.5",
+  "edition": "PTS",
+  "category": "missing_word",
+  "main_reading": "sokaparidevadukkhadomanassupāyāsandhakāraṃ",
+  "edition_reading": "sokaparidevadomanassupāyāsandhakāraṃ",
+  "note": "SR has -dukkha- in compound; PTS omits it"
+ },
+ {
+  "id": "pli-tv-bu-vb-pc51:1.15",
+  "edition": "VRI",
+  "category": "missing_word",
+  "main_reading": "dukkhī dummano",
+  "edition_reading": "dummano",
+  "note": "SR has dukkhī before dummano; edition lacks it"
+ },
+ {
+  "id": "pli-tv-bu-vb-pc51:1.15",
+  "edition": "MS05",
+  "category": "missing_word",
+  "main_reading": "dukkhī dummano",
+  "edition_reading": "dummano",
+  "note": "SR has dukkhī before dummano; edition lacks it"
+ },
+ {
+  "id": "pli-tv-bu-vb-pc51:1.15",
+  "edition": "PTS",
+  "category": "missing_word",
+  "main_reading": "dukkhī dummano",
+  "edition_reading": "dummano",
+  "note": "SR has dukkhī before dummano; edition lacks it"
+ },
+ {
+  "id": "pli-tv-bu-vb-pc51:1.15",
+  "edition": "MS",
+  "category": "missing_word",
+  "main_reading": "dukkhī dummano",
+  "edition_reading": "dummano",
+  "note": "SR has dukkhī before dummano; edition lacks it"
+ },
+ {
+  "id": "pli-tv-kd1:6.23.3",
+  "edition": "VRI",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "pli-tv-kd1:6.23.3",
+  "edition": "MS05",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "pli-tv-kd1:6.23.3",
+  "edition": "MS",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "pli-tv-kd1:6.24.3",
+  "edition": "VRI",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "pli-tv-kd1:6.24.3",
+  "edition": "MS05",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "pli-tv-kd1:6.24.3",
+  "edition": "MS",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "pli-tv-kd1:6.25.3",
+  "edition": "VRI",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "pli-tv-kd1:6.25.3",
+  "edition": "MS05",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "pli-tv-kd1:6.25.3",
+  "edition": "MS",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "pli-tv-kd1:6.26.3",
+  "edition": "VRI",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "pli-tv-kd1:6.26.3",
+  "edition": "MS05",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "pli-tv-kd1:6.26.3",
+  "edition": "MS",
+  "category": "abbreviation",
+  "main_reading": "",
+  "edition_reading": "",
+  "note": "SR abbreviates \"taṃ kho panidaṃ dukkha... ariyasaccaṃ\" with pe"
+ },
+ {
+  "id": "pli-tv-kd1:7.15.4",
+  "edition": "VRI",
+  "category": "missing_word",
+  "main_reading": "—",
+  "edition_reading": "sammā dukkhassa antakiriyāya",
+  "note": "Edition has \"sammā dukkhassa antakiriyāya\"; SR lacks it"
+ },
+ {
+  "id": "pli-tv-kd1:7.15.4",
+  "edition": "PTS",
+  "category": "missing_word",
+  "main_reading": "—",
+  "edition_reading": "sammā dukkhassa antakiriyāya",
+  "note": "Edition has \"sammā dukkhassa antakiriyāya\"; SR lacks it"
+ },
+ {
+  "id": "pli-tv-kd1:15.3.2",
+  "edition": "BJT",
+  "category": "missing_word",
+  "main_reading": "dukkhī dummano",
+  "edition_reading": "dummano",
+  "note": "SR has dukkhī before dummano; edition lacks it"
+ },
+ {
+  "id": "pli-tv-kd1:15.3.2",
+  "edition": "VRI",
+  "category": "missing_word",
+  "main_reading": "dukkhī dummano",
+  "edition_reading": "dummano",
+  "note": "SR has dukkhī before dummano; edition lacks it"
+ },
+ {
+  "id": "pli-tv-kd1:15.3.2",
+  "edition": "MS05",
+  "category": "missing_word",
+  "main_reading": "dukkhī dummano",
+  "edition_reading": "dummano",
+  "note": "SR has dukkhī before dummano; edition lacks it"
+ },
+ {
+  "id": "pli-tv-kd1:15.3.2",
+  "edition": "MS",
+  "category": "missing_word",
+  "main_reading": "dukkhī dummano",
+  "edition_reading": "dummano",
+  "note": "SR has dukkhī before dummano; edition lacks it"
+ },
+ {
+  "id": "pli-tv-kd1:15.4.2",
+  "edition": "BJT",
+  "category": "other_word",
+  "main_reading": "makkhaṃ asahanto",
+  "edition_reading": "dukkhaṃ asahamāno",
+  "note": "SR makkhaṃ (rage) vs BJT dukkhaṃ, both unable to bear"
+ },
+ {
+  "id": "pli-tv-kd6:26.8.3",
+  "edition": "BJT",
+  "category": "missing_word",
+  "main_reading": "taṃ pakāsesi dukkhaṃ samudayaṃ nirodhaṃ maggaṃ",
+  "edition_reading": "taṃ pakāsesi",
+  "note": "SR lists dukkhaṃ samudayaṃ nirodhaṃ maggaṃ; BJT omits"
+ }
+]

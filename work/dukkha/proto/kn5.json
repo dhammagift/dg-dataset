@@ -1,0 +1,6578 @@
+[
+ {
+  "id": "bv1:82.3",
+  "book": "bv",
+  "kind": "dukkha",
+  "pali_prev": "Saṁsāraparimocanaṁ;",
+  "pali": "Sabbadukkhakkhayaṁ maggaṁ,",
+  "pali_next": "Sakkaccaṁ paṭipajjathā”ti.",
+  "dukkha_forms": "sabbadukkhakkhayaṁ",
+  "grammar_ru": "сложн. sabba-dukkha-khaya, вин. п., «истощение всей боли»",
+  "ru_from_pali": "путь к истощению всей боли",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "the path to the ending of all pain,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/bv1:82.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "bv1:82.1",
+    "Madanimmadanaṁ sokanudaṁ,"
+   ],
+   [
+    "bv1:82.2",
+    "Saṁsāraparimocanaṁ;"
+   ],
+   [
+    "bv1:82.3",
+    "Sabbadukkhakkhayaṁ maggaṁ,"
+   ],
+   [
+    "bv1:82.4",
+    "Sakkaccaṁ paṭipajjathā”ti."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "bv2:10.1",
+  "book": "bv",
+  "kind": "dukkha",
+  "pali_prev": "bhavato parimuttiyā.",
+  "pali": "Yathāpi dukkhe vijjante,",
+  "pali_next": "sukhaṁ nāmapi vijjati;",
+  "dukkha_forms": "dukkhe",
+  "grammar_ru": "сущ., местн. п. (абсолютный местный с vijjante)",
+  "ru_from_pali": "Подобно тому как, когда существует боль,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Just as, when pain exists,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/bv2:10.1?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "bv2:10.1",
+    "Yathāpi dukkhe vijjante,"
+   ],
+   [
+    "bv2:10.2",
+    "sukhaṁ nāmapi vijjati;"
+   ],
+   [
+    "bv2:10.3",
+    "Evaṁ bhave vijjamāne,"
+   ],
+   [
+    "bv2:10.4",
+    "vibhavopi icchitabbako."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "bv2:128.2",
+  "book": "bv",
+  "kind": "dukkha",
+  "pali_prev": "Yathā andughare puriso,",
+  "pali": "ciravuttho dukhaṭṭito;",
+  "pali_next": "Na tattha rāgaṁ janesi,",
+  "dukkha_forms": "dukhaṭṭito",
+  "grammar_ru": "сложн. dukha-aṭṭita, прич., им. п. м. р., «измученный болью»",
+  "ru_from_pali": "долго там живший, измученный болью-дискомфортом;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "having long dwelt there, afflicted by pain;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/bv2:128.2?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "bv2:128.1",
+    "Yathā andughare puriso,"
+   ],
+   [
+    "bv2:128.2",
+    "ciravuttho dukhaṭṭito;"
+   ],
+   [
+    "bv2:128.3",
+    "Na tattha rāgaṁ janesi,"
+   ],
+   [
+    "bv2:128.4",
+    "muttiṁyeva gavesati."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "bv2:164.1",
+  "book": "bv",
+  "kind": "dukkha",
+  "pali_prev": "kopānunayavajjitā.",
+  "pali": "Tatheva tvaṁ sukhadukkhe,",
+  "pali_next": "tulābhūto sadā bhava;",
+  "dukkha_forms": "sukhadukkhe",
+  "grammar_ru": "двандва sukha-dukkha, местн. п., «в приятном и боли»",
+  "ru_from_pali": "Так же и ты в приятном и боли",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "In the same way you, in the pleasant and in pain,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/bv2:164.1?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "bv2:164.1",
+    "Tatheva tvaṁ sukhadukkhe,"
+   ],
+   [
+    "bv2:164.2",
+    "tulābhūto sadā bhava;"
+   ],
+   [
+    "bv2:164.3",
+    "Upekkhāpāramitaṁ gantvā,"
+   ],
+   [
+    "bv2:164.4",
+    "sambodhiṁ pāpuṇissasi."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "cp23:6.3",
+  "book": "cp",
+  "kind": "dukkha",
+  "pali_prev": "muccitvā mātukucchito;",
+  "pali": "Tato ghoratare dukkhe,",
+  "pali_next": "puna pakkhittayoghare.",
+  "dukkha_forms": "dukkhe",
+  "grammar_ru": "сущ., местн. п. (направление: «в боль»), с прил. ghoratare",
+  "ru_from_pali": "Затем в ещё более ужасную боль",
+  "en_translator": "sujato",
+  "en_base": "Then to a viler suffering",
+  "en_swap": "Then to a viler pain",
+  "en_from_pali": "",
+  "en_prev": "I escaped my mother’s womb.",
+  "en_next": "I was tossed in an iron house.",
+  "flag": "",
+  "link": "https://dhamma.gift/cp23:6.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "cp23:6.1",
+    "Pūtikuṇapasampuṇṇā,"
+   ],
+   [
+    "cp23:6.2",
+    "muccitvā mātukucchito;"
+   ],
+   [
+    "cp23:6.3",
+    "Tato ghoratare dukkhe,"
+   ],
+   [
+    "cp23:6.4",
+    "puna pakkhittayoghare."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "cp23:7.2",
+  "book": "cp",
+  "kind": "dukkha",
+  "pali_prev": "Yadihaṁ tādisaṁ patvā,",
+  "pali": "dukkhaṁ paramadāruṇaṁ;",
+  "pali_next": "Rajjesu yadi rajjāmi,",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., вин. п. (объект patvā)",
+  "ru_from_pali": "боль, крайне жестокую;",
+  "en_translator": "sujato",
+  "en_base": "appallingly dreadful suffering,",
+  "en_swap": "appallingly dreadful pain,",
+  "en_from_pali": "",
+  "en_prev": "Having fallen into such",
+  "en_next": "if I desired kingships,",
+  "flag": "",
+  "link": "https://dhamma.gift/cp23:7.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "cp23:7.1",
+    "Yadihaṁ tādisaṁ patvā,"
+   ],
+   [
+    "cp23:7.2",
+    "dukkhaṁ paramadāruṇaṁ;"
+   ],
+   [
+    "cp23:7.3",
+    "Rajjesu yadi rajjāmi,"
+   ],
+   [
+    "cp23:7.4",
+    "pāpānaṁ uttamo siyaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "cp26:6.3",
+  "book": "cp",
+  "kind": "dukkha",
+  "pali_prev": "devatā atthakāminī;",
+  "pali": "Sā maṁ disvāna dukkhitaṁ,",
+  "pali_next": "tīsu ṭhānesu yojayi.",
+  "dukkha_forms": "dukkhitaṁ",
+  "grammar_ru": "прич. dukkhita, вин. п. м. р. к maṁ (не болезнь)",
+  "ru_from_pali": "Она, увидев меня испытывающим боль-дискомфорт,",
+  "en_translator": "sujato",
+  "en_base": "saw my suffering",
+  "en_swap": "saw me in discomfort",
+  "en_from_pali": "",
+  "en_prev": "a goddess wishing to help,",
+  "en_next": "and enjoined me to three states.",
+  "flag": "",
+  "link": "https://dhamma.gift/cp26:6.3?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "cp26:6.1",
+    "Pubbasālohitā mayhaṁ,"
+   ],
+   [
+    "cp26:6.2",
+    "devatā atthakāminī;"
+   ],
+   [
+    "cp26:6.3",
+    "Sā maṁ disvāna dukkhitaṁ,"
+   ],
+   [
+    "cp26:6.4",
+    "tīsu ṭhānesu yojayi."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "cp30:3.4",
+  "book": "cp",
+  "kind": "dukkha",
+  "pali_prev": "‘Kena nu kho upāyena,",
+  "pali": "ñātī dukkhā pamocaye’.",
+  "pali_next": "Vicintayitvā dhammatthaṁ,",
+  "dukkha_forms": "dukkhā",
+  "grammar_ru": "сущ., отлож. п. «от боли» (при pamocaye)",
+  "ru_from_pali": "освободил бы я родичей от боли?’",
+  "en_translator": "sujato",
+  "en_base": "can I free my relatives from this suffering?’",
+  "en_swap": "can I free my relatives from this pain?’",
+  "en_from_pali": "",
+  "en_prev": "‘By what means",
+  "en_next": "Considering the value of the Dhamma,",
+  "flag": "",
+  "link": "https://dhamma.gift/cp30:3.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "cp30:3.1",
+    "Evaṁ cintesahaṁ tattha,"
+   ],
+   [
+    "cp30:3.2",
+    "saha ñātīhi pīḷito;"
+   ],
+   [
+    "cp30:3.3",
+    "‘Kena nu kho upāyena,"
+   ],
+   [
+    "cp30:3.4",
+    "ñātī dukkhā pamocaye’."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "cp31:10.2",
+  "book": "cp",
+  "kind": "dukkha",
+  "pali_prev": "Tyāhaṁ assāsayitvāna,",
+  "pali": "dukkhite sokasallite;",
+  "pali_next": "Paṭhamaṁ akāsiṁ kiriyaṁ,",
+  "dukkha_forms": "dukkhite",
+  "grammar_ru": "прич. dukkhita, вин. п. мн. ч. (о родителях, не болезнь)",
+  "ru_from_pali": "испытывающих боль-дискомфорт, пронзённых стрелой печали;",
+  "en_translator": "sujato",
+  "en_base": "in their suffering and sorrow,",
+  "en_swap": "in their discomfort and sorrow,",
+  "en_from_pali": "",
+  "en_prev": "Comforting the parents,",
+  "en_next": "I made the first act,",
+  "flag": "в en_swap оставлено слово Суджато «sorrow» для soka (меняется только dukkha); по правилам soka = «печаль»",
+  "link": "https://dhamma.gift/cp31:10.2?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "cp31:10.1",
+    "Tyāhaṁ assāsayitvāna,"
+   ],
+   [
+    "cp31:10.2",
+    "dukkhite sokasallite;"
+   ],
+   [
+    "cp31:10.3",
+    "Paṭhamaṁ akāsiṁ kiriyaṁ,"
+   ],
+   [
+    "cp31:10.4",
+    "aggaṁ saccaṁ varuttamaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "cp31:9.3",
+  "book": "cp",
+  "kind": "dukkha",
+  "pali_prev": "dārako papati bhūmiyaṁ;",
+  "pali": "Tenāhaṁ dukkhito āsiṁ,",
+  "pali_next": "mama vāhasi taṁ dukkhaṁ.",
+  "dukkha_forms": "dukkhito",
+  "grammar_ru": "прич. dukkhita, им. п. м. р. к ahaṁ (не болезнь)",
+  "ru_from_pali": "Из-за этого я был испытывающим боль-дискомфорт,",
+  "en_translator": "sujato",
+  "en_base": "It made me distraught,",
+  "en_swap": "It left me in discomfort,",
+  "en_from_pali": "",
+  "en_prev": "the boy fainted on the ground.",
+  "en_next": "the pain became as if mine.",
+  "flag": "",
+  "link": "https://dhamma.gift/cp31:9.3?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "cp31:9.1",
+    "Sahadaṭṭho āsīvisena,"
+   ],
+   [
+    "cp31:9.2",
+    "dārako papati bhūmiyaṁ;"
+   ],
+   [
+    "cp31:9.3",
+    "Tenāhaṁ dukkhito āsiṁ,"
+   ],
+   [
+    "cp31:9.4",
+    "mama vāhasi taṁ dukkhaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "cp31:9.4",
+  "book": "cp",
+  "kind": "dukkha",
+  "pali_prev": "Tenāhaṁ dukkhito āsiṁ,",
+  "pali": "mama vāhasi taṁ dukkhaṁ.",
+  "pali_next": "Tyāhaṁ assāsayitvāna,",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., им. п. (taṁ dukkhaṁ – подлежащее при vāhasi)",
+  "ru_from_pali": "та боль-дискомфорт овладела мной.",
+  "en_translator": "sujato",
+  "en_base": "the pain became as if mine.",
+  "en_swap": "the discomfort became as if mine.",
+  "en_from_pali": "",
+  "en_prev": "It made me distraught,",
+  "en_next": "Comforting the parents,",
+  "flag": "vāhasi (аорист от vah, «нёс, увлёк») понимается неоднозначно",
+  "link": "https://dhamma.gift/cp31:9.4?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "cp31:9.1",
+    "Sahadaṭṭho āsīvisena,"
+   ],
+   [
+    "cp31:9.2",
+    "dārako papati bhūmiyaṁ;"
+   ],
+   [
+    "cp31:9.3",
+    "Tenāhaṁ dukkhito āsiṁ,"
+   ],
+   [
+    "cp31:9.4",
+    "mama vāhasi taṁ dukkhaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "cp35:10.1",
+  "book": "cp",
+  "kind": "dukkha",
+  "pali_prev": "iti vutthaṁ mahesinā.",
+  "pali": "Evaṁ bahubbidhaṁ dukkhaṁ,",
+  "pali_next": "sampattī ca bahubbidhā;",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., вин. п. (объект anubhavitvā)",
+  "ru_from_pali": "Так многообразную боль-дискомфорт",
+  "en_translator": "sujato",
+  "en_base": "Having thus experienced many kinds of suffering",
+  "en_swap": "Having thus experienced many kinds of discomfort",
+  "en_from_pali": "",
+  "en_prev": "",
+  "en_next": "and many kinds of success,",
+  "flag": "",
+  "link": "https://dhamma.gift/cp35:10.1?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "cp35:10.1",
+    "Evaṁ bahubbidhaṁ dukkhaṁ,"
+   ],
+   [
+    "cp35:10.2",
+    "sampattī ca bahubbidhā;"
+   ],
+   [
+    "cp35:10.3",
+    "Bhavābhave anubhavitvā,"
+   ],
+   [
+    "cp35:10.4",
+    "patto sambodhimuttamaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "cp35:3.1",
+  "book": "cp",
+  "kind": "dukkha",
+  "pali_prev": "haṭṭhā saṁviggamānasā.",
+  "pali": "Ye me dukkhaṁ upaharanti,",
+  "pali_next": "ye ca denti sukhaṁ mama;",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., вин. п. (объект upaharanti)",
+  "ru_from_pali": "Те, кто причиняют мне боль,",
+  "en_translator": "sujato",
+  "en_base": "Those who brought me pain,",
+  "en_swap": "Those who brought me pain,",
+  "en_from_pali": "",
+  "en_prev": "all thrilled, their minds elated.",
+  "en_next": "and those who gave me happiness,",
+  "flag": "",
+  "link": "https://dhamma.gift/cp35:3.1?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "cp35:3.1",
+    "Ye me dukkhaṁ upaharanti,"
+   ],
+   [
+    "cp35:3.2",
+    "ye ca denti sukhaṁ mama;"
+   ],
+   [
+    "cp35:3.3",
+    "Sabbesaṁ samako homi,"
+   ],
+   [
+    "cp35:3.4",
+    "dayā kopo na vijjati."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "cp35:4.1",
+  "book": "cp",
+  "kind": "dukkha",
+  "pali_prev": "dayā kopo na vijjati.",
+  "pali": "Sukhadukkhe tulābhūto,",
+  "pali_next": "Yasesu ayasesu ca;",
+  "dukkha_forms": "sukhadukkhe",
+  "grammar_ru": "двандва sukha-dukkha, местн. п.",
+  "ru_from_pali": "В приятном и боли уравновешенный, как весы,",
+  "en_translator": "sujato",
+  "en_base": "I became balanced toward pleasure and pain,",
+  "en_swap": "I became balanced toward pleasure and pain,",
+  "en_from_pali": "",
+  "en_prev": "I felt no favor or anger.",
+  "en_next": "fame and disgrace.",
+  "flag": "",
+  "link": "https://dhamma.gift/cp35:4.1?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "cp35:4.1",
+    "Sukhadukkhe tulābhūto,"
+   ],
+   [
+    "cp35:4.2",
+    "Yasesu ayasesu ca;"
+   ],
+   [
+    "cp35:4.3",
+    "Sabbattha samako homi,"
+   ],
+   [
+    "cp35:4.4",
+    "Esā me upekkhāpāramī”ti."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "cp9:54.4",
+  "book": "cp",
+  "kind": "dukkha",
+  "pali_prev": "Karuṇaṁ paridevante,",
+  "pali": "sallapante sukhaṁ dukhaṁ.",
+  "pali_next": "Hirottappena garunā,",
+  "dukkha_forms": "dukhaṁ",
+  "grammar_ru": "сущ., вин. п. (dukha = dukkha, метрич.), пара sukhaṁ dukhaṁ",
+  "ru_from_pali": "говоря о приятном и боли.",
+  "en_translator": "sujato",
+  "en_base": "they spoke of my happiness and sadness.",
+  "en_swap": "they spoke of my happiness and pain.",
+  "en_from_pali": "",
+  "en_prev": "Crying pitifully,",
+  "en_next": "With deep conscience and prudence,",
+  "flag": "",
+  "link": "https://dhamma.gift/cp9:54.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "cp9:54.1",
+    "Punāparaṁ brahāraññe,"
+   ],
+   [
+    "cp9:54.2",
+    "mātāpitusamāgame;"
+   ],
+   [
+    "cp9:54.3",
+    "Karuṇaṁ paridevante,"
+   ],
+   [
+    "cp9:54.4",
+    "sallapante sukhaṁ dukhaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "cp9:58.2",
+  "book": "cp",
+  "kind": "dukkha",
+  "pali_prev": "Acetanāyaṁ pathavī,",
+  "pali": "aviññāya sukhaṁ dukhaṁ;",
+  "pali_next": "Sāpi dānabalā mayhaṁ,",
+  "dukkha_forms": "dukhaṁ",
+  "grammar_ru": "сущ., вин. п. (dukha = dukkha, метрич.), объект aviññāya",
+  "ru_from_pali": "не ведающая приятного и боли;",
+  "en_translator": "sujato",
+  "en_base": "with no knowledge of happiness or sadness,",
+  "en_swap": "with no knowledge of happiness or pain,",
+  "en_from_pali": "",
+  "en_prev": "Even this insentient earth,",
+  "en_next": "quaked seven times",
+  "flag": "",
+  "link": "https://dhamma.gift/cp9:58.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "cp9:58.1",
+    "Acetanāyaṁ pathavī,"
+   ],
+   [
+    "cp9:58.2",
+    "aviññāya sukhaṁ dukhaṁ;"
+   ],
+   [
+    "cp9:58.3",
+    "Sāpi dānabalā mayhaṁ,"
+   ],
+   [
+    "cp9:58.4",
+    "sattakkhattuṁ pakampathā”ti."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv10:15.2",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Tatthāhaṁ dīghamaddhānaṁ,",
+  "pali": "dukkhaṁ vedissa vedanaṁ;",
+  "pali_next": "Phalañca pāpakammassa,",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "прил., вин. п. ж. р. к vedanaṁ",
+  "ru_from_pali": "испытывала болезненное чувство;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "I experienced a painful feeling;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv10:15.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv10:15.1",
+    "Tatthāhaṁ dīghamaddhānaṁ,"
+   ],
+   [
+    "pv10:15.2",
+    "dukkhaṁ vedissa vedanaṁ;"
+   ],
+   [
+    "pv10:15.3",
+    "Phalañca pāpakammassa,"
+   ],
+   [
+    "pv10:15.4",
+    "tasmā socāmahaṁ bhusan”ti."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv11:10.4",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Kammāni katvāna dukhudrāni,",
+  "pali": "Anubhonti dukkhaṁ kaṭukapphalāni.",
+  "pali_next": "Ittaraṁ hi dhanaṁ dhaññaṁ,",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., вин. п. (объект anubhonti); kaṭukapphalāni – приложение",
+  "ru_from_pali": "Испытывают боль – горькие плоды.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "They experience pain, bitter fruits.",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv11:10.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv11:10.1",
+    "Te khuppipāsūpagatā parattha,"
+   ],
+   [
+    "pv11:10.2",
+    "Pacchā ciraṁ jhāyare ḍayhamānā;"
+   ],
+   [
+    "pv11:10.3",
+    "Kammāni katvāna dukhudrāni,"
+   ],
+   [
+    "pv11:10.4",
+    "Anubhonti dukkhaṁ kaṭukapphalāni."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv11:7.4",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Pahūtabhogesu anappakesu,",
+  "pali": "Sukhaṁ virādhāya dukkhajja pattā”ti.",
+  "pali_next": "“Aññamaññaṁ vadhitvāna,",
+  "dukkha_forms": "dukkhajja (dukkhaṁ + ajja)",
+  "grammar_ru": "сущ., вин. п. (цель при pattā)",
+  "ru_from_pali": "упустив приятное, ныне вы пришли к боли?”",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "having missed the pleasant, today you have come to pain?”",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv11:7.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv11:7.1",
+    "“Kiṁ tumhākaṁ bhojanaṁ kiṁ sayānaṁ,"
+   ],
+   [
+    "pv11:7.2",
+    "Kathañca yāpetha supāpadhammino;"
+   ],
+   [
+    "pv11:7.3",
+    "Pahūtabhogesu anappakesu,"
+   ],
+   [
+    "pv11:7.4",
+    "Sukhaṁ virādhāya dukkhajja pattā”ti."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv17:1.4",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Bāhā paggayha kandasi,",
+  "pali": "Vanamajjhe kiṁ dukkhito tuvan”ti.",
+  "pali_next": "“Sovaṇṇamayo pabhassaro,",
+  "dukkha_forms": "dukkhito",
+  "grammar_ru": "прич. dukkhita, им. п. м. р. к tuvaṁ (плач юноши, не болезнь)",
+  "ru_from_pali": "Отчего ты посреди леса испытывающий боль-дискомфорт?”",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Why are you in discomfort in the middle of the forest?”",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv17:1.4?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv17:1.1",
+    "“Alaṅkato maṭṭhakuṇḍalī,"
+   ],
+   [
+    "pv17:1.2",
+    "Māladhārī haricandanussado;"
+   ],
+   [
+    "pv17:1.3",
+    "Bāhā paggayha kandasi,"
+   ],
+   [
+    "pv17:1.4",
+    "Vanamajjhe kiṁ dukkhito tuvan”ti."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv17:14.1",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Kena kammena gatosi devalokan”ti.",
+  "pali": "“Ābādhikohaṁ dukkhito gilāno,",
+  "pali_next": "Āturarūpomhi sake nivesane;",
+  "dukkha_forms": "dukkhito",
+  "grammar_ru": "прич. dukkhito, формула болезни (ābādhiko … gilāno)",
+  "ru_from_pali": "“Я был недужный, болеющий, больной,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "“I was afflicted, ill, sick,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv17:14.1?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv17:14.1",
+    "“Ābādhikohaṁ dukkhito gilāno,"
+   ],
+   [
+    "pv17:14.2",
+    "Āturarūpomhi sake nivesane;"
+   ],
+   [
+    "pv17:14.3",
+    "Buddhaṁ vigatarajaṁ vitiṇṇakaṅkhaṁ,"
+   ],
+   [
+    "pv17:14.4",
+    "Addakkhiṁ sugataṁ anomapaññaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv17:2.4",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Tassa cakkayugaṁ na vindāmi,",
+  "pali": "Tena dukkhena jahāmi jīvitan”ti.",
+  "pali_next": "“Sovaṇṇamayaṁ maṇimayaṁ,",
+  "dukkha_forms": "dukkhena",
+  "grammar_ru": "сущ., тв. п. причины (tena dukkhena «из-за той боли»)",
+  "ru_from_pali": "Из-за той боли-дискомфорта я расстаюсь с жизнью.”",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Because of that discomfort I am giving up my life.”",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv17:2.4?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv17:2.1",
+    "“Sovaṇṇamayo pabhassaro,"
+   ],
+   [
+    "pv17:2.2",
+    "Uppanno rathapañjaro mama;"
+   ],
+   [
+    "pv17:2.3",
+    "Tassa cakkayugaṁ na vindāmi,"
+   ],
+   [
+    "pv17:2.4",
+    "Tena dukkhena jahāmi jīvitan”ti."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv19:18.3",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "karissatha karotha vā;",
+  "pali": "Na vo dukkhā pamutyatthi,",
+  "pali_next": "uppaccāpi palāyataṁ.",
+  "dukkha_forms": "dukkhā",
+  "grammar_ru": "сущ., отлож. п. «от боли» (при pamutti)",
+  "ru_from_pali": "нет вам освобождения от боли-дискомфорта,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "there is no release for you from discomfort,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv19:18.3?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv19:18.1",
+    "Sace taṁ pāpakaṁ kammaṁ,"
+   ],
+   [
+    "pv19:18.2",
+    "karissatha karotha vā;"
+   ],
+   [
+    "pv19:18.3",
+    "Na vo dukkhā pamutyatthi,"
+   ],
+   [
+    "pv19:18.4",
+    "uppaccāpi palāyataṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv26:12.4",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Te aññe paricārenti,",
+  "pali": "mayaṁ dukkhassa bhāgino.",
+  "pali_next": "Veṇī vā avaññā honti,",
+  "dukkha_forms": "dukkhassa",
+  "grammar_ru": "сущ., род. п. при bhāgino",
+  "ru_from_pali": "а мы – причастные боли-дискомфорту.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "while we are partakers of discomfort.",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv26:12.4?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv26:12.1",
+    "Te gharā tā ca dāsiyo,"
+   ],
+   [
+    "pv26:12.2",
+    "tānevābharaṇāni no;"
+   ],
+   [
+    "pv26:12.3",
+    "Te aññe paricārenti,"
+   ],
+   [
+    "pv26:12.4",
+    "mayaṁ dukkhassa bhāgino."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv27:27.4",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "“Pahūtaṁ pānīyaṁ bhante,",
+  "pali": "pādā dukkhā phalanti no”.",
+  "pali_next": "“Āhiṇḍamānā khañjāma,",
+  "dukkha_forms": "dukkhā",
+  "grammar_ru": "прил., им. п. м. р. мн. ч. к pādā",
+  "ru_from_pali": "ноги у нас, болезненные, трескаются”.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "our painful feet are cracking.”",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv27:27.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv27:27.1",
+    "Tattha nhatvā pivitvā ca,"
+   ],
+   [
+    "pv27:27.2",
+    "therassa paṭidassayuṁ;"
+   ],
+   [
+    "pv27:27.3",
+    "“Pahūtaṁ pānīyaṁ bhante,"
+   ],
+   [
+    "pv27:27.4",
+    "pādā dukkhā phalanti no”."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv33:2.4",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Apaviddho susānasmiṁ,",
+  "pali": "bahudukkhaṁ nigacchasi.",
+  "pali_next": "Kiṁ nu kāyena vācāya,",
+  "dukkha_forms": "bahudukkhaṁ",
+  "grammar_ru": "сложн. bahu-dukkha, вин. п. (объект nigacchasi)",
+  "ru_from_pali": "ты приходишь к большой боли-дискомфорту.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "you meet with much pain.",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv33:2.4?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv33:2.1",
+    "Tato ratyā vivasāne,"
+   ],
+   [
+    "pv33:2.2",
+    "sūriyuggamanaṁ pati;"
+   ],
+   [
+    "pv33:2.3",
+    "Apaviddho susānasmiṁ,"
+   ],
+   [
+    "pv33:2.4",
+    "bahudukkhaṁ nigacchasi."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 3,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv33:3.4",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Kissa kammavipākena,",
+  "pali": "idaṁ dukkhaṁ nigacchasi”.",
+  "pali_next": "“Ahaṁ rājagahe ramme,",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., вин. п. (объект nigacchasi)",
+  "ru_from_pali": "ты приходишь к этой боли-дискомфорту?”",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "do you meet with this pain?”",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv33:3.4?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv33:3.1",
+    "Kiṁ nu kāyena vācāya,"
+   ],
+   [
+    "pv33:3.2",
+    "manasā dukkaṭaṁ kataṁ;"
+   ],
+   [
+    "pv33:3.3",
+    "Kissa kammavipākena,"
+   ],
+   [
+    "pv33:3.4",
+    "idaṁ dukkhaṁ nigacchasi”."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv35:3.4",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Kissa kammavipākena,",
+  "pali": "idaṁ dukkhaṁ nigacchasī”ti.",
+  "pali_next": "“Ahaṁ rājagahe ramme,",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., вин. п. (объект nigacchasi)",
+  "ru_from_pali": "ты приходишь к этой боли?”",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "do you meet with this pain?”",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv35:3.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv35:3.1",
+    "Kiṁ nu kāyena vācāya,"
+   ],
+   [
+    "pv35:3.2",
+    "manasā dukkaṭaṁ kataṁ;"
+   ],
+   [
+    "pv35:3.3",
+    "Kissa kammavipākena,"
+   ],
+   [
+    "pv35:3.4",
+    "idaṁ dukkhaṁ nigacchasī”ti."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv36:29.2",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Dvayajja kammānaṁ vipākamāhu,",
+  "pali": "Sukhassa dukkhassa ca vedanīyaṁ;",
+  "pali_next": "Tā devatāyo paricārayanti,",
+  "dukkha_forms": "dukkhassa",
+  "grammar_ru": "сущ., род. п. при vedanīyaṁ (пара sukhassa dukkhassa)",
+  "ru_from_pali": "ощущаемый как приятное и как боль;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "to be felt as the pleasant and as pain;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv36:29.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv36:29.1",
+    "Dvayajja kammānaṁ vipākamāhu,"
+   ],
+   [
+    "pv36:29.2",
+    "Sukhassa dukkhassa ca vedanīyaṁ;"
+   ],
+   [
+    "pv36:29.3",
+    "Tā devatāyo paricārayanti,"
+   ],
+   [
+    "pv36:29.4",
+    "Paccanti bālā dvayataṁ apassino."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv36:50.2",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Khiḍḍāya yakkho pasavitvā pāpaṁ,",
+  "pali": "Vedeti dukkhaṁ asamattabhogī;",
+  "pali_next": "Daharo yuvā nagganiyassa bhāgī,",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., вин. п. (объект vedeti)",
+  "ru_from_pali": "испытывает боль, не насладившись вполне;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "he feels pain, not having fully enjoyed;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv36:50.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv36:50.1",
+    "Khiḍḍāya yakkho pasavitvā pāpaṁ,"
+   ],
+   [
+    "pv36:50.2",
+    "Vedeti dukkhaṁ asamattabhogī;"
+   ],
+   [
+    "pv36:50.3",
+    "Daharo yuvā nagganiyassa bhāgī,"
+   ],
+   [
+    "pv36:50.4",
+    "Kiṁ su tato dukkhatarassa hoti."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv36:50.4",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Daharo yuvā nagganiyassa bhāgī,",
+  "pali": "Kiṁ su tato dukkhatarassa hoti.",
+  "pali_next": "Taṁ disvā saṁvegamalatthaṁ bhante,",
+  "dukkha_forms": "dukkhatarassa (dukkhataraṁ + assa)",
+  "grammar_ru": "сравн. ст. прил. dukkhatara, ср. р., «болезненнее»",
+  "ru_from_pali": "что может быть для него болезненнее этого?",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "what could be more painful for him than that?",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "разбор dukkhatarassa как dukkhataraṁ assa («для него»); возможно и род. п. dukkhatara",
+  "link": "https://dhamma.gift/pv36:50.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv36:50.1",
+    "Khiḍḍāya yakkho pasavitvā pāpaṁ,"
+   ],
+   [
+    "pv36:50.2",
+    "Vedeti dukkhaṁ asamattabhogī;"
+   ],
+   [
+    "pv36:50.3",
+    "Daharo yuvā nagganiyassa bhāgī,"
+   ],
+   [
+    "pv36:50.4",
+    "Kiṁ su tato dukkhatarassa hoti."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv36:9.3",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Ayameva sūlo nirayena tena;",
+  "pali": "Ekantadukkhaṁ kaṭukaṁ bhayānakaṁ,",
+  "pali_next": "Ekantatibbaṁ nirayaṁ patāyaṁ.",
+  "dukkha_forms": "ekantadukkhaṁ",
+  "grammar_ru": "сложн. прил. ekanta-dukkha, вин. п. м. р. к nirayaṁ",
+  "ru_from_pali": "совершенно болезненный, жгучий, страшный,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "utterly painful, bitter, frightful,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv36:9.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv36:9.1",
+    "Anekabhāgena guṇena seyyo,"
+   ],
+   [
+    "pv36:9.2",
+    "Ayameva sūlo nirayena tena;"
+   ],
+   [
+    "pv36:9.3",
+    "Ekantadukkhaṁ kaṭukaṁ bhayānakaṁ,"
+   ],
+   [
+    "pv36:9.4",
+    "Ekantatibbaṁ nirayaṁ patāyaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv37:43.4",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "So tādiso sukatakammakārī,",
+  "pali": "Dhamme ṭhito kinti labhetha dukkhaṁ.",
+  "pali_next": "Taṁ kāraṇā pātukatomhi attanā,",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., вин. п. (объект labhetha)",
+  "ru_from_pali": "стоящий в Дхамме – как он получил бы боль-дискомфорт?",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "standing in the Dhamma, how could he meet with discomfort?",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv37:43.4?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv37:43.1",
+    "Ujū avaṅko asaṭho amāyo,"
+   ],
+   [
+    "pv37:43.2",
+    "Na lesakappena ca vohareyya;"
+   ],
+   [
+    "pv37:43.3",
+    "So tādiso sukatakammakārī,"
+   ],
+   [
+    "pv37:43.4",
+    "Dhamme ṭhito kinti labhetha dukkhaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv38:34.1",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Dukkhassantaṁ karissare.",
+  "pali": "Mitāni sukhadukkhāni,",
+  "pali_next": "doṇehi piṭakehi ca;",
+  "dukkha_forms": "sukhadukkhāni",
+  "grammar_ru": "двандва sukha-dukkha, им. п. мн. ч. ср. р.",
+  "ru_from_pali": "Отмерены приятное и боль",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Measured out are pleasures and pains,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv38:34.1?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv38:34.1",
+    "Mitāni sukhadukkhāni,"
+   ],
+   [
+    "pv38:34.2",
+    "doṇehi piṭakehi ca;"
+   ],
+   [
+    "pv38:34.3",
+    "Jino sabbaṁ pajānāti,"
+   ],
+   [
+    "pv38:34.4",
+    "sammūḷhā itarā pajā."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv38:41.2",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Tatthāhaṁ dīghamaddhānaṁ,",
+  "pali": "dukkhaṁ vedissa vedanaṁ;",
+  "pali_next": "Phalaṁ pāpassa kammassa,",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "прил., вин. п. ж. р. к vedanaṁ",
+  "ru_from_pali": "испытывал болезненное чувство;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "I experienced a painful feeling;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv38:41.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv38:41.1",
+    "Tatthāhaṁ dīghamaddhānaṁ,"
+   ],
+   [
+    "pv38:41.2",
+    "dukkhaṁ vedissa vedanaṁ;"
+   ],
+   [
+    "pv38:41.3",
+    "Phalaṁ pāpassa kammassa,"
+   ],
+   [
+    "pv38:41.4",
+    "tasmā socāmahaṁ bhusaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv42:11.2",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "So tattha bahuvassāni,",
+  "pali": "vedayitvā bahuṁ dukhaṁ;",
+  "pali_next": "Khuppipāsahato nāma,",
+  "dukkha_forms": "dukhaṁ",
+  "grammar_ru": "сущ., вин. п. (dukha = dukkha, метрич.), объект vedayitvā",
+  "ru_from_pali": "испытав много боли;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "having felt much pain;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv42:11.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv42:11.1",
+    "So tattha bahuvassāni,"
+   ],
+   [
+    "pv42:11.2",
+    "vedayitvā bahuṁ dukhaṁ;"
+   ],
+   [
+    "pv42:11.3",
+    "Khuppipāsahato nāma,"
+   ],
+   [
+    "pv42:11.4",
+    "peto āsi tato cuto."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv42:7.3",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "vassāni navutāni ca;",
+  "pali": "Bhusaṁ dukkhaṁ nigacchittho,",
+  "pali_next": "niraye katakibbiso.",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., вин. п. (объект nigacchittho)",
+  "ru_from_pali": "он пришёл к сильной боли,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "he met with intense pain,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv42:7.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv42:7.1",
+    "Chaḷeva caturāsīti,"
+   ],
+   [
+    "pv42:7.2",
+    "vassāni navutāni ca;"
+   ],
+   [
+    "pv42:7.3",
+    "Bhusaṁ dukkhaṁ nigacchittho,"
+   ],
+   [
+    "pv42:7.4",
+    "niraye katakibbiso."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv42:9.3",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "pūgāni nahutāni ca;",
+  "pali": "Bhusaṁ dukkhaṁ nigacchittho,",
+  "pali_next": "niraye katakibbiso.",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., вин. п. (объект nigacchittho)",
+  "ru_from_pali": "он пришёл к сильной боли,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "he met with intense pain,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv42:9.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv42:9.1",
+    "Bahūni vassasahassāni,"
+   ],
+   [
+    "pv42:9.2",
+    "pūgāni nahutāni ca;"
+   ],
+   [
+    "pv42:9.3",
+    "Bhusaṁ dukkhaṁ nigacchittho,"
+   ],
+   [
+    "pv42:9.4",
+    "niraye katakibbiso."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv43:3.4",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Kissa kammavipākena,",
+  "pali": "idaṁ dukkhaṁ nigacchasī”ti.",
+  "pali_next": "“Ahu āvāsiko mayhaṁ,",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., вин. п. (объект nigacchasi)",
+  "ru_from_pali": "ты приходишь к этой боли?”",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "do you meet with this pain?”",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv43:3.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv43:3.1",
+    "“Kiṁ nu kāyena vācāya,"
+   ],
+   [
+    "pv43:3.2",
+    "manasā dukkaṭaṁ kataṁ;"
+   ],
+   [
+    "pv43:3.3",
+    "Kissa kammavipākena,"
+   ],
+   [
+    "pv43:3.4",
+    "idaṁ dukkhaṁ nigacchasī”ti."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv44:3.4",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Kissa kammavipākena,",
+  "pali": "idaṁ dukkhaṁ nigacchasī”ti.",
+  "pali_next": "“Ahu āvāsiko mayhaṁ,",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., вин. п. (объект nigacchasi)",
+  "ru_from_pali": "ты приходишь к этой боли?”",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "do you meet with this pain?”",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv44:3.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv44:3.1",
+    "“Kiṁ nu kāyena vācāya,"
+   ],
+   [
+    "pv44:3.2",
+    "manasā dukkaṭaṁ kataṁ;"
+   ],
+   [
+    "pv44:3.3",
+    "Kissa kammavipākena,"
+   ],
+   [
+    "pv44:3.4",
+    "idaṁ dukkhaṁ nigacchasī”ti."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv49:1.4",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Te aññe paribhuñjanti,",
+  "pali": "mayaṁ dukkhassa bhāginī”ti.",
+  "pali_next": "Bhogasaṁharaṇapetavatthu cuddasamaṁ.",
+  "dukkha_forms": "dukkhassa",
+  "grammar_ru": "сущ., род. п. при bhāginī",
+  "ru_from_pali": "а мы – причастницы боли-дискомфорту.”",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "while we are partakers of discomfort.”",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv49:1.4?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv49:1.1",
+    "“Mayaṁ bhoge saṁharimhā,"
+   ],
+   [
+    "pv49:1.2",
+    "samena visamena ca;"
+   ],
+   [
+    "pv49:1.3",
+    "Te aññe paribhuñjanti,"
+   ],
+   [
+    "pv49:1.4",
+    "mayaṁ dukkhassa bhāginī”ti."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv51:4.4",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Kissa kammavipākena,",
+  "pali": "idaṁ dukkhaṁ nigacchasi.",
+  "pali_next": "Saṭṭhi kūṭasahassāni,",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., вин. п. (объект nigacchasi)",
+  "ru_from_pali": "ты приходишь к этой боли?",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "do you meet with this pain?",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv51:4.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv51:4.1",
+    "“Kiṁ nu kāyena vācāya,"
+   ],
+   [
+    "pv51:4.2",
+    "manasā dukkaṭaṁ kataṁ;"
+   ],
+   [
+    "pv51:4.3",
+    "Kissa kammavipākena,"
+   ],
+   [
+    "pv51:4.4",
+    "idaṁ dukkhaṁ nigacchasi."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv51:7.4",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Tassa kammavipākena,",
+  "pali": "idaṁ dukkhaṁ nigacchisaṁ.",
+  "pali_next": "Saṭṭhi kūṭasahassāni,",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., вин. п. (объект nigacchisaṁ)",
+  "ru_from_pali": "я пришёл к этой боли.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "I met with this pain.",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv51:7.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv51:7.1",
+    "Sālittakappahārena,"
+   ],
+   [
+    "pv51:7.2",
+    "bhindissaṁ tassa matthakaṁ;"
+   ],
+   [
+    "pv51:7.3",
+    "Tassa kammavipākena,"
+   ],
+   [
+    "pv51:7.4",
+    "idaṁ dukkhaṁ nigacchisaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap148:3.4",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Sampattiṁ anubhotvāna,",
+  "pali": "dukkhassantaṁ karissati’.",
+  "pali_next": "Pasannamukhavaṇṇomhi,",
+  "dukkha_forms": "dukkhassantaṁ",
+  "grammar_ru": "dukkhassa antaṁ: сущ., род. п. + antaṁ вин. п., «предел боли»",
+  "ru_from_pali": "положит предел боли’.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "will make an end of pain.’",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap148:3.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap148:3.1",
+    "‘Iminā sudhakammena,"
+   ],
+   [
+    "tha-ap148:3.2",
+    "cetanāpaṇidhīhi ca;"
+   ],
+   [
+    "tha-ap148:3.3",
+    "Sampattiṁ anubhotvāna,"
+   ],
+   [
+    "tha-ap148:3.4",
+    "dukkhassantaṁ karissati’."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap181:1.3",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "vejjo āsiṁ susikkhito;",
+  "pali": "Āturānaṁ sadukkhānaṁ,",
+  "pali_next": "mahājanasukhāvaho.",
+  "dukkha_forms": "sadukkhānaṁ",
+  "grammar_ru": "прил. sa-dukkha «с болью», род./дат. п. мн. ч. к āturānaṁ",
+  "ru_from_pali": "для недужных, пребывающих в боли,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "for the sick, those in pain,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap181:1.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap181:1.1",
+    "“Nagare bandhumatiyā,"
+   ],
+   [
+    "tha-ap181:1.2",
+    "vejjo āsiṁ susikkhito;"
+   ],
+   [
+    "tha-ap181:1.3",
+    "Āturānaṁ sadukkhānaṁ,"
+   ],
+   [
+    "tha-ap181:1.4",
+    "mahājanasukhāvaho."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap1:78.1",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "patto sambodhimuttamaṁ.",
+  "pali": "Lābhālābhe sukhe dukkhe,",
+  "pali_next": "sammāne cāvamānane;",
+  "dukkha_forms": "dukkhe",
+  "grammar_ru": "сущ., местн. п. (пара sukhe dukkhe)",
+  "ru_from_pali": "В приобретении и потере, в приятном и в боли,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "In gain and loss, in the pleasant and in pain,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap1:78.1?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap1:78.1",
+    "Lābhālābhe sukhe dukkhe,"
+   ],
+   [
+    "tha-ap1:78.2",
+    "sammāne cāvamānane;"
+   ],
+   [
+    "tha-ap1:78.3",
+    "Sabbattha samako hutvā,"
+   ],
+   [
+    "tha-ap1:78.4",
+    "patto sambodhimuttamaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap25:24.4",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Buddhe cittaṁ pasādetvā,",
+  "pali": "dukkhassantaṁ karissatha.",
+  "pali_next": "Sammā dhammaṁ bhāvetvāna,",
+  "dukkha_forms": "dukkhassantaṁ",
+  "grammar_ru": "dukkhassa antaṁ: сущ., род. п. + antaṁ, «предел боли»",
+  "ru_from_pali": "вы положите предел боли.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "you will make an end of pain.",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap25:24.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap25:24.1",
+    "Paggayha tīṇi saraṇe,"
+   ],
+   [
+    "tha-ap25:24.2",
+    "pañcasīlāni gopiya;"
+   ],
+   [
+    "tha-ap25:24.3",
+    "Buddhe cittaṁ pasādetvā,"
+   ],
+   [
+    "tha-ap25:24.4",
+    "dukkhassantaṁ karissatha."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap2:11.2",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "‘Saṁsaggajātassa bhavanti snehā,",
+  "pali": "Snehanvayaṁ dukkhamidaṁ pahoti;",
+  "pali_next": "Ādīnavaṁ snehajaṁ pekkhamāno,",
+  "dukkha_forms": "dukkham",
+  "grammar_ru": "сущ., им. п. (dukkhaṁ idaṁ – подлежащее при pahoti)",
+  "ru_from_pali": "вслед за привязанностью возникает эта боль-дискомфорт;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "following on affection, this discomfort arises;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap2:11.2?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap2:11.1",
+    "‘Saṁsaggajātassa bhavanti snehā,"
+   ],
+   [
+    "tha-ap2:11.2",
+    "Snehanvayaṁ dukkhamidaṁ pahoti;"
+   ],
+   [
+    "tha-ap2:11.3",
+    "Ādīnavaṁ snehajaṁ pekkhamāno,"
+   ],
+   [
+    "tha-ap2:11.4",
+    "Eko care khaggavisāṇakappo’."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap2:36.2",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "‘Saṅgo eso parittamettha sokhyaṁ,",
+  "pali": "Appassādo dukkhamevettha bhiyyo;",
+  "pali_next": "Gaḷo eso iti ñatvā matimā,",
+  "dukkha_forms": "dukkham",
+  "grammar_ru": "сущ., им. п. (dukkhaṁ eva ettha bhiyyo)",
+  "ru_from_pali": "мало услады, боли-дискомфорта же здесь больше;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "little gratification, here there is more discomfort;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap2:36.2?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap2:36.1",
+    "‘Saṅgo eso parittamettha sokhyaṁ,"
+   ],
+   [
+    "tha-ap2:36.2",
+    "Appassādo dukkhamevettha bhiyyo;"
+   ],
+   [
+    "tha-ap2:36.3",
+    "Gaḷo eso iti ñatvā matimā,"
+   ],
+   [
+    "tha-ap2:36.4",
+    "Eko care khaggavisāṇakappo’."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 3,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap2:42.1",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Eko care khaggavisāṇakappo’.",
+  "pali": "‘Vipiṭṭhikatvāna sukhañca dukkhaṁ,",
+  "pali_next": "Pubbeva somanassadomanassaṁ;",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., вин. п. (пара sukhañca dukkhaṁ, объект vipiṭṭhikatvāna)",
+  "ru_from_pali": "Оставив позади приятное и боль,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Having put behind both the pleasant and pain,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap2:42.1?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap2:42.1",
+    "‘Vipiṭṭhikatvāna sukhañca dukkhaṁ,"
+   ],
+   [
+    "tha-ap2:42.2",
+    "Pubbeva somanassadomanassaṁ;"
+   ],
+   [
+    "tha-ap2:42.3",
+    "Laddhānupekkhaṁ samathaṁ visuddhaṁ,"
+   ],
+   [
+    "tha-ap2:42.4",
+    "Eko care khaggavisāṇakappo’."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap2:53.2",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Mahantadhammā bahudhammakāyā,",
+  "pali": "Cittissarā sabbadukkhoghatiṇṇā;",
+  "pali_next": "Udaggacittā paramatthadassī,",
+  "dukkha_forms": "sabbadukkhoghatiṇṇā",
+  "grammar_ru": "сложн. sabba-dukkha-ogha-tiṇṇa, им. п. мн. ч., «переправившиеся через поток всей боли»",
+  "ru_from_pali": "владыки ума, переправившиеся через поток всей боли;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "masters of mind, who have crossed the flood of all pain;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap2:53.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap2:53.1",
+    "Mahantadhammā bahudhammakāyā,"
+   ],
+   [
+    "tha-ap2:53.2",
+    "Cittissarā sabbadukkhoghatiṇṇā;"
+   ],
+   [
+    "tha-ap2:53.3",
+    "Udaggacittā paramatthadassī,"
+   ],
+   [
+    "tha-ap2:53.4",
+    "Sīhopamā khaggavisāṇakappā."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap2:56.4",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Sutvā tathā ye na karonti bālā,",
+  "pali": "Caranti dukkhesu punappunaṁ te.",
+  "pali_next": "Paccekabuddhāna subhāsitāni,",
+  "dukkha_forms": "dukkhesu",
+  "grammar_ru": "сущ., местн. п. мн. ч.",
+  "ru_from_pali": "блуждают они в болях-дискомфортах снова и снова.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "they wander among discomforts again and again.",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap2:56.4?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap2:56.1",
+    "Paccekabuddhānaṁ subhāsitāni,"
+   ],
+   [
+    "tha-ap2:56.2",
+    "Caranti lokamhi sadevakamhi;"
+   ],
+   [
+    "tha-ap2:56.3",
+    "Sutvā tathā ye na karonti bālā,"
+   ],
+   [
+    "tha-ap2:56.4",
+    "Caranti dukkhesu punappunaṁ te."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap392:24.2",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Tena kammavipākena,",
+  "pali": "sīsadukkhaṁ ahū mama;",
+  "pali_next": "Sabbe sakkā ca haññiṁsu,",
+  "dukkha_forms": "sīsadukkhaṁ",
+  "grammar_ru": "сложн. sīsa-dukkha «боль в голове», им. п.",
+  "ru_from_pali": "боль в голове была у меня;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "I had pain in the head;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap392:24.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap392:24.1",
+    "Tena kammavipākena,"
+   ],
+   [
+    "tha-ap392:24.2",
+    "sīsadukkhaṁ ahū mama;"
+   ],
+   [
+    "tha-ap392:24.3",
+    "Sabbe sakkā ca haññiṁsu,"
+   ],
+   [
+    "tha-ap392:24.4",
+    "yadā hani viṭaṭūbho."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap392:27.4",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Tena kammavipākena,",
+  "pali": "piṭṭhidukkhaṁ ahū mama.",
+  "pali_next": "10.11",
+  "dukkha_forms": "piṭṭhidukkhaṁ",
+  "grammar_ru": "сложн. piṭṭhi-dukkha «боль в спине», им. п.",
+  "ru_from_pali": "боль в спине была у меня.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "I had pain in the back.",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap392:27.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap392:27.0",
+    "10.10"
+   ],
+   [
+    "tha-ap392:27.1",
+    "Nibbuddhe vattamānamhi,"
+   ],
+   [
+    "tha-ap392:27.2",
+    "mallaputtaṁ niheṭhayiṁ;"
+   ],
+   [
+    "tha-ap392:27.3",
+    "Tena kammavipākena,"
+   ],
+   [
+    "tha-ap392:27.4",
+    "piṭṭhidukkhaṁ ahū mama."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap392:5.4",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Bahūvassasahassāni,",
+  "pali": "dukkhaṁ vedesi vedanaṁ.",
+  "pali_next": "Tena kammāvasesena,",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "прил., вин. п. ж. р. к vedanaṁ",
+  "ru_from_pali": "я испытывал болезненное чувство.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "I experienced a painful feeling.",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap392:5.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap392:5.1",
+    "Tena kammavipākena,"
+   ],
+   [
+    "tha-ap392:5.2",
+    "niraye saṁsariṁ ciraṁ;"
+   ],
+   [
+    "tha-ap392:5.3",
+    "Bahūvassasahassāni,"
+   ],
+   [
+    "tha-ap392:5.4",
+    "dukkhaṁ vedesi vedanaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap393:29.3",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "ubhinnaṁ ekato manaṁ;",
+  "pali": "Sādhāraṇā sukhadukkhe,",
+  "pali_next": "ubho ca anuvattakā.",
+  "dukkha_forms": "sukhadukkhe",
+  "grammar_ru": "двандва sukha-dukkha, местн. п.",
+  "ru_from_pali": "общие в приятном и в боли,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "sharing in the pleasant and in pain,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap393:29.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap393:29.0",
+    "1.3. Dānokāsayācanā"
+   ],
+   [
+    "tha-ap393:29.1",
+    "‘Ekato jātasaṁvaddhā,"
+   ],
+   [
+    "tha-ap393:29.2",
+    "ubhinnaṁ ekato manaṁ;"
+   ],
+   [
+    "tha-ap393:29.3",
+    "Sādhāraṇā sukhadukkhe,"
+   ],
+   [
+    "tha-ap393:29.4",
+    "ubho ca anuvattakā."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap393:30.1",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "ubho ca anuvattakā.",
+  "pali": "Atthi cetasikaṁ dukkhaṁ,",
+  "pali_next": "tavādheyyaṁ arindama;",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., им. п., с прил. cetasikaṁ «умственная»",
+  "ru_from_pali": "Есть умственная боль-дискомфорт,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "There is a mental discomfort,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap393:30.1?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap393:30.1",
+    "Atthi cetasikaṁ dukkhaṁ,"
+   ],
+   [
+    "tha-ap393:30.2",
+    "tavādheyyaṁ arindama;"
+   ],
+   [
+    "tha-ap393:30.3",
+    "Yadi sakkosi taṁ dukkhaṁ,"
+   ],
+   [
+    "tha-ap393:30.4",
+    "vinodeyyāsi khattiya’."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap393:30.3",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "tavādheyyaṁ arindama;",
+  "pali": "Yadi sakkosi taṁ dukkhaṁ,",
+  "pali_next": "vinodeyyāsi khattiya’.",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., вин. п. (объект vinodeyyāsi в след. строке)",
+  "ru_from_pali": "Если можешь, ту боль-дискомфорт",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "If you can, that discomfort",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap393:30.3?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap393:30.1",
+    "Atthi cetasikaṁ dukkhaṁ,"
+   ],
+   [
+    "tha-ap393:30.2",
+    "tavādheyyaṁ arindama;"
+   ],
+   [
+    "tha-ap393:30.3",
+    "Yadi sakkosi taṁ dukkhaṁ,"
+   ],
+   [
+    "tha-ap393:30.4",
+    "vinodeyyāsi khattiya’."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap393:31.1",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "vinodeyyāsi khattiya’.",
+  "pali": "‘Tava dukkhaṁ mama dukkhaṁ,",
+  "pali_next": "Ubhinnaṁ ekato mano;",
+  "dukkha_forms": "dukkhaṁ, dukkhaṁ",
+  "grammar_ru": "сущ., им. п. (дважды)",
+  "ru_from_pali": "‘Твоя боль-дискомфорт – моя боль-дискомфорт,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "‘Your discomfort is my discomfort,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap393:31.1?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap393:31.1",
+    "‘Tava dukkhaṁ mama dukkhaṁ,"
+   ],
+   [
+    "tha-ap393:31.2",
+    "Ubhinnaṁ ekato mano;"
+   ],
+   [
+    "tha-ap393:31.3",
+    "Niṭṭhitanti vijānāhi,"
+   ],
+   [
+    "tha-ap393:31.4",
+    "Mamādheyyaṁ sace tuvaṁ’."
+   ]
+  ],
+  "dukkha_in_line": 2,
+  "bol_in_ru": 4,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap393:32.2",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "‘Jānāhi kho mahārāja,",
+  "pali": "dukkhaṁ me dubbinodayaṁ;",
+  "pali_next": "Pahu samāno gajjasu,",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., вин. п., с прил. dubbinodayaṁ",
+  "ru_from_pali": "мою боль-дискомфорт, трудно устранимую;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "my discomfort, hard to dispel;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap393:32.2?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap393:32.1",
+    "‘Jānāhi kho mahārāja,"
+   ],
+   [
+    "tha-ap393:32.2",
+    "dukkhaṁ me dubbinodayaṁ;"
+   ],
+   [
+    "tha-ap393:32.3",
+    "Pahu samāno gajjasu,"
+   ],
+   [
+    "tha-ap393:32.4",
+    "ekaṁ te duccajaṁ varaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap393:46.3",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "yācī varamanuttaraṁ;",
+  "pali": "Imaṁ sudukkhitaṁ ñatvā,",
+  "pali_next": "adāsiṁ sabbagāhikaṁ’.",
+  "dukkha_forms": "sudukkhitaṁ",
+  "grammar_ru": "прич. su-dukkhita, вин. п. м. р. к imaṁ (не болезнь)",
+  "ru_from_pali": "Узнав, что он испытывает сильную боль-дискомфорт,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Knowing him to be in great discomfort,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap393:46.3?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap393:46.1",
+    "‘Kicchappattova hutvāna,"
+   ],
+   [
+    "tha-ap393:46.2",
+    "yācī varamanuttaraṁ;"
+   ],
+   [
+    "tha-ap393:46.3",
+    "Imaṁ sudukkhitaṁ ñatvā,"
+   ],
+   [
+    "tha-ap393:46.4",
+    "adāsiṁ sabbagāhikaṁ’."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap394:54.1",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "so me buddho nimantito.",
+  "pali": "Klesabyādhibahudukkha,",
+  "pali_next": "sabbatamavinodano;",
+  "dukkha_forms": "klesabyādhibahudukkha",
+  "grammar_ru": "начало сложн. klesa-byādhi-bahu-dukkha-sabbatama-vinodana (продолжается в 54.2), «многая боль»",
+  "ru_from_pali": "многой боли-дискомфорта недуга загрязнений,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "of the many discomforts of the disease of defilements,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "компаунд разорван по строкам: klesabyādhibahudukkha-sabbatamavinodano «устраняющий многую боль недуга загрязнений и всю тьму»",
+  "link": "https://dhamma.gift/tha-ap394:54.1?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap394:54.1",
+    "Klesabyādhibahudukkha,"
+   ],
+   [
+    "tha-ap394:54.2",
+    "sabbatamavinodano;"
+   ],
+   [
+    "tha-ap394:54.3",
+    "Vejjūpamo mahāvīro,"
+   ],
+   [
+    "tha-ap394:54.4",
+    "so me buddho nimantito’."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap399:4.2",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Sumedho nāma sambuddho,",
+  "pali": "dukkhassantakaro jino;",
+  "pali_next": "Mamuddharitukāmo so,",
+  "dukkha_forms": "dukkhassantakaro",
+  "grammar_ru": "сложн. dukkhassa-anta-kara, им. п. м. р., «кладущий предел боли»",
+  "ru_from_pali": "Победитель, кладущий предел боли;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "the Victor who makes an end of pain;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap399:4.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap399:4.1",
+    "Sumedho nāma sambuddho,"
+   ],
+   [
+    "tha-ap399:4.2",
+    "dukkhassantakaro jino;"
+   ],
+   [
+    "tha-ap399:4.3",
+    "Mamuddharitukāmo so,"
+   ],
+   [
+    "tha-ap399:4.4",
+    "āgañchi mama santikaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap3:147.4",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Taṇhāsallassa hantāraṁ,",
+  "pali": "sabbadukkhāpanūdanaṁ.",
+  "pali_next": "‘Ye dhammā hetuppabhavā,",
+  "dukkha_forms": "sabbadukkhāpanūdanaṁ",
+  "grammar_ru": "сложн. sabba-dukkha-apanūdana, вин. п. ср. р. к padaṁ",
+  "ru_from_pali": "устраняющее всю боль.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "which dispels all pain.",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap3:147.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap3:147.1",
+    "So me puṭṭho kathī sabbaṁ,"
+   ],
+   [
+    "tha-ap3:147.2",
+    "gambhīraṁ nipuṇaṁ padaṁ;"
+   ],
+   [
+    "tha-ap3:147.3",
+    "Taṇhāsallassa hantāraṁ,"
+   ],
+   [
+    "tha-ap3:147.4",
+    "sabbadukkhāpanūdanaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap3:214.3",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "dhāreyya matthake sadā;",
+  "pali": "Bhārena dukkhito assa,",
+  "pali_next": "bhārehi bharito tathā.",
+  "dukkha_forms": "dukkhito",
+  "grammar_ru": "прич. dukkhita, им. п. м. р. (от ноши, не болезнь)",
+  "ru_from_pali": "был бы испытывающим боль-дискомфорт от ноши,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "would be in pain from the load,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap3:214.3?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap3:214.1",
+    "Yo koci manujo bhāraṁ,"
+   ],
+   [
+    "tha-ap3:214.2",
+    "dhāreyya matthake sadā;"
+   ],
+   [
+    "tha-ap3:214.3",
+    "Bhārena dukkhito assa,"
+   ],
+   [
+    "tha-ap3:214.4",
+    "bhārehi bharito tathā."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap3:49.2",
+  "book": "tha-ap",
+  "kind": "not-dukkha",
+  "pali_prev": "Aggipākī anaggī ca,",
+  "pali": "dantodukkhalikāpi ca;",
+  "pali_next": "Asmena koṭṭitā keci,",
+  "dukkha_forms": "dantodukkhalikā (danta-udukkhalika)",
+  "grammar_ru": "не dukkha: udukkhala «ступа»; danta-udukkhalika «использующие зубы как ступу» (вид аскетов)",
+  "ru_from_pali": "и те, у кого зубы вместо ступы;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "and those who use their teeth as a mortar;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "kind=\"not-dukkha\": udukkhala «ступа»",
+  "link": "https://dhamma.gift/tha-ap3:49.2?lang=ru",
+  "register": "",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap3:49.1",
+    "Aggipākī anaggī ca,"
+   ],
+   [
+    "tha-ap3:49.2",
+    "dantodukkhalikāpi ca;"
+   ],
+   [
+    "tha-ap3:49.3",
+    "Asmena koṭṭitā keci,"
+   ],
+   [
+    "tha-ap3:49.4",
+    "pavattaphalabhojanā."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 0,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap3:73.2",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Ayaṁ nāgo mahāvīro,",
+  "pali": "dukkhassantakaro muni;",
+  "pali_next": "Imaṁ dassanamāgamma,",
+  "dukkha_forms": "dukkhassantakaro",
+  "grammar_ru": "сложн. dukkhassa-anta-kara, им. п. м. р., «кладущий предел боли»",
+  "ru_from_pali": "мудрец, кладущий предел боли;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "the sage who makes an end of pain;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap3:73.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap3:73.1",
+    "Ayaṁ nāgo mahāvīro,"
+   ],
+   [
+    "tha-ap3:73.2",
+    "dukkhassantakaro muni;"
+   ],
+   [
+    "tha-ap3:73.3",
+    "Imaṁ dassanamāgamma,"
+   ],
+   [
+    "tha-ap3:73.4",
+    "sabbadukkhā pamuccare."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap3:73.4",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Imaṁ dassanamāgamma,",
+  "pali": "sabbadukkhā pamuccare.",
+  "pali_next": "Disvānāhaṁ devadevaṁ,",
+  "dukkha_forms": "sabbadukkhā",
+  "grammar_ru": "сложн. sabba-dukkha, отлож. п. «от всей боли»",
+  "ru_from_pali": "освобождаются от всей боли.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "they are released from all pain.",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap3:73.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap3:73.1",
+    "Ayaṁ nāgo mahāvīro,"
+   ],
+   [
+    "tha-ap3:73.2",
+    "dukkhassantakaro muni;"
+   ],
+   [
+    "tha-ap3:73.3",
+    "Imaṁ dassanamāgamma,"
+   ],
+   [
+    "tha-ap3:73.4",
+    "sabbadukkhā pamuccare."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap402:32.4",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Nibbānaṁ kathayī buddho,",
+  "pali": "sabbadukkhappamocanaṁ.",
+  "pali_next": "Taṁ me āgamanaṁ siddhaṁ,",
+  "dukkha_forms": "sabbadukkhappamocanaṁ",
+  "grammar_ru": "сложн. sabba-dukkha-pamocana, вин. п. ср. р. к nibbānaṁ",
+  "ru_from_pali": "освобождающую от всей боли.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "which releases from all pain.",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap402:32.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap402:32.1",
+    "Danto buddho dametāvī,"
+   ],
+   [
+    "tha-ap402:32.2",
+    "oghatiṇṇo nirūpadhi;"
+   ],
+   [
+    "tha-ap402:32.3",
+    "Nibbānaṁ kathayī buddho,"
+   ],
+   [
+    "tha-ap402:32.4",
+    "sabbadukkhappamocanaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap403:12.4",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Namassissāmi taṁ deva,",
+  "pali": "dukkhassantakaro tuvaṁ’.",
+  "pali_next": "Pattharitvājinacammaṁ,",
+  "dukkha_forms": "dukkhassantakaro",
+  "grammar_ru": "сложн. dukkhassa-anta-kara, им. п. м. р.",
+  "ru_from_pali": "ты – кладущий предел боли’.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "you are the one who makes an end of pain.’",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap403:12.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap403:12.1",
+    "‘Yadi buddhosi sabbaññū,"
+   ],
+   [
+    "tha-ap403:12.2",
+    "pabhaṅkara tamonuda;"
+   ],
+   [
+    "tha-ap403:12.3",
+    "Namassissāmi taṁ deva,"
+   ],
+   [
+    "tha-ap403:12.4",
+    "dukkhassantakaro tuvaṁ’."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap412:40.4",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Tava dassanamāgamma,",
+  "pali": "dukkhassantaṁ karissare.",
+  "pali_next": "Ye kecime gandhajātā,",
+  "dukkha_forms": "dukkhassantaṁ",
+  "grammar_ru": "dukkhassa antaṁ: сущ., род. п. + antaṁ, «предел боли»",
+  "ru_from_pali": "положат предел боли.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "they will make an end of pain.",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap412:40.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap412:40.1",
+    "Tava ñāṇena sabbaññu,"
+   ],
+   [
+    "tha-ap412:40.2",
+    "tāresi janataṁ bahuṁ;"
+   ],
+   [
+    "tha-ap412:40.3",
+    "Tava dassanamāgamma,"
+   ],
+   [
+    "tha-ap412:40.4",
+    "dukkhassantaṁ karissare."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap430:23.3",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "pariḷāho na vijjati;",
+  "pali": "Atho cetasikaṁ dukkhaṁ,",
+  "pali_next": "hadaye me na vijjati.",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., им. п., с прил. cetasikaṁ «умственная»",
+  "ru_from_pali": "А также умственной боли-дискомфорта",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "And also mental discomfort",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap430:23.3?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap430:23.1",
+    "Na maṁ sītaṁ vā uṇhaṁ vā,"
+   ],
+   [
+    "tha-ap430:23.2",
+    "pariḷāho na vijjati;"
+   ],
+   [
+    "tha-ap430:23.3",
+    "Atho cetasikaṁ dukkhaṁ,"
+   ],
+   [
+    "tha-ap430:23.4",
+    "hadaye me na vijjati."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap487:10.2",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Tamahaṁ pūjayissāmi,",
+  "pali": "dukkhassantakaro tuvaṁ’;",
+  "pali_next": "Pattharitvā jinacammaṁ,",
+  "dukkha_forms": "dukkhassantakaro",
+  "grammar_ru": "сложн. dukkhassa-anta-kara, им. п. м. р.",
+  "ru_from_pali": "ты – кладущий предел боли’;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "you are the one who makes an end of pain.’",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap487:10.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap487:10.1",
+    "Tamahaṁ pūjayissāmi,"
+   ],
+   [
+    "tha-ap487:10.2",
+    "dukkhassantakaro tuvaṁ’;"
+   ],
+   [
+    "tha-ap487:10.3",
+    "Pattharitvā jinacammaṁ,"
+   ],
+   [
+    "tha-ap487:10.4",
+    "adāsi satthuno ahaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap490:3.4",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Ahaṁ taṁ tārayissāmi,",
+  "pali": "dukkhassantakaro tuvaṁ’.",
+  "pali_next": "Mama saṅkappamaññāya,",
+  "dukkha_forms": "dukkhassantakaro",
+  "grammar_ru": "сложн. dukkhassa-anta-kara, им. п. м. р.",
+  "ru_from_pali": "ты – кладущий предел боли’.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "you are the one who makes an end of pain.’",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap490:3.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap490:3.1",
+    "‘Abhirūhatu maṁ buddho,"
+   ],
+   [
+    "tha-ap490:3.2",
+    "atthadassī mahāmuni;"
+   ],
+   [
+    "tha-ap490:3.3",
+    "Ahaṁ taṁ tārayissāmi,"
+   ],
+   [
+    "tha-ap490:3.4",
+    "dukkhassantakaro tuvaṁ’."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap491:14.2",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Vinipātagato santo,",
+  "pali": "saṁsariṁ dukkhito ciraṁ;",
+  "pali_next": "Na puno addasaṁ vīraṁ,",
+  "dukkha_forms": "dukkhito",
+  "grammar_ru": "прич. dukkhita, им. п. м. р. (в адских мирах, не болезнь)",
+  "ru_from_pali": "я долго блуждал, испытывающий боль-дискомфорт;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "I wandered on in pain for a long time;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap491:14.2?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap491:14.1",
+    "Vinipātagato santo,"
+   ],
+   [
+    "tha-ap491:14.2",
+    "saṁsariṁ dukkhito ciraṁ;"
+   ],
+   [
+    "tha-ap491:14.3",
+    "Na puno addasaṁ vīraṁ,"
+   ],
+   [
+    "tha-ap491:14.4",
+    "sumedhaṁ narapuṅgavaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap503:28.3",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "pariḷāho na vijjati;",
+  "pali": "Atho cetasikaṁ dukkhaṁ,",
+  "pali_next": "hadaye me na vijjati.",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., им. п., с прил. cetasikaṁ «умственная»",
+  "ru_from_pali": "А также умственной боли-дискомфорта",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "And also mental discomfort",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap503:28.3?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap503:28.1",
+    "Sītaṁ uṇhaṁ na jānāmi,"
+   ],
+   [
+    "tha-ap503:28.2",
+    "pariḷāho na vijjati;"
+   ],
+   [
+    "tha-ap503:28.3",
+    "Atho cetasikaṁ dukkhaṁ,"
+   ],
+   [
+    "tha-ap503:28.4",
+    "hadaye me na vijjati."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap534:28.4",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Āvāso sabbarogānaṁ,",
+  "pali": "puñjo dukkhassa kevalo.",
+  "pali_next": "Nibbindiya tato rūpe,",
+  "dukkha_forms": "dukkhassa",
+  "grammar_ru": "сущ., род. п. при puñjo «груда»",
+  "ru_from_pali": "сплошная груда боли.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "an entire heap of pain.",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap534:28.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap534:28.1",
+    "Anantādīnavo kāyo,"
+   ],
+   [
+    "tha-ap534:28.2",
+    "visarukkhasamūpamo;"
+   ],
+   [
+    "tha-ap534:28.3",
+    "Āvāso sabbarogānaṁ,"
+   ],
+   [
+    "tha-ap534:28.4",
+    "puñjo dukkhassa kevalo."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap535:34.2",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "‘Svākkhāto bhikkhave dhammo,",
+  "pali": "dukkhantakaraṇāya vo;",
+  "pali_next": "Caratha brahmacariyaṁ’,",
+  "dukkha_forms": "dukkhantakaraṇāya",
+  "grammar_ru": "сложн. dukkha-anta-karaṇa, дат. п. цели, «для положения предела боли»",
+  "ru_from_pali": "чтобы вы положили предел боли;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "for you to make an end of pain;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap535:34.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap535:34.1",
+    "‘Svākkhāto bhikkhave dhammo,"
+   ],
+   [
+    "tha-ap535:34.2",
+    "dukkhantakaraṇāya vo;"
+   ],
+   [
+    "tha-ap535:34.3",
+    "Caratha brahmacariyaṁ’,"
+   ],
+   [
+    "tha-ap535:34.4",
+    "iccāha munisattamo."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap536:31.2",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Nipatanti khaṇātītā,",
+  "pali": "anante dukkhasāgare;",
+  "pali_next": "Tasmā payogo kattabbo,",
+  "dukkha_forms": "dukkhasāgare",
+  "grammar_ru": "сложн. dukkha-sāgara «океан боли», местн. п.",
+  "ru_from_pali": "в бескрайний океан боли-дискомфорта;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "into the endless ocean of discomfort;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap536:31.2?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap536:31.1",
+    "Nipatanti khaṇātītā,"
+   ],
+   [
+    "tha-ap536:31.2",
+    "anante dukkhasāgare;"
+   ],
+   [
+    "tha-ap536:31.3",
+    "Tasmā payogo kattabbo,"
+   ],
+   [
+    "tha-ap536:31.4",
+    "yāva ṭhāti mune mataṁ’."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap538:43.2",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Atha rūpā arūpā ca,",
+  "pali": "sukhadukkhā vimuccati’;",
+  "pali_next": "Iccevaṁ abhaṇī nātho,",
+  "dukkha_forms": "sukhadukkhā",
+  "grammar_ru": "двандва sukha-dukkha, отлож. п. «от приятного и боли»",
+  "ru_from_pali": "освобождается от приятного и боли’;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "he is freed from pleasure and pain.’",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap538:43.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap538:43.1",
+    "Atha rūpā arūpā ca,"
+   ],
+   [
+    "tha-ap538:43.2",
+    "sukhadukkhā vimuccati’;"
+   ],
+   [
+    "tha-ap538:43.3",
+    "Iccevaṁ abhaṇī nātho,"
+   ],
+   [
+    "tha-ap538:43.4",
+    "tilokasaraṇo muni”."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap542:18.3",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "kuṭṭharogasamappito;",
+  "pali": "Mahādukkhaṁ anubhaviṁ,",
+  "pali_next": "tassa kammassa vāhasā.",
+  "dukkha_forms": "mahādukkhaṁ",
+  "grammar_ru": "сложн. mahā-dukkha, вин. п. (объект anubhaviṁ)",
+  "ru_from_pali": "Я испытал сильную боль",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "I experienced great pain",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap542:18.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap542:18.1",
+    "Pañca jātisatāneva,"
+   ],
+   [
+    "tha-ap542:18.2",
+    "kuṭṭharogasamappito;"
+   ],
+   [
+    "tha-ap542:18.3",
+    "Mahādukkhaṁ anubhaviṁ,"
+   ],
+   [
+    "tha-ap542:18.4",
+    "tassa kammassa vāhasā."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap545:29.4",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Satta vassāni nivasiṁ,",
+  "pali": "mātukucchimhi dukkhito.",
+  "pali_next": "Sattāhaṁ dvāramūḷhohaṁ,",
+  "dukkha_forms": "dukkhito",
+  "grammar_ru": "прич. dukkhita, им. п. м. р. (в утробе, не болезнь)",
+  "ru_from_pali": "в утробе матери, испытывающий боль-дискомфорт.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "in my mother’s womb, in pain.",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap545:29.4?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap545:29.1",
+    "Khattiye puññakammena,"
+   ],
+   [
+    "tha-ap545:29.2",
+    "dvārarodhassa vāhasā;"
+   ],
+   [
+    "tha-ap545:29.3",
+    "Satta vassāni nivasiṁ,"
+   ],
+   [
+    "tha-ap545:29.4",
+    "mātukucchimhi dukkhito."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap545:30.2",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Sattāhaṁ dvāramūḷhohaṁ,",
+  "pali": "mahādukkhasamappito;",
+  "pali_next": "Mātā me chandadānena,",
+  "dukkha_forms": "mahādukkhasamappito",
+  "grammar_ru": "сложн. mahā-dukkha-samappita, им. п. м. р., «охваченный сильной болью»",
+  "ru_from_pali": "охваченный сильной болью;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "beset by great pain;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap545:30.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap545:30.1",
+    "Sattāhaṁ dvāramūḷhohaṁ,"
+   ],
+   [
+    "tha-ap545:30.2",
+    "mahādukkhasamappito;"
+   ],
+   [
+    "tha-ap545:30.3",
+    "Mātā me chandadānena,"
+   ],
+   [
+    "tha-ap545:30.4",
+    "evaṁ āsi sudukkhitā."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap545:30.4",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Mātā me chandadānena,",
+  "pali": "evaṁ āsi sudukkhitā.",
+  "pali_next": "Suvatthitohaṁ nikkhanto,",
+  "dukkha_forms": "sudukkhitā",
+  "grammar_ru": "прич. su-dukkhita, им. п. ж. р. к mātā (роды, не болезнь)",
+  "ru_from_pali": "так была испытывающей сильную боль-дискомфорт.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "thus she was in great pain.",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap545:30.4?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap545:30.1",
+    "Sattāhaṁ dvāramūḷhohaṁ,"
+   ],
+   [
+    "tha-ap545:30.2",
+    "mahādukkhasamappito;"
+   ],
+   [
+    "tha-ap545:30.3",
+    "Mātā me chandadānena,"
+   ],
+   [
+    "tha-ap545:30.4",
+    "evaṁ āsi sudukkhitā."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap558:28.3",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "pariḷāho na vijjati;",
+  "pali": "Atho cetasikaṁ dukkhaṁ,",
+  "pali_next": "hadaye me na vijjati.",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., им. п., с прил. cetasikaṁ «умственная»",
+  "ru_from_pali": "А также умственной боли-дискомфорта",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "And also mental discomfort",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap558:28.3?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap558:28.1",
+    "Sītaṁ uṇhaṁ na jānāmi,"
+   ],
+   [
+    "tha-ap558:28.2",
+    "pariḷāho na vijjati;"
+   ],
+   [
+    "tha-ap558:28.3",
+    "Atho cetasikaṁ dukkhaṁ,"
+   ],
+   [
+    "tha-ap558:28.4",
+    "hadaye me na vijjati."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap8:93.4",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "Sadā rakkhanti rājānaṁ,",
+  "pali": "cakkavākova dukkhitaṁ.",
+  "pali_next": "Tatheva tvaṁ mahāvīra,",
+  "dukkha_forms": "dukkhitaṁ",
+  "grammar_ru": "прич. dukkhita, вин. п. м. р. (объект охраны в сравнении)",
+  "ru_from_pali": "как чакравака – испытывающего боль-дискомфорт.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "as a ruddy goose guards one in pain.",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "смысл сравнения с cakkavāka неясен",
+  "link": "https://dhamma.gift/tha-ap8:93.4?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap8:93.1",
+    "Etehaṅgehi sampanno,"
+   ],
+   [
+    "tha-ap8:93.2",
+    "khattiyoti pavuccati;"
+   ],
+   [
+    "tha-ap8:93.3",
+    "Sadā rakkhanti rājānaṁ,"
+   ],
+   [
+    "tha-ap8:93.4",
+    "cakkavākova dukkhitaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap17:193.4",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "Bhāvetvā sattabojjhaṅge,",
+  "pali": "dukkhassantaṁ karissatha”.",
+  "pali_next": "Itthaṁ sudaṁ mahāpajāpatigotamī imā gāthāyo abhāsitthāti.",
+  "dukkha_forms": "dukkhassantaṁ",
+  "grammar_ru": "dukkhassa antaṁ: сущ., род. п. + antaṁ, «предел боли»",
+  "ru_from_pali": "вы положите предел боли”.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "you will make an end of pain.”",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap17:193.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap17:193.1",
+    "Attadīpā tato hotha,"
+   ],
+   [
+    "thi-ap17:193.2",
+    "satipaṭṭhānagocarā;"
+   ],
+   [
+    "thi-ap17:193.3",
+    "Bhāvetvā sattabojjhaṅge,"
+   ],
+   [
+    "thi-ap17:193.4",
+    "dukkhassantaṁ karissatha”."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap17:24.1",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "hāsakāloyamajja vo.",
+  "pali": "Pariññātaṁ mayā dukkhaṁ,",
+  "pali_next": "dukkhahetu vivajjito;",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., им. п. (при pariññātaṁ)",
+  "ru_from_pali": "Боль мною полностью понята,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Pain has been fully understood by me,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap17:24.1?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap17:24.1",
+    "Pariññātaṁ mayā dukkhaṁ,"
+   ],
+   [
+    "thi-ap17:24.2",
+    "dukkhahetu vivajjito;"
+   ],
+   [
+    "thi-ap17:24.3",
+    "Nirodho me sacchikato,"
+   ],
+   [
+    "thi-ap17:24.4",
+    "maggo cāpi subhāvito."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap17:24.2",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "Pariññātaṁ mayā dukkhaṁ,",
+  "pali": "dukkhahetu vivajjito;",
+  "pali_next": "Nirodho me sacchikato,",
+  "dukkha_forms": "dukkhahetu",
+  "grammar_ru": "сложн. dukkha-hetu «причина боли», им. п. м. р.",
+  "ru_from_pali": "причина боли отброшена;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "the cause of pain has been abandoned;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap17:24.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap17:24.1",
+    "Pariññātaṁ mayā dukkhaṁ,"
+   ],
+   [
+    "thi-ap17:24.2",
+    "dukkhahetu vivajjito;"
+   ],
+   [
+    "thi-ap17:24.3",
+    "Nirodho me sacchikato,"
+   ],
+   [
+    "thi-ap17:24.4",
+    "maggo cāpi subhāvito."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap17:42.4",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "Anujānāhi me vīra,",
+  "pali": "dukkhantakara nāyaka.",
+  "pali_next": "Cakkaṅkusadhajākiṇṇe,",
+  "dukkha_forms": "dukkhantakara",
+  "grammar_ru": "сложн. dukkha-anta-kara, зват. п.",
+  "ru_from_pali": "кладущий предел боли вождь.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "O leader who makes an end of pain.",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap17:42.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap17:42.1",
+    "Parinibbātumicchāmi,"
+   ],
+   [
+    "thi-ap17:42.2",
+    "vihāyemaṁ kaḷevaraṁ;"
+   ],
+   [
+    "thi-ap17:42.3",
+    "Anujānāhi me vīra,"
+   ],
+   [
+    "thi-ap17:42.4",
+    "dukkhantakara nāyaka."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap17:60.3",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "rogāvāse kaḷevare;",
+  "pali": "Nibbindā dukkhasaṅghāṭe,",
+  "pali_next": "jarāmaraṇagocare.",
+  "dukkha_forms": "dukkhasaṅghāṭe",
+  "grammar_ru": "сложн. dukkha-saṅghāṭa «сплетение боли» (о теле), местн. п.",
+  "ru_from_pali": "разочаровавшись в этом сплетении боли,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "disenchanted with this conglomeration of pain,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap17:60.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap17:60.1",
+    "“Āsīvisālayasame,"
+   ],
+   [
+    "thi-ap17:60.2",
+    "rogāvāse kaḷevare;"
+   ],
+   [
+    "thi-ap17:60.3",
+    "Nibbindā dukkhasaṅghāṭe,"
+   ],
+   [
+    "thi-ap17:60.4",
+    "jarāmaraṇagocare."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap18:76.3",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "tādisānaṁ mahesinaṁ;",
+  "pali": "Anubhonti mahādukkhaṁ,",
+  "pali_next": "sattā saṁsārasāgare.",
+  "dukkha_forms": "mahādukkhaṁ",
+  "grammar_ru": "сложн. mahā-dukkha, вин. п. (объект anubhonti)",
+  "ru_from_pali": "Испытывают сильную боль-дискомфорт",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "They experience great discomfort,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap18:76.3?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap18:76.1",
+    "Adassanena vibhogā,"
+   ],
+   [
+    "thi-ap18:76.2",
+    "tādisānaṁ mahesinaṁ;"
+   ],
+   [
+    "thi-ap18:76.3",
+    "Anubhonti mahādukkhaṁ,"
+   ],
+   [
+    "thi-ap18:76.4",
+    "sattā saṁsārasāgare."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap19:2.3",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "pattāhaṁ acalaṁ padaṁ;",
+  "pali": "Sabbadukkhaṁ mayā khīṇaṁ,",
+  "pali_next": "ārocemi mahāmuni.",
+  "dukkha_forms": "sabbadukkhaṁ",
+  "grammar_ru": "сложн. sabba-dukkha, им. п. (при khīṇaṁ)",
+  "ru_from_pali": "Вся боль мною истощена,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "All pain has been ended by me,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap19:2.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap19:2.1",
+    "‘Nitthiṇṇā jātisaṁsāraṁ,"
+   ],
+   [
+    "thi-ap19:2.2",
+    "pattāhaṁ acalaṁ padaṁ;"
+   ],
+   [
+    "thi-ap19:2.3",
+    "Sabbadukkhaṁ mayā khīṇaṁ,"
+   ],
+   [
+    "thi-ap19:2.4",
+    "ārocemi mahāmuni."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap19:65.1",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "nandanaṁ upapajjahaṁ.",
+  "pali": "Anubhotvā sukhaṁ dukkhaṁ,",
+  "pali_next": "saṁsaritvā bhavābhave;",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., вин. п. (пара sukhaṁ dukkhaṁ, объект anubhotvā)",
+  "ru_from_pali": "Испытав приятное и боль,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Having experienced pleasure and pain,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap19:65.1?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap19:65.1",
+    "Anubhotvā sukhaṁ dukkhaṁ,"
+   ],
+   [
+    "thi-ap19:65.2",
+    "saṁsaritvā bhavābhave;"
+   ],
+   [
+    "thi-ap19:65.3",
+    "Tavatthāya mahāvīra,"
+   ],
+   [
+    "thi-ap19:65.4",
+    "pariccattañca jīvitaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap19:66.1",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "pariccattañca jīvitaṁ.",
+  "pali": "Evaṁ bahuvidhaṁ dukkhaṁ,",
+  "pali_next": "sampattī ca bahubbidhā;",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., им./вин. п., с прил. bahuvidhaṁ",
+  "ru_from_pali": "Так многообразную боль-дискомфорт",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Thus many kinds of discomfort",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap19:66.1?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap19:66.1",
+    "Evaṁ bahuvidhaṁ dukkhaṁ,"
+   ],
+   [
+    "thi-ap19:66.2",
+    "sampattī ca bahubbidhā;"
+   ],
+   [
+    "thi-ap19:66.3",
+    "Pacchime bhave sampatte,"
+   ],
+   [
+    "thi-ap19:66.4",
+    "jātā sāvatthiyaṁ pure."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap20:27.1",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "sāmi sappena mārito.",
+  "pali": "Tadā vijātadukkhena,",
+  "pali_next": "anāthā kapaṇā ahaṁ;",
+  "dukkha_forms": "vijātadukkhena",
+  "grammar_ru": "сложн. vijāta-dukkha «боль родов», тв. п.",
+  "ru_from_pali": "Тогда из-за боли родов",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Then, through the pain of childbirth,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap20:27.1?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap20:27.1",
+    "Tadā vijātadukkhena,"
+   ],
+   [
+    "thi-ap20:27.2",
+    "anāthā kapaṇā ahaṁ;"
+   ],
+   [
+    "thi-ap20:27.3",
+    "Kunnadiṁ pūritaṁ disvā,"
+   ],
+   [
+    "thi-ap20:27.4",
+    "gacchantī sakulālayaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap21:42.3",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "khandhāyatanadhātuyo;",
+  "pali": "Asubhāniccadukkhāti,",
+  "pali_next": "anattāti ca nāyako.",
+  "dukkha_forms": "asubhāniccadukkhā",
+  "grammar_ru": "прил. в сложн. asubha-anicca-dukkha + iti, мн. ч. к khandhāyatanadhātuyo",
+  "ru_from_pali": "как непривлекательные, ненадёжные, болезненные,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "as unattractive, unreliable, painful,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap21:42.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap21:42.1",
+    "So me dhammamadesesi,"
+   ],
+   [
+    "thi-ap21:42.2",
+    "khandhāyatanadhātuyo;"
+   ],
+   [
+    "thi-ap21:42.3",
+    "Asubhāniccadukkhāti,"
+   ],
+   [
+    "thi-ap21:42.4",
+    "anattāti ca nāyako."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap25:39.3",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "nissasantī muhuṁ muhuṁ;",
+  "pali": "Vedayantī sakaṁ dukkhaṁ,",
+  "pali_next": "karuṇaṁ paridevayi.",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., вин. п. (объект vedayantī)",
+  "ru_from_pali": "испытывая свою боль,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "feeling her own pain,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap25:39.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap25:39.1",
+    "Sā paveditasabbaṅgī,"
+   ],
+   [
+    "thi-ap25:39.2",
+    "nissasantī muhuṁ muhuṁ;"
+   ],
+   [
+    "thi-ap25:39.3",
+    "Vedayantī sakaṁ dukkhaṁ,"
+   ],
+   [
+    "thi-ap25:39.4",
+    "karuṇaṁ paridevayi."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap25:40.1",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "karuṇaṁ paridevayi.",
+  "pali": "‘Dukkhena dukkhitā homi,",
+  "pali_next": "phusayanti ca vedanā;",
+  "dukkha_forms": "dukkhena, dukkhitā",
+  "grammar_ru": "сущ., тв. п. + прич. dukkhita, им. п. ж. р. (нарывы, гной; формулы болезни нет)",
+  "ru_from_pali": "‘От боли я испытывающая боль-дискомфорт,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "‘I am in pain from pain,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "телесное поражение (нарывы, гной), но без ābādhika/gilāna/byādhita: дано «испытывающая боль-дискомфорт»",
+  "link": "https://dhamma.gift/thi-ap25:40.1?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap25:40.1",
+    "‘Dukkhena dukkhitā homi,"
+   ],
+   [
+    "thi-ap25:40.2",
+    "phusayanti ca vedanā;"
+   ],
+   [
+    "thi-ap25:40.3",
+    "Mahādukkhe nimuggamhi,"
+   ],
+   [
+    "thi-ap25:40.4",
+    "saraṇaṁ hohi me sakhī."
+   ]
+  ],
+  "dukkha_in_line": 2,
+  "bol_in_ru": 3,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap25:40.3",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "phusayanti ca vedanā;",
+  "pali": "Mahādukkhe nimuggamhi,",
+  "pali_next": "saraṇaṁ hohi me sakhī.",
+  "dukkha_forms": "mahādukkhe",
+  "grammar_ru": "сложн. mahā-dukkha, местн. п.",
+  "ru_from_pali": "я погрузилась в сильную боль,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "I am sunk in great pain,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap25:40.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap25:40.1",
+    "‘Dukkhena dukkhitā homi,"
+   ],
+   [
+    "thi-ap25:40.2",
+    "phusayanti ca vedanā;"
+   ],
+   [
+    "thi-ap25:40.3",
+    "Mahādukkhe nimuggamhi,"
+   ],
+   [
+    "thi-ap25:40.4",
+    "saraṇaṁ hohi me sakhī."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap26:17.2",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "Khandhe aniccato disvā,",
+  "pali": "dukkhato ca anattato;",
+  "pali_next": "Khepetvā āsave sabbe,",
+  "dukkha_forms": "dukkhato",
+  "grammar_ru": "прил. dukkha + -to «как болезненные» (к khandhe)",
+  "ru_from_pali": "и как болезненные, и как безличные;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "as painful and as not-self;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap26:17.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap26:17.1",
+    "Khandhe aniccato disvā,"
+   ],
+   [
+    "thi-ap26:17.2",
+    "dukkhato ca anattato;"
+   ],
+   [
+    "thi-ap26:17.3",
+    "Khepetvā āsave sabbe,"
+   ],
+   [
+    "thi-ap26:17.4",
+    "arahattamapāpuṇiṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap27:3.4",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "Dhammamassosi buddhassa,",
+  "pali": "Sabbadukkhabhayappahaṁ.",
+  "pali_next": "Sāvakaṁ dhutavādānaṁ,",
+  "dukkha_forms": "sabbadukkhabhayappahaṁ",
+  "grammar_ru": "сложн. sabba-dukkha-bhaya-paha, вин. п. м. р. к dhammaṁ",
+  "ru_from_pali": "устраняющую всю боль и страх.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "which removes all pain and fear.",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap27:3.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap27:3.1",
+    "Kadāci so narādiccaṁ,"
+   ],
+   [
+    "thi-ap27:3.2",
+    "Upecca saparijjano;"
+   ],
+   [
+    "thi-ap27:3.3",
+    "Dhammamassosi buddhassa,"
+   ],
+   [
+    "thi-ap27:3.4",
+    "Sabbadukkhabhayappahaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap28:20.3",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "Sakyaputtanivesane;",
+  "pali": "Samānasukhadukkhatā,",
+  "pali_next": "Devatā viya nandane.",
+  "dukkha_forms": "samānasukhadukkhatā",
+  "grammar_ru": "сложн. samāna-sukha-dukkha-tā «общность приятного и боли»",
+  "ru_from_pali": "разделяющие поровну приятное и боль,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "sharing alike in pleasure and pain,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap28:20.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap28:20.1",
+    "Kaññāsatasahassapamukhā,"
+   ],
+   [
+    "thi-ap28:20.2",
+    "Sakyaputtanivesane;"
+   ],
+   [
+    "thi-ap28:20.3",
+    "Samānasukhadukkhatā,"
+   ],
+   [
+    "thi-ap28:20.4",
+    "Devatā viya nandane."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap28:43.1",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "dadato dānamuttamaṁ.",
+  "pali": "Nānāvidhaṁ bahuṁ dukkhaṁ,",
+  "pali_next": "saṁsāre ca bahubbidhe;",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., им. п. (при anubhuttaṁ), с прил. nānāvidhaṁ bahuṁ",
+  "ru_from_pali": "Многообразная обильная боль-дискомфорт",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Much discomfort of various kinds",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap28:43.1?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap28:43.1",
+    "Nānāvidhaṁ bahuṁ dukkhaṁ,"
+   ],
+   [
+    "thi-ap28:43.2",
+    "saṁsāre ca bahubbidhe;"
+   ],
+   [
+    "thi-ap28:43.3",
+    "Tuyhatthāya mahāvīra,"
+   ],
+   [
+    "thi-ap28:43.4",
+    "anubhuttaṁ asaṅkhiyaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap28:44.2",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "Sukhappattānumodāmi,",
+  "pali": "na ca dukkhesu dummanā;",
+  "pali_next": "Sabbattha tulitā homi,",
+  "dukkha_forms": "dukkhesu",
+  "grammar_ru": "сущ., местн. п. мн. ч.",
+  "ru_from_pali": "и не удручённая в болях-дискомфортах;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "and not dejected in discomforts;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap28:44.2?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap28:44.1",
+    "Sukhappattānumodāmi,"
+   ],
+   [
+    "thi-ap28:44.2",
+    "na ca dukkhesu dummanā;"
+   ],
+   [
+    "thi-ap28:44.3",
+    "Sabbattha tulitā homi,"
+   ],
+   [
+    "thi-ap28:44.4",
+    "tuyhatthāya mahāmuni."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap28:45.3",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "yaṁ dhammaṁ abhinīhari;",
+  "pali": "Anubhotvā sukhaṁ dukkhaṁ,",
+  "pali_next": "patto bodhiṁ mahāmuni.",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., вин. п. (пара sukhaṁ dukkhaṁ, объект anubhotvā)",
+  "ru_from_pali": "Испытав приятное и боль,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Having experienced pleasure and pain,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap28:45.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap28:45.1",
+    "Anumaggena sambuddho,"
+   ],
+   [
+    "thi-ap28:45.2",
+    "yaṁ dhammaṁ abhinīhari;"
+   ],
+   [
+    "thi-ap28:45.3",
+    "Anubhotvā sukhaṁ dukkhaṁ,"
+   ],
+   [
+    "thi-ap28:45.4",
+    "patto bodhiṁ mahāmuni."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap28:67.1",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "anubhotvā asaṅkhiyaṁ.",
+  "pali": "Sukhadukkhenubhotvāhaṁ,",
+  "pali_next": "devesu mānusesu ca;",
+  "dukkha_forms": "sukhadukkhe(nubhotvāhaṁ)",
+  "grammar_ru": "двандва sukha-dukkha, вин. п. мн. ч. (sukhadukkhe anubhotvā ahaṁ)",
+  "ru_from_pali": "Испытав приятное и боль, я",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Having experienced pleasure and pain, I",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap28:67.1?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap28:67.1",
+    "Sukhadukkhenubhotvāhaṁ,"
+   ],
+   [
+    "thi-ap28:67.2",
+    "devesu mānusesu ca;"
+   ],
+   [
+    "thi-ap28:67.3",
+    "Pacchime bhave sampatte,"
+   ],
+   [
+    "thi-ap28:67.4",
+    "ajāyiṁ sākiye kule."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap28:69.3",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "lokadhammasamāgamaṁ;",
+  "pali": "Cittañca dukkhitaṁ natthi,",
+  "pali_next": "vasāmi akutobhayā.",
+  "dukkha_forms": "dukkhitaṁ",
+  "grammar_ru": "прич. dukkhita, им. п. ср. р. к cittaṁ (не болезнь)",
+  "ru_from_pali": "и нет ума, испытывающего боль-дискомфорт,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "and my mind is not in discomfort,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap28:69.3?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap28:69.1",
+    "Lābhaṁ silokaṁ sakkāraṁ,"
+   ],
+   [
+    "thi-ap28:69.2",
+    "lokadhammasamāgamaṁ;"
+   ],
+   [
+    "thi-ap28:69.3",
+    "Cittañca dukkhitaṁ natthi,"
+   ],
+   [
+    "thi-ap28:69.4",
+    "vasāmi akutobhayā."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap28:96.1",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "kataṁ buddhassa sāsanaṁ.",
+  "pali": "Evaṁ bahuvidhaṁ dukkhaṁ,",
+  "pali_next": "sampattī ca bahubbidhā;",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., им./вин. п., с прил. bahuvidhaṁ",
+  "ru_from_pali": "Так многообразную боль-дискомфорт",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Thus many kinds of discomfort",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap28:96.1?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap28:96.1",
+    "Evaṁ bahuvidhaṁ dukkhaṁ,"
+   ],
+   [
+    "thi-ap28:96.2",
+    "sampattī ca bahubbidhā;"
+   ],
+   [
+    "thi-ap28:96.3",
+    "Visuddhibhāvaṁ sampattā,"
+   ],
+   [
+    "thi-ap28:96.4",
+    "labhāmi sabbasampadā."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap29:2.4",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "Sumedhañca sumittañca,",
+  "pali": "samānasukhadukkhataṁ.",
+  "pali_next": "Sadevakañca passanto,",
+  "dukkha_forms": "samānasukhadukkhataṁ",
+  "grammar_ru": "сложн. samāna-sukha-dukkha-tā, вин. п.",
+  "ru_from_pali": "разделяющих поровну приятное и боль.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "who shared alike in pleasure and pain.",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap29:2.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap29:2.1",
+    "Dīpaṅkaro mahāvīro,"
+   ],
+   [
+    "thi-ap29:2.2",
+    "viyākāsi vināyako;"
+   ],
+   [
+    "thi-ap29:2.3",
+    "Sumedhañca sumittañca,"
+   ],
+   [
+    "thi-ap29:2.4",
+    "samānasukhadukkhataṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap30:31.1",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "dadato dānamuttamaṁ.",
+  "pali": "Nānāvidhaṁ bahuṁ dukkhaṁ,",
+  "pali_next": "saṁsāre ca bahubbidhe;",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., им. п. (при anubhuttaṁ), с прил. nānāvidhaṁ bahuṁ",
+  "ru_from_pali": "Многообразная обильная боль-дискомфорт",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Much discomfort of various kinds",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap30:31.1?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap30:31.1",
+    "Nānāvidhaṁ bahuṁ dukkhaṁ,"
+   ],
+   [
+    "thi-ap30:31.2",
+    "saṁsāre ca bahubbidhe;"
+   ],
+   [
+    "thi-ap30:31.3",
+    "Tuyhatthāya mahāvīra,"
+   ],
+   [
+    "thi-ap30:31.4",
+    "anubhuttaṁ asaṅkhiyaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap30:32.2",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "Sukhappattānumodāma,",
+  "pali": "na ca dukkhesu dummanā;",
+  "pali_next": "Sabbattha tulitā homa,",
+  "dukkha_forms": "dukkhesu",
+  "grammar_ru": "сущ., местн. п. мн. ч.",
+  "ru_from_pali": "и не удручённые в болях-дискомфортах;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "and not dejected in discomforts;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap30:32.2?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap30:32.1",
+    "Sukhappattānumodāma,"
+   ],
+   [
+    "thi-ap30:32.2",
+    "na ca dukkhesu dummanā;"
+   ],
+   [
+    "thi-ap30:32.3",
+    "Sabbattha tulitā homa,"
+   ],
+   [
+    "thi-ap30:32.4",
+    "tuyhatthāya mahāmune."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap30:33.3",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "yaṁ dhammaṁ abhinīhari;",
+  "pali": "Anubhotvā sukhaṁ dukkhaṁ,",
+  "pali_next": "patto bodhiṁ mahāmune.",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., вин. п. (пара sukhaṁ dukkhaṁ, объект anubhotvā)",
+  "ru_from_pali": "Испытав приятное и боль,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Having experienced pleasure and pain,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap30:33.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap30:33.1",
+    "Anumaggena sambuddho,"
+   ],
+   [
+    "thi-ap30:33.2",
+    "yaṁ dhammaṁ abhinīhari;"
+   ],
+   [
+    "thi-ap30:33.3",
+    "Anubhotvā sukhaṁ dukkhaṁ,"
+   ],
+   [
+    "thi-ap30:33.4",
+    "patto bodhiṁ mahāmune."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap30:46.1",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "anubhotvā asaṅkhiyaṁ.",
+  "pali": "Sukhadukkhenubhotvāna,",
+  "pali_next": "devesu mānusesu ca;",
+  "dukkha_forms": "sukhadukkhe(nubhotvāna)",
+  "grammar_ru": "двандва sukha-dukkha, вин. п. мн. ч. (sukhadukkhe anubhotvāna)",
+  "ru_from_pali": "Испытав приятное и боль",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Having experienced pleasure and pain",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap30:46.1?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap30:46.1",
+    "Sukhadukkhenubhotvāna,"
+   ],
+   [
+    "thi-ap30:46.2",
+    "devesu mānusesu ca;"
+   ],
+   [
+    "thi-ap30:46.3",
+    "Pacchime bhave sampatte,"
+   ],
+   [
+    "thi-ap30:46.4",
+    "jātāmha sākiye kule."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap30:48.3",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "lokadhammasamāgamaṁ;",
+  "pali": "Cittañca dukkhitaṁ natthi,",
+  "pali_next": "vasāma akutobhayā.",
+  "dukkha_forms": "dukkhitaṁ",
+  "grammar_ru": "прич. dukkhita, им. п. ср. р. к cittaṁ (не болезнь)",
+  "ru_from_pali": "и нет ума, испытывающего боль-дискомфорт,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "and our mind is not in discomfort,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap30:48.3?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap30:48.1",
+    "Lābhaṁ silokaṁ sakkāraṁ,"
+   ],
+   [
+    "thi-ap30:48.2",
+    "lokadhammasamāgamaṁ;"
+   ],
+   [
+    "thi-ap30:48.3",
+    "Cittañca dukkhitaṁ natthi,"
+   ],
+   [
+    "thi-ap30:48.4",
+    "vasāma akutobhayā."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap30:57.1",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "kataṁ buddhassa sāsanaṁ.",
+  "pali": "Evaṁ bahuvidhaṁ dukkhaṁ,",
+  "pali_next": "sampattī ca bahubbidhā;",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., им./вин. п., с прил. bahuvidhaṁ",
+  "ru_from_pali": "Так многообразную боль-дискомфорт",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Thus many kinds of discomfort",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap30:57.1?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap30:57.1",
+    "Evaṁ bahuvidhaṁ dukkhaṁ,"
+   ],
+   [
+    "thi-ap30:57.2",
+    "sampattī ca bahubbidhā;"
+   ],
+   [
+    "thi-ap30:57.3",
+    "Visuddhabhāvaṁ sampattā,"
+   ],
+   [
+    "thi-ap30:57.4",
+    "labhāma sabbasampadā."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap39:6.2",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "Dāruṇaṁ nirayaṁ gantvā,",
+  "pali": "mahādukkhasamappitā;",
+  "pali_next": "Tato cutā manussesu,",
+  "dukkha_forms": "mahādukkhasamappitā",
+  "grammar_ru": "сложн. mahā-dukkha-samappita, им. п. ж. р., «охваченная сильной болью»",
+  "ru_from_pali": "охваченная сильной болью;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "beset by great pain;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap39:6.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap39:6.1",
+    "Dāruṇaṁ nirayaṁ gantvā,"
+   ],
+   [
+    "thi-ap39:6.2",
+    "mahādukkhasamappitā;"
+   ],
+   [
+    "thi-ap39:6.3",
+    "Tato cutā manussesu,"
+   ],
+   [
+    "thi-ap39:6.4",
+    "upapannā tapassinī."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap40:4.4",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "Ananussutadhammesu,",
+  "pali": "pubbe dukkhādikesu ca.",
+  "pali_next": "Cakkhu ñāṇañca paññā ca,",
+  "dukkha_forms": "dukkhādikesu",
+  "grammar_ru": "сложн. dukkha-ādika «боль и прочее» (об истинах), местн. п. мн. ч.",
+  "ru_from_pali": "прежде, в боли и прочем.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "before, in pain and the rest.",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/thi-ap40:4.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "thi-ap40:4.1",
+    "Attano abhisambodhiṁ,"
+   ],
+   [
+    "thi-ap40:4.2",
+    "pakāsesi narāsabho;"
+   ],
+   [
+    "thi-ap40:4.3",
+    "Ananussutadhammesu,"
+   ],
+   [
+    "thi-ap40:4.4",
+    "pubbe dukkhādikesu ca."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "vv16:7.2",
+  "book": "vv",
+  "kind": "dukkha",
+  "pali_prev": "Buddho ca me isinisabho vināyako,",
+  "pali": "Adesayī samudayadukkhaniccataṁ;",
+  "pali_next": "Asaṅkhataṁ dukkhanirodhasassataṁ,",
+  "dukkha_forms": "samudayadukkhaniccataṁ",
+  "grammar_ru": "сложн. samudaya-dukkha-(a)niccatā, вин. п. (объект adesayī)",
+  "ru_from_pali": "учил о возникновении, боли, ненадёжности;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "taught origin, pain, and unreliability;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "разбор компаунда спорен: dukkha-aniccataṁ или dukkha-niccataṁ",
+  "link": "https://dhamma.gift/vv16:7.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "vv16:7.1",
+    "Buddho ca me isinisabho vināyako,"
+   ],
+   [
+    "vv16:7.2",
+    "Adesayī samudayadukkhaniccataṁ;"
+   ],
+   [
+    "vv16:7.3",
+    "Asaṅkhataṁ dukkhanirodhasassataṁ,"
+   ],
+   [
+    "vv16:7.4",
+    "Maggañcimaṁ akuṭilamañjasaṁ sivaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "vv16:7.3",
+  "book": "vv",
+  "kind": "dukkha",
+  "pali_prev": "Adesayī samudayadukkhaniccataṁ;",
+  "pali": "Asaṅkhataṁ dukkhanirodhasassataṁ,",
+  "pali_next": "Maggañcimaṁ akuṭilamañjasaṁ sivaṁ.",
+  "dukkha_forms": "dukkhanirodhasassataṁ",
+  "grammar_ru": "сложн. dukkha-nirodha-sassata, вин. п., «вечное устранение боли»",
+  "ru_from_pali": "несоставное, вечное устранение боли,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "the unconditioned, the eternal ending of pain,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/vv16:7.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "vv16:7.1",
+    "Buddho ca me isinisabho vināyako,"
+   ],
+   [
+    "vv16:7.2",
+    "Adesayī samudayadukkhaniccataṁ;"
+   ],
+   [
+    "vv16:7.3",
+    "Asaṅkhataṁ dukkhanirodhasassataṁ,"
+   ],
+   [
+    "vv16:7.4",
+    "Maggañcimaṁ akuṭilamañjasaṁ sivaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "vv40:5.2",
+  "book": "vv",
+  "kind": "dukkha",
+  "pali_prev": "Hoti ca me anutāpo,",
+  "pali": "Aparaddhaṁ dukkhitañca me bhante;",
+  "pali_next": "Sāhaṁ dhammaṁ nāssosiṁ,",
+  "dukkha_forms": "dukkhitaṁ",
+  "grammar_ru": "прич. dukkhita, им. п. ср. р., безличн. «мне болезненно» (раскаяние, не болезнь)",
+  "ru_from_pali": "я оплошала, и я испытывающая боль-дискомфорт, почтенный;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "I went wrong, and I am in discomfort, sir;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "безличное ср. р. dukkhitaṁ me «мне болезненно», передано согласованно",
+  "link": "https://dhamma.gift/vv40:5.2?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "vv40:5.1",
+    "Hoti ca me anutāpo,"
+   ],
+   [
+    "vv40:5.2",
+    "Aparaddhaṁ dukkhitañca me bhante;"
+   ],
+   [
+    "vv40:5.3",
+    "Sāhaṁ dhammaṁ nāssosiṁ,"
+   ],
+   [
+    "vv40:5.4",
+    "Sudesitaṁ dhammarājena."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "vv41:5.2",
+  "book": "vv",
+  "kind": "dukkha",
+  "pali_prev": "Buddho ca me kañcanasannibhattaco,",
+  "pali": "Adesayi samudayadukkhaniccataṁ;",
+  "pali_next": "Asaṅkhataṁ dukkhanirodhasassataṁ,",
+  "dukkha_forms": "samudayadukkhaniccataṁ",
+  "grammar_ru": "сложн. samudaya-dukkha-(a)niccatā, вин. п. (объект adesayi)",
+  "ru_from_pali": "учил о возникновении, боли, ненадёжности;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "taught origin, pain, and unreliability;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "разбор компаунда спорен: dukkha-aniccataṁ или dukkha-niccataṁ",
+  "link": "https://dhamma.gift/vv41:5.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "vv41:5.1",
+    "Buddho ca me kañcanasannibhattaco,"
+   ],
+   [
+    "vv41:5.2",
+    "Adesayi samudayadukkhaniccataṁ;"
+   ],
+   [
+    "vv41:5.3",
+    "Asaṅkhataṁ dukkhanirodhasassataṁ,"
+   ],
+   [
+    "vv41:5.4",
+    "Maggaṁ adesayi yato vijānisaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "vv41:5.3",
+  "book": "vv",
+  "kind": "dukkha",
+  "pali_prev": "Adesayi samudayadukkhaniccataṁ;",
+  "pali": "Asaṅkhataṁ dukkhanirodhasassataṁ,",
+  "pali_next": "Maggaṁ adesayi yato vijānisaṁ.",
+  "dukkha_forms": "dukkhanirodhasassataṁ",
+  "grammar_ru": "сложн. dukkha-nirodha-sassata, вин. п., «вечное устранение боли»",
+  "ru_from_pali": "несоставное, вечное устранение боли,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "the unconditioned, the eternal ending of pain,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/vv41:5.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "vv41:5.1",
+    "Buddho ca me kañcanasannibhattaco,"
+   ],
+   [
+    "vv41:5.2",
+    "Adesayi samudayadukkhaniccataṁ;"
+   ],
+   [
+    "vv41:5.3",
+    "Asaṅkhataṁ dukkhanirodhasassataṁ,"
+   ],
+   [
+    "vv41:5.4",
+    "Maggaṁ adesayi yato vijānisaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "vv50:20.1",
+  "book": "vv",
+  "kind": "dukkha",
+  "pali_prev": "anusāsi tathāgato.",
+  "pali": "Idaṁ dukkhanti maṁvoca,",
+  "pali_next": "Ayaṁ dukkhassa sambhavo;",
+  "dukkha_forms": "dukkhan(ti)",
+  "grammar_ru": "сущ., им. п. (idaṁ dukkhaṁ + ti)",
+  "ru_from_pali": "‘Это – боль’, сказал он мне,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "‘This is pain,’ he told me,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/vv50:20.1?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "vv50:20.1",
+    "Idaṁ dukkhanti maṁvoca,"
+   ],
+   [
+    "vv50:20.2",
+    "Ayaṁ dukkhassa sambhavo;"
+   ],
+   [
+    "vv50:20.3",
+    "Dukkha nirodho maggo ca,"
+   ],
+   [
+    "vv50:20.4",
+    "Añjaso amatogadho."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "vv50:20.2",
+  "book": "vv",
+  "kind": "dukkha",
+  "pali_prev": "Idaṁ dukkhanti maṁvoca,",
+  "pali": "Ayaṁ dukkhassa sambhavo;",
+  "pali_next": "Dukkha nirodho maggo ca,",
+  "dukkha_forms": "dukkhassa",
+  "grammar_ru": "сущ., род. п. при sambhavo",
+  "ru_from_pali": "‘это – происхождение боли;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "‘this is the origin of pain;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/vv50:20.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "vv50:20.1",
+    "Idaṁ dukkhanti maṁvoca,"
+   ],
+   [
+    "vv50:20.2",
+    "Ayaṁ dukkhassa sambhavo;"
+   ],
+   [
+    "vv50:20.3",
+    "Dukkha nirodho maggo ca,"
+   ],
+   [
+    "vv50:20.4",
+    "Añjaso amatogadho."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "vv52:3.4",
+  "book": "vv",
+  "kind": "dukkha",
+  "pali_prev": "Nessāma taṁ yattha thunanti duggatā,",
+  "pali": "Samappitā nerayikā dukkhenā”ti.",
+  "pali_next": "Icceva vatvāna yamassa dūtā,",
+  "dukkha_forms": "dukkhena",
+  "grammar_ru": "сущ., тв. п. при samappitā",
+  "ru_from_pali": "обитатели ада, охваченные болью”.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "the hell beings beset by pain.”",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/vv52:3.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "vv52:3.1",
+    "“Uṭṭhehi revate supāpadhamme,"
+   ],
+   [
+    "vv52:3.2",
+    "Apārutadvāre adānasīle;"
+   ],
+   [
+    "vv52:3.3",
+    "Nessāma taṁ yattha thunanti duggatā,"
+   ],
+   [
+    "vv52:3.4",
+    "Samappitā nerayikā dukkhenā”ti."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "vv80:9.1",
+  "book": "vv",
+  "kind": "dukkha",
+  "pali_prev": "Aḍaṁsi pāde turitassa me sato.",
+  "pali": "Svāhaṁ aṭṭomhi dukkhena pīḷito,",
+  "pali_next": "Bhikkhu ca taṁ sāmaṁ muñcitvānantakaṁ;",
+  "dukkha_forms": "dukkhena",
+  "grammar_ru": "сущ., тв. п. при pīḷito",
+  "ru_from_pali": "И вот я, сражённый, угнетаемый болью,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Then I, stricken, oppressed by pain,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/vv80:9.1?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "vv80:9.1",
+    "Svāhaṁ aṭṭomhi dukkhena pīḷito,"
+   ],
+   [
+    "vv80:9.2",
+    "Bhikkhu ca taṁ sāmaṁ muñcitvānantakaṁ;"
+   ],
+   [
+    "vv80:9.3",
+    "Ahāsi kummāsaṁ mamānukampayā,"
+   ],
+   [
+    "vv80:9.4",
+    "Tato cuto kālakatomhi devatā."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "vv83:1.4",
+  "book": "vv",
+  "kind": "dukkha",
+  "pali_prev": "Bāhā paggayha kandasi,",
+  "pali": "Vanamajjhe kiṁ dukkhito tuvan”ti.",
+  "pali_next": "“Sovaṇṇamayo pabhassaro,",
+  "dukkha_forms": "dukkhito",
+  "grammar_ru": "прич. dukkhita, им. п. м. р. к tuvaṁ (плач юноши, не болезнь)",
+  "ru_from_pali": "Отчего ты посреди леса испытывающий боль-дискомфорт?”",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Why are you in discomfort in the middle of the forest?”",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/vv83:1.4?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "vv83:1.1",
+    "“Alaṅkato maṭṭhakuṇḍalī,"
+   ],
+   [
+    "vv83:1.2",
+    "Māladhārī haricandanussado;"
+   ],
+   [
+    "vv83:1.3",
+    "Bāhā paggayha kandasi,"
+   ],
+   [
+    "vv83:1.4",
+    "Vanamajjhe kiṁ dukkhito tuvan”ti."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "vv83:14.1",
+  "book": "vv",
+  "kind": "dukkha",
+  "pali_prev": "Kena kammena gatosi devalokan”ti.",
+  "pali": "“Ābādhikohaṁ dukkhito gilāno,",
+  "pali_next": "Āturarūpomhi sake nivesane;",
+  "dukkha_forms": "dukkhito",
+  "grammar_ru": "прич. dukkhito, формула болезни (ābādhiko … gilāno)",
+  "ru_from_pali": "“Я был недужный, болеющий, больной,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "“I was afflicted, ill, sick,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/vv83:14.1?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "vv83:14.1",
+    "“Ābādhikohaṁ dukkhito gilāno,"
+   ],
+   [
+    "vv83:14.2",
+    "Āturarūpomhi sake nivesane;"
+   ],
+   [
+    "vv83:14.3",
+    "Buddhaṁ vigatarajaṁ vitiṇṇakaṅkhaṁ,"
+   ],
+   [
+    "vv83:14.4",
+    "Addakkhiṁ sugataṁ anomapaññaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "vv83:2.4",
+  "book": "vv",
+  "kind": "dukkha",
+  "pali_prev": "Tassa cakkayugaṁ na vindāmi,",
+  "pali": "Tena dukkhena jahāmi jīvitan”ti.",
+  "pali_next": "“Sovaṇṇamayaṁ maṇimayaṁ,",
+  "dukkha_forms": "dukkhena",
+  "grammar_ru": "сущ., тв. п. причины (tena dukkhena «из-за той боли»)",
+  "ru_from_pali": "Из-за той боли-дискомфорта я расстаюсь с жизнью.”",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Because of that discomfort I am giving up my life.”",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/vv83:2.4?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "vv83:2.1",
+    "“Sovaṇṇamayo pabhassaro,"
+   ],
+   [
+    "vv83:2.2",
+    "Uppanno rathapañjaro mama;"
+   ],
+   [
+    "vv83:2.3",
+    "Tassa cakkayugaṁ na vindāmi,"
+   ],
+   [
+    "vv83:2.4",
+    "Tena dukkhena jahāmi jīvitan”ti."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "vv84:43.4",
+  "book": "vv",
+  "kind": "dukkha",
+  "pali_prev": "So tādiso sukatakammakārī,",
+  "pali": "Dhamme ṭhito kinti labhetha dukkhaṁ.",
+  "pali_next": "Taṁ kāraṇā pātukatomhi attanā,",
+  "dukkha_forms": "dukkhaṁ",
+  "grammar_ru": "сущ., вин. п. (объект labhetha)",
+  "ru_from_pali": "стоящий в Дхамме – как он получил бы боль-дискомфорт?",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "standing in the Dhamma, how could he meet with discomfort?",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/vv84:43.4?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "vv84:43.1",
+    "Ujū avaṅko asaṭho amāyo,"
+   ],
+   [
+    "vv84:43.2",
+    "Na lesakappena ca vohareyya;"
+   ],
+   [
+    "vv84:43.3",
+    "So tādiso sukatakammakārī,"
+   ],
+   [
+    "vv84:43.4",
+    "Dhamme ṭhito kinti labhetha dukkhaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "vv50:20.3",
+  "book": "vv",
+  "kind": "dukkha",
+  "pali_prev": "Ayaṁ dukkhassa sambhavo;",
+  "pali": "Dukkha nirodho maggo ca,",
+  "pali_next": "Añjaso amatogadho.",
+  "dukkha_forms": "Dukkha (nirodho)",
+  "grammar_ru": "сложн. dukkha-nirodha, им. п., формула четырёх истин (после idaṁ dukkhaṁ, dukkhassa sambhavo)",
+  "ru_from_pali": "Устранение боли и путь,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "The ending of pain, and the path,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "в издании раздельно «Dukkha nirodho»; читается как сложное dukkhanirodho по контексту четырёх истин",
+  "link": "https://dhamma.gift/vv50:20.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "vv50:20.1",
+    "Idaṁ dukkhanti maṁvoca,"
+   ],
+   [
+    "vv50:20.2",
+    "Ayaṁ dukkhassa sambhavo;"
+   ],
+   [
+    "vv50:20.3",
+    "Dukkha nirodho maggo ca,"
+   ],
+   [
+    "vv50:20.4",
+    "Añjaso amatogadho."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "cp23:2.1",
+  "book": "cp",
+  "kind": "dukkha",
+  "pali_prev": "nāmenāsi ayogharo.",
+  "pali": "‘Dukkhena jīvito laddho,",
+  "pali_next": "saṁpīḷe patiposito;",
+  "dukkha_forms": "Dukkhena",
+  "grammar_ru": "сущ., твор. п. образа действия: «с болью, с трудом»",
+  "ru_from_pali": "‘С болью-дискомфортом [ты] обретён живым,",
+  "en_translator": "sujato",
+  "en_base": "‘Your life has been a painful one,",
+  "en_swap": "‘Your life has been an uncomfortable one,",
+  "en_from_pali": "",
+  "en_prev": "so I was named Ayoghara.",
+  "en_next": "as you’ve been raised in confinement.",
+  "flag": "",
+  "link": "https://dhamma.gift/cp23:2.1?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "cp23:2.1",
+    "‘Dukkhena jīvito laddho,"
+   ],
+   [
+    "cp23:2.2",
+    "saṁpīḷe patiposito;"
+   ],
+   [
+    "cp23:2.3",
+    "Ajjeva putta paṭipajja,"
+   ],
+   [
+    "cp23:2.4",
+    "kevalaṁ vasudhaṁ imaṁ’."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "cp9:33.3",
+  "book": "cp",
+  "kind": "dukkha",
+  "pali_prev": "karuṇaṁ giramudīrayuṁ;",
+  "pali": "Dukkhante paṭivedenti,",
+  "pali_next": "dūre vaṅkantapabbato.",
+  "dukkha_forms": "Dukkhaṁ (Dukkhante = dukkhaṁ te)",
+  "grammar_ru": "сущ., вин. п., дополнение к paṭivedenti; te = «они»",
+  "ru_from_pali": "Сообщают они о дискомфорте:",
+  "en_translator": "sujato",
+  "en_base": "‘It will be hard for you,’ they explained,",
+  "en_swap": "‘It will be uncomfortable for you,’ they explained,",
+  "en_from_pali": "",
+  "en_prev": "they spoke to us kindly,",
+  "en_next": "‘for Crooked Mountain is far.’",
+  "flag": "sandhi Dukkhante = dukkhaṁ te; te можно понять и как дат. п. «тебе/вам»",
+  "link": "https://dhamma.gift/cp9:33.3?lang=ru",
+  "register": "дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "cp9:33.1",
+    "Te tattha amhe passitvā,"
+   ],
+   [
+    "cp9:33.2",
+    "karuṇaṁ giramudīrayuṁ;"
+   ],
+   [
+    "cp9:33.3",
+    "Dukkhante paṭivedenti,"
+   ],
+   [
+    "cp9:33.4",
+    "dūre vaṅkantapabbato."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv38:33.5",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "saṁsāraṁ khepayitvāna;",
+  "pali": "Dukkhassantaṁ karissare.",
+  "pali_next": "Mitāni sukhadukkhāni,",
+  "dukkha_forms": "Dukkhassantaṁ",
+  "grammar_ru": "сложн. dukkhassa-anta, вин. п., «предел боли»",
+  "ru_from_pali": "положат предел боли.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "will make an end of pain.",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv38:33.5?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv38:33.1",
+    "Cullāsīti mahākappino,"
+   ],
+   [
+    "pv38:33.2",
+    "satasahassāni hi;"
+   ],
+   [
+    "pv38:33.3",
+    "Ye bālā ye ca paṇḍitā,"
+   ],
+   [
+    "pv38:33.4",
+    "saṁsāraṁ khepayitvāna;"
+   ],
+   [
+    "pv38:33.5",
+    "Dukkhassantaṁ karissare."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv36:10.2",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Idañca sutvā vacanaṁ mameso,",
+  "pali": "Dukkhūpanīto vijaheyya pāṇaṁ;",
+  "pali_next": "Tasmā ahaṁ santike na bhaṇāmi,",
+  "dukkha_forms": "Dukkhūpanīto",
+  "grammar_ru": "сложн. dukkha-upanīta, прич., им. п. м. р., «приведённый к боли» (контекст: посаженный на кол)",
+  "ru_from_pali": "Приведённый к боли, он мог бы расстаться с жизнью;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Brought to pain, he might give up his life;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv36:10.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv36:10.1",
+    "Idañca sutvā vacanaṁ mameso,"
+   ],
+   [
+    "pv36:10.2",
+    "Dukkhūpanīto vijaheyya pāṇaṁ;"
+   ],
+   [
+    "pv36:10.3",
+    "Tasmā ahaṁ santike na bhaṇāmi,"
+   ],
+   [
+    "pv36:10.4",
+    "Mā me kato jīvitassūparodho”."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv21:39.3",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "iti jānāti maṁ jano;",
+  "pali": "Dukkhaṁ supāmi sindhaka,",
+  "pali_next": "yaṁ na passāmi yācake.",
+  "dukkha_forms": "Dukkhaṁ",
+  "grammar_ru": "нареч. вин. п. при supāmi, противопоставлено sukhaṁ supati",
+  "ru_from_pali": "Дискомфортно сплю я, Синдхака,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "I sleep uncomfortably, Sindhaka,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv21:39.3?lang=ru",
+  "register": "дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv21:39.1",
+    "“‘Sukhaṁ supati aṅkuro’,"
+   ],
+   [
+    "pv21:39.2",
+    "iti jānāti maṁ jano;"
+   ],
+   [
+    "pv21:39.3",
+    "Dukkhaṁ supāmi sindhaka,"
+   ],
+   [
+    "pv21:39.4",
+    "yaṁ na passāmi yācake."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv21:40.3",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "iti jānāti maṁ jano;",
+  "pali": "Dukkhaṁ sindhaka supāmi,",
+  "pali_next": "appake su vanibbake”ti.",
+  "dukkha_forms": "Dukkhaṁ",
+  "grammar_ru": "нареч. вин. п. при supāmi, противопоставлено sukhaṁ supati",
+  "ru_from_pali": "Дискомфортно, Синдхака, сплю я,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Uncomfortably, Sindhaka, I sleep,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv21:40.3?lang=ru",
+  "register": "дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv21:40.1",
+    "‘Sukhaṁ supati aṅkuro’,"
+   ],
+   [
+    "pv21:40.2",
+    "iti jānāti maṁ jano;"
+   ],
+   [
+    "pv21:40.3",
+    "Dukkhaṁ sindhaka supāmi,"
+   ],
+   [
+    "pv21:40.4",
+    "appake su vanibbake”ti."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv19:16.2",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Tatthāhaṁ dīghamaddhānaṁ,",
+  "pali": "Dukkhaṁ vedissa vedanaṁ;",
+  "pali_next": "Phalaṁ pāpassa kammassa,",
+  "dukkha_forms": "Dukkhaṁ",
+  "grammar_ru": "прил., вин. п. ж. р. к vedanaṁ (адские муки огнём)",
+  "ru_from_pali": "испытывал я болезненное чувство;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "I experienced a painful feeling;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/pv19:16.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "pv19:16.1",
+    "Tatthāhaṁ dīghamaddhānaṁ,"
+   ],
+   [
+    "pv19:16.2",
+    "Dukkhaṁ vedissa vedanaṁ;"
+   ],
+   [
+    "pv19:16.3",
+    "Phalaṁ pāpassa kammassa,"
+   ],
+   [
+    "pv19:16.4",
+    "Tasmā socāmahaṁ bhusaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "bv2:6.3",
+  "book": "bv",
+  "kind": "dukkha",
+  "pali_prev": "evaṁ cintesahaṁ tadā;",
+  "pali": "‘Dukkho punabbhavo nāma,",
+  "pali_next": "sarīrassa ca bhedanaṁ.",
+  "dukkha_forms": "Dukkho",
+  "grammar_ru": "прил., им. п. м. р. к punabbhavo (ряд: распад тела, далее jāti/jarā)",
+  "ru_from_pali": "‘Болезненно то, что зовётся новым существованием,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "‘Painful is what is called renewed existence,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/bv2:6.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "bv2:6.1",
+    "Rahogato nisīditvā,"
+   ],
+   [
+    "bv2:6.2",
+    "evaṁ cintesahaṁ tadā;"
+   ],
+   [
+    "bv2:6.3",
+    "‘Dukkho punabbhavo nāma,"
+   ],
+   [
+    "bv2:6.4",
+    "sarīrassa ca bhedanaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "bv2:18.2",
+  "book": "bv",
+  "kind": "dukkha",
+  "pali_prev": "Evaṁ kilesabyādhīhi,",
+  "pali": "Dukkhito paripīḷito;",
+  "pali_next": "Na gavesati taṁ ācariyaṁ,",
+  "dukkha_forms": "Dukkhito",
+  "grammar_ru": "прич., им. п. м. р., формула болезни (kilesabyādhīhi, сравнение с больным и врачом)",
+  "ru_from_pali": "болеющий, измученный;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "ill, oppressed;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "болезнь здесь метафорическая: «болезни-загрязнения» (kilesabyādhi)",
+  "link": "https://dhamma.gift/bv2:18.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "bv2:18.1",
+    "Evaṁ kilesabyādhīhi,"
+   ],
+   [
+    "bv2:18.2",
+    "Dukkhito paripīḷito;"
+   ],
+   [
+    "bv2:18.3",
+    "Na gavesati taṁ ācariyaṁ,"
+   ],
+   [
+    "bv2:18.4",
+    "Na doso so vināyake."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap397:28.1",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "pabbajiṁ anagāriyaṁ.",
+  "pali": "Dukkhassantakaro buddho,",
+  "pali_next": "maggaṁ me desayī jino;",
+  "dukkha_forms": "Dukkhassantakaro",
+  "grammar_ru": "сложн. dukkhassa-anta-kara, им. п. м. р., «кладущий предел боли»",
+  "ru_from_pali": "Будда, кладущий предел боли,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "The Buddha, who makes an end of pain,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap397:28.1?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap397:28.1",
+    "Dukkhassantakaro buddho,"
+   ],
+   [
+    "tha-ap397:28.2",
+    "maggaṁ me desayī jino;"
+   ],
+   [
+    "tha-ap397:28.3",
+    "Tassa dhammaṁ suṇitvāna,"
+   ],
+   [
+    "tha-ap397:28.4",
+    "pattomhi acalaṁ padaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap336:4.3",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "natthi me koci dāyako;",
+  "pali": "Dukkho nirayasamphasso,",
+  "pali_next": "ropayissāmi dakkhiṇaṁ’.",
+  "dukkha_forms": "Dukkho",
+  "grammar_ru": "прил., им. п. м. р. к nirayasamphasso",
+  "ru_from_pali": "Болезненно соприкосновение с адом,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Painful is the touch of hell,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap336:4.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap336:4.1",
+    "Idaṁ me sāṭakaṁ ekaṁ,"
+   ],
+   [
+    "tha-ap336:4.2",
+    "natthi me koci dāyako;"
+   ],
+   [
+    "tha-ap336:4.3",
+    "Dukkho nirayasamphasso,"
+   ],
+   [
+    "tha-ap336:4.4",
+    "ropayissāmi dakkhiṇaṁ’."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap339:3.3",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "khaṇo me paṭipādito;",
+  "pali": "Dukkho nirayasamphasso,",
+  "pali_next": "apuññānañhi pāṇinaṁ.",
+  "dukkha_forms": "Dukkho",
+  "grammar_ru": "прил., им. п. м. р. к nirayasamphasso",
+  "ru_from_pali": "Болезненно соприкосновение с адом",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Painful is the touch of hell",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap339:3.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap339:3.1",
+    "Kālo me gatiṁ sodhetuṁ,"
+   ],
+   [
+    "tha-ap339:3.2",
+    "khaṇo me paṭipādito;"
+   ],
+   [
+    "tha-ap339:3.3",
+    "Dukkho nirayasamphasso,"
+   ],
+   [
+    "tha-ap339:3.4",
+    "apuññānañhi pāṇinaṁ."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap532:34.1",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "yasassī tena homahaṁ.",
+  "pali": "Dukkhassantakaraṁ buddhaṁ,",
+  "pali_next": "dhammaṁ santamasaṅkhataṁ;",
+  "dukkha_forms": "Dukkhassantakaraṁ",
+  "grammar_ru": "сложн. dukkhassa-anta-kara, вин. п. м. р., «кладущий предел боли»",
+  "ru_from_pali": "Будду, кладущего предел боли,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "the Buddha who makes an end of pain,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap532:34.1?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap532:34.1",
+    "Dukkhassantakaraṁ buddhaṁ,"
+   ],
+   [
+    "tha-ap532:34.2",
+    "dhammaṁ santamasaṅkhataṁ;"
+   ],
+   [
+    "tha-ap532:34.3",
+    "Vaṇṇayaṁ sukhado āsiṁ,"
+   ],
+   [
+    "tha-ap532:34.4",
+    "sattānaṁ sukhito tato."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap23:15.3",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "sukhaṁ sātaṁ na vindati;",
+  "pali": "Dukkhito vimano hoti,",
+  "pali_next": "pajjhāyanto pavedhati.",
+  "dukkha_forms": "Dukkhito",
+  "grammar_ru": "прич., им. п. м. р., вне контекста болезни (слон, изгнанный из стада)",
+  "ru_from_pali": "испытывающий боль-дискомфорт, он удручён,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "in discomfort, he is dejected,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap23:15.3?lang=ru",
+  "register": "боль-дискомфорт",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap23:15.1",
+    "Yūthā vinissaṭo santo,"
+   ],
+   [
+    "tha-ap23:15.2",
+    "sukhaṁ sātaṁ na vindati;"
+   ],
+   [
+    "tha-ap23:15.3",
+    "Dukkhito vimano hoti,"
+   ],
+   [
+    "tha-ap23:15.4",
+    "pajjhāyanto pavedhati."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 2,
+  "self_check": "ok"
+ },
+ {
+  "id": "tha-ap424:4.3",
+  "book": "tha-ap",
+  "kind": "dukkha",
+  "pali_prev": "natthi me koci dāyako;",
+  "pali": "Dukkho nirayasamphasso,",
+  "pali_next": "ropayissāmi dakkhiṇaṁ’.",
+  "dukkha_forms": "Dukkho",
+  "grammar_ru": "прил., им. п. м. р. к nirayasamphasso",
+  "ru_from_pali": "Болезненно соприкосновение с адом,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Painful is the touch of hell,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "",
+  "link": "https://dhamma.gift/tha-ap424:4.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "stanza_pali": [
+   [
+    "tha-ap424:4.1",
+    "Idaṁ me sāṭakaṁ ekaṁ,"
+   ],
+   [
+    "tha-ap424:4.2",
+    "natthi me koci dāyako;"
+   ],
+   [
+    "tha-ap424:4.3",
+    "Dukkho nirayasamphasso,"
+   ],
+   [
+    "tha-ap424:4.4",
+    "ropayissāmi dakkhiṇaṁ’."
+   ]
+  ],
+  "dukkha_in_line": 1,
+  "bol_in_ru": 1,
+  "self_check": "ok"
+ },
+ {
+  "id": "pv39:1.4",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Nessāma taṁ yattha thunanti duggatā,",
+  "pali": "Samappitā nerayikā dukhenā”ti.",
+  "pali_next": "Icceva vatvāna yamassa dūtā,",
+  "dukkha_forms": "dukhenā",
+  "grammar_ru": "сущ., тв. п. (метрич. dukha-)",
+  "ru_from_pali": "охваченные болью обитатели ада”.",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "afflicted with pain, the denizens of hell.”",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "метрическое написание dukh-",
+  "link": "https://dhamma.gift/pv39:1.4?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "self_check": "ok"
+ },
+ {
+  "id": "pv11:10.3",
+  "book": "pv",
+  "kind": "dukkha",
+  "pali_prev": "Pacchā ciraṁ jhāyare ḍayhamānā;",
+  "pali": "Kammāni katvāna dukhudrāni,",
+  "pali_next": "Anubhonti dukkhaṁ kaṭukapphalāni.",
+  "dukkha_forms": "dukhudrāni",
+  "grammar_ru": "сложн. dukha-udraya «с болезненным исходом», вин. п. мн. ч. к kammāni",
+  "ru_from_pali": "Совершив деяния с болезненным исходом,",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "Having done deeds that result in pain,",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "метрическое написание dukh-",
+  "link": "https://dhamma.gift/pv11:10.3?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap30:50.2",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "Upakārā ca yā nārī,",
+  "pali": "yā ca nārī sukhe dukhe;",
+  "pali_next": "Atthakkhāyī ca yā nārī,",
+  "dukkha_forms": "dukhe",
+  "grammar_ru": "сущ., местн. п., пара sukha-dukkha",
+  "ru_from_pali": "и та женщина, что [рядом] в приятном и в боли;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "and the woman who is there in pleasure and in pain;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "метрическое написание dukh-",
+  "link": "https://dhamma.gift/thi-ap30:50.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "self_check": "ok"
+ },
+ {
+  "id": "thi-ap28:71.2",
+  "book": "thi-ap",
+  "kind": "dukkha",
+  "pali_prev": "Upakārā ca yā nārī,",
+  "pali": "yā ca nārī sukhe dukhe;",
+  "pali_next": "Atthakkhāyī ca yā nārī,",
+  "dukkha_forms": "dukhe",
+  "grammar_ru": "сущ., местн. п., пара sukha-dukkha",
+  "ru_from_pali": "и та женщина, что [рядом] в приятном и в боли;",
+  "en_translator": "",
+  "en_base": "",
+  "en_swap": "",
+  "en_from_pali": "and the woman who is there in pleasure and in pain;",
+  "en_prev": "",
+  "en_next": "",
+  "flag": "метрическое написание dukh-",
+  "link": "https://dhamma.gift/thi-ap28:71.2?lang=ru",
+  "register": "боль",
+  "en_alt_translator": "",
+  "en_alt_base": "",
+  "en_alt_swap": "",
+  "self_check": "ok"
+ }
+]
