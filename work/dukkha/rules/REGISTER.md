@@ -1,6 +1,6 @@
 # Pass 2: lower the "loudness" of dukkha where the context is mild
 
-Pali dukkha is a quieter word than Russian «боль» or English "pain". There is no other equivalent, and «страдание»/"suffering" is never acceptable. So we choose the register from the context:
+Pali dukkha is a quieter word than Russian «боль» or English "pain". The meaning stays bodily pain (MN 141:16, the definition): lowering the register changes only the loudness of the word, never adds a "non-bodily" meaning. There is no other equivalent, and «страдание»/"suffering" is never acceptable. So we choose the register from the context:
 
 ## Matrix (pick the quietest form that is still true to context)
 | | strong / bodily | general / mild / mental |
@@ -19,8 +19,11 @@ Pali dukkha is a quieter word than Russian «боль» or English "pain". There
 - fixed technical formulas keep the established terms: dukkha ariyasacca «боль», dukkhasamudaya «возникновение боли», dukkhanirodha «устранение боли», dukkhakkhandha «груда боли», dukkhassa anta / antakiriyā «предел боли», sabbadukkha «вся боль», sukha-dukkha pair «приятное и боль» (pleasant and pain).
 
 ## Lower to «боль-дискомфорт» / «дискомфорт» / «дискомфортный» when
-- desire, longing, separation, worry, social life, fear, grief-like emotional states, consequences of deeds described in general terms, life in saṁsāra in general, «во вред и на боль» formula (ahitāya dukkhāya → «во вред и на дискомфорт» / harm and discomfort), kāmā bahudukkhā («желания полны боли-дискомфорта» / full of discomfort), kāmā dukkhatarā etc.
+- desire, longing, separation, worry, social life, fear, grief-like emotional states, consequences of deeds described in general terms, life in saṁsāra in general, kāmā bahudukkhā (owner, SN 4.21: «много-болезненно-дискомфортные» / full of pain and discomfort), kāmā dukkhatarā etc.
 - If unsure between strong and mild, choose «боль-дискомфорт» (it covers both).
+
+## ahitāya dukkhāya (115 segments in the canon): no fixed formula (owner)
+Decide each place by context: who does what and what it leads to. It may be «к боли», «к дискомфорту» or «к боли-дискомфорту» (both). Owner's choices so far: SN 22.85:21.6, SN 19.1:4.6, SN 19.21:2.7 (dīgharattaṃ, serious) → «к не-благу, к боли-дискомфорту» / «неблагополучия и боли-дискомфорта». dukkhāya there is the neuter noun (dative), the pair of hitāya sukhāya «к благу, к приятному»: «приятное» only because Russian has no noun for sukha.
 
 ## What to do
 Input is a JSON list (already-processed dataset rows). For each row decide the register and, if the current `ru_from_pali` / `en_swap` / `en_from_pali` is too loud, rewrite ONLY the dukkha word(s) per the matrix (minimal grammatical adjustment, the rest of the sentence unchanged). Do not touch rows where the current choice is right. Never introduce «страдание», "suffering", "stress". No «—» long dash.
