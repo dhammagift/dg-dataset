@@ -52,7 +52,9 @@ for k in R:
         elif not tr: st, form = 'term only: no English translation of this text', e['en_term']
         elif not orig: st, form = 'term only: translator left this line empty (see neighbouring lines)', e['en_term']
         else: st, form = 'term only: no word for dukkha in this line of the translation', e['en_term']
-        sub = ed  # sukha in the same line may still have been swapped
+        # every dukkha gets a rendering in the sheet (owner 2026-12-23); the edited translation files stay as they are.
+        # empty or missing line: the form alone; a translated line that dropped dukkha: the form appended in [ ]
+        sub = (f"{ed} [{e['en_term']}]" if ed else e['en_term']) if form else ed  # ed: sukha in the same line may have been swapped
     elif ed != orig:
         st = ('substituted: dukkha is in the abbreviated Pali formula (…pe…)' if pe(k) else 'substituted: dukkha is in the neighbouring Pali line') if moved else 'substituted'; form = '; '.join(FORM.get(x, x) for x in A.get(k, {}).get('change_type', []))
         sub = ed

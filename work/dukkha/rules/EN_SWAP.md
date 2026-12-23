@@ -197,3 +197,14 @@ Where the Pali line abbreviates a formula with …pe… and the translator spell
 the word is swapped where it stands (dukkha is in the full formula). Status in the review sheet:
 "substituted: dukkha is in the abbreviated Pali formula (…pe…)" (27 lines). An English word with no dukkha
 behind it (same line, neighbouring verse line, or the abbreviated formula) is not touched.
+
+## 2026-12-23: every dukkha gets a rendering in the dataset table (owner)
+
+- Where the Pali line has dukkha and the translation has no word for it, the table still shows one, in the form
+  the Pali requires (column "form required by the Pali"):
+  - the line is empty (abbreviated or merged) or the text has no English translation: the form alone;
+  - the translator translated the line but dropped dukkha: the form appended to his line in [ ].
+- Only in the table (review_sheet.py). The edited translation files are not changed: no bare terms in empty lines
+  of a translation meant for reading.
+- dukkhatā with tisso: "three forms of painfulness" (SN 46.111-120:2.2, 46.165-174:2.2); SN 45.170:2.13
+  "forms of painfulness".
