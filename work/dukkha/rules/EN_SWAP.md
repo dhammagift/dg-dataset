@@ -206,5 +206,9 @@ behind it (same line, neighbouring verse line, or the abbreviated formula) is no
   - the translator translated the line but dropped dukkha: the form appended to his line in [ ].
 - Only in the table (review_sheet.py). The edited translation files are not changed: no bare terms in empty lines
   of a translation meant for reading.
-- dukkhatā with tisso: "three forms of painfulness" (SN 46.111-120:2.2, 46.165-174:2.2); SN 45.170:2.13
-  "forms of painfulness".
+- dukkhatā with tisso: "three kinds of painfulness", as the translator has it in SN 53.35-44:2.2 (SN 46.111-120:2.2, 46.165-174:2.2); SN 45.170:2.13
+  "kinds of painfulness".
+- An added form follows the edited rendering of the same Pali line elsewhere in the text (the translator's wording
+  with the substitution), e.g. "Bāḷhā me dukkhā vedanā" → "pain" (as in "My pain is terrible"), "swamped by pain,
+  mired in pain" (MN 30:8.2), "experiencing neither pleasure nor pain" (SN 24.96). Notes in ( ) of the form column
+  are not shown in the line.

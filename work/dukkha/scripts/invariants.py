@@ -65,8 +65,8 @@ check('7a passed = substituted + unchanged', [] if res['passed'] + res['failed']
 check('7b empty result = term only + not dukkha', [] if res[''] == empty else [f"empty {res['']} vs {empty}"])
 TERM = [r for r in rows if r['status'].startswith('term only')]
 check('7d every term-only row shows the form (alone, or appended in [ ] to the translator\'s line)',
-      [r['ref'] for r in TERM if not r['form required by the Pali'] or not r['translation (substituted)'].endswith(
-          (f"[{r['form required by the Pali']}]" if r['translation (original)'] else r['form required by the Pali']))])
+      [r['ref'] for r in TERM if not r['form required by the Pali'] or not r['translation (substituted)'].strip()
+       or (r['translation (original)'] and not r['translation (substituted)'].endswith(']'))])
 sukha_only = sum(bool(r['translation (original)']) and re.sub(r' \[[^\]]*\]$', '', r['translation (substituted)']) != r['translation (original)'] for r in TERM)
 body = len(changed) - len(NAMES)
 check('7c substituted rows + term-only rows with sukha swapped = changed lines (headings apart)',

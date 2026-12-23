@@ -20,6 +20,12 @@ DK = re.compile(r'\S*du(?:k)?kh\S*', re.I)
 NOTDK = re.compile(r'^u?dukkhal|^dukkham(aṁ|āni)$', re.I)  # udukkhala mortar / hinge, dukkhama hard to endure
 PF = re.compile(r'pain|discomfort|uncomfortabl', re.I)
 def dwords(t): return [w for w in dict.fromkeys(m.group(0).strip('“”‘’—,.;:?!') for m in DK.finditer(t)) if not NOTDK.search(w)]
+def show(term):  # the form as a reader sees it: notes in ( ) dropped, or the full phrase they give kept
+    def one(x):
+        x = re.sub(r' \((?:in compound|×\d+)\)$', '', x.strip())
+        m = re.match(r'(.+?) \((?:in compound: )?(.+)\)$', x)
+        return m.group(2) if m and m.group(1).split()[-1] in m.group(2) else x
+    return ', '.join(one(x) for x in term.split(', '))
 def pe(k):  # no dukkha within 3 Pali lines: the line abbreviates a formula (…pe…) that the translator spelled out
     su, i = pos[k]; l = seq[su]
     return not any(DK.search(R[l[j]]) for j in range(max(0, i - 3), min(len(l), i + 4)))
@@ -54,7 +60,7 @@ for k in R:
         else: st, form = 'term only: no word for dukkha in this line of the translation', e['en_term']
         # every dukkha gets a rendering in the sheet (owner 2026-12-23); the edited translation files stay as they are.
         # empty or missing line: the form alone; a translated line that dropped dukkha: the form appended in [ ]
-        sub = (f"{ed} [{e['en_term']}]" if ed else e['en_term']) if form else ed  # ed: sukha in the same line may have been swapped
+        sub = (f"{ed} [{show(form)}]" if ed else show(form)) if form else ed  # ed: sukha in the same line may have been swapped
     elif ed != orig:
         st = ('substituted: dukkha is in the abbreviated Pali formula (…pe…)' if pe(k) else 'substituted: dukkha is in the neighbouring Pali line') if moved else 'substituted'; form = '; '.join(FORM.get(x, x) for x in A.get(k, {}).get('change_type', []))
         sub = ed
