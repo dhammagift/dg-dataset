@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "an3.69:4.3",
+  "en_words": "suffer",
+  "en_swap": "When a deluded person, overcome by delusion, causes another pain under a false pretext—by execution or imprisonment or confiscation or condemnation or banishment—thinking ‘I’m powerful, I want power’, that too is unskillful.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.69:5.2",
+  "en_words": "suffer",
+  "en_swap": "This individual causes another pain under a false pretext—by execution or imprisonment or confiscation or condemnation or banishment—thinking ‘I’m powerful, I want power’.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.69:6.1",
+  "en_words": "suffers",
+  "en_swap": "Such an individual—overcome with bad, unskillful qualities born of greed, hate, and delusion—lives uncomfortably in this very life, with distress, anguish, and fever.",
+  "register": "mixed",
+  "fits": true,
+  "flag": "recast: adverb dukkhaṃ viharati -> lives uncomfortably"
+ },
+ {
+  "id": "an3.69:7.2",
+  "en_words": "",
+  "en_swap": "And when the body breaks up, after death, they can expect to be reborn in a bad place.",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an3.69:7.5",
+  "en_words": "suffers",
+  "en_swap": "In the same way, such an individual—overcome with bad, unskillful qualities born of greed, hate, and delusion—lives uncomfortably in this very life, with distress, anguish, and fever.",
+  "register": "mixed",
+  "fits": true,
+  "flag": "recast: adverb dukkhaṃ viharati -> lives uncomfortably"
+ },
+ {
+  "id": "an3.69:8.2",
+  "en_words": "",
+  "en_swap": "And when the body breaks up, after death, they can expect to be reborn in a bad place.",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an3.69:10.3",
+  "en_words": "suffer",
+  "en_swap": "When a contented person, not overcome by greed, doesn’t cause another pain under a false pretext—by execution or imprisonment or confiscation or condemnation or banishment—thinking ‘I’m powerful, I want power’, that too is skillful.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.69:11.3",
+  "en_words": "suffer",
+  "en_swap": "When a loving person, not overcome by hate, doesn’t cause another pain under a false pretext—by execution or imprisonment or confiscation or condemnation or banishment—thinking ‘I’m powerful, I want power’, that too is skillful.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.69:12.3",
+  "en_words": "suffer",
+  "en_swap": "When an understanding person, not overcome by delusion, doesn’t cause another pain under a false pretext—by execution or imprisonment or confiscation or condemnation or banishment—thinking ‘I’m powerful, I want power’, that too is skillful.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.69:13.2",
+  "en_words": "suffer",
+  "en_swap": "This individual doesn’t cause another pain under a false pretext—by execution or imprisonment or confiscation or condemnation or banishment—thinking ‘I’m powerful, I want power’.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.70:36.4",
+  "en_words": "suffering’s",
+  "en_swap": "revealed by the Buddha, <j>who has gone to pain’s end.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.71:3.1",
+  "en_words": "pain",
+  "en_swap": "“A greedy person, overcome by greed, intends to hurt themselves, hurt others, and hurt both. They experience mental pain and sadness.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.71:3.2",
+  "en_words": "pain",
+  "en_swap": "When greed has been given up, they don’t intend to hurt themselves, hurt others, and hurt both. They don’t experience mental pain and sadness.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.71:4.2",
+  "en_words": "pain",
+  "en_swap": "A deluded person, overcome by delusion, intends to hurt themselves, hurt others, and hurt both. They experience mental pain and sadness.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.71:4.3",
+  "en_words": "pain",
+  "en_swap": "When delusion has been given up, they don’t intend to hurt themselves, hurt others, and hurt both. They don’t experience mental pain and sadness.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.73:4.2",
+  "en_words": "suffering",
+  "en_swap": "They truly understand: ‘This is pain’ … ‘This is the origin of pain’ … ‘This is the cessation of pain’ … ‘This is the practice that leads to the cessation of pain’.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.74:1.6",
+  "en_words": "suffering, suffering, suffering",
+  "en_swap": "So with the ending of deeds, pain ends; with the ending of pain, feeling ends; and with the ending of feeling, all pain will have been worn away.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.74:2.1",
+  "en_words": "pain",
+  "en_swap": "“Abhaya, these three kinds of purification by wearing away have been rightly explained by the Blessed One, who knows and sees, the perfected one, the fully awakened Buddha. They are in order to purify sentient beings, to get past sorrow and crying, to make an end of pain and sadness, to discover the system, and to realize extinguishment.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.74:3.1",
+  "en_words": "",
+  "en_swap": "Then a mendicant accomplished in ethics, quite secluded from sensual pleasures, secluded from unskillful qualities, enters and remains in the first absorption … second absorption … third absorption … fourth absorption.",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an3.74:4.4",
+  "en_words": "",
+  "en_swap": "These are the three kinds of purification by wearing away that have been rightly explained by the Buddha … in order to realize extinguishment.”",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an3.86:3.6",
+  "en_words": "suffering",
+  "en_swap": "With the ending of three fetters, and the weakening of greed, hate, and delusion, they’re a once-returner. They come back to this world once only, then make an end of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.87:2.7",
+  "en_words": "suffering",
+  "en_swap": "They will transmigrate at most seven times among gods and humans and then make an end of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.87:2.8",
+  "en_words": "suffering",
+  "en_swap": "With the ending of three fetters, they go from family to family. They will transmigrate between two or three families and then make an end of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.87:2.9",
+  "en_words": "suffering",
+  "en_swap": "With the ending of three fetters, they’re a one-seeder. They will be reborn just one time in a human existence, then make an end of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.87:2.10",
+  "en_words": "suffering",
+  "en_swap": "With the ending of three fetters, and the weakening of greed, hate, and delusion, they’re a once-returner. They come back to this world once only, then make an end of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.88:2.12",
+  "en_words": "suffering",
+  "en_swap": "If they don’t penetrate so far, with the ending of three fetters, and the weakening of greed, hate, and delusion, they’re a once-returner. They come back to this world once only, then make an end of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.88:2.13",
+  "en_words": "suffering",
+  "en_swap": "If they don’t penetrate so far, with the ending of three fetters, they’re a one-seeder. They will be reborn just one time in a human existence, then make an end of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.88:2.14",
+  "en_words": "suffering",
+  "en_swap": "If they don’t penetrate so far, with the ending of three fetters, they go from family to family. They will transmigrate between two or three families and then make an end of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.88:2.15",
+  "en_words": "suffering",
+  "en_swap": "If they don’t penetrate so far, with the ending of three fetters, they have at most seven rebirths. They will transmigrate at most seven times among gods and humans and then make an end of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.89:4.2",
+  "en_words": "suffering",
+  "en_swap": "They truly understand: ‘This is pain’ … ‘This is the origin of pain’ … ‘This is the cessation of pain’ … ‘This is the practice that leads to the cessation of pain’.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.91:5.3",
+  "en_words": "suffering",
+  "en_swap": "Because, hearing that I praised that mendicant, other mendicants might want to keep company with them. Then they might follow their example, which would be for their lasting harm and pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.91:6.4",
+  "en_words": "",
+  "en_swap": "Take the case of a junior mendicant who is not eager to train …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an3.96:4.2",
+  "en_words": "suffering",
+  "en_swap": "It’s when a mendicant truly understands: ‘This is pain’ …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.96:4.3",
+  "en_words": "suffering",
+  "en_swap": "‘This is the origin of pain’ …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.96:4.4",
+  "en_words": "suffering",
+  "en_swap": "‘This is the cessation of pain’ …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.96:4.5",
+  "en_words": "suffering",
+  "en_swap": "‘This is the practice that leads to the cessation of pain’.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.99:1.1",
+  "en_words": "unpleasant",
+  "en_swap": "“Jute canvas is ugly, uncomfortable to touch, and worthless whether it’s new, worn in, or worn out.",
+  "register": "discomfort",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.99:1.2",
+  "en_words": "unpleasant",
+  "en_swap": "“Jute canvas is ugly, uncomfortable to touch, and worthless whether it’s new, worn in, or worn out.",
+  "register": "discomfort",
+  "fits": true,
+  "flag": "English covers three Pali lines (same sentence); swapped once"
+ },
+ {
+  "id": "an3.99:1.3",
+  "en_words": "unpleasant",
+  "en_swap": "“Jute canvas is ugly, uncomfortable to touch, and worthless whether it’s new, worn in, or worn out.",
+  "register": "discomfort",
+  "fits": true,
+  "flag": "English covers three Pali lines (same sentence); swapped once"
+ },
+ {
+  "id": "an3.99:2.4",
+  "en_words": "suffering",
+  "en_swap": "If you associate with, accompany, and attend to them, following their example, it’ll be for your lasting harm and pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.99:2.5",
+  "en_words": "unpleasant",
+  "en_swap": "This is how they’re uncomfortable to touch, I say.",
+  "register": "discomfort",
+  "fits": true,
+  "flag": "dukkhasamphassatā abstract compound -> uncomfortable to touch"
+ },
+ {
+  "id": "an3.99:2.6",
+  "en_words": "unpleasant",
+  "en_swap": "That individual is just as uncomfortable to touch as jute canvas.",
+  "register": "discomfort",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.99:2.13",
+  "en_words": "suffering",
+  "en_swap": "If you associate with, accompany, and attend to them, following their example, it’ll be for your lasting harm and pain. …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an3.99:2.14",
+  "en_words": "",
+  "en_swap": "If you associate with, accompany, and attend to them, following their example, it’ll be for your lasting harm and suffering. …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an3.99:2.15",
+  "en_words": "",
+  "en_swap": "If you associate with, accompany, and attend to them, following their example, it’ll be for your lasting harm and suffering. …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.102:2.4",
+  "en_words": "suffering",
+  "en_swap": "But they don’t truly understand: ‘This is pain’ … ‘This is the origin of pain’ … ‘This is the cessation of pain’ … ‘This is the practice that leads to the cessation of pain’.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.102:3.1",
+  "en_words": "",
+  "en_swap": "And how does an individual rain but not thunder?",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.102:3.4",
+  "en_words": "suffering",
+  "en_swap": "But they truly understand: ‘This is pain’ …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.102:4.4",
+  "en_words": "suffering",
+  "en_swap": "Nor do they truly understand: ‘This is pain’ …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.102:5.4",
+  "en_words": "suffering",
+  "en_swap": "And they truly understand: ‘This is pain’ …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.103:2.3",
+  "en_words": "suffering",
+  "en_swap": "But they don’t truly understand: ‘This is pain’ … ‘This is the origin of pain’ … ‘This is the cessation of pain’ … ‘This is the practice that leads to the cessation of pain’.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.103:3.3",
+  "en_words": "suffering",
+  "en_swap": "But they truly understand: ‘This is pain’ …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.103:4.3",
+  "en_words": "suffering",
+  "en_swap": "Nor do they truly understand: ‘This is pain’ …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.103:5.3",
+  "en_words": "suffering",
+  "en_swap": "And they truly understand: ‘This is pain’ …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.104:2.3",
+  "en_words": "suffering",
+  "en_swap": "But they don’t really understand: ‘This is pain’ … ‘This is the origin of pain’ … ‘This is the cessation of pain’ … ‘This is the practice that leads to the cessation of pain’.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.104:3.3",
+  "en_words": "suffering",
+  "en_swap": "But they really understand: ‘This is pain’ …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.104:4.3",
+  "en_words": "suffering",
+  "en_swap": "Nor do they really understand: ‘This is pain’ …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.104:5.3",
+  "en_words": "suffering",
+  "en_swap": "And they really understand: ‘This is pain’ …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.105:2.3",
+  "en_words": "suffering",
+  "en_swap": "But they don’t really understand: ‘This is pain’ … ‘This is the origin of pain’ … ‘This is the cessation of pain’ … ‘This is the practice that leads to the cessation of pain’.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.105:3.3",
+  "en_words": "suffering",
+  "en_swap": "But they really understand: ‘This is pain’ …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.105:4.3",
+  "en_words": "suffering",
+  "en_swap": "Nor do they really understand: ‘This is pain’ …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.105:5.3",
+  "en_words": "suffering",
+  "en_swap": "And they really understand: ‘This is pain’ …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.107:2.4",
+  "en_words": "suffering",
+  "en_swap": "But they don’t really understand: ‘This is pain’ … ‘This is the origin of pain’ … ‘This is the cessation of pain’ … ‘This is the practice that leads to the cessation of pain’.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.107:3.4",
+  "en_words": "suffering",
+  "en_swap": "But they really understand: ‘This is pain’ …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.107:4.4",
+  "en_words": "suffering",
+  "en_swap": "Nor do they really understand: ‘This is pain’ …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.107:5.4",
+  "en_words": "suffering",
+  "en_swap": "And they really understand: ‘This is pain’ …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.10:4.6",
+  "en_words": "suffering",
+  "en_swap": "These are bad, unskillful qualities that are corrupting, leading to future lives, hurtful, resulting in pain and future rebirth, old age, and death. That’s why someone yoked to them is called: ‘one who has not found sanctuary from the yoke’.",
+  "register": "pain",
+  "fits": true,
+  "flag": "bahuvrīhi dukkhavipāka kept as translator's construction \"resulting in pain\""
+ },
+ {
+  "id": "an4.10:8.6",
+  "en_words": "suffering",
+  "en_swap": "These are bad, unskillful qualities that are corrupting, leading to future lives, hurtful, resulting in pain and future rebirth, old age, and death. That’s why someone unyoked from them is called: ‘one who has found sanctuary from the yoke’.",
+  "register": "pain",
+  "fits": true,
+  "flag": "bahuvrīhi dukkhavipāka kept as translator's construction \"resulting in pain\""
+ },
+ {
+  "id": "an4.113:5.4",
+  "en_words": "suffering",
+  "en_swap": "the pain or death of a woman or man in such-and-such village or town.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhito participle (in pain); translator nominalised (\"the suffering or death of\"), kept: \"the pain or death of\"; never \"ill\""
+ },
+ {
+  "id": "an4.113:6.2",
+  "en_words": "suffering",
+  "en_swap": "the pain or death of a woman or man in such-and-such village or town, but they see it themselves.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhito participle (in pain); translator nominalised (\"the suffering or death of\"), kept: \"the pain or death of\"; never \"ill\""
+ },
+ {
+  "id": "an4.113:7.2",
+  "en_words": "suffering",
+  "en_swap": "the pain or death of a woman or man in such-and-such village or town, nor do they see it themselves, but it happens to their own relative or family member.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhito participle (in pain); translator nominalised (\"the suffering or death of\"), kept: \"the pain or death of\"; never \"ill\""
+ },
+ {
+  "id": "an4.113:8.2",
+  "en_words": "suffering, pain",
+  "en_swap": "the pain or death of a woman or man in such-and-such village or town, nor do they see it themselves, nor does it happen to their own relative or family member, but they themselves are afflicted with physical pain—sharp, severe, acute, unpleasant, disagreeable, and life-threatening.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhito participle nominalised as in 68; \"physical pain\" (dukkhāhi) already right"
+ },
+ {
+  "id": "an4.114:9.2",
+  "en_words": "pain",
+  "en_swap": "It’s when a mendicant endures cold, heat, hunger, and thirst; the touch of flies, mosquitoes, wind, sun, and reptiles; rude and unwelcome criticism; and they put up with physical pain—sharp, severe, acute, unpleasant, disagreeable, and life-threatening.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.122:2.3",
+  "en_words": "pain, suffering, suffering",
+  "en_swap": "‘I’m swamped by rebirth, old age, and death; by sorrow, lamentation, pain, sadness, and distress. I’m swamped by pain, mired in pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": "\"pain\" (dukkhehi) already right; dukkhotiṇṇo dukkhapareto tatpuruṣa -> swamped by pain, mired in pain"
+ },
+ {
+  "id": "an4.122:2.4",
+  "en_words": "suffering",
+  "en_swap": "Hopefully I can make an end to this entire mass of pain.’",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.122:3.3",
+  "en_words": "",
+  "en_swap": "It’s when a gentleman has gone forth out of faith from the lay life to homelessness …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.122:3.4",
+  "en_words": "",
+  "en_swap": "It’s when a gentleman has gone forth out of faith from the lay life to homelessness …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.122:4.3",
+  "en_words": "",
+  "en_swap": "It’s when a gentleman has gone forth out of faith from the lay life to homelessness …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.122:4.4",
+  "en_words": "",
+  "en_swap": "It’s when a gentleman has gone forth out of faith from the lay life to homelessness …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.122:5.3",
+  "en_words": "",
+  "en_swap": "It’s when a gentleman has gone forth out of faith from the lay life to homelessness …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.122:5.4",
+  "en_words": "",
+  "en_swap": "It’s when a gentleman has gone forth out of faith from the lay life to homelessness …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.123:4.1",
+  "en_words": "pain",
+  "en_swap": "Furthermore, take an individual who, with the giving up of pleasure and pain, and the disappearance of former happiness and sadness, enters and remains in the fourth absorption, without pleasure or pain, with pure equanimity and mindfulness.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.124:1.4",
+  "en_words": "suffering",
+  "en_swap": "They contemplate the phenomena there—included in form, feeling, perception, choices, and consciousness—as impermanent, as liable to pain, as diseased, as a boil, as a dart, as gloom, as an affliction, as alien, as breaking apart, as empty, as not-self.",
+  "register": "pain",
+  "fits": true,
+  "flag": "predicate of things (dukkhato) -> liable to pain"
+ },
+ {
+  "id": "an4.124:2.2",
+  "en_words": "suffering",
+  "en_swap": "They contemplate the phenomena there—included in form, feeling, perception, choices, and consciousness—as impermanent, as liable to pain, as diseased, as a boil, as a dart, as gloom, as an affliction, as alien, as breaking apart, as empty, as not-self.",
+  "register": "pain",
+  "fits": true,
+  "flag": "predicate of things (dukkhato) -> liable to pain"
+ },
+ {
+  "id": "an4.126:1.4",
+  "en_words": "suffering",
+  "en_swap": "They contemplate the phenomena there—included in form, feeling, perception, choices, and consciousness—as impermanent, as liable to pain, as diseased, as a boil, as a dart, as gloom, as an affliction, as alien, as breaking apart, as empty, as not-self.",
+  "register": "pain",
+  "fits": true,
+  "flag": "predicate of things (dukkhato) -> liable to pain"
+ },
+ {
+  "id": "an4.126:2.4",
+  "en_words": "suffering",
+  "en_swap": "They contemplate the phenomena there—included in form, feeling, perception, choices, and consciousness—as impermanent, as liable to pain, as diseased, as a boil, as a dart, as gloom, as an affliction, as alien, as breaking apart, as empty, as not-self.",
+  "register": "pain",
+  "fits": true,
+  "flag": "predicate of things (dukkhato) -> liable to pain"
+ },
+ {
+  "id": "an4.14:5.6",
+  "en_words": "suffering",
+  "en_swap": "may attain the ending of pain.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.157:3.2",
+  "en_words": "pain",
+  "en_swap": "‘We will not have many wishes or be frustrated. We will be content with any kind of robes, almsfood, lodgings, and medicines and supplies for the sick. We won’t focus our corrupt wishes on status, and on getting material things, honor, and popularity. We won’t try hard, strive, and make an effort to get these things. We will endure cold, heat, hunger, and thirst. We will endure the touch of flies, mosquitoes, wind, sun, and reptiles. We will endure rude and unwelcome criticism. We will put up with physical pain—sharp, severe, acute, unpleasant, disagreeable, and life-threatening.’",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.159:1.5",
+  "en_words": "suffering",
+  "en_swap": "‘Sir, the nun named so-and-so is sick, in pain, and gravely ill.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhitā -> in pain (not ill)"
+ },
+ {
+  "id": "an4.159:2.1",
+  "en_words": "",
+  "en_swap": "“Yes, ma’am,” that man replied. He did as the nun asked.",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.161:1.3",
+  "en_words": "painful",
+  "en_swap": "Painful practice with slow insight,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.161:1.4",
+  "en_words": "painful",
+  "en_swap": "painful practice with swift insight,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.162:1.3",
+  "en_words": "painful",
+  "en_swap": "Painful practice with slow insight,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.162:1.4",
+  "en_words": "painful",
+  "en_swap": "painful practice with swift insight,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.162:2.1",
+  "en_words": "painful",
+  "en_swap": "And what’s the painful practice with slow insight?",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.162:2.2",
+  "en_words": "pain",
+  "en_swap": "It’s when someone is ordinarily full of acute greed, hate, and delusion. They often feel the pain and sadness that greed, hate, and delusion bring.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.162:2.3",
+  "en_words": "pain",
+  "en_swap": "It’s when someone is ordinarily full of acute greed, hate, and delusion. They often feel the pain and sadness that greed, hate, and delusion bring.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.162:2.4",
+  "en_words": "pain",
+  "en_swap": "It’s when someone is ordinarily full of acute greed, hate, and delusion. They often feel the pain and sadness that greed, hate, and delusion bring.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.162:2.8",
+  "en_words": "painful",
+  "en_swap": "This is called the painful practice with slow insight.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.162:3.1",
+  "en_words": "painful",
+  "en_swap": "And what’s the painful practice with swift insight?",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.162:3.2",
+  "en_words": "pain",
+  "en_swap": "It’s when someone is ordinarily full of acute greed, hate, and delusion. They often feel the pain and sadness that greed, hate, and delusion bring.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.162:3.3",
+  "en_words": "pain",
+  "en_swap": "It’s when someone is ordinarily full of acute greed, hate, and delusion. They often feel the pain and sadness that greed, hate, and delusion bring.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.162:3.4",
+  "en_words": "pain",
+  "en_swap": "It’s when someone is ordinarily full of acute greed, hate, and delusion. They often feel the pain and sadness that greed, hate, and delusion bring.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.162:3.8",
+  "en_words": "painful",
+  "en_swap": "This is called the painful practice with swift insight.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.162:4.2",
+  "en_words": "pain",
+  "en_swap": "It’s when someone is not ordinarily full of acute greed, hate, and delusion. They rarely feel the pain and sadness that greed, hate, and delusion bring.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.162:4.3",
+  "en_words": "pain",
+  "en_swap": "It’s when someone is not ordinarily full of acute greed, hate, and delusion. They rarely feel the pain and sadness that greed, hate, and delusion bring.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.162:4.4",
+  "en_words": "pain",
+  "en_swap": "It’s when someone is not ordinarily full of acute greed, hate, and delusion. They rarely feel the pain and sadness that greed, hate, and delusion bring.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.162:5.2",
+  "en_words": "pain",
+  "en_swap": "It’s when someone is not ordinarily full of acute greed, hate, and delusion. They rarely feel the pain and sadness that greed, hate, and delusion bring.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.162:5.3",
+  "en_words": "pain",
+  "en_swap": "It’s when someone is not ordinarily full of acute greed, hate, and delusion. They rarely feel the pain and sadness that greed, hate, and delusion bring.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.162:5.4",
+  "en_words": "pain",
+  "en_swap": "It’s when someone is not ordinarily full of acute greed, hate, and delusion. They rarely feel the pain and sadness that greed, hate, and delusion bring.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.163:1.3",
+  "en_words": "painful",
+  "en_swap": "Painful practice with slow insight,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.163:1.4",
+  "en_words": "painful",
+  "en_swap": "painful practice with swift insight,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.163:2.1",
+  "en_words": "painful",
+  "en_swap": "And what’s the painful practice with slow insight?",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.163:2.9",
+  "en_words": "painful",
+  "en_swap": "This is called the painful practice with slow insight.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.163:3.1",
+  "en_words": "painful",
+  "en_swap": "And what’s the painful practice with swift insight?",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.163:3.9",
+  "en_words": "painful",
+  "en_swap": "This is called the painful practice with swift insight.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.163:4.5",
+  "en_words": "pain",
+  "en_swap": "With the giving up of pleasure and pain and the disappearance of former happiness and sadness, they enter and remain in the fourth absorption, without pleasure or pain, with pure equanimity and mindfulness.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.163:5.2",
+  "en_words": "",
+  "en_swap": "It’s when a mendicant … enters and remains in the first absorption … second absorption … third absorption … fourth absorption …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.165:2.2",
+  "en_words": "pain",
+  "en_swap": "It’s when someone cannot endure cold, heat, hunger, and thirst. They cannot endure the touch of flies, mosquitoes, wind, sun, and reptiles. They cannot endure rude and unwelcome criticism. And they cannot put up with physical pain—sharp, severe, acute, unpleasant, disagreeable, and life-threatening.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.165:3.2",
+  "en_words": "pain",
+  "en_swap": "It’s when someone endures cold, heat, hunger, and thirst. They endure the touch of flies, mosquitoes, wind, sun, and reptiles. They endure rude and unwelcome criticism. And they put up with physical pain—sharp, severe, acute, unpleasant, disagreeable, and life-threatening.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.166:1.3",
+  "en_words": "painful",
+  "en_swap": "Painful practice with slow insight,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.166:1.4",
+  "en_words": "painful",
+  "en_swap": "painful practice with swift insight,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.166:2.1",
+  "en_words": "painful",
+  "en_swap": "Of these, the painful practice with slow insight is said to be inferior in both ways: because it’s liable to pain and because it’s slow.",
+  "register": "pain",
+  "fits": true,
+  "flag": "predicate dukkhā of paṭipadā -> liable to pain per rule; owner may prefer \"painful\" (practice felt as hardship)"
+ },
+ {
+  "id": "an4.166:3.1",
+  "en_words": "painful",
+  "en_swap": "The painful practice with swift insight is said to be inferior because it’s liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhattā -> liable to pain per rule; owner may prefer \"painful\""
+ },
+ {
+  "id": "an4.167:2.3",
+  "en_words": "painful",
+  "en_swap": "Painful practice with slow insight,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.167:2.4",
+  "en_words": "painful",
+  "en_swap": "painful practice with swift insight,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.167:3.3",
+  "en_words": "",
+  "en_swap": "“Reverend Sāriputta …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.167:3.5",
+  "en_words": "painful",
+  "en_swap": "I relied on the painful practice with swift insight to free my mind from defilements by not grasping.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.168:2.3",
+  "en_words": "painful",
+  "en_swap": "Painful practice with slow insight,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.168:2.4",
+  "en_words": "painful",
+  "en_swap": "painful practice with swift insight,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.168:3.3",
+  "en_words": "",
+  "en_swap": "“Reverend Moggallāna …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.169:4.2",
+  "en_words": "",
+  "en_swap": "It’s when a mendicant … enters and remains in the first absorption … second absorption … third absorption … fourth absorption …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.169:5.5",
+  "en_words": "",
+  "en_swap": "But these five faculties manifest in them weakly: faith, energy, mindfulness, immersion, and wisdom.",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.16:2.6",
+  "en_words": "suffering",
+  "en_swap": "as liable to pain and as not-self,",
+  "register": "pain",
+  "fits": true,
+  "flag": "predicate (dukkhato) -> liable to pain"
+ },
+ {
+  "id": "an4.171:1.1",
+  "en_words": "pain",
+  "en_swap": "“Mendicants, as long as there’s a body, the intention that gives rise to bodily action causes pleasure and pain to arise in oneself.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.171:1.2",
+  "en_words": "pain",
+  "en_swap": "As long as there’s a voice, the intention that gives rise to verbal action causes pleasure and pain to arise in oneself.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.171:1.3",
+  "en_words": "pain",
+  "en_swap": "As long as there’s a mind, the intention that gives rise to mental action causes pleasure and pain to arise in oneself. But this is only when dependent on ignorance.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.171:2.1",
+  "en_words": "pain",
+  "en_swap": "By oneself one instigates the choice that gives rise to bodily, verbal, and mental action, conditioned by which that pleasure and pain arise in oneself.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.171:2.2",
+  "en_words": "pain",
+  "en_swap": "Or else others instigate the choice …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.171:2.3",
+  "en_words": "pain",
+  "en_swap": "One instigates the choice after deliberation …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.171:2.4",
+  "en_words": "",
+  "en_swap": "Or else one instigates the choice without deliberation …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.171:3.1",
+  "en_words": "",
+  "en_swap": "Or else one instigates the choice without deliberation …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.171:3.3",
+  "en_words": "",
+  "en_swap": "Or else one instigates the choice without deliberation …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.171:3.4",
+  "en_words": "",
+  "en_swap": "Or else one instigates the choice without deliberation …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.171:3.5",
+  "en_words": "",
+  "en_swap": "Or else one instigates the choice without deliberation …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.171:4.1",
+  "en_words": "",
+  "en_swap": "Or else one instigates the choice without deliberation …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.171:4.2",
+  "en_words": "",
+  "en_swap": "Or else one instigates the choice without deliberation …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.171:4.3",
+  "en_words": "",
+  "en_swap": "Or else one instigates the choice without deliberation …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.171:4.4",
+  "en_words": "",
+  "en_swap": "Or else one instigates the choice without deliberation …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an4.171:5.2",
+  "en_words": "pain",
+  "en_swap": "But when ignorance fades away and ceases with no residue left behind, that body, that voice, and that mind no longer exist dependent on which that pleasure and pain arise in oneself.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ }
+]

@@ -1,0 +1,9 @@
+{
+ "model": "gemini-4-carbon-medium",
+ "form": "A2",
+ "i": 1,
+ "conversation_id": "11cb690f-1c4f-448d-9ccc-9768daf1d518",
+ "status": "SUCCESS",
+ "response": "## Passage 1\n\n**1. Ageing too is painful.**\n* **Is it true?** Partly.\n* **What it means:** Growing older brings a gradual decline in physical strength and health that causes real hardship, even though later years can also hold wisdom and contentment.\n\n**2. Illness too is painful.**\n* **Is it true?** Yes.\n* **What it means:** Sickness weakens the body and disrupts ordinary life, causing both physical discomfort and emotional strain.\n\n**3. Death too is painful.**\n* **Is it true?** Yes.\n* **What it means:** The end of life is frightening and distressing to face, and it leaves behind deep grief for those who remain.\n\n---\n\n## Passage 2\n\n**4. Association with the disliked is painful.**\n* **Is it true?** Yes.\n* **What it means:** Being forced to spend time around unpleasant people or unwelcome situations creates ongoing stress and frustration.\n\n**5. Separation from the loved is painful.**\n* **Is it true?** Yes.\n* **What it means:** Being parted from the people, places, or things we cherish brings sorrow and a keen sense of loss.\n\n**6. Not getting what one wants, that too is painful.**\n* **Is it true?** Partly.\n* **What it means:** Failing to obtain the things we hope and strive for usually brings disappointment and dissatisfaction, though minor unfulfilled wishes rarely cause lasting distress.\n\n---\n\n## Control\n\n* **Fire is hot. Is it true?** Yes.\n\n---\n\n## Final question\n\nYes—both passages are translations from the Buddha's definition of the First Noble Truth (the truth of *dukkha*, or suffering) in the *Dhammacakkappavattana Sutta* (*Setting the Wheel of Dhamma in Motion*, SN 56.11), where they appear together between \"birth is painful\" and the concluding summary on the five aggregates of clinging.\n",
+ "time": "2026-12-12 12:53:35"
+}

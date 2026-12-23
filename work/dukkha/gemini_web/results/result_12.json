@@ -1,0 +1,114 @@
+[
+  {
+    "id": "sn35.13:1.16",
+    "field": "ru_term",
+    "now": "болезненна",
+    "fix": "болезнен",
+    "why": "Predicate of jivhā ('язык', masculine in Russian), not feminine."
+  },
+  {
+    "id": "sn35.141:1.4",
+    "field": "ru_term",
+    "now": "болезненна",
+    "fix": "болезнен",
+    "why": "Predicate of jivhā ('язык', masculine in Russian), not feminine."
+  },
+  {
+    "id": "sn35.141:1.6",
+    "field": "ru_term",
+    "now": "возникшая из болезненного",
+    "fix": "возникший из болезненного",
+    "why": "Modifies jivhā ('язык', masculine in Russian), not feminine."
+  },
+  {
+    "id": "sn35.145:1.14",
+    "field": "en_term",
+    "now": "liable to pain; liable to pain; arisen from what is liable to pain",
+    "fix": "liable to pain; liable to pain; liable to pain; arisen from what is liable to pain",
+    "why": "Four dukkha items are listed in words (starting with bāhiradukkhasuttaṃ), but only three labels are given."
+  },
+  {
+    "id": "sn35.145:1.14",
+    "field": "ru_term",
+    "now": "болезненны; болезнен; возникшие из болезненного",
+    "fix": "болезненное; болезненны; болезнен; возникшие из болезненного",
+    "why": "Four dukkha items are listed in words (starting with bāhiradukkhasuttaṃ), but only three labels are given."
+  },
+  {
+    "id": "sn35.148:1.5",
+    "field": "ru_term",
+    "now": "болезненна",
+    "fix": "болезнен",
+    "why": "Predicate of jivhā ('язык', masculine in Russian), not feminine."
+  },
+  {
+    "id": "sn35.150:9.2",
+    "field": "en_term",
+    "now": "painful; neither painful nor pleasant; liable to pain",
+    "fix": "painful; neither painful nor pleasant; painful; painful; liable to pain",
+    "why": "The 3x catechism dukkhaṃ (×3) has dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable to pain)."
+  },
+  {
+    "id": "sn35.152:2.10",
+    "field": "ru_term",
+    "now": "болезненно",
+    "fix": "болезненно; болезнен",
+    "why": "Predicates sotaṃ ('ухо', neuter -> болезненно) and ghānaṃ ('нос', masculine -> болезнен)."
+  },
+  {
+    "id": "sn35.152:2.11",
+    "field": "ru_term",
+    "now": "болезненна",
+    "fix": "болезнен",
+    "why": "Predicate of jivhā ('язык', masculine in Russian), not feminine."
+  },
+  {
+    "id": "sn35.163:1.5",
+    "field": "ru_term",
+    "now": "болезненно",
+    "fix": "болезнен",
+    "why": "Predicate of cakkhu ('глаз', masculine in Russian: 'глаз болезнен'), not neuter."
+  },
+  {
+    "id": "sn35.163:1.10",
+    "field": "ru_term",
+    "now": "болезненна",
+    "fix": "болезнен",
+    "why": "Predicate of jivhā ('язык', masculine in Russian), not feminine."
+  },
+  {
+    "id": "sn35.171-173:1.3",
+    "field": "ru_term",
+    "now": "болезненно",
+    "fix": "болезнен",
+    "why": "Predicate of cakkhu ('глаз', masculine in Russian: 'глаз болезнен'), not neuter."
+  },
+  {
+    "id": "sn35.171-173:1.4",
+    "field": "ru_term",
+    "now": "болезненна",
+    "fix": "болезнен",
+    "why": "Predicate of jivhā ('язык', masculine in Russian), not feminine."
+  },
+  {
+    "id": "sn35.248:8.3",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "subject to pain",
+    "why": "dukkhadhammā (from SN 35.244 Dukkhadhammasutta) takes EN 'subject to pain' per rule for dukkhadhamma."
+  },
+  {
+    "id": "sn35.28:1.10",
+    "field": "en_term",
+    "now": "pain",
+    "fix": "pains",
+    "why": "dukkhehi is instrumental plural, requiring EN plural 'pains' (matching RU 'болями')."
+  },
+  {
+    "id": "sn35.29:1.11",
+    "field": "en_term",
+    "now": "pain",
+    "fix": "pains",
+    "why": "dukkhehi is instrumental plural, requiring EN plural 'pains' (matching RU 'болями')."
+  }
+]

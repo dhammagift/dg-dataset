@@ -1,0 +1,1239 @@
+{
+"_about": "Changed hunks outside the strict regular-form regexes of recast_check.py that are regular forms by the Rules (liable to pain, in pain, adverbs, too for pi, sukha -> pleasant / pleasure, the translator's other word for dukkha swapped). Reviewed 2026-12-23; invariants.py fails on any hunk not listed here.",
+"hunks": {
+"an1.130:1.1": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"an1.131:1.1": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"an1.132-139:1.2": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"an1.150:1.1": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"an1.151:1.1": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"an1.152-159:1.1": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"an1.316:1.1": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"an1.316:1.5": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"an1.319:1.1": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"an1.324:1.1": [
+[
+"in suffering.",
+"uncomfortably."
+]
+],
+"an1.325:1.1": [
+[
+"in suffering.",
+"uncomfortably."
+]
+],
+"an1.471:1.1": [
+[
+"suffering",
+"what’s liable to pain"
+]
+],
+"an10.237:1.3": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"an10.56:1.3": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"an10.93:10.8": [
+[
+"suffering.",
+"what’s liable to pain."
+]
+],
+"an10.93:11.15": [
+[
+"suffering.”",
+"what’s liable to pain.”"
+]
+],
+"an10.93:13.3": [
+[
+"suffering.”",
+"what’s liable to pain.”"
+]
+],
+"an10.93:9.9": [
+[
+"suffering.",
+"what’s liable to pain."
+]
+],
+"an2.190-194:1.1": [
+[
+"in suffering.",
+"uncomfortably."
+]
+],
+"an2.190-194:1.4": [
+[
+"in suffering.”",
+"uncomfortably.”"
+]
+],
+"an2.39:1.6": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"an2.41:1.1": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"an3.35:4.2": [
+[
+"badly?”",
+"uncomfortably?”"
+]
+],
+"an3.35:5.1": [
+[
+"badly,",
+"uncomfortably,"
+]
+],
+"an3.35:6.3": [
+[
+"badly?”",
+"uncomfortably?”"
+]
+],
+"an3.35:7.1": [
+[
+"badly,",
+"uncomfortably,"
+]
+],
+"an3.61:14.2": [
+[
+"for",
+"for, that too"
+]
+],
+"an3.69:10.3": [
+[
+"to suffer",
+"pain"
+]
+],
+"an3.69:11.3": [
+[
+"to suffer",
+"pain"
+]
+],
+"an3.69:12.3": [
+[
+"to suffer",
+"pain"
+]
+],
+"an3.69:13.2": [
+[
+"to suffer",
+"pain"
+]
+],
+"an3.69:2.3": [
+[
+"to suffer",
+"pain"
+]
+],
+"an3.69:3.3": [
+[
+"to suffer",
+"pain"
+]
+],
+"an3.69:4.3": [
+[
+"to suffer",
+"pain"
+]
+],
+"an3.69:5.2": [
+[
+"to suffer",
+"pain"
+]
+],
+"an4.21:2.3": [
+[
+"in suffering.",
+"uncomfortably."
+]
+],
+"an4.49:1.4": [
+[
+"suffering",
+"what’s liable to pain"
+]
+],
+"an4.49:2.4": [
+[
+"suffering",
+"what’s liable to pain"
+]
+],
+"an4.49:3.2": [
+[
+"suffering",
+"what’s liable to pain"
+]
+],
+"an4.49:6.4": [
+[
+"suffering",
+"what’s liable to pain"
+]
+],
+"an4.70:4.5": [
+[
+"badly,",
+"uncomfortably,"
+]
+],
+"an5.210:1.3": [
+[
+"badly",
+"uncomfortably"
+]
+],
+"an5.305:1.3": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"an5.72:1.3": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"an5.88:1.1": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"an5.88:2.8": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"an6.142:1.3": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"an6.35:1.3": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"an6.36:1.5": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"an6.36:2.7": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"an6.45:7.1": [
+[
+"poverty, debt, interest, warnings, prosecution,",
+"poverty too, debt too, interest too, warnings too, prosecution too,"
+]
+],
+"an6.63:39.1": [
+[
+"its",
+"their"
+],
+[
+"its",
+"their"
+]
+],
+"an6.63:39.3": [
+[
+"for",
+"for, that too"
+]
+],
+"an6.63:44.2": [
+[
+"its",
+"their"
+],
+[
+"its",
+"their"
+]
+],
+"an6.63:7.1": [
+[
+"its",
+"their"
+],
+[
+"its",
+"their"
+]
+],
+"an7.48:2.2": [
+[
+"suffering.",
+"what’s liable to pain."
+]
+],
+"an7.49:1.3": [
+[
+"suffering.",
+"what’s liable to pain."
+]
+],
+"an7.49:14.1": [
+[
+"suffering",
+"what’s liable to pain"
+]
+],
+"an7.49:14.3": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"an7.49:15.1": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"an7.49:15.2": [
+[
+"suffering",
+"what’s liable to pain"
+]
+],
+"an7.49:16.1": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"an7.49:16.2": [
+[
+"suffering",
+"what’s liable to pain"
+]
+],
+"an7.49:16.4": [
+[
+"suffering",
+"what’s liable to pain"
+]
+],
+"an7.617:1.3": [
+[
+"suffering.",
+"what’s liable to pain."
+]
+],
+"an7.64:2.2": [
+[
+"badly!’",
+"uncomfortably!’"
+]
+],
+"an7.64:9.2": [
+[
+"badly.",
+"uncomfortably."
+]
+],
+"an9.16:1.3": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"an9.93:1.3": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"cp31:9.3": [
+[
+"distraught,",
+"uncomfortable,"
+]
+],
+"cp9:33.3": [
+[
+"hard",
+"painful"
+]
+],
+"cp9:54.4": [
+[
+"sadness.",
+"pain."
+]
+],
+"cp9:58.2": [
+[
+"sadness,",
+"pain,"
+]
+],
+"dhp201:2": [
+[
+"badly.",
+"uncomfortably."
+]
+],
+"dhp331:4": [
+[
+"a blessing.",
+"pleasant."
+]
+],
+"dhp83:3": [
+[
+"sadness",
+"pain"
+]
+],
+"dn19:32.5": [
+[
+"joys",
+"pleasures"
+],
+[
+"sorrows.",
+"pains."
+]
+],
+"dn22:18.2": [
+[
+"for",
+"for, that too"
+]
+],
+"dn22:18.33": [
+[
+"for",
+"for, that too"
+]
+],
+"dn22:18.37": [
+[
+"for",
+"for, that too"
+]
+],
+"dn22:18.47": [
+[
+"for",
+"for, that too"
+]
+],
+"dn23:12.12": [
+[
+"to be happy",
+"pleasure"
+]
+],
+"dn23:12.6": [
+[
+"to be happy",
+"pleasure"
+]
+],
+"dn31:21.2": [
+[
+"good times",
+"pleasure"
+],
+[
+"bad,",
+"pain,"
+]
+],
+"dn31:23.1": [
+[
+"good times",
+"pleasure"
+],
+[
+"bad",
+"pain"
+]
+],
+"dn31:23.3": [
+[
+"good times",
+"pleasure"
+],
+[
+"bad",
+"pain"
+]
+],
+"dn33:2.1.140": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"dn33:2.2.128": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"dn33:2.2.53": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"dn34:2.2.64": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"dn34:2.3.109": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"iti18:2.1": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"iti28:5.4": [
+[
+"in suffering.”",
+"uncomfortably.”"
+]
+],
+"mn104:4.11": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"mn104:5.7": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"mn104:5.9": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"mn104:6.5": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"mn104:7-11.7": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"mn105:29.3": [
+[
+"to be happy",
+"pleasure"
+]
+],
+"mn105:30.2": [
+[
+"to be happy",
+"pleasure"
+]
+],
+"mn136:6.3": [
+[
+"‘Suffering",
+"‘What’s liable to pain"
+]
+],
+"mn141:10.2": [
+[
+"for",
+"for, that too"
+]
+],
+"mn141:19.1": [
+[
+"for",
+"for, that too"
+]
+],
+"mn141:19.12": [
+[
+"for",
+"for, that too"
+]
+],
+"mn141:19.5": [
+[
+"for",
+"for, that too"
+]
+],
+"mn28:3.2": [
+[
+"for",
+"for, that too"
+]
+],
+"mn29:2.8": [
+[
+"in suffering.",
+"uncomfortably."
+]
+],
+"mn29:3.12": [
+[
+"in suffering.",
+"uncomfortably."
+]
+],
+"mn29:4.29": [
+[
+"in suffering.",
+"uncomfortably."
+]
+],
+"mn29:5.19": [
+[
+"in suffering.",
+"uncomfortably."
+]
+],
+"mn35:21.2": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"mn35:21.6": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"mn46:18.2": [
+[
+"to be happy",
+"pleasure"
+]
+],
+"mn46:19.3": [
+[
+"to be happy",
+"pleasure"
+]
+],
+"mn51:6.2": [
+[
+"to be happy",
+"pleasure"
+]
+],
+"mn51:6.4": [
+[
+"to be happy",
+"pleasure"
+]
+],
+"mn51:6.6": [
+[
+"to be happy",
+"pleasure"
+]
+],
+"mn54:18.2": [
+[
+"to be happy",
+"pleasure"
+]
+],
+"mn94:6.2": [
+[
+"to be happy",
+"pleasure"
+]
+],
+"mn94:6.4": [
+[
+"to be happy",
+"pleasure"
+]
+],
+"mn94:6.6": [
+[
+"to be happy",
+"pleasure"
+]
+],
+"mn94:6.8": [
+[
+"to be happy",
+"pleasure"
+]
+],
+"mn9:15.2": [
+[
+"for",
+"for, that too"
+]
+],
+"pli-tv-bi-vb-pc34:1.2": [
+[
+"suffering,",
+"in pain,"
+]
+],
+"pli-tv-kd14:14.3.10": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"pli-tv-kd14:14.3.21": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"pli-tv-kd14:14.5.10": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"pli-tv-kd14:14.5.21": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"pli-tv-kd1:6.19.2": [
+[
+"want",
+"want, that too"
+]
+],
+"pli-tv-pvr15:12.4": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"pli-tv-pvr15:13.6": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"pli-tv-pvr15:14.5": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"pli-tv-pvr15:15.4": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"pli-tv-pvr4:14.7": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"pli-tv-pvr4:15.7": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"pli-tv-pvr4:16.7": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"pli-tv-pvr4:17.7": [
+[
+"unhappiness",
+"unpleasantness"
+]
+],
+"pli-tv-pvr7:25.21": [
+[
+"neither pleasant nor unpleasant",
+"neither-painful-nor-pleasant"
+]
+],
+"sn10.7:7.6": [
+[
+"in suffering,",
+"uncomfortably,"
+]
+],
+"sn12.22:3.1": [
+[
+"in suffering,",
+"uncomfortably,"
+]
+],
+"sn12.32:13.3": [
+[
+"‘Suffering",
+"‘What’s liable to pain"
+]
+],
+"sn12.63:5.3": [
+[
+"to be happy",
+"pleasure"
+]
+],
+"sn14.35:1.2": [
+[
+"suffering.",
+"what’s liable to pain."
+]
+],
+"sn14.35:1.3": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"sn14.35:1.6": [
+[
+"suffering.",
+"what’s liable to pain."
+]
+],
+"sn14.35:1.7": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"sn14.35:2.1": [
+[
+"suffering.",
+"what’s liable to pain."
+]
+],
+"sn14.35:2.2": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"sn14.35:2.5": [
+[
+"suffering.",
+"what’s liable to pain."
+]
+],
+"sn14.35:2.6": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"sn22.29:1.10": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"sn22.29:1.14": [
+[
+"suffering.",
+"what’s liable to pain."
+]
+],
+"sn22.29:1.15": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"sn22.29:1.2": [
+[
+"suffering.",
+"what’s liable to pain."
+]
+],
+"sn22.29:1.3": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"sn22.29:1.7": [
+[
+"suffering.",
+"what’s liable to pain."
+]
+],
+"sn22.29:1.8": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"sn22.29:1.9": [
+[
+"suffering.",
+"what’s liable to pain."
+]
+],
+"sn22.2:10.2": [
+[
+"unhappily",
+"in pain"
+]
+],
+"sn22.2:11.1": [
+[
+"unhappily",
+"in pain"
+]
+],
+"sn3.14:4.3": [
+[
+"a bad",
+"an uncomfortable"
+]
+],
+"sn3.14:5.2": [
+[
+"badly.",
+"uncomfortably."
+]
+],
+"sn35.148:0.3": [
+[
+"The Suffering",
+"What’s Liable to Pain"
+]
+],
+"sn35.19:1.1": [
+[
+"suffering.",
+"what’s liable to pain."
+]
+],
+"sn35.19:1.2": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"sn35.19:1.8": [
+[
+"suffering.",
+"what’s liable to pain."
+]
+],
+"sn35.19:1.9": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"sn35.19:2.1": [
+[
+"suffering.",
+"what’s liable to pain."
+]
+],
+"sn35.19:2.2": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"sn35.19:2.8": [
+[
+"suffering.",
+"what’s liable to pain."
+]
+],
+"sn35.19:2.9": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"sn35.20:1.1": [
+[
+"suffering.",
+"what’s liable to pain."
+]
+],
+"sn35.20:1.2": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"sn35.238:1.2": [
+[
+"to be happy",
+"pleasure"
+]
+],
+"sn35.244:3.2": [
+[
+"to be happy",
+"pleasure"
+]
+],
+"sn36.11:1.7": [
+[
+"‘Suffering",
+"‘What’s liable to pain"
+]
+],
+"sn36.11:2.6": [
+[
+"‘Suffering",
+"‘What’s liable to pain"
+]
+],
+"sn46.73:1.1": [
+[
+"suffering",
+"what’s liable to pain"
+]
+],
+"sn47.20:2.4": [
+[
+"to be happy",
+"pleasure"
+]
+],
+"sn55.3:3.7": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"sn55.3:4.2": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"sn55.7:4.3": [
+[
+"to be happy",
+"pleasure"
+]
+],
+"sn55.7:4.5": [
+[
+"to be happy",
+"pleasure"
+]
+],
+"sn56.11:4.2": [
+[
+"for",
+"for, that too"
+]
+],
+"sn6.2:1.4": [
+[
+"in suffering.",
+"uncomfortably."
+]
+],
+"sn9.7:2.4": [
+[
+"joys",
+"pleasures"
+],
+[
+"sorrows.",
+"pains."
+]
+],
+"snp1.3:27.2": [
+[
+"drawbacks.",
+"pain."
+]
+],
+"snp4.16:16.2": [
+[
+"badly!",
+"uncomfortably!"
+]
+],
+"snp5.1:11.1": [
+[
+"distraught,",
+"uncomfortable,"
+]
+],
+"snp5.1:9.4": [
+[
+"distressed.",
+"uncomfortable."
+]
+],
+"thag1.93:1.4": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"thag1.93:1.6": [
+[
+"suffering,",
+"what’s liable to pain,"
+]
+],
+"thag18.1:23.4": [
+[
+"you ache,",
+"you’re experiencing pain,"
+]
+],
+"thig16.1:14.1": [
+[
+"Upset,",
+"Uncomfortable,"
+]
+],
+"thig16.1:37.4": [
+[
+"upset.”",
+"uncomfortable.”"
+]
+],
+"thig16.1:4.4": [
+[
+"beaten and tortured.",
+"beaten, experiencing pain."
+]
+],
+"ud2.6:6.2": [
+[
+"agony.",
+"pain."
+]
+],
+"ud4.4:5.5": [
+[
+"does hurt",
+"is"
+],
+[
+"little.”",
+"little painful.”"
+]
+],
+"ud4.4:6.6": [
+[
+"does hurt",
+"is"
+],
+[
+"little.’”",
+"little painful.’”"
+]
+]
+}
+}

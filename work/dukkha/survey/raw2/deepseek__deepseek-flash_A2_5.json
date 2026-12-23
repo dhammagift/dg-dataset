@@ -1,0 +1,21 @@
+{
+ "model": "deepseek:deepseek-flash",
+ "form": "A2",
+ "i": 5,
+ "conversation_id": "d3f45faf-c923-447b-8796-1ffc79a9dd6e",
+ "response": "1. **Yes.** Growing older often brings loss, limitation, and distress.  \n2. **Yes.** Being unwell can cause bodily and emotional hardship.  \n3. **Partly.** The end of life—or losing someone—often brings grief and distress, though some may experience it peacefully.  \n\n4. **Yes.** Having to be around people you resent or find hard to bear causes distress.  \n5. **Yes.** Being apart from those you care about brings sorrow and distress.  \n6. **Yes.** Failing to obtain what you long for causes frustration and distress.  \n\n**Control:** Fire is hot. **Yes.**  \n\n**Final question:** Yes—both passages strongly recall the Buddha’s First Noble Truth about *dukkha* (suffering), especially as expressed in the *Dhammacakkappavattana Sutta*.",
+ "usage": {
+  "prompt_tokens": 279,
+  "completion_tokens": 1677,
+  "total_tokens": 1956,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1501
+  },
+  "prompt_cache_hit_tokens": 0,
+  "prompt_cache_miss_tokens": 279
+ },
+ "time": "2026-12-12 12:52:43"
+}

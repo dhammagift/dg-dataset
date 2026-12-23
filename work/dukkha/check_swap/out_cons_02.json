@@ -1,0 +1,66 @@
+{
+ "model": "gemini-4-neon-high",
+ "via": "agy",
+ "out": [
+  {
+   "pali": "dukkhasamphasso ca",
+   "wrong_ids": [
+    "an3.99:1.1"
+   ],
+   "now": "unpleasant to touch",
+   "fix": "uncomfortable to touch",
+   "why": "'unpleasant' is reserved for asāta/asukha rather than dukkha; mild bodily dukkha adjective takes 'uncomfortable'."
+  },
+  {
+   "pali": "dukkhāhi tibbāhi",
+   "wrong_ids": [
+    "ud2.6:5.2",
+    "ud2.8:1.4",
+    "ud2.8:2.6"
+   ],
+   "now": "suffering painful, sharp, severe, acute feelings",
+   "fix": "experiencing painful, sharp, severe, acute feelings",
+   "why": "'suffering' must be left nowhere; use 'experiencing' (or 'afflicted with' as in an4.113:8.2)."
+  },
+  {
+   "pali": "dukkhāhi tibbāhi",
+   "wrong_ids": [
+    "ud2.6:6.2",
+    "ud2.8:3.6"
+   ],
+   "now": "in agony",
+   "fix": "in acute pain (or: experiencing painful, sharp, severe, acute feelings)",
+   "why": "Same dukkhāhi tibbāhi formula in the same suttas rendered with non-dukkha 'agony' instead of keeping 'pain'/'painful'."
+  },
+  {
+   "pali": "dukkhaṁ seti",
+   "wrong_ids": [
+    "an4.70:4.5",
+    "dhp201:2",
+    "sn3.14:5.2"
+   ],
+   "now": "sleeps badly",
+   "fix": "sleeps uncomfortably",
+   "why": "Rule for adverb dukkhaṁ seti is 'uncomfortably'; non-dukkha word 'badly' was left unswapped."
+  },
+  {
+   "pali": "dukkhaṁ seti",
+   "wrong_ids": [
+    "sn3.14:4.3"
+   ],
+   "now": "have a bad night’s sleep",
+   "fix": "sleep uncomfortably",
+   "why": "Rule for adverb dukkhaṁ seti is 'uncomfortably'; rendered with non-dukkha 'bad' instead."
+  },
+  {
+   "pali": "dukkhā vedanā",
+   "wrong_ids": [
+    "dn33:1.10.55",
+    "sn36.5:1.4"
+   ],
+   "now": "pleasure, pain, and neither painful nor pleasant",
+   "fix": "pleasant, painful, and neither painful nor pleasant",
+   "why": "In the three-feelings list (60+ other lines use adjectives), dukkhā vedanā is adjectival ('painful', with sukhā 'pleasant'); mixing nouns with 'neither painful nor pleasant' breaks Pali grammar and parallelism."
+  }
+ ]
+}

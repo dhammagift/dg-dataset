@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "an1.140:1.1",
+  "en_words": "",
+  "en_swap": "“Mendicants, those mendicants who explain what is not the teaching as not the teaching are acting for the welfare and happiness of the people, for the people, for the benefit, welfare, and happiness of gods and humans.",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an1.150:1.1",
+  "en_words": "suffering",
+  "en_swap": "“Mendicants, those mendicants who explain a non-offense as an offense are acting for the detriment and unhappiness of the people, against the people, for the harm, detriment, and pain of gods and humans.",
+  "register": "pain",
+  "fits": true,
+  "flag": "per VRI/MS05/MS (dukkhāya absent in main SR line)"
+ },
+ {
+  "id": "an1.151:1.1",
+  "en_words": "suffering",
+  "en_swap": "“Mendicants, those mendicants who explain an offense as a non-offense are acting for the detriment and unhappiness of the people, against the people, for the harm, detriment, and pain of gods and humans.",
+  "register": "pain",
+  "fits": true,
+  "flag": "per VRI/MS05/MS (dukkhāya absent in main SR line)"
+ },
+ {
+  "id": "an1.152-159:1.1",
+  "en_words": "suffering",
+  "en_swap": "“Those mendicants who explain a light offense as a heavy offense … a heavy offense as a light offense … a grave offense as a minor offense … a minor offense as a grave offense … a curable offense as an incurable offense … an incurable offense as a curable offense … an offense requiring amends as an offense not requiring amends … an offense not requiring amends as an offense requiring amends are acting for the detriment and unhappiness of the people, against the people, for the harm, detriment, and pain of gods and humans.",
+  "register": "pain",
+  "fits": true,
+  "flag": "per VRI/MS05/MS (dukkhāya absent in main SR line)"
+ },
+ {
+  "id": "an1.29:1.1",
+  "en_words": "suffering",
+  "en_swap": "“Mendicants, I do not see a single thing that brings such pain as this mind that is not developed and cultivated.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an1.29:1.2",
+  "en_words": "suffering",
+  "en_swap": "An undeveloped and uncultivated mind brings pain.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an1.314:1.1",
+  "en_words": "suffering",
+  "en_swap": "“Mendicants, when an individual has wrong view, whatever bodily, verbal, or mental deeds they undertake in line with that view, their intentions, aims, wishes, and choices all lead to what is unlikable, undesirable, disagreeable, harmful, and painful.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhāya adjective in series with ahitāya etc."
+ },
+ {
+  "id": "an1.314:1.7",
+  "en_words": "suffering",
+  "en_swap": "In the same way, when an individual has wrong view, whatever bodily, verbal, or mental deeds they undertake in line with that view, their intentions, aims, wishes, and choices all lead to what is unlikable, undesirable, disagreeable, harmful, and painful.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhāya adjective in series with ahitāya etc."
+ },
+ {
+  "id": "an1.316:1.1",
+  "en_words": "suffering",
+  "en_swap": "“One individual, mendicants, arises in the world for the detriment and unhappiness of the people, against the people, for the harm, detriment, and pain of gods and humans.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an1.316:1.5",
+  "en_words": "suffering",
+  "en_swap": "This is one individual who arises in the world for the detriment and unhappiness of the people, against the people, for the harm, detriment, and pain of gods and humans.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an1.319:1.1",
+  "en_words": "suffering",
+  "en_swap": "“Mendicants, I do not see a single other individual who acts for the detriment and unhappiness of the people, against the people, for the harm, detriment, and pain of gods and humans, as that futile man, the bamboo-staffed ascetic.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an1.319:1.2",
+  "en_words": "suffering",
+  "en_swap": "Just as a trap set at the mouth of a river would bring harm, pain, calamity, and disaster for many fish,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an1.319:1.3",
+  "en_words": "suffering",
+  "en_swap": "so too that futile man, the bamboo-staffed ascetic, is a trap for humans, it seems to me. He has arisen in the world for the harm, pain, calamity, and disaster of many beings.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an1.324:1.1",
+  "en_words": "suffering",
+  "en_swap": "“Mendicants, in a poorly explained teaching and training an energetic person lives uncomfortably.",
+  "register": "discomfort",
+  "fits": true,
+  "flag": "dukkhaṁ viharati adverb"
+ },
+ {
+  "id": "an1.325:1.1",
+  "en_words": "suffering",
+  "en_swap": "“Mendicants, in a well explained teaching and training a lazy person lives uncomfortably.",
+  "register": "discomfort",
+  "fits": true,
+  "flag": "dukkhaṁ viharati adverb"
+ },
+ {
+  "id": "an1.470:1.1",
+  "en_words": "suffering",
+  "en_swap": "the perception of pain in impermanence …",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhasaññā compound, noun"
+ },
+ {
+  "id": "an1.471:1.1",
+  "en_words": "suffering",
+  "en_swap": "the perception of not-self in what is liable to pain …",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: dukkhe adjective locative"
+ },
+ {
+  "id": "an1.130:1.1",
+  "en_words": "suffering",
+  "en_swap": "“Mendicants, those mendicants who explain what is not the teaching as the teaching are acting for the detriment and unhappiness of the people, against the people, for the harm, detriment, and pain of gods and humans.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an1.131:1.1",
+  "en_words": "suffering",
+  "en_swap": "“Mendicants, those mendicants who explain what is the teaching as not the teaching are acting for the detriment and unhappiness of the people, against the people, for the harm, detriment, and pain of gods and humans.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkha only in VRI/MS05/PTS/MS; translator follows them"
+ },
+ {
+  "id": "an1.132-139:1.2",
+  "en_words": "suffering",
+  "en_swap": "are acting for the detriment and unhappiness of the people, against the people, for the harm, detriment, and pain of gods and humans.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.104:1.2",
+  "en_words": "suffering",
+  "en_swap": "Whatever bodily, verbal, or mental deeds they undertake in line with that view, their intentions, aims, wishes, and choices all lead to what is unlikable, undesirable, disagreeable, harmful, and painful.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhāya adjective in series with ahitāya etc."
+ },
+ {
+  "id": "an10.104:2.5",
+  "en_words": "suffering",
+  "en_swap": "Whatever bodily, verbal, or mental deeds they undertake in line with that view, their intentions, aims, wishes, and choices all lead to what is unlikable, undesirable, disagreeable, harmful, and painful.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhāya adjective in series with ahitāya etc."
+ },
+ {
+  "id": "an10.107:2.1",
+  "en_words": "pain",
+  "en_swap": "I will teach a noble washing that leads solely to disillusionment, dispassion, cessation, peace, insight, awakening, and extinguishment. Relying on that washing, sentient beings who are liable to rebirth, old age, and death, to sorrow, lamentation, pain, sadness, and distress are freed from all these things.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.107:3.1",
+  "en_words": "",
+  "en_swap": "“And what is that noble washing?",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.107:6.4",
+  "en_words": "pain",
+  "en_swap": "This is the noble washing that leads solely to disillusionment, dispassion, cessation, peace, insight, awakening, and extinguishment. Relying on this washing, sentient beings who are liable to rebirth, old age, and death, to sorrow, lamentation, pain, sadness, and distress are freed from all these things.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.108:2.1",
+  "en_words": "pain",
+  "en_swap": "I will teach a noble purgative that works without fail. Relying on that purgative, sentient beings who are liable to rebirth, old age, and death, to sorrow, lamentation, pain, sadness, and distress are freed from all these things.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.108:3.1",
+  "en_words": "",
+  "en_swap": "“And what is the noble purgative that works without fail?",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.108:6.4",
+  "en_words": "pain",
+  "en_swap": "This is the noble purgative that works without fail. Relying on this purgative, sentient beings who are liable to rebirth, old age, and death, to sorrow, lamentation, pain, sadness, and distress are freed from all these things.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.109:2.1",
+  "en_words": "pain",
+  "en_swap": "I will teach a noble emetic that works without fail. Relying on that emetic, sentient beings who are liable to rebirth, old age, and death, to sorrow, lamentation, pain, sadness, and distress are freed from all these things.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.109:3.1",
+  "en_words": "",
+  "en_swap": "And what is that noble emetic that works without fail?",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.109:6.4",
+  "en_words": "pain",
+  "en_swap": "This is the noble emetic that works without fail. Relying on this emetic, sentient beings who are liable to rebirth, old age, and death, to sorrow, lamentation, pain, sadness, and distress are freed from all these things.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.11:2.7",
+  "en_words": "suffering",
+  "en_swap": "They’re wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.142:1.9",
+  "en_words": "",
+  "en_swap": "This is called the principle that leads to dispersal.”",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.143:1.1",
+  "en_words": "suffering",
+  "en_swap": "“I will teach you the principle that has a painful outcome, and that which has happiness as outcome. …",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: dukkhudraya bahuvrihi"
+ },
+ {
+  "id": "an10.143:1.3",
+  "en_words": "suffering",
+  "en_swap": "And what is the principle with a painful outcome?",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: dukkhudraya bahuvrihi; attribute \"painful outcome\", not predicate"
+ },
+ {
+  "id": "an10.143:1.5",
+  "en_words": "suffering",
+  "en_swap": "This is the principle with a painful outcome.",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: dukkhudraya bahuvrihi; attribute \"painful outcome\", not predicate"
+ },
+ {
+  "id": "an10.143:1.9",
+  "en_words": "",
+  "en_swap": "This is the principle whose outcome is happiness.”",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.144:1.1",
+  "en_words": "suffering",
+  "en_swap": "“I will teach you the principle that has a painful result and that which results in happiness. …",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: dukkhavipāka bahuvrihi"
+ },
+ {
+  "id": "an10.144:1.3",
+  "en_words": "suffering",
+  "en_swap": "And what principle has a painful result?",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: dukkhavipāka bahuvrihi"
+ },
+ {
+  "id": "an10.144:1.5",
+  "en_words": "suffering",
+  "en_swap": "This is called the principle that has a painful result.",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: dukkhavipāka bahuvrihi"
+ },
+ {
+  "id": "an10.17:1.2",
+  "en_words": "suffering",
+  "en_swap": "Living without a protector is uncomfortable.",
+  "register": "discomfort",
+  "fits": true,
+  "flag": "recast: dukkhaṁ viharati adverb to predicate adjective"
+ },
+ {
+  "id": "an10.17:10.1",
+  "en_words": "suffering",
+  "en_swap": "Furthermore, a mendicant is wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.17:10.2",
+  "en_words": "suffering",
+  "en_swap": "Furthermore, a mendicant is wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.17:11.2",
+  "en_words": "suffering",
+  "en_swap": "Living without a protector is uncomfortable.",
+  "register": "discomfort",
+  "fits": true,
+  "flag": "recast: dukkhaṁ viharati adverb to predicate adjective"
+ },
+ {
+  "id": "an10.186:2.5",
+  "en_words": "",
+  "en_swap": "This is called the principle that leads to dispersal.”",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.187:1.1",
+  "en_words": "suffering",
+  "en_swap": "“I will teach you the principle that has a painful outcome, and that which has happiness as outcome. …",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: dukkhudraya bahuvrihi"
+ },
+ {
+  "id": "an10.187:1.3",
+  "en_words": "suffering",
+  "en_swap": "And what is the principle with a painful outcome?",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: dukkhudraya bahuvrihi; attribute \"painful outcome\", not predicate"
+ },
+ {
+  "id": "an10.187:1.6",
+  "en_words": "suffering",
+  "en_swap": "This is the principle with a painful outcome.",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: dukkhudraya bahuvrihi; attribute \"painful outcome\", not predicate"
+ },
+ {
+  "id": "an10.187:2.5",
+  "en_words": "",
+  "en_swap": "This is the principle whose outcome is happiness.”",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.188:1.1",
+  "en_words": "suffering",
+  "en_swap": "“I will teach you the principle that has a painful result and that which results in happiness. …",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: dukkhavipāka bahuvrihi"
+ },
+ {
+  "id": "an10.188:1.3",
+  "en_words": "suffering",
+  "en_swap": "And what is the principle that has a painful result?",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: dukkhavipāka bahuvrihi"
+ },
+ {
+  "id": "an10.188:1.6",
+  "en_words": "suffering",
+  "en_swap": "This is called the principle that has a painful result.",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: dukkhavipāka bahuvrihi"
+ },
+ {
+  "id": "an10.18:2.2",
+  "en_words": "suffering",
+  "en_swap": "Living without a protector is uncomfortable.",
+  "register": "discomfort",
+  "fits": true,
+  "flag": "recast: dukkhaṁ viharati adverb to predicate adjective"
+ },
+ {
+  "id": "an10.18:11.1",
+  "en_words": "suffering",
+  "en_swap": "Furthermore, a mendicant is wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.18:11.2",
+  "en_words": "",
+  "en_swap": "Knowing this, the mendicants—whether senior, middle, or junior—think that mendicant is worth advising and instructing.",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.18:12.2",
+  "en_words": "suffering",
+  "en_swap": "Living without a protector is uncomfortable.",
+  "register": "discomfort",
+  "fits": true,
+  "flag": "recast: dukkhaṁ viharati adverb to predicate adjective"
+ },
+ {
+  "id": "an10.20:10.2",
+  "en_words": "pain",
+  "en_swap": "It’s when, with the giving up of pleasure and pain and the disappearance of former happiness and sadness, they enter and remain in the fourth absorption, without pleasure or pain, with pure equanimity and mindfulness.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.216:4.2",
+  "en_words": "painful",
+  "en_swap": "in an absolutely painful hell, or among the species of creepy animals.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.216:6.2",
+  "en_words": "painful",
+  "en_swap": "in an absolutely painful hell, or among the species of creepy animals.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.217:1.3",
+  "en_words": "suffering",
+  "en_swap": "But in any case, there is no making an end of pain without experiencing intentional deeds that have been performed and accumulated, I say.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.217:2.1",
+  "en_words": "suffering",
+  "en_swap": "Now, there are three kinds of corruption and failure of bodily action that have unskillful intention, with a painful outcome and result.",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: dukkhudrayā dukkhavipākā bahuvrihi"
+ },
+ {
+  "id": "an10.217:2.2",
+  "en_words": "suffering",
+  "en_swap": "There are four kinds of corruption and failure of verbal action that have unskillful intention, with a painful outcome and result.",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: dukkhudrayā dukkhavipākā bahuvrihi"
+ },
+ {
+  "id": "an10.217:2.3",
+  "en_words": "suffering",
+  "en_swap": "There are three kinds of corruption and failure of mental action that have unskillful intention, with a painful outcome and result.",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: dukkhudrayā dukkhavipākā bahuvrihi"
+ },
+ {
+  "id": "an10.217:3.1",
+  "en_words": "",
+  "en_swap": "And what are the three kinds of corruption and failure of bodily action?",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.217:6.1",
+  "en_words": "",
+  "en_swap": "These are the three kinds of corruption and failure of bodily action.",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.217:7.1",
+  "en_words": "",
+  "en_swap": "And what are the four kinds of corruption and failure of verbal action?",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.217:11.1",
+  "en_words": "",
+  "en_swap": "These are the four kinds of corruption and failure of verbal action.",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.217:12.1",
+  "en_words": "",
+  "en_swap": "And what are the three kinds of corruption and failure of mental action?",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.217:15.1",
+  "en_words": "",
+  "en_swap": "These are the three kinds of corruption and failure of mental action.",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.217:18.3",
+  "en_words": "suffering",
+  "en_swap": "But in any case, there is no making an end of pain without experiencing intentional deeds that have been performed and accumulated, I say.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.217:34.5",
+  "en_words": "suffering",
+  "en_swap": "But in any case, there is no making an end of pain without experiencing intentional deeds that have been performed and accumulated, I say.”",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkha only in other editions; translator has it"
+ },
+ {
+  "id": "an10.218:1.3",
+  "en_words": "suffering",
+  "en_swap": "But in any case, there is no making an end of pain without experiencing intentional deeds that have been performed and accumulated, I say.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.218:2.1",
+  "en_words": "suffering",
+  "en_swap": "Now, there are three kinds of corruption and failure of bodily action that have unskillful intention, with a painful outcome and result.",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: dukkhudrayā dukkhavipākā bahuvrihi"
+ },
+ {
+  "id": "an10.218:2.2",
+  "en_words": "suffering",
+  "en_swap": "There are four kinds of corruption and failure of verbal action that have unskillful intention, with a painful outcome and result.",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: dukkhudrayā dukkhavipākā bahuvrihi"
+ },
+ {
+  "id": "an10.218:2.3",
+  "en_words": "suffering",
+  "en_swap": "There are three kinds of corruption and failure of mental action that have unskillful intention, with a painful outcome and result.",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: dukkhudrayā dukkhavipākā bahuvrihi"
+ },
+ {
+  "id": "an10.218:3.1",
+  "en_words": "",
+  "en_swap": "And what are the three kinds of corruption and failure of bodily action? …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.218:3.2",
+  "en_words": "",
+  "en_swap": "These are the three kinds of corruption and failure of bodily action.",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.218:4.1",
+  "en_words": "",
+  "en_swap": "And what are the four kinds of corruption and failure of verbal action? …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.218:4.2",
+  "en_words": "",
+  "en_swap": "These are the four kinds of corruption and failure of verbal action.",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.218:5.1",
+  "en_words": "",
+  "en_swap": "And what are the three kinds of corruption and failure of mental action? …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.218:5.2",
+  "en_words": "",
+  "en_swap": "These are the three kinds of corruption and failure of mental action.",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.218:7.3",
+  "en_words": "suffering",
+  "en_swap": "But in any case, there is no making an end of pain without experiencing intentional deeds that have been performed and accumulated, I say.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.219:1.3",
+  "en_words": "suffering",
+  "en_swap": "But in any case, there is no making an end of pain without experiencing intentional deeds that have been performed and accumulated, I say.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.219:5.1",
+  "en_words": "suffering",
+  "en_swap": "“Not doing any bad deed, would they still experience any pain?”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.219:5.3",
+  "en_words": "suffering",
+  "en_swap": "For if they don’t do any bad deed, from where would pain afflict them?”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.219:10.1",
+  "en_words": "suffering",
+  "en_swap": "“Not doing any bad deed, would they still experience any pain?”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.219:10.3",
+  "en_words": "suffering",
+  "en_swap": "For if they don’t do any bad deed, from where would pain afflict them?”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.21:10.1",
+  "en_words": "pain",
+  "en_swap": "Furthermore, the Realized One recollects many kinds of past lives. That is: one, two, three, four, five, ten, twenty, thirty, forty, fifty, a hundred, a thousand, a hundred thousand rebirths; many eons of the world contracting, many eons of the world expanding, many eons of the world contracting and expanding. He remembers: ‘There, I was named this, my clan was that, I looked like this, and that was my food. This was how I felt pleasure and pain, and that was how my life ended. When I passed away from that place I was reborn somewhere else. There, too, I was named this, my clan was that, I looked like this, and that was my food. This was how I felt pleasure and pain, and that was how my life ended. When I passed away from that place I was reborn here.’ Thus he recollects his many past lives, with features and details.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.237:1.3",
+  "en_words": "suffering, suffering",
+  "en_swap": "The perceptions of ugliness, death, repulsiveness of food, dissatisfaction with the whole world, impermanence, pain in impermanence, and not-self in what is liable to pain, giving up, fading away, and cessation.",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast (second): dukkhe adjective locative"
+ },
+ {
+  "id": "an10.27:10.3",
+  "en_words": "suffering",
+  "en_swap": "Becoming completely disillusioned, dispassionate, and freed regarding one thing, seeing its limits and fully comprehending its meaning, a mendicant makes an end of pain in this very life.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.27:10.6",
+  "en_words": "suffering",
+  "en_swap": "Becoming completely disillusioned, dispassionate, and freed regarding this one thing, seeing its limits and fully comprehending its meaning, a mendicant makes an end of pain in this very life.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.27:11.3",
+  "en_words": "",
+  "en_swap": "That’s what I said, and this is why I said it.",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.27:11.6",
+  "en_words": "",
+  "en_swap": "Name and form. …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.27:12.3",
+  "en_words": "",
+  "en_swap": "Name and form. …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.27:12.6",
+  "en_words": "",
+  "en_swap": "Three feelings. …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.27:13.3",
+  "en_words": "",
+  "en_swap": "Three feelings. …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.27:13.6",
+  "en_words": "",
+  "en_swap": "The four foods. …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.27:14.3",
+  "en_words": "",
+  "en_swap": "The four foods. …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.27:14.6",
+  "en_words": "",
+  "en_swap": "The five grasping aggregates. …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.27:15.3",
+  "en_words": "",
+  "en_swap": "The five grasping aggregates. …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.27:15.6",
+  "en_words": "",
+  "en_swap": "The six interior sense fields. …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.27:16.3",
+  "en_words": "",
+  "en_swap": "The six interior sense fields. …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.27:16.6",
+  "en_words": "",
+  "en_swap": "The seven planes of consciousness. …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.27:17.3",
+  "en_words": "",
+  "en_swap": "The seven planes of consciousness. …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.27:17.6",
+  "en_words": "",
+  "en_swap": "The eight worldly conditions. …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.27:18.3",
+  "en_words": "",
+  "en_swap": "The eight worldly conditions. …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.27:18.6",
+  "en_words": "",
+  "en_swap": "The nine abodes of sentient beings. …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.27:19.3",
+  "en_words": "suffering",
+  "en_swap": "Becoming completely disillusioned, dispassionate, and freed regarding ten things, seeing their limits and fully comprehending their meaning, a mendicant makes an end of pain in this very life.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.27:19.6",
+  "en_words": "suffering",
+  "en_swap": "Becoming completely disillusioned, dispassionate, and freed regarding these ten things, seeing their limits and fully comprehending their meaning, a mendicant makes an end of pain in this very life.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.28:4.3",
+  "en_words": "suffering",
+  "en_swap": "Becoming completely disillusioned, dispassionate, and freed regarding one thing, seeing its limits and fully comprehending its meaning, a mendicant makes an end of pain in this very life.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.28:4.6",
+  "en_words": "suffering",
+  "en_swap": "Becoming completely disillusioned, dispassionate, and freed regarding this one thing, seeing its limits and fully comprehending its meaning, a mendicant makes an end of pain in this very life.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.28:5.3",
+  "en_words": "",
+  "en_swap": "‘One thing: question, summary recital, and answer.’ That’s what the Buddha said, and this is why he said it.",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.28:5.5",
+  "en_words": "",
+  "en_swap": "Name and form. …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.28:5.8",
+  "en_words": "",
+  "en_swap": "Three feelings. …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.28:6.3",
+  "en_words": "suffering",
+  "en_swap": "With a mind well developed in four things—seeing their limits and fully comprehending their meaning—a mendicant makes an end of pain in this very life.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.28:6.6",
+  "en_words": "suffering",
+  "en_swap": "With a mind well developed in these four things—seeing their limits and fully fathoming their meaning—a mendicant makes an end of pain in this very life. …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.28:7.3",
+  "en_words": "",
+  "en_swap": "With a mind well developed in these four things—seeing their limits and fully fathoming their meaning—a mendicant makes an end of suffering in this very life. …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English is the previous line (four things, end of suffering); this Pali line is five things; merged, left untouched"
+ },
+ {
+  "id": "an10.28:7.12",
+  "en_words": "",
+  "en_swap": "The noble eightfold path. …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.28:8.3",
+  "en_words": "suffering",
+  "en_swap": "Becoming completely disillusioned, dispassionate, and freed regarding nine things, seeing their limits and fully comprehending their meaning, a mendicant makes an end of pain in this very life.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.28:8.6",
+  "en_words": "suffering",
+  "en_swap": "Becoming completely disillusioned, dispassionate, and freed regarding these nine things, seeing their limits and fully comprehending their meaning, a mendicant makes an end of pain in this very life.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.28:9.3",
+  "en_words": "suffering",
+  "en_swap": "Becoming well developed in ten things—seeing their limits and fully fathoming their meaning—a mendicant makes an end of pain in this very life.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.28:9.6",
+  "en_words": "suffering",
+  "en_swap": "With a mind well developed in these ten things—seeing their limits and fully fathoming their meaning—a mendicant makes an end of pain in this very life.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.29:15.3",
+  "en_words": "painful",
+  "en_swap": "Painful practice with slow insight,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.29:15.4",
+  "en_words": "painful",
+  "en_swap": "painful practice with swift insight,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.30:11.1",
+  "en_words": "pain",
+  "en_swap": "Furthermore, the Buddha recollects many kinds of past lives. That is: one, two, three, four, five, ten, twenty, thirty, forty, fifty, a hundred, a thousand, a hundred thousand rebirths; many eons of the world contracting, many eons of the world expanding, many eons of the world contracting and expanding. He remembers: ‘There, I was named this, my clan was that, I looked like this, and that was my food. This was how I felt pleasure and pain, and that was how my life ended. When I passed away from that place I was reborn somewhere else. There, too, I was named this, my clan was that, I looked like this, and that was my food. This was how I felt pleasure and pain, and that was how my life ended. When I passed away from that place I was reborn here.’ And so he recollects his many kinds of past lives, with features and details.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.50:13.1",
+  "en_words": "suffering",
+  "en_swap": "Furthermore, a mendicant is wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.50:13.2",
+  "en_words": "",
+  "en_swap": "When a mendicant is wise,",
+  "register": "pain",
+  "fits": null,
+  "flag": "English has no word for this dukkha (abbreviated/merged/collapsed)"
+ },
+ {
+  "id": "an10.56:1.3",
+  "en_words": "suffering, suffering",
+  "en_swap": "The perceptions of ugliness, death, repulsiveness of food, dissatisfaction with the whole world, impermanence, pain in impermanence, and not-self in what is liable to pain, giving up, fading away, and cessation.",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast (second): dukkhe adjective locative"
+ },
+ {
+  "id": "an10.60:1.2",
+  "en_words": "suffering",
+  "en_swap": "Now at that time Venerable Girimānanda was sick, in pain, gravely ill.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhita"
+ },
+ {
+  "id": "an10.60:2.1",
+  "en_words": "suffering",
+  "en_swap": "“Sir, Venerable Girimānanda is sick, in pain, gravely ill.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhita"
+ },
+ {
+  "id": "an10.60:7.3",
+  "en_words": "suffering",
+  "en_swap": "‘This body is liable to much pain and has many drawbacks. For this body is beset with many kinds of affliction, such as the following.",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: bahudukkho bahuvrihi"
+ },
+ {
+  "id": "an10.65:2.1",
+  "en_words": "suffering",
+  "en_swap": "“Reverend Sāriputta, what is happiness and what is liable to pain?”",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: predicate adjective"
+ },
+ {
+  "id": "an10.65:2.2",
+  "en_words": "suffering",
+  "en_swap": "“Rebirth is liable to pain, reverend, no rebirth is happiness.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.65:2.3",
+  "en_words": "suffering",
+  "en_swap": "When there is rebirth, you can expect this kind of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.65:2.5",
+  "en_words": "suffering",
+  "en_swap": "When there is rebirth, this is the kind of pain you can expect.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.66:2.1",
+  "en_words": "suffering",
+  "en_swap": "“Reverend Sāriputta, in this teaching and training, what is happiness and what is liable to pain?”",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: predicate adjective"
+ },
+ {
+  "id": "an10.66:2.2",
+  "en_words": "suffering",
+  "en_swap": "“Reverend, in this teaching and training dissatisfaction is liable to pain and satisfaction is happiness.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.66:2.3",
+  "en_words": "suffering",
+  "en_swap": "When you’re dissatisfied, you can expect this kind of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.66:2.14",
+  "en_words": "suffering",
+  "en_swap": "When you’re dissatisfied, this is the kind of pain you can expect.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.71:8.1",
+  "en_words": "pain",
+  "en_swap": "A mendicant might wish: ‘May I endure cold, heat, hunger, and thirst. May I endure the touch of flies, mosquitoes, wind, sun, and reptiles. May I endure rude and unwelcome criticism. And may I put up with physical pain—sharp, severe, acute, unpleasant, disagreeable, and life-threatening.’ So let them fulfill their precepts …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.75:11.3",
+  "en_words": "suffering",
+  "en_swap": "This will be for their lasting harm and pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.75:24.3",
+  "en_words": "suffering",
+  "en_swap": "This will be for their lasting harm and pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.81:2.11",
+  "en_words": "suffering",
+  "en_swap": "pains …",
+  "register": "pain",
+  "fits": true,
+  "flag": "plural per dukkhehi"
+ },
+ {
+  "id": "an10.92:3.2",
+  "en_words": "pain",
+  "en_swap": "Anyone who kills living creatures brims with fear and enmity both in this life and in lives to come, and experiences mental pain and sadness. Anyone who refrains from killing living creatures does not brim with fear and enmity either in this life or in lives to come, and doesn’t experience mental pain and sadness.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.92:4.4",
+  "en_words": "pain",
+  "en_swap": "Anyone who consumes beer, wine, and liquor intoxicants brims with fear and enmity both in this life and in lives to come, and experiences mental pain and sadness. Anyone who refrains from beer, wine, and liquor intoxicants does not brim with fear and enmity either in this life or in lives to come, and doesn’t experience mental pain and sadness.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.92:6.15",
+  "en_words": "pain",
+  "en_swap": "Rebirth is a requirement for old age and death, sorrow, lamentation, pain, sadness, and distress to come to be.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.92:6.16",
+  "en_words": "suffering",
+  "en_swap": "That is how this entire mass of pain originates.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.92:6.17",
+  "en_words": "pain",
+  "en_swap": "When ignorance fades away and ceases no residue left behind, choices cease. When choices cease, consciousness ceases. When consciousness ceases, name and form cease. When name and form cease, the six sense fields cease. When the six sense fields cease, contact ceases. When contact ceases, feeling ceases. When feeling ceases, craving ceases. When craving ceases, grasping ceases. When grasping ceases, continued existence ceases. When continued existence ceases, rebirth ceases. When rebirth ceases, old age and death, sorrow, lamentation, pain, sadness, and distress cease.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.92:6.18",
+  "en_words": "suffering",
+  "en_swap": "That is how this entire mass of pain ceases.’",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.93:9.8",
+  "en_words": "suffering",
+  "en_swap": "And what’s impermanent is liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ }
+]

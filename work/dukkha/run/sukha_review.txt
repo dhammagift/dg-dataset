@@ -1,0 +1,279 @@
+thag14.2:5.1 
+  P: Ye ca dukkhe sukhasmiñca, 
+  E: But those who in pain, and in happiness,
+thag14.2:6.4 
+  P: na te dukkhe sukhamhi ca. 
+  E: not to pain nor happiness—
+thag17.2:6.1 
+  P: Yo sukhaṁ dukkhato adda, 
+  E: “When you’ve seen happiness as pain,
+thag10.3:5.4 
+  P: Api dukkhesu sukhāni vindati. 
+  E: finds happiness even among pains.
+snp3.12:54.4 
+  P: Yaṁ, bhikkhave, sadevakassa lokassa samārakassa sabrahmakassa sassamaṇabrāhmaṇiyā pajāya sadevamanussāya idaṁ sukhanti upanijjhāyitaṁ, tadamariyānaṁ etaṁ dukkhanti yathābhūtaṁ sammappaññāya sudiṭṭhaṁ, ayamekānupassanā. 
+  E: ‘What this world—with its gods, Māras, and divinities, this population with its ascetics and brahmins, its gods and humans—focuses on as happiness, the noble ones have clearly seen with right wisdom to be actually pain’: this is the first contemplation.
+snp3.12:54.5 
+  P: Yaṁ, bhikkhave, sadevakassa …pe… sadevamanussāya idaṁ dukkhanti upanijjhāyitaṁ tadamariyānaṁ etaṁ sukhanti yathābhūtaṁ sammappaññāya sudiṭṭhaṁ, ayaṁ dutiyānupassanā. 
+  E: ‘What this world focuses on as pain, the noble ones have clearly seen with right wisdom to be actually happiness’: this is the second contemplation.
+thig5.3:3.4 
+  P: sukhaṁ vindiṁ sudukkhitā. 
+  E: finding no happiness by day or night.
+ud2.8:1.7 
+  P: susukhaṁ vata taṁ nibbānaṁ yatthidaṁ evarūpaṁ dukkhaṁ na saṁvijjatī”ti. 
+  E: Oh! Extinguishment is so very blissful, where such pain as this is not found.”
+ud2.8:2.9 
+  P: susukhaṁ vata taṁ nibbānaṁ yatthidaṁ evarūpaṁ dukkhaṁ na saṁvijjatī’”ti. 
+  E: Oh! Extinguishment is so very blissful, where such pain as this is not found.”’”
+ud2.8:18.3 
+  P: Dukkhaṁ sukhassa rūpena, 
+  E: pain in the guise of happiness,
+dn30:1.25.3 
+  P: ‘kiṁ, bhante, kusalaṁ, kiṁ akusalaṁ, kiṁ sāvajjaṁ, kiṁ anavajjaṁ, kiṁ sevitabbaṁ, kiṁ na sevitabbaṁ, kiṁ me karīyamānaṁ dīgharattaṁ ahitāya dukkhāya assa, kiṁ vā pana me karīyamānaṁ dīgharattaṁ hitāya sukhāya assā’ti. 
+  E: ‘Sirs, what is skillful? What is unskillful? What is blameworthy? What is blameless? What should be cultivated? What should not be cultivated? Doing what leads to my lasting harm and pain? Doing what leads to my lasting welfare and happiness?’
+dn1:2.38.17 
+  P: ‘Sukhadukkhī attā hoti …. 
+  E: experiences both happiness and pain …
+dn26:5.6 
+  P: “kiṁ, bhante, kusalaṁ, kiṁ akusalaṁ, kiṁ sāvajjaṁ, kiṁ anavajjaṁ, kiṁ sevitabbaṁ, kiṁ na sevitabbaṁ, kiṁ me karīyamānaṁ dīgharattaṁ ahitāya dukkhāya assa, kiṁ vā pana me karīyamānaṁ dīgharattaṁ hitāya sukhāya assā”ti? 
+  E: “Sirs, what is skillful? What is unskillful? What is blameworthy? What is blameless? What should be cultivated? What should not be cultivated? Doing what leads to my lasting harm and pain? Doing what leads to my lasting welfare and happiness?”
+dn23:12.6 
+  P: “Idhāhaṁ, bho kassapa, passāmi samaṇabrāhmaṇe sīlavante kalyāṇadhamme jīvitukāme amaritukāme sukhakāme dukkhapaṭikūle. 
+  E: “Well, I see ascetics and brahmins who are ethical, of good character, who want to live and don’t want to die, who want to be happy and recoil from pain.
+dn23:12.12 
+  P: ‘ito no matānaṁ seyyo bhavissatī’ti, tasmā ime bhonto samaṇabrāhmaṇā sīlavanto kalyāṇadhammā jīvitukāmā amaritukāmā sukhakāmā dukkhapaṭikūlā attānaṁ na mārenti. 
+  E: things are going to be better for them after death. That’s why they are ethical, of good character, wanting to live and not wanting to die, wanting to be happy and recoiling from pain.’
+an9.34:2.3 
+  P: Seyyathāpi, āvuso, sukhino dukkhaṁ uppajjeyya yāvadeva ābādhāya; 
+  E: Suppose a happy person were to experience pain; that would be an affliction for them.
+an9.34:3.3 
+  P: Seyyathāpi, āvuso, sukhino dukkhaṁ uppajjeyya yāvadeva ābādhāya; 
+  E: Suppose a happy person were to experience pain; that would be an affliction for them.
+an9.34:4.3 
+  P: Seyyathāpi, āvuso, sukhino dukkhaṁ uppajjeyya yāvadeva ābādhāya; 
+  E: Suppose a happy person were to experience pain; that would be an affliction for them.
+an9.34:5.3 
+  P: Seyyathāpi, āvuso, sukhino dukkhaṁ uppajjeyya yāvadeva ābādhāya; 
+  E: Suppose a happy person were to experience pain; that would be an affliction for them.
+an9.34:6.3 
+  P: Seyyathāpi, āvuso, sukhino dukkhaṁ uppajjeyya yāvadeva ābādhāya; 
+  E: Suppose a happy person were to experience pain; that would be an affliction for them.
+an9.34:7.3 
+  P: Seyyathāpi, āvuso, sukhino dukkhaṁ uppajjeyya yāvadeva ābādhāya; 
+  E: Suppose a happy person were to experience pain; that would be an affliction for them.
+an9.34:8.3 
+  P: Seyyathāpi, āvuso, sukhino dukkhaṁ uppajjeyya yāvadeva ābādhāya; 
+  E: Suppose a happy person were to experience pain; that would be an affliction for them.
+an9.34:9.3 
+  P: Seyyathāpi, āvuso, sukhino dukkhaṁ uppajjeyya yāvadeva ābādhāya; 
+  E: Suppose a happy person were to experience pain; that would be an affliction for them.
+an9.41:7.17 
+  P: Seyyathāpi, ānanda, sukhino dukkhaṁ uppajjeyya yāvadeva ābādhāya; 
+  E: Suppose a happy person were to experience pain; that would be an affliction for them.
+an9.41:8.15 
+  P: Seyyathāpi, ānanda, sukhino dukkhaṁ uppajjeyya yāvadeva ābādhāya; 
+  E: Suppose a happy person were to experience pain; that would be an affliction for them.
+an9.41:9.15 
+  P: Seyyathāpi, ānanda, sukhino dukkhaṁ uppajjeyya yāvadeva ābādhāya; 
+  E: Suppose a happy person were to experience pain; that would be an affliction for them.
+an9.41:10.15 
+  P: Seyyathāpi, ānanda, sukhino dukkhaṁ uppajjeyya yāvadeva ābādhāya; 
+  E: Suppose a happy person were to experience pain; that would be an affliction for them.
+an9.41:11.15 
+  P: Seyyathāpi, ānanda, sukhino dukkhaṁ uppajjeyya yāvadeva ābādhāya; 
+  E: Suppose a happy person were to experience pain; that would be an affliction for them.
+an9.41:12.15 
+  P: Seyyathāpi, ānanda, sukhino dukkhaṁ uppajjeyya yāvadeva ābādhāya; 
+  E: Suppose a happy person were to experience pain; that would be an affliction for them.
+an9.41:13.15 
+  P: Seyyathāpi, ānanda, sukhino dukkhaṁ uppajjeyya yāvadeva ābādhāya; 
+  E: Suppose a happy person were to experience pain; that would be an affliction for them.
+an9.41:14.15 
+  P: Seyyathāpi, ānanda, sukhino dukkhaṁ uppajjeyya yāvadeva ābādhāya; 
+  E: Suppose a happy person were to experience pain; that would be an affliction for them.
+an2.230-279:1.1 
+  P: “Dveme, bhikkhave, dhammā akusalā … dveme, bhikkhave, dhammā kusalā … dveme, bhikkhave, dhammā sāvajjā … dveme, bhikkhave, dhammā anavajjā … dveme, bhikkhave, dhammā dukkhudrayā … dveme, bhikkhave, dhammā sukhudrayā … dveme, bhikkhave, dhammā dukkhavipākā … dveme, bhikkhave, dhammā sukhavipākā … dveme, bhikkhave, dhammā sabyābajjhā … dveme, bhikkhave, dhammā abyābajjhā. 
+  E: “These two things are unskillful … are skillful … are blameworthy … are blameless … have a painful outcome … have happiness as outcome … have a painful result … result in happiness … are hurtful … are not hurtful.
+an10.66:2.1 
+  P: “Kiṁ nu kho, āvuso, sāriputta, imasmiṁ dhammavinaye sukhaṁ, kiṁ dukkhan”ti? 
+  E: “Reverend Sāriputta, in this teaching and training, what is happiness and what is pain?”
+an10.66:2.2 
+  P: “Anabhirati kho, āvuso, imasmiṁ dhammavinaye dukkhā, abhirati sukhā. 
+  E: “Reverend, in this teaching and training dissatisfaction is liable to pain and satisfaction is happiness.
+an10.187:1.1 
+  P: “Dukkhudrayañca vo, bhikkhave, dhammaṁ desessāmi sukhudrayañca. 
+  E: “I will teach you the principle that has a painful outcome, and that which has happiness as outcome. …
+an10.144:1.1 
+  P: “Dukkhavipākañca vo, bhikkhave, dhammaṁ desessāmi sukhavipākañca. 
+  E: “I will teach you the principle that has a painful result and that which results in happiness. …
+an10.65:2.1 
+  P: “Kiṁ nu kho, āvuso sāriputta, sukhaṁ, kiṁ dukkhan”ti? 
+  E: “Reverend Sāriputta, what is happiness and what is pain?”
+an10.65:2.2 
+  P: “Abhinibbatti kho, āvuso, dukkhā, anabhinibbatti sukhā. 
+  E: “Rebirth is liable to pain, reverend, no rebirth is happiness.
+an10.188:1.1 
+  P: “Dukkhavipākañca vo, bhikkhave, dhammaṁ desessāmi sukhavipākañca. 
+  E: “I will teach you the principle that has a painful result and that which results in happiness. …
+an10.143:1.1 
+  P: “Dukkhudrayañca vo, bhikkhave, dhammaṁ desessāmi sukhudrayañca. 
+  E: “I will teach you the principle that has a painful outcome, and that which has happiness as outcome. …
+an4.49:1.4 
+  P: dukkhe, bhikkhave, sukhanti saññāvipallāso cittavipallāso diṭṭhivipallāso; 
+  E: Taking what’s liable to pain as happiness.
+an4.49:3.2 
+  P: dukkhe ca sukhasaññino; 
+  E: what’s liable to pain as happiness,
+mn66:4.1 
+  P: “bahūnaṁ vata no bhagavā dukkhadhammānaṁ apahattā, bahūnaṁ vata no bhagavā sukhadhammānaṁ upahattā; 
+  E: “The Buddha has rid us of so many things that bring pain and gifted us so many things that bring happiness!
+mn66:6.2 
+  P: ‘bahūnaṁ vata no bhagavā dukkhadhammānaṁ apahattā, bahūnaṁ vata no bhagavā sukhadhammānaṁ upahattā; 
+  E: ‘The Buddha has rid us of so many things that bring pain and gifted us so many things that bring happiness!
+mn66:6.30 
+  P: ‘bahūnaṁ vata no bhagavā dukkhadhammānaṁ apahattā, bahūnaṁ vata no bhagavā sukhadhammānaṁ upahattā; 
+  E: ‘The Buddha has rid us of so many things that bring pain and gifted us so many things that bring happiness!
+mn109:15.4 
+  P: “Yaṁ panāniccaṁ dukkhaṁ vā taṁ sukhaṁ vā”ti? 
+  E: “But if it’s impermanent, is it liable to pain or happiness?”
+mn135:17.5 
+  P: kiṁ me karīyamānaṁ dīgharattaṁ ahitāya dukkhāya hoti, kiṁ vā pana me karīyamānaṁ dīgharattaṁ hitāya sukhāya hotī’ti? 
+  E: What kind of action will lead to my lasting harm and pain? Or what kind of action will lead to my lasting welfare and happiness?’
+mn135:18.5 
+  P: kiṁ me karīyamānaṁ dīgharattaṁ ahitāya dukkhāya hoti, kiṁ vā pana me karīyamānaṁ dīgharattaṁ hitāya sukhāya hotī’ti? 
+  E: What kind of action will lead to my lasting harm and pain? Or what kind of action will lead to my lasting welfare and happiness?’
+mn51:6.2 
+  P: “Yvāyaṁ, bhante, puggalo attantapo attaparitāpanānuyogamanuyutto so attānaṁ sukhakāmaṁ dukkhapaṭikkūlaṁ ātāpeti paritāpeti— 
+  E: “Sir, the individual who mortifies themselves does so even though they want to be happy and recoil from pain.
+mn51:6.4 
+  P: Yopāyaṁ, bhante, puggalo parantapo paraparitāpanānuyogamanuyutto so paraṁ sukhakāmaṁ dukkhapaṭikkūlaṁ ātāpeti paritāpeti— 
+  E: The individual who mortifies others does so even though others want to be happy and recoil from pain.
+mn51:6.6 
+  P: Yopāyaṁ, bhante, puggalo attantapo ca attaparitāpanānuyogamanuyutto parantapo ca paraparitāpanānuyogamanuyutto so attānañca parañca sukhakāmaṁ dukkhapaṭikkūlaṁ ātāpeti paritāpeti— 
+  E: The individual who mortifies themselves and others does so even though both themselves and others want to be happy and recoil from pain.
+mn105:29.3 
+  P: Atha puriso āgaccheyya jīvitukāmo amaritukāmo sukhakāmo dukkhapaṭikūlo. 
+  E: Then a person would come along who wants to live and doesn’t want to die, who wants to be happy and recoils from pain.
+mn105:30.2 
+  P: Atha puriso āgaccheyya jīvitukāmo amaritukāmo sukhakāmo dukkhapaṭikūlo. 
+  E: Then a person would come along who wants to live and doesn’t want to die, who wants to be happy and recoils from pain.
+mn94:6.2 
+  P: “Yvāyaṁ, bho udena, puggalo attantapo attaparitāpanānuyogamanuyutto so attānaṁ sukhakāmaṁ dukkhapaṭikkūlaṁ ātāpeti paritāpeti; 
+  E: “Worthy Udena, the individual who mortifies themselves does so even though they want to be happy and recoil from pain.
+mn94:6.4 
+  P: Yopāyaṁ, bho udena, puggalo parantapo paraparitāpanānuyogamanuyutto so paraṁ sukhakāmaṁ dukkhapaṭikkūlaṁ ātāpeti paritāpeti; 
+  E: The individual who mortifies others does so even though others want to be happy and recoil from pain.
+mn94:6.6 
+  P: Yopāyaṁ, bho udena, puggalo attantapo ca attaparitāpanānuyogamanuyutto parantapo ca paraparitāpanānuyogamanuyutto so attānañca parañca sukhakāmaṁ dukkhapaṭikkūlaṁ ātāpeti paritāpeti; 
+  E: The individual who mortifies themselves and others does so even though both themselves and others want to be happy and recoil from pain.
+mn94:6.8 
+  P: Yo ca kho ayaṁ, bho udena, puggalo nevattantapo nāttaparitāpanānuyogamanuyutto na parantapo na paraparitāpanānuyogamanuyutto so anattantapo aparantapo diṭṭheva dhamme nicchāto nibbuto sītībhūto sukhappaṭisaṁvedī brahmabhūtena attanā viharati, so attānañca parañca sukhakāmaṁ dukkhapaṭikkūlaṁ neva ātāpeti na paritāpeti; 
+  E: The individual who doesn’t mortify either themselves or others—living without wishes, quenched, cooled, experiencing bliss, with self become divine—does not torment themselves or others, both of whom want to be happy and recoil from pain.
+mn14:4.4 
+  P: Yato ca kho, mahānāma, ariyasāvakassa ‘appassādā kāmā bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo’ti—evametaṁ yathābhūtaṁ sammappaññāya sudiṭṭhaṁ hoti, so ca aññatreva kāmehi aññatra akusalehi dhammehi pītisukhaṁ adhigacchati aññaṁ vā tato santataraṁ; 
+  E: But when they do achieve that rapture and bliss, or something more peaceful than that,
+mn14:5.5 
+  P: Yato ca kho me, mahānāma, ‘appassādā kāmā bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo’ti—evametaṁ yathābhūtaṁ sammappaññāya sudiṭṭhaṁ ahosi, so ca aññatreva kāmehi aññatra akusalehi dhammehi pītisukhaṁ ajjhagamaṁ, aññaṁ vā tato santataraṁ; 
+  E: But when I did achieve that rapture and bliss, or something more peaceful than that,
+mn102:14.16 
+  P: ittheke abhivadanti, ‘sukhadukkhī attā ca loko ca, idameva saccaṁ moghamaññan’ti— 
+  E: ‘The self and the cosmos experience both happiness and pain.’
+mn102:16.15 
+  P: sukhadukkhī attā ca loko ca … 
+  E: or experience both happiness and pain,
+mn139:4.3 
+  P: Yo kāmapaṭisandhisukhino somanassānuyogo hīno gammo pothujjaniko anariyo anatthasaṁhito, sadukkho eso dhammo saupaghāto saupāyāso sapariḷāho; micchāpaṭipadā. 
+  E: Indulging in the happiness of the pleasure linked to sensuality is low, crude, ordinary, ignoble, and pointless. It is a principle beset by pain, harm, stress, and fever, and it is the wrong way.
+mn139:7.2 
+  P: ‘Ye kāmapaṭisandhisukhino somanassānuyogaṁ anuyuttā hīnaṁ gammaṁ pothujjanikaṁ anariyaṁ anatthasaṁhitaṁ, sabbe te sadukkhā saupaghātā saupāyāsā sapariḷāhā micchāpaṭipannā’ti— 
+  E: ‘All those who indulge in the happiness of the pleasure linked to sensuality—low, crude, ordinary, ignoble, and pointless—are beset by pain, harm, stress, and fever, and they are practicing the wrong way.’
+mn139:7.4 
+  P: ‘Ye kāmapaṭisandhisukhino somanassānuyogaṁ ananuyuttā hīnaṁ gammaṁ pothujjanikaṁ anariyaṁ anatthasaṁhitaṁ, sabbe te adukkhā anupaghātā anupāyāsā apariḷāhā sammāpaṭipannā’ti— 
+  E: ‘All those who have broken off indulging in the happiness of the pleasure linked to sensuality are free of pain, harm, stress, and fever, and they are practicing the right way.’
+mn139:8.2 
+  P: ‘Ye kāmapaṭisandhisukhino somanassānuyogaṁ anuyuttā hīnaṁ gammaṁ pothujjanikaṁ anariyaṁ anatthasaṁhitaṁ, sabbe te sadukkhā saupaghātā saupāyāsā sapariḷāhā micchāpaṭipannā’ti— 
+  E: You don’t say: ‘All those who indulge in the happiness of the pleasure linked to sensuality—low, crude, ordinary, ignoble, and pointless—are beset by pain, harm, stress, and fever, and they are practicing the wrong way.’
+mn139:8.7 
+  P: ‘Ye kāmapaṭisandhisukhino somanassānuyogaṁ ananuyuttā hīnaṁ gammaṁ pothujjanikaṁ anariyaṁ anatthasaṁhitaṁ, sabbe te adukkhā anupaghātā anupāyāsā apariḷāhā sammāpaṭipannā’ti— 
+  E: You don’t say: ‘All those who have broken off indulging in the happiness of the pleasure linked to sensuality are free of pain, harm, stress, and fever, and they are practicing the right way.’
+mn139:13.1 
+  P: Tatra, bhikkhave, yo kāmapaṭisandhisukhino somanassānuyogo hīno gammo pothujjaniko anariyo anatthasaṁhito, sadukkho eso dhammo saupaghāto saupāyāso sapariḷāho; 
+  E: Now, mendicants, indulging in the happiness of the pleasure linked to sensuality is low, crude, ordinary, ignoble, and pointless. It is a principle beset by pain, harm, stress, and fever, and it is the wrong way.
+mn46:18.2 
+  P: Atha puriso āgaccheyya jīvitukāmo amaritukāmo sukhakāmo dukkhappaṭikūlo. 
+  E: Then a man would come along who wants to live and doesn’t want to die, who wants to be happy and recoils from pain.
+mn46:19.3 
+  P: Atha puriso āgaccheyya jīvitukāmo amaritukāmo sukhakāmo dukkhappaṭikūlo. 
+  E: Then a man would come along who wants to live and doesn’t want to die, who wants to be happy and recoils from pain.
+mn54:18.2 
+  P: Atha puriso āgaccheyya jīvitukāmo amaritukāmo sukhakāmo dukkhapaṭikkūlo. 
+  E: Then a person would come along who wants to live and doesn’t want to die, who wants to be happy and recoils from pain.
+mn79:22.2 
+  P: yasmiṁ samaye pāṇātipātaṁ pahāya pāṇātipātā paṭivirato hoti, ekantasukhī vā tasmiṁ samaye attā hoti sukhadukkhī vā”ti? 
+  E: On an occasion when someone refrains from killing living creatures, is their self absolutely happy at that time, or does it have both pleasure and pain?”
+mn79:22.9 
+  P: “Taṁ kiṁ maññasi, udāyi, yasmiṁ samaye musāvādaṁ pahāya musāvādā paṭivirato hoti, ekantasukhī vā tasmiṁ samaye attā hoti sukhadukkhī vā”ti? 
+  E: lying, is their self absolutely happy at that time, or does it have both pleasure and pain?”
+mn79:22.12 
+  P: yasmiṁ samaye aññataraṁ tapoguṇaṁ samādāya vattati, ekantasukhī vā tasmiṁ samaye attā hoti sukhadukkhī vā”ti? 
+  E: On an occasion when someone proceeds having undertaken some kind of mortification, is their self absolutely happy at that time, or does it have both pleasure and pain?”
+mn79:22.15 
+  P: api nu kho vokiṇṇasukhadukkhaṁ paṭipadaṁ āgamma ekantasukhassa lokassa sacchikiriyā hotī”ti? 
+  E: Is an absolutely happy world realized by relying on a practice of mixed pleasure and pain?”
+sn35.238:1.2 
+  P: Atha puriso āgaccheyya jīvitukāmo amaritukāmo sukhakāmo dukkhappaṭikūlo. 
+  E: Then a person would come along who wants to live and doesn’t want to die, who wants to be happy and recoils from pain.
+sn35.141:1.3 
+  P: Dukkhasambhūtaṁ, bhikkhave, cakkhu kuto sukhaṁ bhavissati …pe… 
+  E: Since the eye is produced by what is liable to pain, how could it be happiness?
+sn35.141:1.9 
+  P: Dukkhasambhūto, bhikkhave, mano kuto sukho bhavissati. 
+  E: Since the mind is produced by what is liable to pain, how could it be happiness?
+sn35.144:1.3 
+  P: Dukkhasambhūtā, bhikkhave, rūpā kuto sukhā bhavissanti. 
+  E: Since sights are produced by what is liable to pain, how could they be happiness?
+sn35.144:1.10 
+  P: Dukkhasambhūtā, bhikkhave, dhammā kuto sukhā bhavissanti. 
+  E: Since ideas are produced by what is liable to pain, how could they be happiness?
+sn35.241:4.2 
+  P: Idha, bhikkhu, gihīhi saṁsaṭṭho viharati, sahanandī sahasokī, sukhitesu sukhito, dukkhitesu dukkhito, uppannesu kiccakaraṇīyesu attanā tesu yogaṁ āpajjati. 
+  E: It’s when someone mixes closely with laypeople, sharing their joys and sorrows—happy when they’re happy and experiencing pain when they’re experiencing pain—and getting themselves involved in their business.
+sn35.244:3.2 
+  P: Seyyathāpi, bhikkhave, aṅgārakāsu sādhikaporisā puṇṇā aṅgārānaṁ vītaccikānaṁ vītadhūmānaṁ. Atha puriso āgaccheyya jīvitukāmo amaritukāmo sukhakāmo dukkhapaṭikūlo. Tamenaṁ dve balavanto purisā nānābāhāsu gahetvā, taṁ aṅgārakāsuṁ upakaḍḍheyyuṁ. So iticīticeva kāyaṁ sannāmeyya. 
+  E: Suppose there was a pit of glowing coals deeper than a man’s height, filled with glowing coals that neither flamed nor smoked. Then a person would come along who wants to live and doesn’t want to die, who wants to be happy and recoils from pain. Two strong men would grab each arm and drag them toward the pit of glowing coals. They’d writhe and struggle to and fro.
+sn24.43:0.3 
+  P: Sukhadukkhīsutta 
+  E: The Self is Happy and Experiencing Pain
+sn24.43:1.1 
+  P: “Sukhadukkhī attā hoti arogo paraṁ maraṇā”ti …pe…. 
+  E: “‘The self is happy and experiencing pain, and is healthy after death’?” …
+sn22.3:8.2 
+  P: Idha, gahapati, ekacco gihīhi saṁsaṭṭho viharati sahanandī sahasokī, sukhitesu sukhito, dukkhitesu dukkhito, uppannesu kiccakaraṇīyesu attanā tesu yogaṁ āpajjati. 
+  E: It’s when someone mixes closely with laypeople, sharing their joys and sorrows—happy when they’re happy and uncomfortable when they’re uncomfortable—and getting themselves involved in their business.
+sn22.3:9.2 
+  P: Idha, gahapati, bhikkhu gihīhi asaṁsaṭṭho viharati na sahanandī na sahasokī na sukhitesu sukhito na dukkhitesu dukkhito, uppannesu kiccakaraṇīyesu na attanā tesu yogaṁ āpajjati. 
+  E: It’s when a mendicant doesn’t mix closely with laypeople, not sharing their joys and sorrows—not happy when they’re happy or uncomfortable when they’re uncomfortable—and not getting themselves involved in their business.
+sn22.19:1.4 
+  P: Dukkhasambhūtaṁ, bhikkhave, rūpaṁ kuto sukhaṁ bhavissati. 
+  E: Since form is produced by what is liable to pain, how could it be happiness?
+sn22.19:1.10 
+  P: Dukkhasambhūtaṁ, bhikkhave, viññāṇaṁ kuto sukhaṁ bhavissati. 
+  E: Since consciousness is produced by what is liable to pain, how could it be happiness?
+sn12.63:5.3 
+  P: Atha puriso āgaccheyya jīvitukāmo amaritukāmo sukhakāmo dukkhappaṭikūlo. 
+  E: Then a person would come along who wants to live and doesn’t want to die, who wants to be happy and recoils from pain.
+sn47.20:2.4 
+  P: Atha puriso āgaccheyya jīvitukāmo amaritukāmo sukhakāmo dukkhappaṭikūlo. 
+  E: Then a person would come along who wants to live and doesn’t want to die, who wants to be happy and recoils from pain.
+sn55.7:4.3 
+  P: ‘ahaṁ khosmi jīvitukāmo amaritukāmo sukhakāmo dukkhappaṭikūlo. 
+  E: ‘I want to live and don’t want to die; I want to be happy and recoil from pain.
+sn55.7:4.5 
+  P: Ahañceva kho pana paraṁ jīvitukāmaṁ amaritukāmaṁ sukhakāmaṁ dukkhappaṭikūlaṁ jīvitā voropeyyaṁ, parassapi taṁ assa appiyaṁ amanāpaṁ. 
+  E: But others also want to live and don’t want to die; they want to be happy and recoil from pain. So if I were to take the life of someone else, they wouldn’t like that either.
+pli-tv-pvr3:4.2 
+  P: dukkhahāniṁ sukhāvahaṁ; 
+  E: That ends pain and brings happiness;
+pli-tv-bu-vb-pj1:1.5.6 
+  P: Sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṁ atthaṅgamā adukkhamasukhaṁ upekkhāsatipārisuddhiṁ catutthaṁ jhānaṁ upasampajja vihāsiṁ. 
+  E: Through the abandoning of bliss and pain and the earlier ending of joy and aversion, I entered and remained in the fourth absorption, which has neither pain nor bliss, but consists of purity of mindfulness and even-mindedness.

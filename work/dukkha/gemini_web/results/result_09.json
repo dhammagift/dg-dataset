@@ -1,0 +1,114 @@
+[
+  {
+    "id": "sn12.66:9.11",
+    "field": "en_term",
+    "now": "pain, pain, pain",
+    "fix": "pain, pains, pain",
+    "why": "dukkhehi is plural ('pains'), matching ru_term 'болями'."
+  },
+  {
+    "id": "sn12.66:14.1",
+    "field": "en_term",
+    "now": "pain, pain",
+    "fix": "pains, pain",
+    "why": "dukkhehi is plural ('pains'), matching ru_term 'болями'."
+  },
+  {
+    "id": "sn18.10:1.9",
+    "field": "en_term",
+    "now": "liable to pain, liable to pain, liable to pain",
+    "fix": "painful, painful, liable to pain",
+    "why": "Catechism sequence: first two occurrences are dukkhaṁ vā taṁ sukhaṁ vā + answer ('painful'), third is yaṁ panāniccaṁ dukkhaṁ vipariṇāmadhammaṁ ('liable to pain')."
+  },
+  {
+    "id": "sn22.147:1.7",
+    "field": "en_term",
+    "now": "pain",
+    "fix": "pains",
+    "why": "dukkhehi is plural ('pains'), matching ru_term 'болей'."
+  },
+  {
+    "id": "sn22.149:1.1",
+    "field": "en_term",
+    "now": "observing painfulness; pain; pain",
+    "fix": "observing painfulness; pains; pain",
+    "why": "dukkhehi is plural ('pains'), matching ru_term 'болей'."
+  },
+  {
+    "id": "sn22.149:1.15",
+    "field": "en_term",
+    "now": "pain",
+    "fix": "pains",
+    "why": "dukkhehi is plural ('pains'), matching ru_term 'болей'."
+  },
+  {
+    "id": "sn22.154:1.12",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "Three occurrences in the catechism: first two are dukkhaṁ vā taṁ sukhaṁ vā + answer ('painful'), third is predicate of impermanent ('liable to pain')."
+  },
+  {
+    "id": "sn22.155:1.12",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "Three occurrences in the catechism: first two are dukkhaṁ vā taṁ sukhaṁ vā + answer ('painful'), third is predicate of impermanent ('liable to pain')."
+  },
+  {
+    "id": "sn22.155:1.20",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "Three occurrences in the catechism: first two are dukkhaṁ vā taṁ sukhaṁ vā + answer ('painful'), third is predicate of impermanent ('liable to pain')."
+  },
+  {
+    "id": "sn22.156:1.12",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "Three occurrences in the catechism: first two are dukkhaṁ vā taṁ sukhaṁ vā + answer ('painful'), third is predicate of impermanent ('liable to pain')."
+  },
+  {
+    "id": "sn22.156:1.20",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "Three occurrences in the catechism: first two are dukkhaṁ vā taṁ sukhaṁ vā + answer ('painful'), third is predicate of impermanent ('liable to pain')."
+  },
+  {
+    "id": "sn22.157:1.12",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "Three occurrences in the catechism: first two are dukkhaṁ vā taṁ sukhaṁ vā + answer ('painful'), third is predicate of impermanent ('liable to pain')."
+  },
+  {
+    "id": "sn22.157:1.14",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "Three occurrences in the catechism: first two are dukkhaṁ vā taṁ sukhaṁ vā + answer ('painful'), third is predicate of impermanent ('liable to pain')."
+  },
+  {
+    "id": "sn22.158:1.12",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "Three occurrences in the catechism: first two are dukkhaṁ vā taṁ sukhaṁ vā + answer ('painful'), third is predicate of impermanent ('liable to pain')."
+  },
+  {
+    "id": "sn22.40:1.2",
+    "field": "en_term",
+    "now": "pain",
+    "fix": "pains",
+    "why": "dukkhehi is plural ('pains'), matching ru_term 'болей'."
+  },
+  {
+    "id": "sn22.49:4.11",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "Three occurrences in the catechism: first two are dukkhaṁ vā taṁ sukhaṁ vā + answer ('painful'), third is predicate of impermanent ('liable to pain')."
+  }
+]

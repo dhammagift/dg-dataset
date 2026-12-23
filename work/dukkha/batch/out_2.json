@@ -1,0 +1,502 @@
+[
+ {
+  "id": "mn63:6.11",
+  "dukkha_forms": "(…pe…: sokaparidevadukkhadomanassupāyāsā)",
+  "grammar_ru": "сущ. в списке, в сокращении",
+  "ru_from_pali": "Когда есть воззрение «душа – то же, что тело», Малункьяпутта, или когда есть воззрение «душа – одно, тело – другое», всё равно есть рождение …пе…",
+  "en_swap": "",
+  "en_from_pali": "When there is the view ‘the soul is the same as the body’, Māluṅkyaputta, or when there is the view ‘the soul is one thing, the body another’, there is still birth …",
+  "register": "боль",
+  "flag": "dukkha только в сокращении …pe… (jarāmaraṇa-soka-parideva-dukkha…)"
+ },
+ {
+  "id": "mn63:6.15",
+  "dukkha_forms": "(…pe…: sokaparidevadukkhadomanassupāyāsā)",
+  "grammar_ru": "сущ. в списке, в сокращении",
+  "ru_from_pali": "Когда есть воззрение «Татхагата существует после смерти», Малункьяпутта, или когда есть воззрение «Татхагата не существует после смерти», всё равно есть рождение …пе…",
+  "en_swap": "",
+  "en_from_pali": "When there is the view ‘the Realized One exists after death’, Māluṅkyaputta, or when there is the view ‘the Realized One does not exist after death’, there is still birth …",
+  "register": "боль",
+  "flag": "dukkha только в сокращении …pe… (jarāmaraṇa-soka-parideva-dukkha…)"
+ },
+ {
+  "id": "sn22.103:4.6",
+  "dukkha_forms": "",
+  "grammar_ru": "нет dukkha",
+  "ru_from_pali": "Первая.",
+  "en_swap": "",
+  "en_from_pali": "First.",
+  "register": "боль-дискомфорт",
+  "flag": "нет dukkha: порядковая пометка конца сутты (Thai-издание)"
+ },
+ {
+  "id": "sn22.149:2.4",
+  "dukkha_forms": "dukkhā",
+  "grammar_ru": "сущ./прил. в уддане, им. п. мн. ч. (названия сутт «о dukkha»)",
+  "ru_from_pali": "С «сыном из хорошей семьи» – две «о боли-дискомфорте».",
+  "en_swap": "",
+  "en_from_pali": "With ‘a gentleman’, two on discomfort.",
+  "register": "боль-дискомфорт",
+  "flag": "уддана (список названий сутт), смысл по названиям Kulaputtena dukkha 1–2"
+ },
+ {
+  "id": "sn22.43:2.8",
+  "dukkha_forms": "sokaparidevadukkhadomanassupāyāsā",
+  "grammar_ru": "сущ. в двандва-компаунде, им. п. мн. ч.",
+  "ru_from_pali": "Из-за изменения и перемены его чувства возникают печаль, стенание, боль, грусть, отчаяние.",
+  "en_swap": "",
+  "en_from_pali": "Because of the change and alteration of his feeling, grief, lamentation, pain, sadness, and despair arise.",
+  "register": "боль",
+  "flag": ""
+ },
+ {
+  "id": "sn22.88:1.10",
+  "dukkha_forms": "dukkhito",
+  "grammar_ru": "прич. dukkhito, формула болезни (ābādhiko dukkhito bāḷhagilāno)",
+  "ru_from_pali": "Бханте, монах Ассаджи болен, болеющий, тяжело болен; он кланяется головой стопам Благословенного и говорит так:",
+  "en_swap": "",
+  "en_from_pali": "Bhante, the monk Assaji is sick, ill, gravely ill; he bows with his head at the Blessed One’s feet and says this:",
+  "register": "боль",
+  "flag": ""
+ },
+ {
+  "id": "sn22.89:1.9",
+  "dukkha_forms": "dukkhā (vedanā)",
+  "grammar_ru": "прил., ж. р. мн. ч. к vedanā, им. п.",
+  "ru_from_pali": "Терпимо ли тебе, друг, сносно ли? Отступают ли болезненные чувства, не нарастают ли? Видно ли их отступание, не нарастание?",
+  "en_swap": "hope you’re keeping well; they hope you’re all right. They hope your painful feelings are fading, not growing; that their fading is evident, not their growing.”",
+  "en_from_pali": "",
+  "register": "боль",
+  "flag": ""
+ },
+ {
+  "id": "sn22.89:2.3",
+  "dukkha_forms": "dukkhā (vedanā)",
+  "grammar_ru": "прил., ж. р. мн. ч. к vedanā, им. п.",
+  "ru_from_pali": "Мне не терпимо, друг, не сносно: сильные болезненные чувства у меня нарастают, не отступают; видно нарастание, не отступание.",
+  "en_swap": "",
+  "en_from_pali": "I am not keeping well, friend, I am not all right: strong painful feelings are growing in me, not fading; their growing is evident, not their fading.",
+  "register": "боль",
+  "flag": ""
+ },
+ {
+  "id": "sn35.1:2.6",
+  "dukkha_forms": "(…pe…: taṃ dukkhaṃ)",
+  "grammar_ru": "прил. ср. р. (yad aniccaṃ taṃ dukkhaṃ), в сокращении",
+  "ru_from_pali": "Что ненадёжно …пе…",
+  "en_swap": "",
+  "en_from_pali": "What is unreliable …",
+  "register": "боль-дискомфорт",
+  "flag": "dukkha только в сокращении …pe… (yad aniccaṃ taṃ dukkhaṃ)"
+ },
+ {
+  "id": "sn35.1:2.8",
+  "dukkha_forms": "(…pe…: taṃ dukkhaṃ)",
+  "grammar_ru": "прил. ср. р. (yad aniccaṃ taṃ dukkhaṃ), в сокращении",
+  "ru_from_pali": "Что ненадёжно …пе…",
+  "en_swap": "",
+  "en_from_pali": "What is unreliable …",
+  "register": "боль-дискомфорт",
+  "flag": "dukkha только в сокращении …pe… (yad aniccaṃ taṃ dukkhaṃ)"
+ },
+ {
+  "id": "sn35.1:2.14",
+  "dukkha_forms": "(…pe…: taṃ dukkhaṃ)",
+  "grammar_ru": "прил. ср. р. (yad aniccaṃ taṃ dukkhaṃ), в сокращении",
+  "ru_from_pali": "Что ненадёжно …пе…",
+  "en_swap": "",
+  "en_from_pali": "What is unreliable …",
+  "register": "боль-дискомфорт",
+  "flag": "dukkha только в сокращении …pe… (yad aniccaṃ taṃ dukkhaṃ)"
+ },
+ {
+  "id": "sn35.32:9.1",
+  "dukkha_forms": "(…pe…: dukkhaṃ vā taṃ sukhaṃ vā)",
+  "grammar_ru": "прил. в паре sukha/dukkha, в сокращении",
+  "ru_from_pali": "Ненадёжный, бханте. …пе…",
+  "en_swap": "",
+  "en_from_pali": "Unreliable, Bhante. …",
+  "register": "боль",
+  "flag": "dukkha только в сокращении …pe… (yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā)"
+ },
+ {
+  "id": "sn35.32:17.1",
+  "dukkha_forms": "",
+  "grammar_ru": "нет dukkha",
+  "ru_from_pali": "Ненадёжный, бханте.",
+  "en_swap": "",
+  "en_from_pali": "Unreliable, Bhante.",
+  "register": "боль",
+  "flag": "нет dukkha в строке (вопрос о языке; dukkha в соседних сегментах)"
+ },
+ {
+  "id": "sn35.32:18.1",
+  "dukkha_forms": "(…pe…: dukkhaṃ vā taṃ sukhaṃ vā)",
+  "grammar_ru": "в сокращении",
+  "ru_from_pali": "Вкусы …пе…",
+  "en_swap": "",
+  "en_from_pali": "Flavours …",
+  "register": "боль",
+  "flag": "dukkha только в сокращении …pe… (yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā)"
+ },
+ {
+  "id": "sn35.32:18.2",
+  "dukkha_forms": "",
+  "grammar_ru": "нет dukkha",
+  "ru_from_pali": "Сознание языка.",
+  "en_swap": "",
+  "en_from_pali": "Tongue consciousness.",
+  "register": "боль",
+  "flag": "нет dukkha в строке (элемент сокращённого ряда)"
+ },
+ {
+  "id": "sn35.32:18.3",
+  "dukkha_forms": "(…pe…: dukkhaṃ vā taṃ sukhaṃ vā)",
+  "grammar_ru": "в сокращении",
+  "ru_from_pali": "Контакт языка …пе…",
+  "en_swap": "",
+  "en_from_pali": "Tongue contact …",
+  "register": "боль",
+  "flag": "dukkha только в сокращении …pe… (yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā)"
+ },
+ {
+  "id": "sn35.32:19.1",
+  "dukkha_forms": "(…pe…: dukkhaṃ vā taṃ sukhaṃ vā)",
+  "grammar_ru": "в сокращении",
+  "ru_from_pali": "Ненадёжное, бханте …пе…",
+  "en_swap": "",
+  "en_from_pali": "Unreliable, Bhante …",
+  "register": "боль",
+  "flag": "dukkha только в сокращении …pe… (yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā)"
+ },
+ {
+  "id": "sn35.32:21.1",
+  "dukkha_forms": "",
+  "grammar_ru": "нет dukkha",
+  "ru_from_pali": "Ненадёжный, бханте.",
+  "en_swap": "",
+  "en_from_pali": "Unreliable, Bhante.",
+  "register": "боль",
+  "flag": "нет dukkha в строке (dukkha в следующем сегменте: sukhaṃ vā dukkhaṃ vā)"
+ },
+ {
+  "id": "sn42.13:29.4",
+  "dukkha_forms": "(dukkaṭānaṃ)",
+  "grammar_ru": "dukkaṭa = du+kata «плохо сделанный», не dukkha",
+  "ru_from_pali": "Есть данное, есть пожертвованное, есть возлияние, есть плод и созревание хорошо сделанных и плохо сделанных активностей, есть этот мир, есть иной мир, есть мать, есть отец, есть самопроизвольно рождённые существа, есть в мире отшельники и брахманы, правильно идущие, правильно практикующие, которые этот мир и иной мир, сами познав непосредственно и осуществив, возвещают.",
+  "en_swap": "",
+  "en_from_pali": "There is what is given, there is what is offered, there is what is sacrificed, there is fruit and result of well done and badly done activities, there is this world, there is the other world, there is mother, there is father, there are spontaneously born beings, there are in the world ascetics and brahmins rightly gone, rightly practising, who, having known by direct knowledge and realised for themselves, proclaim this world and the other world.",
+  "register": "боль-дискомфорт",
+  "flag": "not-dukkha: dukkaṭa (плохо сделанный)"
+ },
+ {
+  "id": "sn46.76:4.4",
+  "dukkha_forms": "dukkha (aniccadukkhānatta-)",
+  "grammar_ru": "член компаунда в уддане (anicce dukkhasaññā)",
+  "ru_from_pali": "Ненадёжное, боль-дискомфорт, не-я, отбрасывание, с бесстрастием и устранением.",
+  "en_swap": "",
+  "en_from_pali": "Unreliable, discomfort, not-self, giving up, with fading and cessation.",
+  "register": "боль-дискомфорт",
+  "flag": "уддана: названия сутт о восприятиях (anicce dukkhasaññā и др.)"
+ },
+ {
+  "id": "sn47.85-94:2.1",
+  "dukkha_forms": "",
+  "grammar_ru": "нет dukkha",
+  "ru_from_pali": "Поиски, различения, влечения,",
+  "en_swap": "Searches, discriminations, defilements,",
+  "en_from_pali": "",
+  "register": "боль-дискомфорт",
+  "flag": "нет dukkha в строке (dukkhatā в следующей строке удданы)"
+ },
+ {
+  "id": "pli-tv-bi-vb-pc40:2.2.9",
+  "dukkha_forms": "",
+  "grammar_ru": "нет dukkha",
+  "ru_from_pali": "Четвёртая глава, о лежании, (закончена).",
+  "en_swap": "The fourth subchapter on lying down is finished.",
+  "en_from_pali": "",
+  "register": "боль-дискомфорт",
+  "flag": "нет dukkha: заголовок конца главы"
+ },
+ {
+  "id": "pli-tv-bu-vb-pc51:1.15",
+  "dukkha_forms": "dukkhī",
+  "grammar_ru": "прил. dukkhī, м. р. ед. ч. к nāgo (не болезнь)",
+  "ru_from_pali": "Увидел тот наг почтенного Сагату вошедшим; увидев, испытывающий боль-дискомфорт, удручённый, задымил.",
+  "en_swap": "Seeing that Sāgata had entered the fire hut, the dragon was in discomfort and upset and emitted smoke.",
+  "en_from_pali": "",
+  "register": "боль-дискомфорт",
+  "flag": "Sujato «upset» передаёт dukkhī dummano одним словом"
+ },
+ {
+  "id": "pli-tv-bu-vb-pc65:1.49",
+  "dukkha_forms": "dukkhānaṃ (vedanānaṃ)",
+  "grammar_ru": "прил., ж. р. мн. ч. род. п. к vedanānaṃ",
+  "ru_from_pali": "А двадцатилетний человек, монахи, способен вынести холод, жару, голод, жажду, прикосновения слепней, комаров, ветра, солнца, ползучих тварей, грубо сказанные, дурно встреченные слова, возникшие телесные чувства, болезненные, острые, резкие, жгучие, неприятные, немилые",
+  "en_swap": "But a person who’s twenty is able to endure these things.",
+  "en_from_pali": "",
+  "register": "боль",
+  "flag": "EN сокращает весь перечень, слова для dukkha в нём нет; Pali продолжается в следующем сегменте (pāṇaharānaṃ)"
+ },
+ {
+  "id": "pli-tv-kd11:32.2.9",
+  "dukkha_forms": "(…pe…: bahudukkhā)",
+  "grammar_ru": "прил. bahudukkhā, м. р. мн. ч. к kāmā, в сокращении",
+  "ru_from_pali": "Желания, подобные куску мяса, названы Благословенным …пе…",
+  "en_swap": "similar to a piece of meat,",
+  "en_from_pali": "",
+  "register": "боль-дискомфорт",
+  "flag": "dukkha только в сокращении …pe… (bahudukkhā bahūpāyāsā), в EN слова нет"
+ },
+ {
+  "id": "pli-tv-kd11:32.2.10",
+  "dukkha_forms": "(…pe…: bahudukkhā)",
+  "grammar_ru": "прил. bahudukkhā, м. р. мн. ч. к kāmā, в сокращении",
+  "ru_from_pali": "Желания, подобные травяному факелу, названы Благословенным …пе…",
+  "en_swap": "similar to a grass torch,",
+  "en_from_pali": "",
+  "register": "боль-дискомфорт",
+  "flag": "dukkha только в сокращении …pe… (bahudukkhā bahūpāyāsā), в EN слова нет"
+ },
+ {
+  "id": "pli-tv-kd11:32.2.11",
+  "dukkha_forms": "(…pe…: bahudukkhā)",
+  "grammar_ru": "прил. bahudukkhā, м. р. мн. ч. к kāmā, в сокращении",
+  "ru_from_pali": "Желания, подобные яме с углями, названы Благословенным …пе…",
+  "en_swap": "similar to a pit of coals,",
+  "en_from_pali": "",
+  "register": "боль-дискомфорт",
+  "flag": "dukkha только в сокращении …pe… (bahudukkhā bahūpāyāsā), в EN слова нет"
+ },
+ {
+  "id": "pli-tv-kd11:32.2.12",
+  "dukkha_forms": "(…pe…: bahudukkhā)",
+  "grammar_ru": "прил. bahudukkhā, м. р. мн. ч. к kāmā, в сокращении",
+  "ru_from_pali": "Желания, подобные сну, названы Благословенным …пе…",
+  "en_swap": "similar to a dream,",
+  "en_from_pali": "",
+  "register": "боль-дискомфорт",
+  "flag": "dukkha только в сокращении …pe… (bahudukkhā bahūpāyāsā), в EN слова нет"
+ },
+ {
+  "id": "pli-tv-kd11:32.2.13",
+  "dukkha_forms": "(…pe…: bahudukkhā)",
+  "grammar_ru": "прил. bahudukkhā, м. р. мн. ч. к kāmā, в сокращении",
+  "ru_from_pali": "Желания, подобные взятому взаймы, названы Благословенным …пе…",
+  "en_swap": "similar to borrowed goods,",
+  "en_from_pali": "",
+  "register": "боль-дискомфорт",
+  "flag": "dukkha только в сокращении …pe… (bahudukkhā bahūpāyāsā), в EN слова нет"
+ },
+ {
+  "id": "pli-tv-kd11:32.2.14",
+  "dukkha_forms": "(…pe…: bahudukkhā)",
+  "grammar_ru": "прил. bahudukkhā, м. р. мн. ч. к kāmā, в сокращении",
+  "ru_from_pali": "Желания, подобные плодам на дереве, названы Благословенным …пе…",
+  "en_swap": "similar to fruits on a tree,",
+  "en_from_pali": "",
+  "register": "боль-дискомфорт",
+  "flag": "dukkha только в сокращении …pe… (bahudukkhā bahūpāyāsā), в EN слова нет"
+ },
+ {
+  "id": "pli-tv-kd11:32.2.15",
+  "dukkha_forms": "(…pe…: bahudukkhā)",
+  "grammar_ru": "прил. bahudukkhā, м. р. мн. ч. к kāmā, в сокращении",
+  "ru_from_pali": "Желания, подобные ножу и плахе, названы Благословенным …пе…",
+  "en_swap": "similar to a knife and chopping block,",
+  "en_from_pali": "",
+  "register": "боль-дискомфорт",
+  "flag": "dukkha только в сокращении …pe… (bahudukkhā bahūpāyāsā), в EN слова нет"
+ },
+ {
+  "id": "pli-tv-kd11:32.2.16",
+  "dukkha_forms": "(…pe…: bahudukkhā)",
+  "grammar_ru": "прил. bahudukkhā, м. р. мн. ч. к kāmā, в сокращении",
+  "ru_from_pali": "Желания, подобные копьям и кольям, названы Благословенным …пе…",
+  "en_swap": "similar to swords and stakes,",
+  "en_from_pali": "",
+  "register": "боль-дискомфорт",
+  "flag": "dukkha только в сокращении …pe… (bahudukkhā bahūpāyāsā), в EN слова нет"
+ },
+ {
+  "id": "pli-tv-kd11:32.3.11",
+  "dukkha_forms": "(…pe…: bahudukkhā)",
+  "grammar_ru": "прил. bahudukkhā, м. р. мн. ч. к kāmā, в сокращении",
+  "ru_from_pali": "Желания, подобные куску мяса, названы мной …пе…",
+  "en_swap": "similar to a piece of meat,",
+  "en_from_pali": "",
+  "register": "боль-дискомфорт",
+  "flag": "dukkha только в сокращении …pe… (bahudukkhā bahūpāyāsā), в EN слова нет"
+ },
+ {
+  "id": "pli-tv-kd11:32.3.12",
+  "dukkha_forms": "(…pe…: bahudukkhā)",
+  "grammar_ru": "прил. bahudukkhā, м. р. мн. ч. к kāmā, в сокращении",
+  "ru_from_pali": "Желания, подобные травяному факелу, названы мной …пе…",
+  "en_swap": "similar to a grass torch,",
+  "en_from_pali": "",
+  "register": "боль-дискомфорт",
+  "flag": "dukkha только в сокращении …pe… (bahudukkhā bahūpāyāsā), в EN слова нет"
+ },
+ {
+  "id": "pli-tv-kd11:32.3.13",
+  "dukkha_forms": "(…pe…: bahudukkhā)",
+  "grammar_ru": "прил. bahudukkhā, м. р. мн. ч. к kāmā, в сокращении",
+  "ru_from_pali": "Желания, подобные яме с углями, названы мной …пе…",
+  "en_swap": "similar to a pit of coals,",
+  "en_from_pali": "",
+  "register": "боль-дискомфорт",
+  "flag": "dukkha только в сокращении …pe… (bahudukkhā bahūpāyāsā), в EN слова нет"
+ },
+ {
+  "id": "pli-tv-kd11:32.3.14",
+  "dukkha_forms": "(…pe…: bahudukkhā)",
+  "grammar_ru": "прил. bahudukkhā, м. р. мн. ч. к kāmā, в сокращении",
+  "ru_from_pali": "Желания, подобные сну, названы мной …пе…",
+  "en_swap": "similar to a dream,",
+  "en_from_pali": "",
+  "register": "боль-дискомфорт",
+  "flag": "dukkha только в сокращении …pe… (bahudukkhā bahūpāyāsā), в EN слова нет"
+ },
+ {
+  "id": "pli-tv-kd11:32.3.15",
+  "dukkha_forms": "(…pe…: bahudukkhā)",
+  "grammar_ru": "прил. bahudukkhā, м. р. мн. ч. к kāmā, в сокращении",
+  "ru_from_pali": "Желания, подобные взятому взаймы, названы мной …пе…",
+  "en_swap": "similar to borrowed goods,",
+  "en_from_pali": "",
+  "register": "боль-дискомфорт",
+  "flag": "dukkha только в сокращении …pe… (bahudukkhā bahūpāyāsā), в EN слова нет"
+ },
+ {
+  "id": "pli-tv-kd11:32.3.16",
+  "dukkha_forms": "(…pe…: bahudukkhā)",
+  "grammar_ru": "прил. bahudukkhā, м. р. мн. ч. к kāmā, в сокращении",
+  "ru_from_pali": "Желания, подобные плодам на дереве, названы мной …пе…",
+  "en_swap": "similar to fruits on a tree,",
+  "en_from_pali": "",
+  "register": "боль-дискомфорт",
+  "flag": "dukkha только в сокращении …pe… (bahudukkhā bahūpāyāsā), в EN слова нет"
+ },
+ {
+  "id": "pli-tv-kd11:32.3.17",
+  "dukkha_forms": "(…pe…: bahudukkhā)",
+  "grammar_ru": "прил. bahudukkhā, м. р. мн. ч. к kāmā, в сокращении",
+  "ru_from_pali": "Желания, подобные ножу и плахе, названы мной …пе…",
+  "en_swap": "similar to a knife and chopping block,",
+  "en_from_pali": "",
+  "register": "боль-дискомфорт",
+  "flag": "dukkha только в сокращении …pe… (bahudukkhā bahūpāyāsā), в EN слова нет"
+ },
+ {
+  "id": "pli-tv-kd11:32.3.18",
+  "dukkha_forms": "(…pe…: bahudukkhā)",
+  "grammar_ru": "прил. bahudukkhā, м. р. мн. ч. к kāmā, в сокращении",
+  "ru_from_pali": "Желания, подобные копьям и кольям, названы мной …пе…",
+  "en_swap": "similar to swords and stakes,",
+  "en_from_pali": "",
+  "register": "боль-дискомфорт",
+  "flag": "dukkha только в сокращении …pe… (bahudukkhā bahūpāyāsā), в EN слова нет"
+ },
+ {
+  "id": "pli-tv-kd17:3.12.9",
+  "dukkha_forms": "",
+  "grammar_ru": "нет dukkha",
+  "ru_from_pali": "Не нападай, слон, на нага,",
+  "en_swap": "“Do not, elephant, attack a great man;",
+  "en_from_pali": "",
+  "register": "боль",
+  "flag": "нет dukkha в строке (dukkhaṃ hi kuñjara nāgamāsado в следующей)"
+ },
+ {
+  "id": "pli-tv-kd1:1.4.2",
+  "dukkha_forms": "sokaparidevadukkhadomanassupāyāsā",
+  "grammar_ru": "сущ. в двандва-компаунде, им. п. мн. ч.",
+  "ru_from_pali": "С неведением как условием – санкхары; с санкхарами как условием – сознание; с сознанием как условием – имя-и-форма; с именем-и-формой как условием – шесть сфер; с шестью сферами как условием – контакт; с контактом как условием – чувство; с чувством как условием – цепляние; с цеплянием как условием – поддерживание; с поддерживанием как условием – существование; с существованием как условием – рождение; с рождением как условием возникают старость-и-смерть, печаль, стенание, боль, грусть, отчаяние.",
+  "en_swap": "“Ignorance is the condition for intentional activities; intentional activities are the condition for consciousness; consciousness is the condition for name and form …",
+  "en_from_pali": "",
+  "register": "боль",
+  "flag": "EN обрывается на «name and form …», слова для dukkha в нём нет"
+ },
+ {
+  "id": "pli-tv-kd1:1.6.2",
+  "dukkha_forms": "sokaparidevadukkhadomanassupāyāsā",
+  "grammar_ru": "сущ. в двандва-компаунде, им. п. мн. ч.",
+  "ru_from_pali": "С неведением как условием – санкхары; с санкхарами как условием – сознание; с сознанием как условием – имя-и-форма; с именем-и-формой как условием – шесть сфер; с шестью сферами как условием – контакт; с контактом как условием – чувство; с чувством как условием – цепляние; с цеплянием как условием – поддерживание; с поддерживанием как условием – существование; с существованием как условием – рождение; с рождением как условием возникают старость-и-смерть, печаль, стенание, боль, грусть, отчаяние.",
+  "en_swap": "“Ignorance is the condition for intentional activities; intentional activities are the condition for consciousness; consciousness is the condition for name and form …",
+  "en_from_pali": "",
+  "register": "боль",
+  "flag": "EN обрывается на «name and form …», слова для dukkha в нём нет"
+ },
+ {
+  "id": "pli-tv-kd1:15.3.2",
+  "dukkha_forms": "dukkhī",
+  "grammar_ru": "прил. dukkhī, м. р. ед. ч. к nāgo (не болезнь)",
+  "ru_from_pali": "И тот наг увидел Благословенного вошедшим; увидев, испытывающий боль-дискомфорт, удручённый, задымил.",
+  "en_swap": "When the dragon saw that the Buddha had entered, he was in discomfort and displeased and emitted smoke.",
+  "en_from_pali": "",
+  "register": "боль-дискомфорт",
+  "flag": "Sujato «displeased» передаёт dukkhī dummano одним словом"
+ },
+ {
+  "id": "pli-tv-kd1:15.4.2",
+  "dukkha_forms": "",
+  "grammar_ru": "нет dukkha",
+  "ru_from_pali": "И тот наг, не вынося пренебрежения, запылал.",
+  "en_swap": "The dragon, being unable to contain his rage, emitted flames.",
+  "en_from_pali": "",
+  "register": "боль-дискомфорт",
+  "flag": "нет dukkha в строке"
+ },
+ {
+  "id": "pli-tv-kd6:26.8.3",
+  "dukkha_forms": "dukkhaṃ",
+  "grammar_ru": "сущ., вин. п. ед. ч. (первая из четырёх истин)",
+  "ru_from_pali": "Когда Благословенный узнал, что ум Велаттхи Каччаны готов, мягок, свободен от помех, воодушевлён, ясен, тогда изложил то наставление в Дхамме, что свойственно буддам: боль, возникновение, устранение, путь. Подобно тому как чистая ткань без пятен как следует приняла бы краску,",
+  "en_swap": "When the Buddha knew that his mind was ready, supple, without hindrances, joyful, and confident, he revealed the teaching unique to the Buddhas: pain, its origin, its end, and the path.",
+  "en_from_pali": "",
+  "register": "боль",
+  "flag": ""
+ },
+ {
+  "id": "pli-tv-kd6:31.12.2",
+  "dukkha_forms": "dukkhaṃ",
+  "grammar_ru": "сущ., вин. п. ед. ч. (первая из четырёх истин)",
+  "ru_from_pali": "Беседу о даянии, беседу о нравственности, беседу о небесах; изложил вред, низменность, загрязнённость желаний, пользу в отречении. Когда Благословенный узнал, что ум полководца Сихи готов, мягок, свободен от помех, воодушевлён, ясен, тогда изложил то наставление в Дхамме, что свойственно буддам: боль, возникновение, устранение, путь. Подобно тому как чистая ткань без пятен как следует приняла бы краску, так у полководца Сихи на том же месте возникло незапятнанное, чистое око Дхаммы: «Всё, что имеет природу возникновения, всё имеет природу устранения». Тогда полководец Сиха, увидевший Дхамму, достигший Дхаммы, познавший Дхамму, погрузившийся в Дхамму, переправившийся через сомнение, избавившийся от неуверенности, обретший уверенность,",
+  "en_swap": "on generosity, morality, and heaven; on the downside, degradation, and defilement of worldly pleasures; and he revealed the benefits of renunciation. When the Buddha knew that his mind was ready, supple, without hindrances, joyful, and confident, he revealed the teaching unique to the Buddhas: pain, its origin, its end, and the path. And just as a clean and stainless cloth absorbs dye properly, so too, while he was sitting right there, Sīha experienced the stainless vision of the Truth: “Anything that has a beginning has an end.” He had seen the Truth, had reached, understood, and penetrated it. He had gone beyond doubt and uncertainty, had attained to confidence, and had become independent of others in the Teacher’s instruction.",
+  "en_from_pali": "",
+  "register": "боль",
+  "flag": ""
+ },
+ {
+  "id": "pli-tv-kd6:34.13.5",
+  "dukkha_forms": "dukkhaṃ",
+  "grammar_ru": "сущ., вин. п. ед. ч. (первая из четырёх истин)",
+  "ru_from_pali": "Беседу о даянии, беседу о нравственности, беседу о небесах; изложил вред, низменность, загрязнённость желаний, пользу в отречении. Когда Благословенный узнал, что ум домохозяина Мендаки готов, мягок, свободен от помех, воодушевлён, ясен, тогда излагает то наставление в Дхамме, что свойственно буддам: боль, возникновение, устранение, путь. Подобно тому как чистая ткань без пятен как следует приняла бы краску, так у домохозяина Мендаки на том же месте возникло незапятнанное, чистое око Дхаммы: «Всё, что имеет природу возникновения, всё имеет природу устранения». Тогда домохозяин Мендака, увидевший Дхамму, достигший Дхаммы, познавший Дхамму, погрузившийся в Дхамму, переправившийся через сомнение, избавившийся от неуверенности, обретший уверенность,",
+  "en_swap": "on generosity, morality, and heaven; on the downside, degradation, and defilement of worldly pleasures; and he revealed the benefits of renunciation. When the Buddha knew that his mind was ready, supple, without hindrances, joyful, and confident, he revealed the teaching unique to the Buddhas: pain, its origin, its end, and the path. And just as a clean and stainless cloth absorbs dye properly, so too, while he was sitting right there, Meṇḍaka experienced the stainless vision of the Truth: “Anything that has a beginning has an end.” He had seen the Truth, had reached, understood, and penetrated it. He had gone beyond doubt and uncertainty, had attained to confidence, and had become independent of others in the Teacher’s instruction.",
+  "en_from_pali": "",
+  "register": "боль",
+  "flag": "в Pali опечатка nirodhammanti (= nirodhadhammanti), pakāseti вместо pakāsesi"
+ },
+ {
+  "id": "pli-tv-kd6:34.15.3",
+  "dukkha_forms": "dukkhaṃ",
+  "grammar_ru": "сущ., вин. п. ед. ч. (первая из четырёх истин)",
+  "ru_from_pali": "Беседу о даянии, беседу о нравственности, беседу о небесах; изложил вред, низменность, загрязнённость желаний, пользу в отречении. Когда Благословенный узнал, что их умы готовы, мягки, свободны от помех, воодушевлены, ясны, тогда изложил то наставление в Дхамме, что свойственно буддам: боль, возникновение, устранение, путь. Подобно тому как чистая ткань без пятен как следует приняла бы краску, так у них на том же месте возникло незапятнанное, чистое око Дхаммы: «Всё, что имеет природу возникновения, всё имеет природу устранения». Они, увидевшие Дхамму, достигшие Дхаммы, познавшие Дхамму, погрузившиеся в Дхамму, переправившиеся через сомнение, избавившиеся от неуверенности, обретшие уверенность,",
+  "en_swap": "just as he had done to Meṇḍaka. They, too, experienced the stainless vision of the Truth,",
+  "en_from_pali": "",
+  "register": "боль",
+  "flag": "EN сокращён («just as he had done to Meṇḍaka»), слова для dukkha в нём нет"
+ },
+ {
+  "id": "pli-tv-kd6:36.5.4",
+  "dukkha_forms": "dukkhaṃ",
+  "grammar_ru": "сущ., вин. п. ед. ч. (первая из четырёх истин)",
+  "ru_from_pali": "Беседу о даянии, беседу о нравственности, беседу о небесах; изложил вред, низменность, загрязнённость желаний, пользу в отречении. Когда Благословенный узнал, что ум малла Роджи готов, мягок, свободен от помех, воодушевлён, ясен, тогда изложил то наставление в Дхамме, что свойственно буддам: боль, возникновение, устранение, путь. Подобно тому как чистая ткань без пятен как следует приняла бы краску, так у малла Роджи на том же месте возникло незапятнанное, чистое око Дхаммы: «Всё, что имеет природу возникновения, всё имеет природу устранения». Тогда малл Роджа, увидевший Дхамму, достигший Дхаммы, познавший Дхамму, погрузившийся в Дхамму, переправившийся через сомнение, избавившийся от неуверенности, обретший уверенность,",
+  "en_swap": "on generosity, morality, and heaven; on the downside, degradation, and defilement of worldly pleasures; and he revealed the benefits of renunciation. When the Buddha knew that his mind was ready, supple, without hindrances, joyful, and confident, he revealed the teaching unique to the Buddhas: pain, its origin, its end, and the path. And just as a clean and stainless cloth absorbs dye properly, so too, while he was sitting right there, Roja experienced the stainless vision of the Truth: “Anything that has a beginning has an end.” He had seen the Truth, had reached, understood, and penetrated it. He had gone beyond doubt and uncertainty, had attained to confidence, and had become independent of others in the Teacher’s instruction.",
+  "en_from_pali": "",
+  "register": "боль",
+  "flag": ""
+ }
+]

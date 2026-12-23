@@ -1,0 +1,362 @@
+[
+ {
+  "id": "sn12.41:7.1",
+  "en_words": "pain",
+  "en_swap": "Anyone who consumes beer, wine, and liquor intoxicants brims with fear and enmity both in this life and in lives to come, and experiences mental pain and sadness. That fear and enmity is quelled for anyone who refrains from beer, wine, and liquor intoxicants.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "snp1.9:22.4",
+  "en_words": "suffering",
+  "en_swap": "you’re released from all pain.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn38.4:2.4",
+  "en_words": "",
+  "en_swap": "“There is.” …",
+  "register": "pain",
+  "fits": null,
+  "flag": "merged: English '“There is.” …' has no word for dukkha"
+ },
+ {
+  "id": "sn35.163:1.9",
+  "en_words": "painful, suffering",
+  "en_swap": "The pleasant, painful, or neutral feeling that arises dependent on eye contact is also liable to pain; you should give up desire for it.",
+  "register": "pain",
+  "fits": true,
+  "flag": "attribute 'painful' kept; predicate 'suffering' -> liable to pain"
+ },
+ {
+  "id": "sn23.15:1.3",
+  "en_words": "suffering",
+  "en_swap": "“Sir, they speak of ‘pain’.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.104:3.3",
+  "en_words": "suffering",
+  "en_swap": "But they really understand: ‘This is pain’ …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "pli-tv-bu-vb-pj4:9.3.90",
+  "en_words": "suffering",
+  "en_swap": "which would have led to their harm and pain for a long time.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn12.60:6.13",
+  "en_words": "suffering",
+  "en_swap": "That is how this entire mass of pain ceases.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "ud6.6:15.2",
+  "en_words": "pain",
+  "en_swap": "“Pleasure and pain are made by another, and the self and the cosmos.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn47.13:1.2",
+  "en_words": "suffering",
+  "en_swap": "At that time Venerable Sāriputta was staying in the Magadhan lands near the little village of Nālaka, and he was sick, in pain, gravely ill.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhita"
+ },
+ {
+  "id": "an4.198:14.4",
+  "en_words": "suffering",
+  "en_swap": "They truly understand: ‘This is pain’ … ‘This is the origin of pain’ … ‘This is the cessation of pain’ … ‘This is the practice that leads to the cessation of pain’.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an6.142:1.3",
+  "en_words": "suffering, suffering",
+  "en_swap": "The perception of impermanence, the perception of pain in impermanence, the perception of not-self in what is liable to pain, the perception of giving up, the perception of fading away, and the perception of cessation.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhasaññā compound -> pain; dukkhe (adjective, locative) -> 'what is liable to pain'"
+ },
+ {
+  "id": "an4.186:6.8",
+  "en_words": "suffering",
+  "en_swap": "They’ve heard: ‘This is the origin of pain’ …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.60:5.2",
+  "en_words": "pain",
+  "en_swap": "But because form is pleasurable—soaked and steeped in pleasure and not steeped in pain—sentient beings are aroused by it.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "snp2.6:10.4",
+  "en_words": "suffering",
+  "en_swap": "you’ll make an end of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn36.5:1.5",
+  "en_words": "",
+  "en_swap": "When a mendicant has seen these three feelings in this way,",
+  "register": "pain",
+  "fits": null,
+  "flag": "English collapsed: no word for dukkhato/dukkhā vedanā"
+ },
+ {
+  "id": "ud1.3:3.11",
+  "en_words": "pain",
+  "en_swap": "When rebirth ceases, old age and death, sorrow, lamentation, pain, sadness, and distress cease.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an7.54:2.7",
+  "en_words": "pain, suffering",
+  "en_swap": "And so their views grow. They’re not freed from rebirth, old age, and death, from sorrow, lamentation, pain, sadness, and distress. They’re not freed from pain, I say.",
+  "register": "pain",
+  "fits": true,
+  "flag": "list 'pain' already right"
+ },
+ {
+  "id": "sn12.24:21.15",
+  "en_words": "pain",
+  "en_swap": "When rebirth ceases, old age and death, sorrow, lamentation, pain, sadness, and distress cease.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn36.6:1.25",
+  "en_words": "pain, suffering",
+  "en_swap": "They’re called an unlearned ordinary person who is attached to rebirth, old age, and death, to sorrow, lamentation, pain, sadness, and distress. They are attached to pain, I say.",
+  "register": "pain",
+  "fits": true,
+  "flag": "list 'pain' already right"
+ },
+ {
+  "id": "sn35.81:2.10",
+  "en_words": "",
+  "en_swap": "Ear … Nose … Tongue … Body … Mind …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English abbreviated: 'mano dukkho' has no English word"
+ },
+ {
+  "id": "pli-tv-bu-vb-pc68:1.34",
+  "en_words": "suffering",
+  "en_swap": "I have said that the enjoyment provided by worldly pleasures is small, whereas they are liable to much pain and discomfort, and the trouble with them is huge, and so their drawbacks are greater.",
+  "register": "mixed",
+  "fits": true,
+  "flag": "bahuvrīhi bahudukkhā recast per rule (owner: «многоболезненны-дискомфортны»); trouble = upāyāsa kept"
+ },
+ {
+  "id": "pli-tv-bu-vb-pj1:5.10.7",
+  "en_words": "",
+  "en_swap": "But look at you now.",
+  "register": "pain",
+  "fits": null,
+  "flag": "English 'But look at you now.' has no word for dukkhī"
+ },
+ {
+  "id": "an10.27:17.6",
+  "en_words": "",
+  "en_swap": "The eight worldly conditions. …",
+  "register": "pain",
+  "fits": null,
+  "flag": "merged: English covers other lines"
+ },
+ {
+  "id": "sn12.51:4.2",
+  "en_words": "suffering",
+  "en_swap": "This is called a mendicant who is practicing for the complete ending of pain, for the cessation of old age and death.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "pli-tv-kd1:6.25.2",
+  "en_words": "suffering",
+  "en_swap": "I knew that this noble truth of the end of pain should be fully experienced. Vision, knowledge, wisdom, understanding, and light arose in me regarding things I had never heard before.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn36.5:2.1",
+  "en_words": "pain",
+  "en_swap": "A mendicant who sees pleasure as pain,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.88:2.9",
+  "en_words": "suffering",
+  "en_swap": "Relishing is the origin of pain, I say.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.218:4.1",
+  "en_words": "",
+  "en_swap": "And what are the four kinds of corruption and failure of verbal action? …",
+  "register": "pain",
+  "fits": null,
+  "flag": "English abbreviated: dukkhudrayā dukkhavipākā not rendered"
+ },
+ {
+  "id": "ud4.1:16.1",
+  "en_words": "suffering",
+  "en_swap": "Furthermore, a mendicant is wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn14.36:1.5",
+  "en_words": "suffering",
+  "en_swap": "The arising, continuation, and manifestation and regeneration of the air element is the arising of pain, the continuation of diseases, and the manifestation of old age and death.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an10.95:9.4",
+  "en_words": "suffering",
+  "en_swap": "That would be for his lasting harm and pain.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn51.3:1.1",
+  "en_words": "suffering",
+  "en_swap": "“Mendicants, when these four bases of psychic power are developed and cultivated they are noble and emancipating, and bring one who practices them to the complete ending of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn36.3:1.5",
+  "en_words": "suffering",
+  "en_swap": "When a mendicant has given up these underlying tendencies, they’re called a mendicant without underlying tendencies, who sees rightly, has cut off craving, cast off the fetters, and by rightly comprehending conceit has made an end of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhāya vedanāya has no English word in this line; only dukkhassa anta swapped"
+ },
+ {
+  "id": "sn22.104:1.15",
+  "en_words": "suffering",
+  "en_swap": "And what is the practice that leads to the cessation of pain?",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "pli-tv-bu-vb-pj1:1.6.4",
+  "en_words": "pain",
+  "en_swap": "‘There I had such a name, such a family, such an appearance, such food, such an experience of pleasure and pain, and such a lifespan.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an4.194:2.1",
+  "en_words": "pain",
+  "en_swap": "“Byagghapajjas, these four factors of trying to be pure have been rightly explained by the Blessed One, who knows and sees, the perfected one, the fully awakened Buddha. They are in order to purify sentient beings, to get past sorrow and crying, to make an end of pain and sadness, to discover the system, and to realize extinguishment.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.150:1.14",
+  "en_words": "suffering, pain",
+  "en_swap": "“But by not grasping what’s impermanent, liable to pain, and perishable, would pleasure and pain arise in oneself?”",
+  "register": "pain",
+  "fits": true,
+  "flag": "predicate adjective -> liable to pain; 'pain' in sukhadukkha already right"
+ },
+ {
+  "id": "sn48.36:3.3",
+  "en_words": "pain",
+  "en_swap": "This is called the faculty of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn37.3:1.13",
+  "en_words": "suffering",
+  "en_swap": "These are the five kinds of pain that particularly apply to ladies. They’re undergone by ladies and not by men.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an7.47:6.4",
+  "en_words": "suffering",
+  "en_swap": "Even before kindling the sacrificial fire and raising the sacrificial post one raises this second unskillful verbal knife which ripens painfully and has painful results.",
+  "register": "pain",
+  "fits": true,
+  "flag": "bahuvrīhi dukkhudraya / dukkhavipāka recast per rule"
+ },
+ {
+  "id": "an5.50:14.3",
+  "en_words": "",
+  "en_swap": "When they know that you’re sad,",
+  "register": "pain",
+  "fits": null,
+  "flag": "'sad' collapses socantaṃ and dukkhitaṃ; no separate word for dukkhita"
+ },
+ {
+  "id": "pli-tv-kd6:29.1.9",
+  "en_words": "suffering",
+  "en_swap": "the noble truth of the path leading to the end of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "ud1.10:8.10",
+  "en_words": "suffering",
+  "en_swap": "Just this is the end of pain.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "an5.140:12.2",
+  "en_words": "pain",
+  "en_swap": "It’s when a mendicant endures cold, heat, hunger, and thirst; the touch of flies, mosquitoes, wind, sun, and reptiles; rude and unwelcome criticism; and puts up with physical pain—sharp, severe, acute, unpleasant, disagreeable, and life-threatening.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ }
+]

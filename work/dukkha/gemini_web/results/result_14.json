@@ -1,0 +1,30 @@
+[
+  {
+    "id": "sn36.8:6.9",
+    "field": "en_term",
+    "now": "painful, neither painful nor pleasant",
+    "fix": "painful, painful, neither painful nor pleasant, neither painful nor pleasant",
+    "why": "Four dukkha words are listed in words; one label per word is required in order."
+  },
+  {
+    "id": "sn36.8:6.9",
+    "field": "ru_term",
+    "now": "болезненное, ни болезненное ни приятное",
+    "fix": "болезненное, болезненном, ни болезненное ни приятное, ни болезненном ни приятном",
+    "why": "Four dukkha words (nom. and loc. forms) are listed in words; one label per word in matching case is required."
+  },
+  {
+    "id": "sn4.21:2.10",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English)."
+  },
+  {
+    "id": "sn4.21:2.10",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны')."
+  }
+]

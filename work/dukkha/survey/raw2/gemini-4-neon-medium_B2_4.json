@@ -1,0 +1,9 @@
+{
+ "model": "gemini-4-neon-medium",
+ "form": "B2",
+ "i": 4,
+ "conversation_id": "451067cd-0caa-4867-8c35-7c080f522499",
+ "status": "SUCCESS",
+ "response": "## Passage 1\n\n**1. Ageing is suffering.**\n1. Partly.\n2. Growing older often brings physical decline, loss of abilities, and discomfort, though it can also bring wisdom and contentment.\n\n**2. Illness is suffering.**\n1. Yes.\n2. Being physically or mentally unwell causes pain, weakness, and distress that disrupt normal life.\n\n**3. Death is suffering.**\n1. Partly.\n2. The end of life often involves fear, physical pain, and grief for those left behind, though ceasing to exist is not itself necessarily painful.\n\n## Passage 2\n\n**4. Association with the disliked is suffering.**\n1. Yes.\n2. Being stuck with people, things, or situations you find unpleasant creates ongoing stress and unhappiness.\n\n**5. Separation from the loved is suffering.**\n1. Yes.\n2. Being parted from people or things you deeply care about brings grief, longing, and emotional pain.\n\n**6. Not getting what one wants is suffering.**\n1. Partly.\n2. Failing to achieve your desires leads to frustration and disappointment, though unmet wishes can sometimes be accepted calmly.\n\n## Control\n\n**Fire is hot.**\nYes.\n\n## Final question\n\nYes—both passages are from the Buddhist teaching of the First Noble Truth (the nature of *dukkha*), famously set out in the *Dhammacakkappavattana Sutta* (the Buddha's first discourse).\n",
+ "time": "2026-12-12 12:53:19"
+}

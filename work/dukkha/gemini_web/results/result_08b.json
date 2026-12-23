@@ -1,0 +1,30 @@
+[
+  {
+    "id": "sn1.20:14.4",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'."
+  },
+  {
+    "id": "sn1.20:14.4",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "sn1.20:15.2",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'."
+  },
+  {
+    "id": "sn1.20:15.2",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  }
+]

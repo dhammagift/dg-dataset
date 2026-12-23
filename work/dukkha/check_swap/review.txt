@@ -1,0 +1,592 @@
+## pli-tv-bu-vb-pj1:5.10.4 [wrong_form] dups=0
+PALI: So teneva kukkuccena tena vippaṭisārena kiso ahosi lūkho dubbaṇṇo uppaṇḍuppaṇḍukajāto dhamanisanthatagatto antomano līnamano dukkhī dummano vippaṭisārī pajjhāyi.
+BEF: And because of his anxiety and remorse, he became thin, haggard, and pale, with veins protruding all over his body. He became sad, sluggish, miserable, and depressed, weighed down by remorse.
+AFT: And because of his anxiety and remorse, he became thin, haggard, and pale, with veins protruding all over his body. He became sad, sluggish, and depressed, experiencing pain and weighed down by remorse.
+NOW: sad, sluggish, and depressed, experiencing pain and weighed down by remorse
+FIX: sad, sluggish, uncomfortable, and depressed, weighed down by remorse
+WHY: dukkhī dummano here is mild (remorse), so it should be "uncomfortable" at the translator's word position ("miserable"). The after text drops that word and adds a clause, which is also an extra change.
+
+## pli-tv-bu-vb-ss5:1.4.2 [wrong_form] dups=0
+PALI: “evaṁ duggato hotu ayyo udāyī, evaṁ dukkhito hotu ayyo udāyī, evaṁ mā sukhaṁ labhatu ayyo udāyī, yathā me kumārikā duggatā dukkhitā na sukhaṁ labhati pāpikāya sassuyā pāpakena sasurena pāpakena sāmikenā”ti.
+BEF: “May Venerable Udāyī be miserable and unhappy, just as my girl is miserable and unhappy because of her nasty mother-in-law, father-in-law, and husband.”
+AFT: “May Venerable Udāyī be uncomfortable and unhappy, just as my girl is uncomfortable and unhappy because of her nasty mother-in-law, father-in-law, and husband.”
+NOW: be uncomfortable and unhappy, just as my girl is uncomfortable and unhappy
+FIX: be miserable and uncomfortable, just as my girl is miserable and uncomfortable
+WHY: In the Pali "miserable" is duggato / duggatā and "unhappy" is dukkhito / dukkhitā. The after text changed the word for duggata and left the dukkhita word as "unhappy".
+
+## pli-tv-kd14:14.3.10 [missed] dups=0
+PALI: Yo hoti vivādo bahujanāhitāya bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṁ.
+BEF: Disputes are unbeneficial and a cause of unhappiness for humanity; they’re harmful, detrimental, and a cause of suffering for gods and humans.
+AFT: Disputes are unbeneficial and a cause of unhappiness for humanity; they’re harmful, detrimental, and a cause of pain for gods and humans.
+NOW: a cause of unhappiness for humanity
+FIX: a cause of unpleasantness for humanity
+WHY: bahujanāsukhāya is a-sukha, so it is a sukha word still rendered "unhappiness" and needs the pleasure/comfort swap.
+
+## pli-tv-kd14:14.3.21 [missed] dups=0
+PALI: Yo hoti vivādo bahujanāhitāya bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṁ.
+BEF: Disputes are unbeneficial and a cause of unhappiness for humanity; they’re harmful, detrimental, and a cause of suffering for gods and humans.
+AFT: Disputes are unbeneficial and a cause of unhappiness for humanity; they’re harmful, detrimental, and a cause of pain for gods and humans.
+NOW: a cause of unhappiness for humanity
+FIX: a cause of unpleasantness for humanity
+WHY: bahujanāsukhāya is a-sukha, so it is a sukha word still rendered "unhappiness".
+
+## pli-tv-kd14:14.5.10 [missed] dups=0
+PALI: Yo hoti anuvādo bahujanāhitāya bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṁ.
+BEF: Accusations are unbeneficial and a cause of unhappiness for humanity; they’re harmful, detrimental, and a cause of suffering for gods and humans.
+AFT: Accusations are unbeneficial and a cause of unhappiness for humanity; they’re harmful, detrimental, and a cause of pain for gods and humans.
+NOW: a cause of unhappiness for humanity
+FIX: a cause of unpleasantness for humanity
+WHY: bahujanāsukhāya is a-sukha, so it is a sukha word still rendered "unhappiness".
+
+## pli-tv-kd14:14.5.21 [missed] dups=0
+PALI: Yo hoti anuvādo bahujanāhitāya bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṁ.
+BEF: Accusations are unbeneficial and a cause of unhappiness for humanity; they’re harmful, detrimental, and a cause of suffering for gods and humans.
+AFT: Accusations are unbeneficial and a cause of unhappiness for humanity; they’re harmful, detrimental, and a cause of pain for gods and humans.
+NOW: a cause of unhappiness for humanity
+FIX: a cause of unpleasantness for humanity
+WHY: bahujanāsukhāya is a-sukha, so it is a sukha word still rendered "unhappiness".
+
+## pli-tv-kd8:16.3.2 [wrong_form] dups=0
+PALI: dukkhaṁ supati, dukkhaṁ paṭibujjhati, pāpakaṁ supinaṁ passati, devatā na rakkhanti, asuci muccati.
+BEF: you don’t sleep well; you wake up feeling miserable; you have nightmares; the gods don’t guard you; and you emit semen.
+AFT: you sleep uncomfortably; you wake up uncomfortably; you have nightmares; the gods don’t guard you; and you emit semen.
+NOW: you sleep uncomfortably; you wake up uncomfortably
+FIX: you sleep uncomfortably; you wake up uncomfortably
+WHY: Not a problem in form, but the translator's 'sleep well' was rendered as sukha-less 'don't sleep well'. Dukkhaṁ supati = 'sleep uncomfortably' is correct; no change needed (ignore).
+
+## pli-tv-pvr3:38.2 [grammar] dups=0
+PALI: Visibbe dukkhitāya ca;
+BEF: Should she unstitch, and with suffering;
+AFT: Should she unstitch, and with one experiencing pain;
+NOW: and with one experiencing pain
+FIX: and with pain
+WHY: dukkhitāya is feminine instrumental/genitive 'one in pain'. 'with one experiencing pain' is awkward and adds 'one'. Use 'and with a woman experiencing pain' or recast minimally.
+
+## an10.143:1.3 [wrong_form] dups=1
+PALI: katamo ca, bhikkhave, dukkhudrayo dhammo?
+BEF: And what is the principle whose outcome is suffering?
+AFT: And what is the principle whose outcome is painful?
+NOW: whose outcome is painful
+FIX: with a painful outcome
+WHY: dukkhudrayo is a bahuvrīhi: 'whose outcome is painful' is ungrammatical/odd. 'the principle that has a painful outcome'.
+
+## an10.143:1.5 [wrong_form] dups=1
+PALI: ayaṁ vuccati, bhikkhave, dukkhudrayo dhammo.
+BEF: This is the principle whose outcome is suffering.
+AFT: This is the principle whose outcome is painful.
+NOW: whose outcome is painful
+FIX: that has a painful outcome
+WHY: same: bahuvrīhi, 'whose outcome is painful' is odd.
+
+## an10.143:0.3 [wrong_form] dups=1
+PALI: Dukkhudrayasutta
+BEF: With Suffering as Outcome
+AFT: With Pain as Outcome
+NOW: With Pain as Outcome
+FIX: With a Painful Outcome
+WHY: dukkhudraya is a bahuvrīhi, adjectival; rule says 'with a painful outcome'.
+
+## an10.144:0.3 [wrong_form] dups=0
+PALI: Dukkhavipākasutta
+BEF: Result in Suffering
+AFT: Result in Pain
+NOW: Result in Pain
+FIX: With a Painful Result
+WHY: dukkhavipāka is adjectival bahuvrīhi: 'has a painful result', not 'results in pain'.
+
+## an10.104:1.2 [grammar] dups=0
+PALI: yañca kāyakammaṁ yathādiṭṭhi samattaṁ samādinnaṁ yañca vacīkammaṁ yañca manokammaṁ yathādiṭṭhi samattaṁ samādinnaṁ yā ca cetanā yā ca patthanā yo ca paṇidhi ye ca saṅkhārā, sabbe te dhammā aniṭṭhāya akantāya amanāpāya ahitāya dukkhāya saṁvattanti.
+BEF: Whatever bodily, verbal, or mental deeds they undertake in line with that view, their intentions, aims, wishes, and choices all lead to what is unlikable, undesirable, disagreeable, harmful, and suffering.
+AFT: Whatever bodily, verbal, or mental deeds they undertake in line with that view, their intentions, aims, wishes, and choices all lead to what is unlikable, undesirable, disagreeable, harmful, and to pain.
+NOW: harmful, and to pain
+FIX: harmful, and painful
+WHY: 'and to pain' inserts an extra word; the translator's construction ('and suffering') should become 'and painful'/'and pain'.
+
+## an10.104:2.5 [grammar] dups=0
+PALI: yañca manokammaṁ yathādiṭṭhi samattaṁ samādinnaṁ yā ca cetanā yā ca patthanā yo ca paṇidhi ye ca saṅkhārā, sabbe te dhammā aniṭṭhāya akantāya amanāpāya ahitāya dukkhāya saṁvattanti.
+BEF: Whatever bodily, verbal, or mental deeds they undertake in line with that view, their intentions, aims, wishes, and choices all lead to what is unlikable, undesirable, disagreeable, harmful, and suffering.
+AFT: Whatever bodily, verbal, or mental deeds they undertake in line with that view, their intentions, aims, wishes, and choices all lead to what is unlikable, undesirable, disagreeable, harmful, and to pain.
+NOW: harmful, and to pain
+FIX: harmful, and painful
+WHY: same: added 'to'.
+
+## an10.17:1.2 [extra_change] dups=3
+PALI: Dukkhaṁ, bhikkhave, anātho viharati.
+BEF: Living without a protector is suffering.
+AFT: One without a protector lives uncomfortably.
+NOW: One without a protector lives uncomfortably.
+FIX: Living without a protector is uncomfortable.
+WHY: Pali dukkhaṁ is predicate of the experience of living; keep translator's construction, 'painful' or 'uncomfortable'. The recast is unnecessary.
+
+## an10.65:2.2 [wrong_form] dups=0
+PALI: “Abhinibbatti kho, āvuso, dukkhā, anabhinibbatti sukhā.
+BEF: “Rebirth is suffering, reverend, no rebirth is happiness.
+AFT: “Rebirth is liable to pain, reverend, no rebirth is pleasant.
+NOW: no rebirth is pleasant
+FIX: no rebirth is pleasant
+WHY: ok (ignore)
+
+## an10.66:2.2 [wrong_form] dups=0
+PALI: “Anabhirati kho, āvuso, imasmiṁ dhammavinaye dukkhā, abhirati sukhā.
+BEF: “Reverend, in this teaching and training dissatisfaction is suffering and satisfaction is happiness.
+AFT: “Reverend, in this teaching and training dissatisfaction is painful and satisfaction is pleasant.
+NOW: dissatisfaction is painful and satisfaction is pleasant
+FIX: dissatisfaction is painful and satisfaction is pleasant
+WHY: ok (ignore)
+
+## an10.81:2.11 [wrong_form] dups=0
+PALI: dukkhehi kho, vāhana …
+BEF: suffering …
+AFT: pain …
+NOW: pain …
+FIX: pains …
+WHY: dukkhehi is plural; rule says number follows the Pali (only dukkhassa singular is stated). Plural here.
+
+## an11.23:1.1 [wrong_form] dups=0
+PALI: abhabbo cakkhusmiṁ dukkhānupassī viharituṁ…
+BEF: … meditate observing suffering …
+AFT: … meditate observing pain …
+NOW: observing pain
+FIX: observing what's liable to pain
+WHY: dukkhānupassī is on the eye (cakkhusmiṁ): the eye is seen as liable to pain, not abstract pain; an alternative is acceptable, but at least 'observing pain in the eye'. Low confidence.
+
+## an1.471:1.1 [wrong_form] dups=0
+PALI: dukkhe anattasaññaṁ bhāveti …
+BEF: the perception of not-self in suffering …
+AFT: the perception of not-self in what’s liable to pain …
+NOW: not-self in what’s liable to pain
+FIX: not-self in what’s liable to pain
+WHY: ok (ignore)
+
+## an3.11:1.1 [extra_change] dups=0
+PALI: “Tīhi, bhikkhave, dhammehi samannāgato ñāto bhikkhu bahujanaahitāya paṭipanno hoti bahujanadukkhāya, bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṁ.
+BEF: “Mendicants, a well-known mendicant with three qualities is acting for the detriment and unhappiness of the people, against the people, for the harm, detriment, and suffering of gods and humans.
+AFT: “Mendicants, a well-known mendicant with three qualities is acting for the detriment and pain of the people, against the people, for the harm, detriment, and pain of gods and humans.
+NOW: detriment and pain of the people
+FIX: detriment and pain of the people
+WHY: bahujanadukkhāya is a compound; 'pain' acceptable. Translator 'unhappiness' rendered sukha/dukkha; ok (ignore).
+
+## an5.48:7.3 [wrong_form] dups=1
+PALI: Socantamenaṁ dukhitaṁ viditvā,
+BEF: When they know that you’re sad,
+AFT: When they know that you’re experiencing pain,
+NOW: you’re experiencing pain,
+FIX: you’re uncomfortable,
+WHY: dukkhita here is the mild case (grief, sympathy), where the rule gives "uncomfortable". The translator's "sad" is replaced, and "experiencing pain" is too strong.
+
+## an5.49:2.4 [wrong_form] dups=0
+PALI: Evaṁ vutte, rājā pasenadi kosalo dukkhī dummano pattakkhandho adhomukho pajjhāyanto appaṭibhāno nisīdi.
+BEF: When this was said, King Pasenadi was miserable and sad. He sat with his shoulders drooping, downcast, depressed, with nothing to say.
+AFT: When this was said, King Pasenadi was experiencing pain and was sad. He sat with his shoulders drooping, downcast, depressed, with nothing to say.
+NOW: was experiencing pain and was sad
+FIX: was uncomfortable and sad
+WHY: The rule is dukkhī dummano → "uncomfortable and sad".
+
+## an5.88:1.1 [missed] dups=0
+PALI: “Pañcahi, bhikkhave, dhammehi samannāgato thero bhikkhu bahujanaahitāya paṭipanno hoti bahujanaasukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṁ.
+BEF: “Mendicants, a senior mendicant who has five qualities is acting for the detriment and unhappiness of the people, against the people, for the harm, detriment, and suffering of of gods and humans.
+AFT: “Mendicants, a senior mendicant who has five qualities is acting for the detriment and unhappiness of the people, against the people, for the harm, detriment, and pain of of gods and humans.
+NOW: detriment and unhappiness of the people
+FIX: detriment and unpleasantness of the people
+WHY: "unhappiness" renders asukhāya (a sukha word). It sits next to dukkhāya "pain", so it should take the pain register.
+
+## an5.88:2.8 [missed] dups=0
+PALI: Imehi kho, bhikkhave, pañcahi dhammehi samannāgato thero bhikkhu bahujanaahitāya paṭipanno hoti bahujanaasukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṁ.
+BEF: A senior mendicant who possesses these five qualities is acting for the detriment and unhappiness of the people, against the people, for the harm, detriment, and suffering of gods and humans.
+AFT: A senior mendicant who possesses these five qualities is acting for the detriment and unhappiness of the people, against the people, for the harm, detriment, and pain of gods and humans.
+NOW: detriment and unhappiness of the people
+FIX: detriment and unpleasantness of the people
+WHY: "unhappiness" renders asukhāya (a sukha word). It sits next to dukkhāya "pain", so it should take the pain register.
+
+## an6.36:1.5 [missed] dups=0
+PALI: Yo so, bhikkhave, bhikkhu satthari agāravo viharati appatisso, dhamme agāravo viharati appatisso, saṅghe agāravo viharati appatisso, sikkhāya na paripūrakārī so saṅghe vivādaṁ janeti, yo hoti vivādo bahujanāhitāya bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṁ.
+BEF: They create a dispute in the Saṅgha, which is for the detriment and unhappiness of the people, against the people, for the harm, detriment, and suffering of gods and humans.
+AFT: They create a dispute in the Saṅgha, which is for the detriment and unhappiness of the people, against the people, for the harm, detriment, and pain of gods and humans.
+NOW: detriment and unhappiness of the people
+FIX: detriment and unpleasantness of the people
+WHY: "unhappiness" renders asukhāya (a sukha word). It sits next to dukkhāya "pain", so it should take the pain register.
+
+## an6.36:2.7 [missed] dups=0
+PALI: Yo so, bhikkhave, bhikkhu satthari agāravo viharati appatisso, dhamme … saṅghe agāravo viharati appatisso, sikkhāya na paripūrakārī, so saṅghe vivādaṁ janeti, yo hoti vivādo bahujanāhitāya bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṁ.
+BEF: They create a dispute in the Saṅgha, which is for the detriment and unhappiness of the people, against the people, for the harm, detriment, and suffering of gods and humans.
+AFT: They create a dispute in the Saṅgha, which is for the detriment and unhappiness of the people, against the people, for the harm, detriment, and pain of gods and humans.
+NOW: detriment and unhappiness of the people
+FIX: detriment and unpleasantness of the people
+WHY: "unhappiness" renders asukhāya (a sukha word). It sits next to dukkhāya "pain", so it should take the pain register.
+
+## an6.63:44.2 [wrong_form] dups=0
+PALI: Dukkhaṁ, bhikkhave, veditabbaṁ, dukkhassa nidānasambhavo veditabbo, dukkhassa vemattatā veditabbā, dukkhassa vipāko veditabbo, dukkhanirodho veditabbo, dukkhanirodhagāminī paṭipadā veditabbāti.
+BEF: ‘Suffering should be known. And its source, diversity, result, cessation, and the practice that leads to its cessation should be known.’
+AFT: ‘Pain should be known. And its source, diversity, result, cessation, and the practice that leads to its cessation should be known.’
+NOW: ‘Pain should be known. And its source
+FIX: ‘Pain and discomfort should be known. And their source
+WHY: This is the same AN 6.63 analysis of dukkha as a whole (dukkhassa nidāna / vemattatā / vipāka). Lines 7.1 and 39.1 use "pain and discomfort"; this line should match them.
+
+## an7.61:13.5 [missed] dups=0
+PALI: So sabbaṁ dhammaṁ abhijānāti, sabbaṁ dhammaṁ abhiññāya sabbaṁ dhammaṁ parijānāti. Sabbaṁ dhammaṁ pariññāya yaṁ kiñci vedanaṁ vediyati sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā.
+BEF: they directly know all things. Directly knowing all things, they completely understand all things. Completely understanding all things, when they experience any kind of feeling—pleasant, unpleasant, or neutral—
+AFT: they directly know all things. Directly knowing all things, they completely understand all things. Completely understanding all things, when they experience any kind of feeling—pleasant, unpleasant, or neither painful nor pleasant—
+NOW: pleasant, unpleasant, or neither painful nor pleasant
+FIX: pleasant, painful, or neither painful nor pleasant
+WHY: "unpleasant" renders dukkhaṁ and was left unchanged.
+
+## dhp203:2 [wrong_form] dups=0
+PALI: saṅkhāraparamā dukhā;
+BEF: conditions are the worst suffering.
+AFT: conditions are the worst pain.
+NOW: conditions are the worst pain
+FIX: conditions are the most liable to pain
+WHY: dukkhā is a predicate adjective of a thing (saṅkhārā), so it should be 'liable to pain', not the noun 'pain'.
+
+## dhp202:3 [wrong_form] dups=0
+PALI: Natthi khandhasamā dukkhā,
+BEF: no suffering like the aggregates,
+AFT: no pain like the aggregates,
+NOW: no pain like the aggregates
+FIX: none so liable to pain as the aggregates
+WHY: khandhasamā dukkhā: dukkhā is a predicate adjective of a thing (the aggregates), so it should be 'liable to pain', not the noun 'pain'.
+
+## dn1:2.38.18 [missed] dups=0
+PALI: ‘Adukkhamasukhī attā hoti arogo paraṁ maraṇā saññī’ti naṁ paññapenti.
+BEF: experiences neither happiness nor suffering.’
+AFT: experiences neither happiness nor pain.’
+NOW: experiences neither happiness nor pain
+FIX: experiences neither pain nor pleasure
+WHY: adukkhamasukhī: the sukha part is still 'happiness'. It should be 'pleasure', in the same register as the dukkha word.
+
+## dn33:2.2.53 [missed] dups=0
+PALI: Yo so, āvuso, bhikkhu satthari agāravo viharati appatisso, dhamme agāravo viharati appatisso, saṅghe agāravo viharati appatisso, sikkhāya na paripūrakārī, so saṅghe vivādaṁ janeti. Yo hoti vivādo bahujanāhitāya bahujanāsukhāya anatthāya ahitāya dukkhāya devamanussānaṁ.
+BEF: They create a dispute in the Saṅgha, which is for the detriment and unhappiness of the people, for the harm, detriment, and suffering of gods and humans.
+AFT: They create a dispute in the Saṅgha, which is for the detriment and unhappiness of the people, for the harm, detriment, and pain of gods and humans.
+NOW: detriment and unhappiness of the people
+FIX: detriment and discomfort of the people
+WHY: bahujanāsukhāya has sukha (asukha), but 'unhappiness' was left unchanged. 'Happiness' for sukha is to be swapped.
+
+## iti18:2.1 [missed] dups=0
+PALI: “Ekadhammo, bhikkhave, loke uppajjamāno uppajjati bahujanāhitāya bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṁ.
+BEF: “One thing, mendicants, arises in the world for the detriment and unhappiness of the people, against the people, for the harm, detriment, and suffering of gods and humans.
+AFT: “One thing, mendicants, arises in the world for the detriment and unhappiness of the people, against the people, for the harm, detriment, and pain of gods and humans.
+NOW: detriment and unhappiness of the people
+FIX: detriment and discomfort of the people
+WHY: bahujanāsukhāya: 'unhappiness' renders (a)sukha and was left unchanged.
+
+## mn104:4.11 [missed] dups=0
+PALI: svāssa vivādo bahujanāhitāya bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānan’”ti.
+BEF: For such a dispute would be for the detriment and unhappiness of the people, against the people, for the harm, detriment, and suffering of gods and humans.’”
+AFT: For such a dispute would be for the detriment and unhappiness of the people, against the people, for the harm, detriment, and pain of gods and humans.’”
+NOW: detriment and unhappiness of the people
+FIX: detriment and discomfort of the people
+WHY: bahujanāsukhāya: 'unhappiness' renders (a)sukha and was left unchanged.
+
+## mn104:5.7 [missed] dups=0
+PALI: Svāssa vivādo bahujanāhitāya bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānan”ti.
+BEF: Such a dispute would be for the detriment and unhappiness of the people, against the people, for the harm, detriment, and suffering of gods and humans.”
+AFT: Such a dispute would be for the detriment and unhappiness of the people, against the people, for the harm, detriment, and pain of gods and humans.”
+NOW: detriment and unhappiness of the people
+FIX: detriment and discomfort of the people
+WHY: bahujanāsukhāya: 'unhappiness' renders (a)sukha and was left unchanged.
+
+## mn104:5.9 [missed] dups=0
+PALI: Magge vā hi, ānanda, paṭipadāya vā saṅghe vivādo uppajjamāno uppajjeyya; svāssa vivādo bahujanāhitāya bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṁ.
+BEF: But should a dispute arise in the Saṅgha concerning the path or the practice, that would be for the detriment and unhappiness of the people, against the people, for the harm, detriment, and suffering of gods and humans.
+AFT: But should a dispute arise in the Saṅgha concerning the path or the practice, that would be for the detriment and unhappiness of the people, against the people, for the harm, detriment, and pain of gods and humans.
+NOW: detriment and unhappiness of the people
+FIX: detriment and discomfort of the people
+WHY: bahujanāsukhāya: 'unhappiness' renders (a)sukha and was left unchanged.
+
+## mn102:14.17 [missed] dups=0
+PALI: ittheke abhivadanti, ‘adukkhamasukhī attā ca loko ca, idameva saccaṁ moghamaññan’ti—
+BEF: ‘The self and the cosmos experience neither happiness nor suffering.’
+AFT: ‘The self and the cosmos experience neither happiness nor pain.’
+NOW: neither happiness nor pain
+FIX: neither pleasure nor pain
+WHY: adukkhamasukhī contains sukha. 'Happiness' renders it and must become 'pleasure'. The other two lines of the set (14.16 and 16.15) already use 'pleasure'.
+
+## mn102:16.16 [missed] dups=0
+PALI: adukkhamasukhī attā ca loko ca, idameva saccaṁ moghamaññanti, tesaṁ vata aññatreva saddhāya aññatra ruciyā aññatra anussavā aññatra ākāraparivitakkā aññatra diṭṭhinijjhānakkhantiyā paccattaṁyeva ñāṇaṁ bhavissati parisuddhaṁ pariyodātanti—netaṁ ṭhānaṁ vijjati.
+BEF: or experience neither happiness nor suffering. It’s simply not possible for them to have personal knowledge of this that is pure and bright, apart from faith, endorsement, oral transmission, reasoned train of thought, or acceptance of a view after deliberation.
+AFT: or experience neither happiness nor pain. It’s simply not possible for them to have personal knowledge of this that is pure and bright, apart from faith, endorsement, oral transmission, reasoned train of thought, or acceptance of a view after deliberation.
+NOW: neither happiness nor pain
+FIX: neither pleasure nor pain
+WHY: adukkhamasukhī contains sukha. 'Happiness' renders it and must become 'pleasure'.
+
+## mn104:6.5 [missed] dups=0
+PALI: Yo so, ānanda, bhikkhu satthari agāravo viharati appatisso, dhamme … saṅghe agāravo viharati appatisso, sikkhāya na paripūrakārī hoti, so saṅghe vivādaṁ janeti; yo hoti vivādo bahujanāhitāya bahujanāsukhāya, bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṁ.
+BEF: They create a dispute in the Saṅgha, which is for the detriment and unhappiness of the people, against the people, for the harm, detriment, and suffering of gods and humans.
+AFT: They create a dispute in the Saṅgha, which is for the detriment and unhappiness of the people, against the people, for the harm, detriment, and pain of gods and humans.
+NOW: unhappiness
+FIX: discomfort
+WHY: bahujanāsukhāya has asukha (sukha with a- prefix). The word is not swapped, though the same line has dukkhāya. 'unhappiness' keeps the old 'happy' register.
+
+## mn104:7-11.7 [missed] dups=0
+PALI: Yo so, ānanda, bhikkhu satthari agāravo viharati appatisso, dhamme … saṅghe … sikkhāya na paripūrakārī hoti so saṅghe vivādaṁ janeti; yo hoti vivādo bahujanāhitāya bahujanāsukhāya, bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṁ.
+BEF: They create a dispute in the Saṅgha, which is for the detriment and unhappiness of the people, against the people, for the harm, detriment, and suffering of gods and humans.
+AFT: They create a dispute in the Saṅgha, which is for the detriment and unhappiness of the people, against the people, for the harm, detriment, and pain of gods and humans.
+NOW: unhappiness
+FIX: discomfort
+WHY: bahujanāsukhāya has asukha. The word is not swapped, though the same line has dukkhāya. 'unhappiness' keeps the old 'happy' register.
+
+## mn37:13.6 [missed] dups=0
+PALI: So sabbaṁ dhammaṁ abhijānāti, sabbaṁ dhammaṁ abhiññāya sabbaṁ dhammaṁ parijānāti, sabbaṁ dhammaṁ pariññāya yaṁ kiñci vedanaṁ vedeti sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā.
+BEF: they directly know all things. Directly knowing all things, they completely understand all things. Having completely understood all things, when they experience any kind of feeling—pleasant, unpleasant, or neutral—
+AFT: they directly know all things. Directly knowing all things, they completely understand all things. Having completely understood all things, when they experience any kind of feeling—pleasant, unpleasant, or neither painful nor pleasant—
+NOW: pleasant, unpleasant, or neither painful nor pleasant
+FIX: pleasant, painful, or neither painful nor pleasant
+WHY: “unpleasant” renders dukkhaṁ and was left unchanged; the other mn37 and mn38 lines use “painful” for it.
+
+## mn38:30.13 [missed] dups=1
+PALI: So evaṁ anurodhavirodhaṁ samāpanno yaṁ kiñci vedanaṁ vedeti sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā, so taṁ vedanaṁ abhinandati abhivadati ajjhosāya tiṭṭhati.
+BEF: Being so full of favoring and opposing, when they experience any kind of feeling—pleasant, unpleasant, or neutral—they approve, welcome, and keep clinging to it.
+AFT: Being so full of favoring and opposing, when they experience any kind of feeling—pleasant, unpleasant, or neither painful nor pleasant—they approve, welcome, and keep clinging to it.
+NOW: pleasant, unpleasant, or neither painful nor pleasant
+FIX: pleasant, painful, or neither painful nor pleasant
+WHY: “unpleasant” renders dukkhaṁ vedanaṁ and was left unchanged.
+
+## mn38:40.3 [missed] dups=1
+PALI: So evaṁ anurodhavirodhavippahīno yaṁ kiñci vedanaṁ vedeti, sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā, so taṁ vedanaṁ nābhinandati nābhivadati nājjhosāya tiṭṭhati.
+BEF: Having given up favoring and opposing, when they experience any kind of feeling—pleasant, unpleasant, or neutral—they don’t approve, welcome, or keep clinging to it.
+AFT: Having given up favoring and opposing, when they experience any kind of feeling—pleasant, unpleasant, or neither painful nor pleasant—they don’t approve, welcome, or keep clinging to it.
+NOW: pleasant, unpleasant, or neither painful nor pleasant
+FIX: pleasant, painful, or neither painful nor pleasant
+WHY: “unpleasant” renders dukkhaṁ vedanaṁ and was left unchanged.
+
+## sn12.51:10.3 [grammar] dups=2
+PALI: Adukkhamasukhañce vedanaṁ vedayati, sā aniccāti pajānāti, anajjhositāti pajānāti, anabhinanditāti pajānāti.
+BEF: If they feel a neutral feeling, they understand that it’s impermanent, that they’re not attached to it, and that they don’t take pleasure in it.
+AFT: If they feel a neither painful nor pleasant feeling, they understand that it’s impermanent, that they’re not attached to it, and that they don’t take pleasure in it.
+NOW: a neither painful nor pleasant feeling
+FIX: a neither-painful-nor-pleasant feeling
+WHY: "a neither painful nor pleasant feeling" is awkward after the article. Hyphenating it makes one attributive adjective.
+
+## sn12.51:10.6 [grammar] dups=2
+PALI: Adukkhamasukhañce vedanaṁ vedayati, visaṁyutto naṁ vedayati.
+BEF: If they feel a neutral feeling, they feel it detached.
+AFT: If they feel a neither painful nor pleasant feeling, they feel it detached.
+NOW: a neither painful nor pleasant feeling
+FIX: a neither-painful-nor-pleasant feeling
+WHY: "a neither painful nor pleasant feeling" is awkward after the article. Hyphenating it makes one attributive adjective.
+
+## sn14.35:1.3 [wrong_form] dups=5
+PALI: Yo dukkhaṁ abhinandati, ‘aparimutto so dukkhasmā’ti vadāmi.
+BEF: If you take pleasure in suffering, you’re not free from suffering, I say.
+AFT: If you take pleasure in pain, you’re not free from pain, I say.
+NOW: take pleasure in pain, you’re not free from pain
+FIX: take pleasure in what’s liable to pain, you’re not free from pain
+WHY: dukkhaṁ abhinandati is the same substantivized adjective as in 1.2 and 1.6, so it takes "what’s liable to pain". The second dukkhasmā stays "pain".
+
+## sn14.35:2.1 [wrong_form] dups=0
+PALI: Yo ca kho, bhikkhave, pathavīdhātuṁ nābhinandati, dukkhaṁ so nābhinandati.
+BEF: If you don’t take pleasure in the earth element, you don’t take pleasure in suffering.
+AFT: If you don’t take pleasure in the earth element, you don’t take pleasure in pain.
+NOW: take pleasure in pain.
+FIX: take pleasure in what’s liable to pain.
+WHY: dukkhaṁ so nābhinandati is the substantivized adjective, not the noun.
+
+## sn14.35:2.2 [wrong_form] dups=3
+PALI: Yo dukkhaṁ nābhinandati, ‘parimutto so dukkhasmā’ti vadāmi.
+BEF: If you don’t take pleasure in suffering, you’re free from suffering, I say.
+AFT: If you don’t take pleasure in pain, you’re free from pain, I say.
+NOW: If you don’t take pleasure in pain, you’re free from pain
+FIX: If you don’t take pleasure in what’s liable to pain, you’re free from pain
+WHY: dukkhaṁ nābhinandati is the substantivized adjective. dukkhasmā stays "pain".
+
+## sn14.35:2.5 [wrong_form] dups=0
+PALI: yo vāyodhātuṁ nābhinandati, dukkhaṁ so nābhinandati.
+BEF: If you don’t take pleasure in the air element, you don’t take pleasure in suffering.
+AFT: If you don’t take pleasure in the air element, you don’t take pleasure in pain.
+NOW: take pleasure in pain.
+FIX: take pleasure in what’s liable to pain.
+WHY: dukkhaṁ so nābhinandati is the substantivized adjective.
+
+## sn14.35:2.6 [wrong_form] dups=1
+PALI: Yo dukkhaṁ nābhinandati, ‘parimutto so dukkhasmā’ti vadāmī”ti.
+BEF: If you don’t take pleasure in suffering, you’re free from suffering, I say.”
+AFT: If you don’t take pleasure in pain, you’re free from pain, I say.”
+NOW: If you don’t take pleasure in pain, you’re free from pain
+FIX: If you don’t take pleasure in what’s liable to pain, you’re free from pain
+WHY: dukkhaṁ nābhinandati is the substantivized adjective. dukkhasmā stays "pain".
+
+## sn22.29:1.14 [wrong_form] dups=0
+PALI: yo viññāṇaṁ nābhinandati, dukkhaṁ so nābhinandati.
+BEF: consciousness, you don’t take pleasure in suffering.
+AFT: consciousness, you don’t take pleasure in pain.
+NOW: you don’t take pleasure in pain.
+FIX: you don’t take pleasure in what’s liable to pain.
+WHY: dukkhaṁ so nābhinandati is the substantivized adjective, as in 1.2 and 1.7 of the same sutta.
+
+## sn22.29:1.9 [wrong_form] dups=0
+PALI: Yo ca kho, bhikkhave, rūpaṁ nābhinandati, dukkhaṁ so nābhinandati.
+BEF: If you don’t take pleasure in form, you don’t take pleasure in suffering.
+AFT: If you don’t take pleasure in form, you don’t take pleasure in pain.
+NOW: you don’t take pleasure in pain.
+FIX: you don’t take pleasure in what’s liable to pain.
+WHY: dukkhaṁ so nābhinandati is the substantivized adjective.
+
+## sn22.158:1.13 [wrong_form] dups=0
+PALI: api nu taṁ anupādāya uppajjeyyuṁ saṁyojanābhinivesavinibandhājjhosānā”ti?
+BEF: “But by not grasping what’s impermanent, suffering, and perishable, would fetters, insistence, shackles, and attachments arise?”
+AFT: “But by not grasping what’s impermanent, liable to pain, and perishable, would fetters, insistence, shackles, and attachments arise?”
+NOW: impermanent, liable to pain, and perishable
+FIX: impermanent, painful, and perishable
+WHY: This is the catechism form yaṁ panāniccaṁ dukkhaṁ vipariṇāmadhammaṁ, which takes one form, "painful", as in sn22.150, 152 and 154.
+
+## sn24.44:0.3 [missed] dups=2
+PALI: Adukkhamasukhīsutta
+BEF: The Self is Neither Happy Nor Suffering
+AFT: The Self is Neither Happy Nor Experiencing Pain
+NOW: Neither Happy Nor Experiencing Pain
+FIX: Neither Experiencing Pleasure Nor Experiencing Pain
+WHY: sukhī in adukkhamasukhī is still rendered "Happy". It should be changed to the pleasure register.
+
+## sn24.44:1.1 [missed] dups=0
+PALI: “Adukkhamasukhī attā hoti arogo paraṁ maraṇā”ti?
+BEF: “‘The self is neither happy nor suffering, and is healthy after death’?” …
+AFT: “‘The self is neither happy nor experiencing pain, and is healthy after death’?” …
+NOW: neither happy nor experiencing pain
+FIX: neither experiencing pleasure nor experiencing pain
+WHY: sukhī is still rendered "happy".
+
+## sn24.70:1.3 [missed] dups=2
+PALI: ‘adukkhamasukhī attā hoti arogo paraṁ maraṇā’”ti?
+BEF: ‘The self is neither happy nor suffering, and healthy after death’?”
+AFT: ‘The self is neither happy nor experiencing pain, and healthy after death’?”
+NOW: neither happy nor experiencing pain
+FIX: neither experiencing pleasure nor experiencing pain
+WHY: sukhī is still rendered "happy".
+
+## sn24.70:2.2 [missed] dups=4
+PALI: ‘adukkhamasukhī attā hoti arogo paraṁ maraṇā’”ti.
+BEF: ‘The self is neither happy nor suffering, and is healthy after death.’
+AFT: ‘The self is neither happy nor experiencing pain, and is healthy after death.’
+NOW: neither happy nor experiencing pain
+FIX: neither experiencing pleasure nor experiencing pain
+WHY: sukhī is still rendered "happy".
+
+## sn24.70:3.15 [not_dukkha] dups=2
+PALI: api nu taṁ anupādāya evaṁ diṭṭhi uppajjeyya:
+BEF: “But by not grasping what’s impermanent, suffering, and perishable, would such a view arise?”
+AFT: “But by not grasping what’s impermanent, liable to pain, and perishable, would such a view arise?”
+NOW: impermanent, liable to pain, and perishable
+FIX: impermanent, suffering, and perishable (unchanged, flagged)
+WHY: The Pali line has no dukkha. The translator's word is merged from a neighbouring segment, so the line should stay unchanged and be flagged.
+
+## sn35.105:19.1 [wrong_form] dups=1
+PALI: “Yaṁ panāniccaṁ dukkhaṁ vipariṇāmadhammaṁ, api nu taṁ anupādāya uppajjeyya ajjhattaṁ sukhaṁ dukkhan”ti?
+BEF: “But by not grasping what’s impermanent, suffering, and perishable, would pleasure and pain arise in oneself?”
+AFT: “But by not grasping what’s impermanent, painful, and perishable, would pleasure and pain arise in oneself?”
+NOW: impermanent, painful, and perishable
+FIX: impermanent, liable to pain, and perishable
+WHY: Yaṁ aniccaṁ dukkhaṁ is a statement about a thing, not the catechism pair with sukha. It takes "liable to pain".
+
+## sn35.108:14.1 [wrong_form] dups=1
+PALI: “Yaṁ panāniccaṁ dukkhaṁ vipariṇāmadhammaṁ, api nu taṁ anupādāya seyyohamasmīti vā assa, sadisohamasmīti vā assa, hīnohamasmīti vā assā”ti?
+BEF: “But by not grasping what’s impermanent, suffering, and perishable, would people think ‘I’m better’ or ‘I’m equal’ or ‘I’m worse’?”
+AFT: “But by not grasping what’s impermanent, painful, and perishable, would people think ‘I’m better’ or ‘I’m equal’ or ‘I’m worse’?”
+NOW: impermanent, painful, and perishable
+FIX: impermanent, liable to pain, and perishable
+WHY: Yaṁ aniccaṁ dukkhaṁ is a predicate of a thing, not the catechism pair. It takes "liable to pain".
+
+## sn35.19:2.1 [wrong_form] dups=0
+PALI: Yo ca kho, bhikkhave, cakkhuṁ nābhinandati, dukkhaṁ so nābhinandati.
+BEF: If you don’t take pleasure in the eye, you don’t take pleasure in suffering.
+AFT: If you don’t take pleasure in the eye, you don’t take pleasure in pain.
+NOW: you don’t take pleasure in pain.
+FIX: you don’t take pleasure in what’s liable to pain.
+WHY: dukkhaṁ so nābhinandati is the same substantivized adjective as in 1.1, so it should take the same form.
+
+## sn35.19:2.8 [wrong_form] dups=0
+PALI: yo manaṁ nābhinandati, dukkhaṁ so nābhinandati.
+BEF: mind, you don’t take pleasure in suffering.
+AFT: mind, you don’t take pleasure in pain.
+NOW: you don’t take pleasure in pain.
+FIX: you don’t take pleasure in what’s liable to pain.
+WHY: dukkhaṁ so nābhinandati is a substantivized adjective, as in 1.8.
+
+## sn35.20:1.2 [wrong_form] dups=0
+PALI: Yo dukkhaṁ abhinandati, ‘aparimutto so dukkhasmā’ti vadāmi.
+BEF: If you take pleasure in suffering, you’re not free from suffering, I say. …”
+AFT: If you take pleasure in pain, you’re not free from pain, I say. …”
+NOW: If you take pleasure in pain,
+FIX: If you take pleasure in what’s liable to pain,
+WHY: yo dukkhaṁ abhinandati is the substantivized adjective, like SN 35.20:1.1. Only dukkhasmā is the noun.
+
+## sn35.244:0.3 [wrong_form] dups=0
+PALI: Dukkhadhammasutta
+BEF: Entailing Suffering
+AFT: Entailing Pain
+NOW: Entailing Pain
+FIX: Subject to Pain
+WHY: dukkhadhamma takes “subject to pain”.
+
+## sn35.244:1.1 [wrong_form] dups=0
+PALI: “Yato kho, bhikkhave, bhikkhu sabbesaṁyeva dukkhadhammānaṁ samudayañca atthaṅgamañca yathābhūtaṁ pajānāti.
+BEF: “Mendicants, when a mendicant truly understands the origin and disappearance of all things that entail suffering,
+AFT: “Mendicants, when a mendicant truly understands the origin and disappearance of all things that entail pain,
+NOW: things that entail pain
+FIX: things that are subject to pain
+WHY: dukkhadhamma takes “subject to pain”.
+
+## sn35.244:2.1 [wrong_form] dups=0
+PALI: Kathañca, bhikkhave, sabbesaṁyeva dukkhadhammānaṁ samudayañca atthaṅgamañca yathābhūtaṁ pajānāti?
+BEF: And how does a mendicant truly understand the origin and disappearance of all things that entail suffering?
+AFT: And how does a mendicant truly understand the origin and disappearance of all things that entail pain?
+NOW: things that entail pain
+FIX: things that are subject to pain
+WHY: dukkhadhamma takes “subject to pain”.
+
+## sn35.244:2.7 [wrong_form] dups=0
+PALI: evaṁ kho, bhikkhave, bhikkhu sabbesaṁyeva dukkhadhammānaṁ samudayañca atthaṅgamañca yathābhūtaṁ pajānāti.
+BEF: That’s how a mendicant truly understands the origin and disappearance of all things that entail suffering.
+AFT: That’s how a mendicant truly understands the origin and disappearance of all things that entail pain.
+NOW: things that entail pain
+FIX: things that are subject to pain
+WHY: dukkhadhamma takes “subject to pain”.
+
+## sn36.6:1.24 [grammar] dups=0
+PALI: Adukkhamasukhañce vedanaṁ vedayati, saññutto naṁ vedayati.
+BEF: If they feel a neutral feeling, they feel it attached.
+AFT: If they feel a neither painful nor pleasant feeling, they feel it attached.
+NOW: If they feel a neither painful nor pleasant feeling
+FIX: If they feel a feeling that’s neither painful nor pleasant
+WHY: "a neither … nor …" is not grammatical before "feeling".
+
+## sn36.6:3.17 [grammar] dups=1
+PALI: Adukkhamasukhañce vedanaṁ vedayati, visaññutto naṁ vedayati.
+BEF: If they feel a neutral feeling, they feel it detached.
+AFT: If they feel a neither painful nor pleasant feeling, they feel it detached.
+NOW: If they feel a neither painful nor pleasant feeling
+FIX: If they feel a feeling that’s neither painful nor pleasant
+WHY: "a neither … nor …" is not grammatical before "feeling".
+
+## sn36.7:7.2 [grammar] dups=1
+PALI: ‘uppannā kho myāyaṁ adukkhamasukhā vedanā.
+BEF: ‘A neutral feeling has arisen in me.
+AFT: ‘A neither painful nor pleasant feeling has arisen in me.
+NOW: ‘A neither painful nor pleasant feeling has arisen in me.
+FIX: ‘A feeling that’s neither painful nor pleasant has arisen in me.
+WHY: "a neither … nor …" is not grammatical before "feeling".
+
+## sn36.7:7.7 [grammar] dups=0
+PALI: Aniccaṁ kho pana saṅkhataṁ paṭiccasamuppannaṁ kāyaṁ paṭicca uppannā adukkhamasukhā vedanā kuto niccā bhavissatī’ti.
+BEF: So how could a neutral feeling be permanent, since it has arisen dependent on a body that is impermanent, conditioned, and dependently originated?’
+AFT: So how could a neither painful nor pleasant feeling be permanent, since it has arisen dependent on a body that is impermanent, conditioned, and dependently originated?’
+NOW: how could a neither painful nor pleasant feeling be permanent
+FIX: how could a feeling that’s neither painful nor pleasant be permanent
+WHY: "a neither … nor …" is not grammatical before "feeling".
+
+## snp4.11:12.2 [missed] dups=0
+PALI: Sukhaṁ dukhañcāpi kathaṁ vibhoti;
+BEF: And how do happiness and suffering vanish?
+AFT: And how do happiness and pain vanish?
+NOW: happiness and pain
+FIX: pleasure and pain
+WHY: sukhaṁ is rendered 'happiness' and was not swapped. It sits in the same line as dukkha, so it takes the pain register: 'pleasure'.
+
+## thig6.6:6.3 [not_dukkha] dups=0
+PALI: Byādhimaraṇatunnānaṁ,
+BEF: He swept away the mass of suffering
+AFT: He swept away the mass of pain
+NOW: the mass of pain
+FIX: the mass of suffering (unchanged; leave en_swap equal to en and flag it)
+WHY: The Pali line, Byādhimaraṇatunnānaṁ, has no dukkha. 'Mass of suffering' belongs to a neighbouring segment, so the change cannot be aligned to this line.
+

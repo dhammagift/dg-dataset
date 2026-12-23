@@ -1,0 +1,65 @@
+[
+  {
+    "id": "vv40:5.2",
+    "field": "not_dukkha",
+    "now": false,
+    "fix": true,
+    "why": "BJT and PTS read aparaddhaṃ dukkatañca ('transgressed and done wrong'); MS/TH dukkhitañca is a variant/misprint for dukkata, not dukkha."
+  },
+  {
+    "id": "vv40:5.2",
+    "field": "en_term",
+    "now": "experiencing pain",
+    "fix": "",
+    "why": "Word is a variant/misprint for dukkata (not dukkha), so en_term should be empty."
+  },
+  {
+    "id": "vv40:5.2",
+    "field": "ru_term",
+    "now": "испытывающее боль",
+    "fix": "",
+    "why": "Word is a variant/misprint for dukkata (not dukkha), so ru_term should be empty."
+  },
+  {
+    "id": "mn146:19-20.3",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful",
+    "why": "Catechism pair dukkhaṃ vā taṃ sukhaṃ vā requires EN 'painful' (painful or pleasant), not 'liable to pain'."
+  },
+  {
+    "id": "mn146:19-20.4",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful",
+    "why": "Catechism answer Dukkhaṃ, bhante requires EN 'painful', not 'liable to pain'."
+  },
+  {
+    "id": "mn146:19-20.18",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful",
+    "why": "Catechism pair dukkhaṃ vā taṃ sukhaṃ vā requires EN 'painful' (painful or pleasant), not 'liable to pain'."
+  },
+  {
+    "id": "mn146:19-20.19",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful",
+    "why": "Catechism answer Dukkhaṃ, bhante requires EN 'painful', not 'liable to pain'."
+  },
+  {
+    "id": "mn146:21.2",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful, painful, liable to pain",
+    "why": "Three dukkha words are listed in words (the 3x catechism: painful, painful, liable to pain); one label per word is required."
+  },
+  {
+    "id": "mn146:21.2",
+    "field": "ru_term",
+    "now": "болезненно",
+    "fix": "болезненно, болезненно, болезненно",
+    "why": "Three dukkha words are listed in words; one label per word is required."
+  }
+]

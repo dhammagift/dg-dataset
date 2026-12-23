@@ -1,0 +1,25 @@
+{
+ "model": "gemini-4-neon-high",
+ "via": "agy",
+ "out": [
+  {
+   "pali": "dukhaṁ",
+   "wrong_ids": [
+    "cp9:54.4",
+    "cp9:58.2"
+   ],
+   "now": "happiness and sadness",
+   "fix": "pleasure and pain",
+   "why": "Metrical dukhaṁ (= dukkhaṁ) paired with sukhaṁ is left as 'sadness' (which is for domanassa) and 'happiness'; the sukha/dukkha pair takes 'pleasure and pain'."
+  },
+  {
+   "pali": "dukkhaṁ nigacchati",
+   "wrong_ids": [
+    "thig7.3:3.4"
+   ],
+   "now": "misery",
+   "fix": "pain",
+   "why": "dukkhaṁ is left as 'misery' instead of 'pain' in a bodily-harm context ('killing, caging, pain'); all 7 other occurrences use 'pain'."
+  }
+ ]
+}

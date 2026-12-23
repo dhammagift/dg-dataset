@@ -1,0 +1,56 @@
+{
+ "model": "gemini-4-neon-high",
+ "via": "agy",
+ "out": [
+  {
+   "pali": "dukkhāya devamanussānaṁ",
+   "wrong_ids": [
+    "an3.11:1.1",
+    "an3.11:1.4"
+   ],
+   "now": "for the detriment and pain of the people ... for the harm, detriment, and pain of gods and humans",
+   "fix": "for the detriment and unpleasantness of the people ... for the harm, detriment, and pain of gods and humans",
+   "why": "bahujana-asukhāya next to dukkhāya must be 'unpleasantness' (a-sukha = un-pleasant), matching the other 31 lines (an1.150:1.1 etc.) and the 2026-12-21 rule."
+  },
+  {
+   "pali": "dukkhito bāḷhagilāno",
+   "wrong_ids": [
+    "an6.56:1.3",
+    "dn10:2.8.4",
+    "dn2:70.4",
+    "mn143:2.12"
+   ],
+   "now": "(none: e.g. 'is sick.' / non-pain rendering of dukkhito)",
+   "fix": "sick, experiencing pain, gravely ill",
+   "why": "51 other lines of this illness formula render dukkhito as 'experiencing pain'; dukkha in the illness formula must keep 'pain' (never collapsed to 'sick' or 'ill' or left as another word)."
+  },
+  {
+   "pali": "dukkhanti",
+   "wrong_ids": [
+    "ud4.4:5.5",
+    "ud4.4:6.6"
+   ],
+   "now": "but my head does hurt a little.”",
+   "fix": "but I do have a little pain in my head.”",
+   "why": "Pali dukkhaṁ (sīsaṁ thokaṁ dukkhanti) is left as 'hurt' instead of a 'pain'/'painful' rendering."
+  },
+  {
+   "pali": "dukkhadomanassānaṁ atthaṅgamāya",
+   "wrong_ids": [
+    "an10.95:7.1"
+   ],
+   "now": "to end the cycle of suffering",
+   "fix": "to end the cycle of pain",
+   "why": "Only line among 23 leaving the forbidden word 'suffering' (even though Sujato used the phrase for ñāyassa adhigamāya, the rules state 'suffering' is left nowhere)."
+  },
+  {
+   "pali": "dukkhā",
+   "wrong_ids": [
+    "pli-tv-kd15:37.1.128"
+   ],
+   "now": "Cutting, the fingers hurt;",
+   "fix": "Cutting, the fingers are painful;",
+   "why": "Pali predicate adjective dukkhā (aṅguliyo dukkhā) is left as 'hurt' instead of 'painful' (which fits here as literal current bodily pain)."
+  }
+ ]
+}

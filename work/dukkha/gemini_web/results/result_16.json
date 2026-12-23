@@ -1,0 +1,72 @@
+[
+  {
+    "id": "pli-tv-kd20:1.2.7",
+    "field": "en_term",
+    "now": "experiencing pain",
+    "fix": "uncomfortable",
+    "why": "dukkhiṃ dummanaṃ is the mild grief/upset formula (per rules: dukkhī dummano -> 'uncomfortable and sad'), matching pli-tv-kd20:1.2.9 right below."
+  },
+  {
+    "id": "pli-tv-kd20:1.2.7",
+    "field": "ru_term",
+    "now": "испытывающую боль",
+    "fix": "испытывающую дискомфорт",
+    "why": "dukkhiṃ dummanaṃ is the mild grief/upset formula, matching pli-tv-kd20:1.2.9 ('испытывающая дискомфорт')."
+  },
+  {
+    "id": "bv2:6.3",
+    "field": "ru_term",
+    "now": "болезненный",
+    "fix": "болезненно",
+    "why": "Predicate of punabbhavo ('перерождение') requires the short form, matching ja480:2.1."
+  },
+  {
+    "id": "ja207:2.1",
+    "field": "en_term",
+    "now": "pain",
+    "fix": "pleasure and pain",
+    "why": "words is the dvandva compound sukhadukkhena; per rules, sukha next to dukkha in a compound must be included."
+  },
+  {
+    "id": "ja207:2.1",
+    "field": "ru_term",
+    "now": "болью",
+    "fix": "удовольствием и болью",
+    "why": "words is the dvandva compound sukhadukkhena; sukha next to dukkha in a compound must be included."
+  },
+  {
+    "id": "ja423:5.1",
+    "field": "not_dukkha",
+    "now": false,
+    "fix": true,
+    "why": "MS/MY/MSO/TH read dakkhaṃ ('diligent/skillful is good'); BJT/PTS dukkhaṃ is a scribal corruption of dakkha, which is not dukkha."
+  },
+  {
+    "id": "ja423:5.1",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "",
+    "why": "Word is dakkha (not dukkha), so en_term should be empty."
+  },
+  {
+    "id": "ja423:5.1",
+    "field": "ru_term",
+    "now": "болезненно",
+    "fix": "",
+    "why": "Word is dakkha (not dukkha), so ru_term should be empty."
+  },
+  {
+    "id": "ja431:8.2",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English)."
+  },
+  {
+    "id": "ja431:8.2",
+    "field": "ru_term",
+    "now": "многоболезненные-дискомфортные",
+    "fix": "многоболезненные",
+    "why": "Per rules, bahudukkha in Russian is 'многоболезненный' (acc. pl. 'многоболезненные')."
+  }
+]

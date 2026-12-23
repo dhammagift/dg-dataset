@@ -1,0 +1,142 @@
+[
+  {
+    "id": "sn22.77:1.5",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "liable to pain; what is liable to pain",
+    "why": "Two dukkha words are listed in words (taṃ dukkhaṃ, yaṃ dukkhaṃ); one label per word is required, and the second (yaṃ dukkhaṃ) is substantivized."
+  },
+  {
+    "id": "sn22.77:1.5",
+    "field": "ru_term",
+    "now": "болезненно",
+    "fix": "болезненно; болезненное",
+    "why": "Two dukkha words are listed in words (taṃ dukkhaṃ, yaṃ dukkhaṃ); one label per word is required, and the second (yaṃ dukkhaṃ) is substantivized."
+  },
+  {
+    "id": "sn22.82:14.4",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable to pain)."
+  },
+  {
+    "id": "sn22.83:4.3",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable to pain)."
+  },
+  {
+    "id": "sn22.83:4.8",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable to pain)."
+  },
+  {
+    "id": "sn22.84:8.7",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable to pain)."
+  },
+  {
+    "id": "sn22.84:8.11",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable to pain)."
+  },
+  {
+    "id": "sn22.85:7.4",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable to pain)."
+  },
+  {
+    "id": "sn22.85:7.9",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable to pain)."
+  },
+  {
+    "id": "sn22.86:7.13",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable to pain)."
+  },
+  {
+    "id": "sn22.87:8.26",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "liable to pain; liable to pain",
+    "why": "Two dukkha words are listed in words; one label per word is required."
+  },
+  {
+    "id": "sn22.87:8.26",
+    "field": "ru_term",
+    "now": "болезненно",
+    "fix": "болезненно; болезненно",
+    "why": "Two dukkha words are listed in words; one label per word is required."
+  },
+  {
+    "id": "sn22.93:1.15",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable to pain)."
+  },
+  {
+    "id": "sn23.18:1.7",
+    "field": "ru_term",
+    "now": "болезненным",
+    "fix": "болезненными",
+    "why": "dukkhehi is instrumental plural; Russian 'болезненным' is singular instead of plural 'болезненными'."
+  },
+  {
+    "id": "sn23.22:2.3",
+    "field": "words",
+    "now": "dukkhehi",
+    "fix": "dukkhena",
+    "why": "The Pali segment reads Dukkhena (instr. sg., matching RU 'болезненным'), not dukkhehi."
+  },
+  {
+    "id": "sn23.34:3.3",
+    "field": "words",
+    "now": "dukkhehi",
+    "fix": "dukkhena",
+    "why": "The Pali segment reads Dukkhena (instr. sg., matching RU 'болезненным'), not dukkhehi."
+  },
+  {
+    "id": "sn23.46:2.3",
+    "field": "words",
+    "now": "dukkhehi",
+    "fix": "dukkhena",
+    "why": "The Pali segment reads Dukkhena (instr. sg., matching RU 'болезненным'), not dukkhehi."
+  },
+  {
+    "id": "sn24.19:3.3",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable to pain)."
+  },
+  {
+    "id": "sn24.2:2.3",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable to pain)."
+  },
+  {
+    "id": "sn24.2:2.8",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable to pain)."
+  }
+]

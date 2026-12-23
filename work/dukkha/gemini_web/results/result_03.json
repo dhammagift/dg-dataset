@@ -1,0 +1,44 @@
+[
+  {
+    "id": "dn12:63-77.4",
+    "field": "en_term",
+    "now": "pain",
+    "fix": "pain; origin of pain; cessation of pain; leading to the cessation of pain",
+    "why": "Four dukkha words in words require four labels in order (matching dn2:98.3)."
+  },
+  {
+    "id": "dn12:63-77.4",
+    "field": "ru_term",
+    "now": "боль; боли (в слож. словах)",
+    "fix": "боль; возникновение боли; прекращение боли; ведущая к прекращению боли",
+    "why": "Four dukkha words in words require four labels in order (matching dn2:98.3)."
+  },
+  {
+    "id": "dn28:15.11",
+    "field": "words",
+    "now": "evaṃsukhadukkhapaṭisaṃvedī",
+    "fix": "evaṃsukhadukkhapaṭisaṃvedī (2x)",
+    "why": "evaṁsukhadukkhappaṭisaṁvedī occurs twice in pali (as in dn28:15.4)."
+  },
+  {
+    "id": "dn28:15.19",
+    "field": "words",
+    "now": "evaṃsukhadukkhapaṭisaṃvedī",
+    "fix": "evaṃsukhadukkhapaṭisaṃvedī (2x)",
+    "why": "evaṁsukhadukkhappaṭisaṁvedī occurs twice in pali (as in dn28:15.4)."
+  },
+  {
+    "id": "dn31:23.3",
+    "field": "en_term",
+    "now": "pain (the same in pleasure and pain)",
+    "fix": "same in pleasure and pain",
+    "why": "samānasukhadukkho is a bahuvrīhi adjective (modifying mitto), not a bare noun (matching dn31:21.2, 23.1)."
+  },
+  {
+    "id": "dn31:23.3",
+    "field": "ru_term",
+    "now": "боль (одинаковый в удовольствии и боли)",
+    "fix": "одинаковый в удовольствии и боли",
+    "why": "samānasukhadukkho is a bahuvrīhi adjective (modifying mitto), not a bare noun."
+  }
+]

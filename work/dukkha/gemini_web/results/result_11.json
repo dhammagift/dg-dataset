@@ -1,0 +1,114 @@
+[
+  {
+    "id": "sn24.37:3.6",
+    "field": "en_term",
+    "now": "what is liable to pain",
+    "fix": "what is liable to pain; what is liable to pain; what is liable to pain",
+    "why": "Three dukkha words are listed in words (dukkhe, dukkhaṃ, dukkhaṃ); one label per word is required."
+  },
+  {
+    "id": "sn24.37:3.6",
+    "field": "ru_term",
+    "now": "болезненном; болезненное",
+    "fix": "болезненном; болезненное; болезненное",
+    "why": "Three dukkha words are listed in words (dukkhe, dukkhaṃ, dukkhaṃ); only two labels are given."
+  },
+  {
+    "id": "sn24.37:3.10",
+    "field": "en_term",
+    "now": "what is liable to pain",
+    "fix": "what is liable to pain; what is liable to pain; what is liable to pain",
+    "why": "Three dukkha words are listed in words (dukkhe, dukkhaṃ, dukkhaṃ); one label per word is required."
+  },
+  {
+    "id": "sn24.37:3.10",
+    "field": "ru_term",
+    "now": "болезненном; болезненное",
+    "fix": "болезненном; болезненное; болезненное",
+    "why": "Three dukkha words are listed in words (dukkhe, dukkhaṃ, dukkhaṃ); only two labels are given."
+  },
+  {
+    "id": "sn24.3:3.3",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable to pain)."
+  },
+  {
+    "id": "sn24.3:3.12",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable to pain)."
+  },
+  {
+    "id": "sn24.3:3.18",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable to pain)."
+  },
+  {
+    "id": "sn24.40:1.1",
+    "field": "en_term",
+    "now": "exclusively experiencing pain; experiencing pleasure and pain; experiencing neither pain nor pleasure; what is liable to pain",
+    "fix": "exclusively experiencing pain; experiencing pleasure and pain; experiencing neither pain nor pleasure; what is liable to pain; what is liable to pain",
+    "why": "Five dukkha words are listed in words (ending with dukkhe, dukkhaṃ), but only four English labels are given."
+  },
+  {
+    "id": "sn24.4:3.3",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable to pain)."
+  },
+  {
+    "id": "sn24.4:3.16",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable to pain)."
+  },
+  {
+    "id": "sn24.9:3.17",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful",
+    "why": "Catechism pair dukkhaṃ vā taṃ sukhaṃ vā requires EN 'painful' (painful or pleasant), not 'liable to pain'."
+  },
+  {
+    "id": "sn24.9:3.18",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful",
+    "why": "Catechism answer Dukkhaṃ, bhante requires EN 'painful', not 'liable to pain'."
+  },
+  {
+    "id": "sn35.105:11.1",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful",
+    "why": "Catechism pair dukkhaṃ vā taṃ sukhaṃ vā requires EN 'painful' (painful or pleasant), not 'liable to pain'."
+  },
+  {
+    "id": "sn35.105:12.1",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful",
+    "why": "Catechism answer Dukkhaṃ, bhante requires EN 'painful', not 'liable to pain'."
+  },
+  {
+    "id": "sn35.121:29.1",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful",
+    "why": "Catechism pair dukkhaṃ vā taṃ sukhaṃ vā requires EN 'painful' (painful or pleasant), not 'liable to pain'."
+  },
+  {
+    "id": "sn35.121:30.1",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful",
+    "why": "Catechism answer Dukkhaṃ, bhante requires EN 'painful', not 'liable to pain'."
+  }
+]

@@ -1,0 +1,1271 @@
+[
+ {
+  "id": "an1.140:1.1",
+  "kind": "word",
+  "en_swap": "“Mendicants, those mendicants who explain what is not the teaching as not the teaching are acting for the welfare and happiness of the people, for the people, for the benefit, welfare, and happiness of gods and humans.",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "ahitāya dukkhāya, dat. noun, formula 'for the harm and pain'"
+ },
+ {
+  "id": "an10.107:3.1",
+  "kind": "word",
+  "en_swap": "“And what is that noble washing?",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "sokaparidevadukkhadomanassupāyāsa- compound member, dukkha = noun (list), instr. pl. -ehi"
+ },
+ {
+  "id": "an10.108:3.1",
+  "kind": "word",
+  "en_swap": "“And what is the noble purgative that works without fail?",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "sokaparidevadukkhadomanassupāyāsa- compound member, dukkha = noun (list), instr. pl. -ehi"
+ },
+ {
+  "id": "an10.109:3.1",
+  "kind": "word",
+  "en_swap": "And what is that noble emetic that works without fail?",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "sokaparidevadukkhadomanassupāyāsa- compound member, dukkha = noun (list), instr. pl. -ehi"
+ },
+ {
+  "id": "an10.142:1.9",
+  "kind": "word",
+  "en_swap": "This is called the principle that leads to dispersal.”",
+  "en_word": "with a painful outcome",
+  "ru_word": "с болезненным исходом",
+  "fits": false,
+  "note": "only PTS variant Dukkhudrayañ ca; main line is just 'Navamaṃ'"
+ },
+ {
+  "id": "an10.143:1.9",
+  "kind": "word",
+  "en_swap": "This is the principle whose outcome is happiness.”",
+  "en_word": "with a painful result",
+  "ru_word": "с болезненным результатом",
+  "fits": false,
+  "note": "only PTS variant Dukkhavipākañ ca; main line is just 'Dasamaṃ'"
+ },
+ {
+  "id": "an10.186:2.5",
+  "kind": "word",
+  "en_swap": "This is called the principle that leads to dispersal.”",
+  "en_word": "with a painful outcome",
+  "ru_word": "с болезненным исходом",
+  "fits": false,
+  "note": "only PTS variant Dukkhudrayañ ca; main line is just 'Navamaṃ'"
+ },
+ {
+  "id": "an10.187:2.5",
+  "kind": "word",
+  "en_swap": "This is the principle whose outcome is happiness.”",
+  "en_word": "with a painful result",
+  "ru_word": "с болезненным результатом",
+  "fits": false,
+  "note": "only PTS variant Dukkhavipākañ ca; main line is just 'Dasamaṃ'"
+ },
+ {
+  "id": "an10.18:11.2",
+  "kind": "word",
+  "en_swap": "Knowing this, the mendicants—whether senior, middle, or junior—think that mendicant is worth advising and instructing.",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "sammādukkhakkhayagāminiyā: dukkhakkhaya tatpuruṣa 'ending of pain', f. instr./gen. adj. of paññā"
+ },
+ {
+  "id": "an10.217:3.1",
+  "kind": "word",
+  "en_swap": "And what are the three kinds of corruption and failure of bodily action?",
+  "en_word": "with a painful outcome and a painful result",
+  "ru_word": "с болезненным исходом и болезненным результатом",
+  "fits": true,
+  "note": "dukkhudrayā dukkhavipākā: bahuvrīhi adjectives f. nom. (agree with byāpatti)"
+ },
+ {
+  "id": "an10.217:6.1",
+  "kind": "word",
+  "en_swap": "These are the three kinds of corruption and failure of bodily action.",
+  "en_word": "with a painful outcome and a painful result",
+  "ru_word": "с болезненным исходом и болезненным результатом",
+  "fits": true,
+  "note": "dukkhudrayā dukkhavipākā: bahuvrīhi adjectives f. nom. (agree with byāpatti)"
+ },
+ {
+  "id": "an10.217:7.1",
+  "kind": "word",
+  "en_swap": "And what are the four kinds of corruption and failure of verbal action?",
+  "en_word": "with a painful outcome and a painful result",
+  "ru_word": "с болезненным исходом и болезненным результатом",
+  "fits": true,
+  "note": "dukkhudrayā dukkhavipākā: bahuvrīhi adjectives f. nom. (agree with byāpatti)"
+ },
+ {
+  "id": "an10.217:11.1",
+  "kind": "word",
+  "en_swap": "These are the four kinds of corruption and failure of verbal action.",
+  "en_word": "with a painful outcome and a painful result",
+  "ru_word": "с болезненным исходом и болезненным результатом",
+  "fits": true,
+  "note": "dukkhudrayā dukkhavipākā: bahuvrīhi adjectives f. nom. (agree with byāpatti)"
+ },
+ {
+  "id": "an10.217:12.1",
+  "kind": "word",
+  "en_swap": "And what are the three kinds of corruption and failure of mental action?",
+  "en_word": "with a painful outcome and a painful result",
+  "ru_word": "с болезненным исходом и болезненным результатом",
+  "fits": true,
+  "note": "dukkhudrayā dukkhavipākā: bahuvrīhi adjectives f. nom. (agree with byāpatti)"
+ },
+ {
+  "id": "an10.217:15.1",
+  "kind": "word",
+  "en_swap": "These are the three kinds of corruption and failure of mental action.",
+  "en_word": "with a painful outcome and a painful result",
+  "ru_word": "с болезненным исходом и болезненным результатом",
+  "fits": true,
+  "note": "dukkhudrayā dukkhavipākā: bahuvrīhi adjectives f. nom. (agree with byāpatti)"
+ },
+ {
+  "id": "an10.218:3.1",
+  "kind": "word",
+  "en_swap": "And what are the three kinds of corruption and failure of bodily action? …",
+  "en_word": "with a painful outcome and a painful result",
+  "ru_word": "с болезненным исходом и болезненным результатом",
+  "fits": true,
+  "note": "dukkhudrayā dukkhavipākā: bahuvrīhi adjectives f. nom. (agree with byāpatti)"
+ },
+ {
+  "id": "an10.218:3.2",
+  "kind": "word",
+  "en_swap": "These are the three kinds of corruption and failure of bodily action.",
+  "en_word": "with a painful outcome and a painful result",
+  "ru_word": "с болезненным исходом и болезненным результатом",
+  "fits": true,
+  "note": "dukkhudrayā dukkhavipākā: bahuvrīhi adjectives f. nom. (agree with byāpatti)"
+ },
+ {
+  "id": "an10.218:4.1",
+  "kind": "word",
+  "en_swap": "And what are the four kinds of corruption and failure of verbal action? …",
+  "en_word": "with a painful outcome and a painful result",
+  "ru_word": "с болезненным исходом и болезненным результатом",
+  "fits": true,
+  "note": "dukkhudrayā dukkhavipākā: bahuvrīhi adjectives f. nom. (agree with byāpatti)"
+ },
+ {
+  "id": "an10.218:4.2",
+  "kind": "word",
+  "en_swap": "These are the four kinds of corruption and failure of verbal action.",
+  "en_word": "with a painful outcome and a painful result",
+  "ru_word": "с болезненным исходом и болезненным результатом",
+  "fits": true,
+  "note": "dukkhudrayā dukkhavipākā: bahuvrīhi adjectives f. nom. (agree with byāpatti)"
+ },
+ {
+  "id": "an10.218:5.1",
+  "kind": "word",
+  "en_swap": "And what are the three kinds of corruption and failure of mental action? …",
+  "en_word": "with a painful outcome and a painful result",
+  "ru_word": "с болезненным исходом и болезненным результатом",
+  "fits": true,
+  "note": "dukkhudrayā dukkhavipākā: bahuvrīhi adjectives f. nom. (agree with byāpatti)"
+ },
+ {
+  "id": "an10.218:5.2",
+  "kind": "word",
+  "en_swap": "These are the three kinds of corruption and failure of mental action.",
+  "en_word": "with a painful outcome and a painful result",
+  "ru_word": "с болезненным исходом и болезненным результатом",
+  "fits": true,
+  "note": "dukkhudrayā dukkhavipākā: bahuvrīhi adjectives f. nom. (agree with byāpatti)"
+ },
+ {
+  "id": "an10.27:11.3",
+  "kind": "word",
+  "en_swap": "That’s what I said, and this is why I said it.",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassantakaro: dukkhassa (gen. sg. noun) + antakara 'maker of an end'"
+ },
+ {
+  "id": "an10.27:11.6",
+  "kind": "word",
+  "en_swap": "Name and form. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassantakaro: dukkhassa (gen. sg. noun) + antakara 'maker of an end'"
+ },
+ {
+  "id": "an10.27:12.3",
+  "kind": "word",
+  "en_swap": "Name and form. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassantakaro: dukkhassa (gen. sg. noun) + antakara 'maker of an end'"
+ },
+ {
+  "id": "an10.27:12.6",
+  "kind": "word",
+  "en_swap": "Three feelings. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassantakaro: dukkhassa (gen. sg. noun) + antakara 'maker of an end'"
+ },
+ {
+  "id": "an10.27:13.3",
+  "kind": "word",
+  "en_swap": "Three feelings. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassantakaro: dukkhassa (gen. sg. noun) + antakara 'maker of an end'"
+ },
+ {
+  "id": "an10.27:13.6",
+  "kind": "word",
+  "en_swap": "The four foods. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassantakaro: dukkhassa (gen. sg. noun) + antakara 'maker of an end'"
+ },
+ {
+  "id": "an10.27:14.3",
+  "kind": "word",
+  "en_swap": "The four foods. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassantakaro: dukkhassa (gen. sg. noun) + antakara 'maker of an end'"
+ },
+ {
+  "id": "an10.27:14.6",
+  "kind": "word",
+  "en_swap": "The five grasping aggregates. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassantakaro: dukkhassa (gen. sg. noun) + antakara 'maker of an end'"
+ },
+ {
+  "id": "an10.27:15.3",
+  "kind": "word",
+  "en_swap": "The five grasping aggregates. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassantakaro: dukkhassa (gen. sg. noun) + antakara 'maker of an end'"
+ },
+ {
+  "id": "an10.27:15.6",
+  "kind": "word",
+  "en_swap": "The six interior sense fields. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassantakaro: dukkhassa (gen. sg. noun) + antakara 'maker of an end'"
+ },
+ {
+  "id": "an10.27:16.3",
+  "kind": "word",
+  "en_swap": "The six interior sense fields. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassantakaro: dukkhassa (gen. sg. noun) + antakara 'maker of an end'"
+ },
+ {
+  "id": "an10.27:16.6",
+  "kind": "word",
+  "en_swap": "The seven planes of consciousness. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassantakaro: dukkhassa (gen. sg. noun) + antakara 'maker of an end'"
+ },
+ {
+  "id": "an10.27:17.3",
+  "kind": "word",
+  "en_swap": "The seven planes of consciousness. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassantakaro: dukkhassa (gen. sg. noun) + antakara 'maker of an end'"
+ },
+ {
+  "id": "an10.27:17.6",
+  "kind": "word",
+  "en_swap": "The eight worldly conditions. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassantakaro: dukkhassa (gen. sg. noun) + antakara 'maker of an end'"
+ },
+ {
+  "id": "an10.27:18.3",
+  "kind": "word",
+  "en_swap": "The eight worldly conditions. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassantakaro: dukkhassa (gen. sg. noun) + antakara 'maker of an end'"
+ },
+ {
+  "id": "an10.27:18.6",
+  "kind": "word",
+  "en_swap": "The nine abodes of sentient beings. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassantakaro: dukkhassa (gen. sg. noun) + antakara 'maker of an end'"
+ },
+ {
+  "id": "an10.28:5.3",
+  "kind": "word",
+  "en_swap": "‘One thing: question, summary recital, and answer.’ That’s what the Buddha said, and this is why he said it.",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassantakaro: dukkhassa (gen. sg. noun) + antakara 'maker of an end'"
+ },
+ {
+  "id": "an10.28:5.5",
+  "kind": "word",
+  "en_swap": "Name and form. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassantakaro: dukkhassa (gen. sg. noun) + antakara 'maker of an end'"
+ },
+ {
+  "id": "an10.28:5.8",
+  "kind": "word",
+  "en_swap": "Three feelings. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassantakaro: dukkhassa (gen. sg. noun) + antakara 'maker of an end'"
+ },
+ {
+  "id": "an10.28:7.3",
+  "kind": "word",
+  "en_swap": "With a mind well developed in these four things—seeing their limits and fully fathoming their meaning—a mendicant makes an end of suffering in this very life. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassantakaro: dukkhassa (gen. sg. noun) + antakara 'maker of an end'"
+ },
+ {
+  "id": "an10.28:7.12",
+  "kind": "word",
+  "en_swap": "The noble eightfold path. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassantakaro: dukkhassa (gen. sg. noun) + antakara 'maker of an end'"
+ },
+ {
+  "id": "an10.50:13.2",
+  "kind": "word",
+  "en_swap": "When a mendicant is wise,",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "sammādukkhakkhayagāminiyā: dukkhakkhaya tatpuruṣa 'ending of pain', f. instr./gen. adj. of paññā"
+ },
+ {
+  "id": "an10.93:12.4",
+  "kind": "word",
+  "en_swap": "“Sirs, whatever is created, conditioned, chosen, and dependently originated is impermanent.",
+  "en_word": "liable to pain",
+  "ru_word": "болезненно",
+  "fits": false,
+  "note": "main Pali has no dukkha here; only BJT variant 'yadaniccaṃ taṃ dukkhaṃ' (predicate adj. n.)"
+ },
+ {
+  "id": "an10.95:8.1",
+  "kind": "word",
+  "en_swap": "“But when the worthy Gotama teaches in this way, is the whole world saved, or half, or a third?”",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhadomanassānaṃ: gen. pl. dvandva noun member 'of pain and sadness'"
+ },
+ {
+  "id": "an3.100:6.2",
+  "kind": "word",
+  "en_swap": "Meanwhile, another individual does the same trivial bad deed, but experiences it in this life, so that not even a little remains, let alone a lot. …",
+  "en_word": "living with little discomfort",
+  "ru_word": "живущий с малым дискомфортом",
+  "fits": true,
+  "note": "appadukkhavihārī, m. nom. sg. bahuvrīhi compound (little-pain-dwelling)"
+ },
+ {
+  "id": "an3.100:11.2",
+  "kind": "word",
+  "en_swap": "Meanwhile, another individual does the same trivial bad deed, but experiences it in this life, so that not even a little remains, let alone a lot. …",
+  "en_word": "living with little discomfort",
+  "ru_word": "живущий с малым дискомфортом",
+  "fits": true,
+  "note": "appadukkhavihārī, m. nom. sg. bahuvrīhi compound (little-pain-dwelling)"
+ },
+ {
+  "id": "an3.100:16.2",
+  "kind": "word",
+  "en_swap": "Meanwhile, another individual does the same trivial bad deed, but experiences it in this life, so that not even a little remains, let alone a lot. …",
+  "en_word": "living with little discomfort",
+  "ru_word": "живущий с малым дискомфортом",
+  "fits": true,
+  "note": "appadukkhavihārī, m. nom. sg. bahuvrīhi compound (little-pain-dwelling)"
+ },
+ {
+  "id": "an3.183-352:8.2",
+  "kind": "word",
+  "en_swap": "Satisfied, the mendicants approved what the Buddha said.",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "uddāna verse 'sukhudrayañca vipākā sabyāpajjha dukkhe ca tayo', dukkhe loc. as a chapter title"
+ },
+ {
+  "id": "an3.30:10.5",
+  "kind": "word",
+  "en_swap": "would make an end of suffering.”",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": false,
+  "note": "main Pali is just 'dasamaṃ;': dukkhassantakaro is in the previous segment (alignment); PTS dukkhass'"
+ },
+ {
+  "id": "an3.36:14.2",
+  "kind": "word",
+  "en_swap": "The wardens of hell throw them down and hack them with axes. …",
+  "en_word": "painful",
+  "ru_word": "болезненные",
+  "fits": true,
+  "note": "dukkhā ... vedanā, attributive adj. f. (acc. pl.), 'painful feelings'"
+ },
+ {
+  "id": "an3.61:2.2",
+  "kind": "word",
+  "en_swap": "everything an individual person experiences is because of past deeds, and I said to them:",
+  "en_word": "pleasure, pain, or neither pain nor pleasure",
+  "ru_word": "приятное, боль или ни боль, ни приятное",
+  "fits": true,
+  "note": "sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, n. acc. nouns; en has only 'experiences'"
+ },
+ {
+  "id": "an3.61:2.4",
+  "kind": "word",
+  "en_swap": "‘Is it really true that this is the venerables’ view?’",
+  "en_word": "pleasure, pain, or neither pain nor pleasure",
+  "ru_word": "приятное, боль или ни боль, ни приятное",
+  "fits": true,
+  "note": "sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, n. acc. nouns; en has only 'experiences'"
+ },
+ {
+  "id": "an3.61:4.2",
+  "kind": "word",
+  "en_swap": "everything that an individual person experiences is because of God Almighty’s creation, and I said to them:",
+  "en_word": "pleasure, pain, or neither pain nor pleasure",
+  "ru_word": "приятное, боль или ни боль, ни приятное",
+  "fits": true,
+  "note": "sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, n. acc. nouns; en has only 'experiences'"
+ },
+ {
+  "id": "an3.61:4.4",
+  "kind": "word",
+  "en_swap": "‘Is it really true that this is the venerables’ view?’",
+  "en_word": "pleasure, pain, or neither pain nor pleasure",
+  "ru_word": "приятное, боль или ни боль, ни приятное",
+  "fits": true,
+  "note": "sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, n. acc. nouns; en has only 'experiences'"
+ },
+ {
+  "id": "an3.61:6.2",
+  "kind": "word",
+  "en_swap": "everything that an individual person experiences has no cause or reason, and I said to them:",
+  "en_word": "pleasure, pain, or neither pain nor pleasure",
+  "ru_word": "приятное, боль или ни боль, ни приятное",
+  "fits": true,
+  "note": "sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, n. acc. nouns; en has only 'experiences'"
+ },
+ {
+  "id": "an3.61:6.4",
+  "kind": "word",
+  "en_swap": "‘Is it really true that this is the venerables’ view?’",
+  "en_word": "pleasure, pain, or neither pain nor pleasure",
+  "ru_word": "приятное, боль или ни боль, ни приятное",
+  "fits": true,
+  "note": "sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, n. acc. nouns; en has only 'experiences'"
+ },
+ {
+  "id": "an3.65:50.1",
+  "kind": "word",
+  "en_swap": "they’ve won these four consolations in this very life. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "kuto dukkhaṃ phusissati: dukkhaṃ n. acc. noun, object of 'touch'"
+ },
+ {
+  "id": "an3.69:7.2",
+  "kind": "word",
+  "en_swap": "And when the body breaks up, after death, they can expect to be reborn in a bad place.",
+  "en_word": "uncomfortably",
+  "ru_word": "дискомфортно",
+  "fits": true,
+  "note": "dukkhaṃ viharati: adverbial acc. (lives in pain/discomfort), with savighāta, saupāyāsa, sapariḷāha"
+ },
+ {
+  "id": "an3.69:8.2",
+  "kind": "word",
+  "en_swap": "And when the body breaks up, after death, they can expect to be reborn in a bad place.",
+  "en_word": "uncomfortably",
+  "ru_word": "дискомфортно",
+  "fits": true,
+  "note": "dukkhaṃ viharati: adverbial acc. (lives in pain/discomfort), with savighāta, saupāyāsa, sapariḷāha"
+ },
+ {
+  "id": "an3.74:3.1",
+  "kind": "word",
+  "en_swap": "Then a mendicant accomplished in ethics, quite secluded from sensual pleasures, secluded from unskillful qualities, enters and remains in the first absorption … second absorption … third absorption … fourth absorption.",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": false,
+  "note": "line abbreviated with …pe…; main Pali has no dukkha (4th jhāna 'sukhassa ca pahānā dukkhassa ca pahānā' is in VRI)"
+ },
+ {
+  "id": "an3.74:4.4",
+  "kind": "word",
+  "en_swap": "These are the three kinds of purification by wearing away that have been rightly explained by the Buddha … in order to realize extinguishment.”",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhadomanassānaṃ: gen. pl. dvandva noun member 'of pain and sadness'"
+ },
+ {
+  "id": "an3.91:6.4",
+  "kind": "word",
+  "en_swap": "Take the case of a junior mendicant who is not eager to train …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "ahitāya dukkhāya, dat. noun"
+ },
+ {
+  "id": "an3.99:2.14",
+  "kind": "word",
+  "en_swap": "If you associate with, accompany, and attend to them, following their example, it’ll be for your lasting harm and suffering. …",
+  "en_word": "painfulness to the touch",
+  "ru_word": "болезненностью на ощупь",
+  "fits": true,
+  "note": "dukkhasamphassatāya: abstract noun (-tā) instr. from bahuvrīhi dukkhasamphassa"
+ },
+ {
+  "id": "an3.99:2.15",
+  "kind": "word",
+  "en_swap": "If you associate with, accompany, and attend to them, following their example, it’ll be for your lasting harm and suffering. …",
+  "en_word": "painful to the touch",
+  "ru_word": "болезненный на ощупь",
+  "fits": true,
+  "note": "dukkhasamphasso: bahuvrīhi adj. m. nom. (potthako)"
+ },
+ {
+  "id": "an4.102:3.1",
+  "kind": "word",
+  "en_swap": "And how does an individual rain but not thunder?",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "idaṃ dukkhaṃ, dukkhasamudayo, dukkhanirodho, dukkhanirodhagāminī: noun in the four-truths formula"
+ },
+ {
+  "id": "an4.122:3.3",
+  "kind": "word",
+  "en_swap": "It’s when a gentleman has gone forth out of faith from the lay life to homelessness …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhehi (instr. pl. noun in list), dukkhotiṇṇo 'sunk in pain', dukkhapareto 'overcome by pain' (tatpuruṣa)"
+ },
+ {
+  "id": "an4.122:3.4",
+  "kind": "word",
+  "en_swap": "It’s when a gentleman has gone forth out of faith from the lay life to homelessness …",
+  "en_word": "mass of pain",
+  "ru_word": "масса боли",
+  "fits": true,
+  "note": "dukkhakkhandhassa: tatpuruṣa, gen. sg."
+ },
+ {
+  "id": "an4.122:4.3",
+  "kind": "word",
+  "en_swap": "It’s when a gentleman has gone forth out of faith from the lay life to homelessness …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhehi (instr. pl. noun in list), dukkhotiṇṇo 'sunk in pain', dukkhapareto 'overcome by pain' (tatpuruṣa)"
+ },
+ {
+  "id": "an4.122:4.4",
+  "kind": "word",
+  "en_swap": "It’s when a gentleman has gone forth out of faith from the lay life to homelessness …",
+  "en_word": "mass of pain",
+  "ru_word": "масса боли",
+  "fits": true,
+  "note": "dukkhakkhandhassa: tatpuruṣa, gen. sg."
+ },
+ {
+  "id": "an4.122:5.3",
+  "kind": "word",
+  "en_swap": "It’s when a gentleman has gone forth out of faith from the lay life to homelessness …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhehi (instr. pl. noun in list), dukkhotiṇṇo 'sunk in pain', dukkhapareto 'overcome by pain' (tatpuruṣa)"
+ },
+ {
+  "id": "an4.122:5.4",
+  "kind": "word",
+  "en_swap": "It’s when a gentleman has gone forth out of faith from the lay life to homelessness …",
+  "en_word": "mass of pain",
+  "ru_word": "масса боли",
+  "fits": true,
+  "note": "dukkhakkhandhassa: tatpuruṣa, gen. sg."
+ },
+ {
+  "id": "an4.159:2.1",
+  "kind": "word",
+  "en_swap": "“Yes, ma’am,” that man replied. He did as the nun asked.",
+  "en_word": "in pain",
+  "ru_word": "испытывающая боль",
+  "fits": true,
+  "note": "dukkhitā, f. nom. (bhikkhunī), with ābādhikinī bāḷhagilānā"
+ },
+ {
+  "id": "an4.163:5.2",
+  "kind": "word",
+  "en_swap": "It’s when a mendicant … enters and remains in the first absorption … second absorption … third absorption … fourth absorption …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassa ca pahānā: gen. sg. noun, 'giving up of pain'; line abbreviated with …pe…"
+ },
+ {
+  "id": "an4.167:3.3",
+  "kind": "word",
+  "en_swap": "“Reverend Sāriputta …",
+  "en_word": "painful",
+  "ru_word": "болезненная",
+  "fits": true,
+  "note": "dukkhā paṭipadā: attributive adj. f. nom. 'painful practice' (en has only the speaker intro)"
+ },
+ {
+  "id": "an4.168:3.3",
+  "kind": "word",
+  "en_swap": "“Reverend Moggallāna …",
+  "en_word": "painful",
+  "ru_word": "болезненная",
+  "fits": true,
+  "note": "dukkhā paṭipadā: attributive adj. f. nom. 'painful practice' (en has only the speaker intro)"
+ },
+ {
+  "id": "an4.169:4.2",
+  "kind": "word",
+  "en_swap": "It’s when a mendicant … enters and remains in the first absorption … second absorption … third absorption … fourth absorption …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassa ca pahānā: gen. sg. noun, 'giving up of pain'; line abbreviated with …pe…"
+ },
+ {
+  "id": "an4.169:5.5",
+  "kind": "word",
+  "en_swap": "But these five faculties manifest in them weakly: faith, energy, mindfulness, immersion, and wisdom.",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassa ca pahānā, gen. sg. noun, occurs in several jhāna abbreviations"
+ },
+ {
+  "id": "an4.171:2.4",
+  "kind": "word",
+  "en_swap": "Or else one instigates the choice without deliberation …",
+  "en_word": "pleasure and pain",
+  "ru_word": "приятное и боль",
+  "fits": false,
+  "note": "main Pali has no dukkha; only variants (BJT/VRI/MS) have ajjhattaṃ sukhadukkhaṃ, n. dvandva"
+ },
+ {
+  "id": "an4.171:3.1",
+  "kind": "word",
+  "en_swap": "Or else one instigates the choice without deliberation …",
+  "en_word": "pleasure and pain",
+  "ru_word": "приятное и боль",
+  "fits": true,
+  "note": "ajjhattaṃ sukhadukkhaṃ: n. nom. dvandva noun"
+ },
+ {
+  "id": "an4.171:3.3",
+  "kind": "word",
+  "en_swap": "Or else one instigates the choice without deliberation …",
+  "en_word": "pleasure and pain",
+  "ru_word": "приятное и боль",
+  "fits": true,
+  "note": "ajjhattaṃ sukhadukkhaṃ: n. nom. dvandva noun"
+ },
+ {
+  "id": "an4.171:3.4",
+  "kind": "word",
+  "en_swap": "Or else one instigates the choice without deliberation …",
+  "en_word": "pleasure and pain",
+  "ru_word": "приятное и боль",
+  "fits": true,
+  "note": "ajjhattaṃ sukhadukkhaṃ: n. nom. dvandva noun"
+ },
+ {
+  "id": "an4.171:3.5",
+  "kind": "word",
+  "en_swap": "Or else one instigates the choice without deliberation …",
+  "en_word": "pleasure and pain",
+  "ru_word": "приятное и боль",
+  "fits": false,
+  "note": "main Pali has no dukkha; only variants (BJT/VRI/MS) have ajjhattaṃ sukhadukkhaṃ, n. dvandva"
+ },
+ {
+  "id": "an4.171:4.1",
+  "kind": "word",
+  "en_swap": "Or else one instigates the choice without deliberation …",
+  "en_word": "pleasure and pain",
+  "ru_word": "приятное и боль",
+  "fits": true,
+  "note": "ajjhattaṃ sukhadukkhaṃ: n. nom. dvandva noun"
+ },
+ {
+  "id": "an4.171:4.2",
+  "kind": "word",
+  "en_swap": "Or else one instigates the choice without deliberation …",
+  "en_word": "pleasure and pain",
+  "ru_word": "приятное и боль",
+  "fits": true,
+  "note": "ajjhattaṃ sukhadukkhaṃ: n. nom. dvandva noun"
+ },
+ {
+  "id": "an4.171:4.3",
+  "kind": "word",
+  "en_swap": "Or else one instigates the choice without deliberation …",
+  "en_word": "pleasure and pain",
+  "ru_word": "приятное и боль",
+  "fits": true,
+  "note": "ajjhattaṃ sukhadukkhaṃ: n. nom. dvandva noun"
+ },
+ {
+  "id": "an4.171:4.4",
+  "kind": "word",
+  "en_swap": "Or else one instigates the choice without deliberation …",
+  "en_word": "pleasure and pain",
+  "ru_word": "приятное и боль",
+  "fits": true,
+  "note": "ajjhattaṃ sukhadukkhaṃ: n. nom. dvandva noun"
+ },
+ {
+  "id": "an4.190:4.3",
+  "kind": "word",
+  "en_swap": "As the placing of the mind and keeping it connected are stilled, they enter and remain in the second absorption … third absorption … fourth absorption …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassa ca pahānā: gen. sg. noun, 'giving up of pain'; line abbreviated with …pe…"
+ },
+ {
+  "id": "an4.195:4.4",
+  "kind": "word",
+  "en_swap": "Moggallāna repeated the entire conversation to the Buddha, and concluded:",
+  "en_word": "painful to experience",
+  "ru_word": "болезненно переживаемые",
+  "fits": true,
+  "note": "dukkhavedaniyā āsavā: adj. m. nom. pl. 'to be felt as pain / resulting in painful feeling'"
+ },
+ {
+  "id": "an4.195:4.8",
+  "kind": "word",
+  "en_swap": "Moggallāna repeated the entire conversation to the Buddha, and concluded:",
+  "en_word": "painful to experience",
+  "ru_word": "болезненно переживаемые",
+  "fits": true,
+  "note": "dukkhavedaniyā āsavā: adj. m. nom. pl. 'to be felt as pain / resulting in painful feeling'"
+ },
+ {
+  "id": "an4.198:14.1",
+  "kind": "word",
+  "en_swap": "When their mind has become immersed in samādhi like this—purified, bright, flawless, rid of corruptions, pliable, workable, steady, and imperturbable—they extend it toward recollection of past lives …",
+  "en_word": "pleasure and pain",
+  "ru_word": "приятное и боль",
+  "fits": true,
+  "note": "evaṃsukhadukkhapaṭisaṃvedī: tatpuruṣa 'experiencing such pleasure and pain'"
+ },
+ {
+  "id": "an4.245:2.2",
+  "kind": "word",
+  "en_swap": "They undertake whatever training that deals with the fundamentals of the spiritual life I have laid down, keeping it intact, impeccable, spotless, and unmarred.",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "sammādukkhakkhayāya: dukkhakkhaya 'ending of pain', dat."
+ },
+ {
+  "id": "an4.245:3.3",
+  "kind": "word",
+  "en_swap": "They examine with wisdom any teachings I taught them.",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "sammādukkhakkhayāya: dukkhakkhaya 'ending of pain', dat."
+ },
+ {
+  "id": "an4.245:4.3",
+  "kind": "word",
+  "en_swap": "They experience through freedom any teachings I taught them.",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "sammādukkhakkhayāya: dukkhakkhaya 'ending of pain', dat."
+ },
+ {
+  "id": "an4.25:3.3",
+  "kind": "word",
+  "en_swap": "doing the Teacher’s bidding,",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassantaṃ: gen. sg. noun + anta 'end' (karissanti)"
+ },
+ {
+  "id": "an4.41:2.2",
+  "kind": "word",
+  "en_swap": "It’s when a mendicant, quite secluded from sensual pleasures, secluded from unskillful qualities, enters and remains in the first absorption … second absorption … third absorption … fourth absorption.",
+  "en_word": "pain; neither painful nor pleasant",
+  "ru_word": "боль; ни болезненное, ни приятное",
+  "fits": true,
+  "note": "dukkhassa ca pahānā (gen. noun); adukkhamasukhaṃ (n. acc. adj. 'neither-painful-nor-pleasant')"
+ },
+ {
+  "id": "an4.46:4.2",
+  "kind": "word",
+  "en_swap": "‘Sir, is it possible to know or see or reach the end of the world by traveling to a place where there’s no being born, growing old, dying, passing away, or being reborn?’ …”",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhassa antakiriyaṃ: gen. sg. noun, 'making an end of pain'"
+ },
+ {
+  "id": "an4.46:5.4",
+  "kind": "word",
+  "en_swap": "‘Sir, is it possible to know or see or reach the end of the world by traveling to a place where there’s no being born, growing old, dying, passing away, or being reborn?’ …”",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhā pamocanaṃ: dukkhā abl. sg. noun 'release from pain'"
+ },
+ {
+  "id": "an5.10:3.1",
+  "kind": "word",
+  "en_swap": "A respectful and reverent mendicant with these five qualities can achieve growth, improvement, and maturity in this teaching and training.”",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "uddāna 'saṃkhittaṃ vitthataṃ dukkhaṃ' (VRI/MS dukkhā): noun/adj heading of the sutta list"
+ },
+ {
+  "id": "an5.130:3.3",
+  "kind": "word",
+  "en_swap": "These are the five endowments.”",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "avappakāsadukkhāni: tatpuruṣa 'pains of non-seclusion', n. pl.; BJT variant has sukhāni"
+ },
+ {
+  "id": "an5.48:7.3",
+  "kind": "recast",
+  "en_swap": "When they know that you’re sad and in pain,",
+  "en_word": "sad and in pain",
+  "ru_word": "печальный и испытывающий боль",
+  "fits": true,
+  "note": "socantaṃ dukkhitaṃ: dukkhita acc. sg. m., 'in pain'"
+ },
+ {
+  "id": "an5.49:3.1",
+  "kind": "word",
+  "en_swap": "Knowing this, the Buddha said to him,",
+  "en_word": "in pain",
+  "ru_word": "испытывающего боль",
+  "fits": true,
+  "note": "dukkhiṃ dummanaṃ: dukkhī acc. sg. (m. 101, f. 134 'испытывающую боль')"
+ },
+ {
+  "id": "an5.50:14.3",
+  "kind": "recast",
+  "en_swap": "When they know that you’re sad and in pain,",
+  "en_word": "sad and in pain",
+  "ru_word": "печальный и испытывающий боль",
+  "fits": true,
+  "note": "socantaṃ dukkhitaṃ: dukkhita acc. sg. m., 'in pain'"
+ },
+ {
+  "id": "an5.75:15.8",
+  "kind": "word",
+  "en_swap": "Then, quite secluded from sensual pleasures, secluded from unskillful qualities, he enters and remains in the first absorption …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": false,
+  "note": "main Pali only 'vivicceva kāmehi …pe…'; dukkhassa ca pahānā is in the VRI variant"
+ },
+ {
+  "id": "an5.76:11.3",
+  "kind": "word",
+  "en_swap": "With the similes of a skeleton …",
+  "en_word": "liable to much pain and discomfort",
+  "ru_word": "многоболезненны-дискомфортны",
+  "fits": true,
+  "note": "bahudukkhā bahūpāyāsā: bahuvrīhi adj. f. nom. pl. (kāmā), mild/desire register"
+ },
+ {
+  "id": "an5.76:11.4",
+  "kind": "word",
+  "en_swap": "a scrap of meat …",
+  "en_word": "liable to much pain and discomfort",
+  "ru_word": "многоболезненны-дискомфортны",
+  "fits": true,
+  "note": "bahudukkhā bahūpāyāsā: bahuvrīhi adj. f. nom. pl. (kāmā), mild/desire register"
+ },
+ {
+  "id": "an5.76:11.5",
+  "kind": "word",
+  "en_swap": "a grass torch …",
+  "en_word": "liable to much pain and discomfort",
+  "ru_word": "многоболезненны-дискомфортны",
+  "fits": true,
+  "note": "bahudukkhā bahūpāyāsā: bahuvrīhi adj. f. nom. pl. (kāmā), mild/desire register"
+ },
+ {
+  "id": "an5.76:11.6",
+  "kind": "word",
+  "en_swap": "a pit of glowing coals …",
+  "en_word": "liable to much pain and discomfort",
+  "ru_word": "многоболезненны-дискомфортны",
+  "fits": true,
+  "note": "bahudukkhā bahūpāyāsā: bahuvrīhi adj. f. nom. pl. (kāmā), mild/desire register"
+ },
+ {
+  "id": "an5.76:11.7",
+  "kind": "word",
+  "en_swap": "a dream …",
+  "en_word": "liable to much pain and discomfort",
+  "ru_word": "многоболезненны-дискомфортны",
+  "fits": true,
+  "note": "bahudukkhā bahūpāyāsā: bahuvrīhi adj. f. nom. pl. (kāmā), mild/desire register"
+ },
+ {
+  "id": "an5.76:11.8",
+  "kind": "word",
+  "en_swap": "borrowed goods …",
+  "en_word": "liable to much pain and discomfort",
+  "ru_word": "многоболезненны-дискомфортны",
+  "fits": true,
+  "note": "bahudukkhā bahūpāyāsā: bahuvrīhi adj. f. nom. pl. (kāmā), mild/desire register"
+ },
+ {
+  "id": "an5.76:11.9",
+  "kind": "word",
+  "en_swap": "fruit on a tree …",
+  "en_word": "liable to much pain and discomfort",
+  "ru_word": "многоболезненны-дискомфортны",
+  "fits": true,
+  "note": "bahudukkhā bahūpāyāsā: bahuvrīhi adj. f. nom. pl. (kāmā), mild/desire register"
+ },
+ {
+  "id": "an5.76:11.10",
+  "kind": "word",
+  "en_swap": "a butcher’s knife and chopping board …",
+  "en_word": "liable to much pain and discomfort",
+  "ru_word": "многоболезненны-дискомфортны",
+  "fits": true,
+  "note": "bahudukkhā bahūpāyāsā: bahuvrīhi adj. f. nom. pl. (kāmā), mild/desire register"
+ },
+ {
+  "id": "an5.76:11.11",
+  "kind": "word",
+  "en_swap": "swords and spears …",
+  "en_word": "liable to much pain and discomfort",
+  "ru_word": "многоболезненны-дискомфортны",
+  "fits": true,
+  "note": "bahudukkhā bahūpāyāsā: bahuvrīhi adj. f. nom. pl. (kāmā), mild/desire register"
+ },
+ {
+  "id": "an5.76:15.3",
+  "kind": "word",
+  "en_swap": "With the simile of a skeleton …",
+  "en_word": "liable to much pain and discomfort",
+  "ru_word": "многоболезненны-дискомфортны",
+  "fits": true,
+  "note": "bahudukkhā bahūpāyāsā: bahuvrīhi adj. f. nom. pl. (kāmā), mild/desire register"
+ },
+ {
+  "id": "an6.106:2.2",
+  "kind": "word",
+  "en_swap": "they’re called a mendicant who has cut off craving, cast off the fetters, and by rightly comprehending conceit has made an end of suffering.”",
+  "en_word": "liable to pain",
+  "ru_word": "болезненно",
+  "fits": true,
+  "note": "aniccaṃ dukkhamanattato: dukkhaṃ n. acc. adj. predicate, uddāna"
+ },
+ {
+  "id": "an6.16:2.10",
+  "kind": "word",
+  "en_swap": "So householder, don’t pass away with concerns …",
+  "en_word": "liable to pain",
+  "ru_word": "болезненна",
+  "fits": true,
+  "note": "dukkhā ... kālakiriyā: predicate adj. f. nom.; 'painful' also idiomatic here"
+ },
+ {
+  "id": "an6.16:3.6",
+  "kind": "word",
+  "en_swap": "So householder, don’t pass away with concerns …",
+  "en_word": "liable to pain",
+  "ru_word": "болезненна",
+  "fits": true,
+  "note": "dukkhā ... kālakiriyā: predicate adj. f. nom.; 'painful' also idiomatic here"
+ },
+ {
+  "id": "an6.16:4.6",
+  "kind": "word",
+  "en_swap": "So householder, don’t pass away with concerns …",
+  "en_word": "liable to pain",
+  "ru_word": "болезненна",
+  "fits": true,
+  "note": "dukkhā ... kālakiriyā: predicate adj. f. nom.; 'painful' also idiomatic here"
+ },
+ {
+  "id": "an6.16:5.7",
+  "kind": "word",
+  "en_swap": "So householder, don’t pass away with concerns …",
+  "en_word": "liable to pain",
+  "ru_word": "болезненна",
+  "fits": true,
+  "note": "dukkhā ... kālakiriyā: predicate adj. f. nom.; 'painful' also idiomatic here"
+ },
+ {
+  "id": "an6.16:6.7",
+  "kind": "word",
+  "en_swap": "So householder, don’t pass away with concerns …",
+  "en_word": "liable to pain",
+  "ru_word": "болезненна",
+  "fits": true,
+  "note": "dukkhā ... kālakiriyā: predicate adj. f. nom.; 'painful' also idiomatic here"
+ },
+ {
+  "id": "an6.30:3.5",
+  "kind": "word",
+  "en_swap": "The unsurpassable hearing is when someone with settled faith and fondness, sure and devoted, goes to hear the teaching of a Realized One or one of his disciples. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhadomanassānaṃ: gen. pl. dvandva noun member 'of pain and sadness'"
+ },
+ {
+  "id": "an6.30:4.5",
+  "kind": "word",
+  "en_swap": "The unsurpassable acquisition is when someone with settled faith and fondness, sure and devoted, acquires faith in a Realized One or their disciple. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhadomanassānaṃ: gen. pl. dvandva noun member 'of pain and sadness'"
+ },
+ {
+  "id": "an6.30:5.5",
+  "kind": "word",
+  "en_swap": "The unsurpassable training is when someone with settled faith and fondness, sure and devoted, trains in the higher ethics, the higher mind, and the higher wisdom in the teaching and training proclaimed by a Realized One. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhadomanassānaṃ: gen. pl. dvandva noun member 'of pain and sadness'"
+ },
+ {
+  "id": "an6.30:6.5",
+  "kind": "word",
+  "en_swap": "The unsurpassable service is when someone with settled faith and fondness, sure and devoted, serves a Realized One or their disciple. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhadomanassānaṃ: gen. pl. dvandva noun member 'of pain and sadness'"
+ },
+ {
+  "id": "an6.30:7.5",
+  "kind": "word",
+  "en_swap": "The unsurpassable recollection is when someone with settled faith and fondness, sure and devoted, recollects a Realized One or their disciple. …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "dukkhadomanassānaṃ: gen. pl. dvandva noun member 'of pain and sadness'"
+ },
+ {
+  "id": "an6.45:19.2",
+  "kind": "word",
+  "en_swap": "they’re prosecuted",
+  "en_word": "liable to pain",
+  "ru_word": "болезненны",
+  "fits": true,
+  "note": "saṃkappā mānasā dukkhā: adj. m. nom. pl. predicate; en line is 'they’re prosecuted', not this clause"
+ },
+ {
+  "id": "an6.56:1.3",
+  "kind": "word",
+  "en_swap": "“Sir, Venerable Phagguna is sick.",
+  "en_word": "in pain",
+  "ru_word": "испытывающий боль",
+  "fits": true,
+  "note": "dukkhito, m. nom., with ābādhiko bāḷhagilāno"
+ },
+ {
+  "id": "an6.56:3.2",
+  "kind": "word",
+  "en_swap": "I’m not keeping well.",
+  "en_word": "painful",
+  "ru_word": "болезненные",
+  "fits": true,
+  "note": "bāḷhā me dukkhā vedanā: dukkhā attributive f. nom. pl. 'painful feelings'"
+ },
+ {
+  "id": "an6.56:4.2",
+  "kind": "word",
+  "en_swap": "I’m not keeping well.",
+  "en_word": "painful",
+  "ru_word": "болезненные",
+  "fits": true,
+  "note": "bāḷhā me dukkhā vedanā: dukkhā attributive f. nom. pl. 'painful feelings'"
+ },
+ {
+  "id": "an6.56:5.2",
+  "kind": "word",
+  "en_swap": "I’m not keeping well.",
+  "en_word": "painful",
+  "ru_word": "болезненные",
+  "fits": true,
+  "note": "bāḷhā me dukkhā vedanā: dukkhā attributive f. nom. pl. 'painful feelings'"
+ },
+ {
+  "id": "an6.84:3.1",
+  "kind": "word",
+  "en_swap": "A mendicant with these six qualities can expect growth, not decline, in skillful qualities, whether by day or by night.”",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "uddāna 'dukkhaṃ arahattaṃ uttari ca': dukkhaṃ heading noun"
+ },
+ {
+  "id": "an7.20:2.3",
+  "kind": "word",
+  "en_swap": "These are the seven qualifications for graduation.”",
+  "en_word": "liable to pain",
+  "ru_word": "болезненны",
+  "fits": true,
+  "note": "aniccā dukkhā anattā ca: predicate adj. f. nom. pl., uddāna"
+ },
+ {
+  "id": "an7.74:3.2",
+  "kind": "word",
+  "en_swap": "In the same way, life as a human is like a bubble. …",
+  "en_word": "liable to much pain",
+  "ru_word": "многоболезненна",
+  "fits": true,
+  "note": "bahudukkhaṃ: bahuvrīhi adj. n. nom. (jīvitaṃ)"
+ },
+ {
+  "id": "an8.121-147:1.10",
+  "kind": "word",
+  "en_swap": "these eight things should be developed.”",
+  "en_word": "",
+  "ru_word": "",
+  "fits": false,
+  "note": "no dukkha in the main Pali line (end of the vagga, 'ime aṭṭha dhammā bhāvetabbāti'); misaligned"
+ },
+ {
+  "id": "an8.51:6.1",
+  "kind": "word",
+  "en_swap": "Venerable Ānanda saw her standing there,",
+  "en_word": "in pain",
+  "ru_word": "испытывающего боль",
+  "fits": true,
+  "note": "dukkhiṃ dummanaṃ: dukkhī acc. sg. (m. 101, f. 134 'испытывающую боль')"
+ },
+ {
+  "id": "an8.64:9.4",
+  "kind": "word",
+  "en_swap": "So after some time …",
+  "en_word": "pleasure and pain",
+  "ru_word": "приятное и боль",
+  "fits": true,
+  "note": "evaṃsukhadukkhapaṭisaṃvediniyo: tatpuruṣa, f. nom. pl. (devatā)"
+ },
+ {
+  "id": "an8.6:2.2",
+  "kind": "word",
+  "en_swap": "And so does a learned noble disciple.",
+  "en_word": "pleasure and pain",
+  "ru_word": "приятное и боль",
+  "fits": true,
+  "note": "sukhaṃpi dukkhaṃpi: n. nom. nouns, pi 'too'"
+ },
+ {
+  "id": "an9.13:2.1",
+  "kind": "word",
+  "en_swap": "“Then is the spiritual life led under the Buddha for this goal: ‘May deeds to be experienced in lives to come be experienced by me in this life’?”",
+  "en_word": "painful to experience",
+  "ru_word": "болезненно переживаемое",
+  "fits": false,
+  "note": "main Pali has no dukkha; only VRI variant dukkhavedanīyaṃ"
+ },
+ {
+  "id": "an9.1:13.2",
+  "kind": "word",
+  "en_swap": "be wise …",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": true,
+  "note": "sammādukkhakkhayagāminiyā: dukkhakkhaya tatpuruṣa 'ending of pain', f. instr./gen. adj. of paññā"
+ },
+ {
+  "id": "an9.32:1.3",
+  "kind": "word",
+  "en_swap": "The first absorption, the second absorption, the third absorption, the fourth absorption, the dimension of infinite space, the dimension of infinite consciousness, the dimension of nothingness, the dimension of neither perception nor non-perception, and the cessation of perception and feeling.",
+  "en_word": "pain",
+  "ru_word": "боль",
+  "fits": false,
+  "note": "main Pali lists jhānas without dukkha; 'dukkhassa ca pahānā' only in BJT variant"
+ },
+ {
+  "id": "an9.36:4.5",
+  "kind": "word",
+  "en_swap": "‘The fourth absorption is also a basis for ending the defilements.’ …",
+  "en_word": "pain; neither painful nor pleasant",
+  "ru_word": "боль; ни болезненное, ни приятное",
+  "fits": true,
+  "note": "dukkhassa ca pahānā (gen. noun); adukkhamasukhaṃ (acc. adj.)"
+ }
+]

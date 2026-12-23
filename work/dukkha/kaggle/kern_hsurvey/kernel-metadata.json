@@ -1,0 +1,2 @@
+{"id": "dhammagift/dukkha-hsurvey", "title": "dukkha hsurvey", "code_file": "hsurvey.py", "language": "python", "kernel_type": "script",
+ "is_private": true, "enable_gpu": true, "enable_internet": true, "dataset_sources": [], "machine_shape": "NvidiaTeslaT4"}

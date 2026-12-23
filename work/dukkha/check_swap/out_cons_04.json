@@ -1,0 +1,26 @@
+{
+ "model": "gemini-4-neon-high",
+ "via": "agy",
+ "out": [
+  {
+   "pali": "dukkhitā",
+   "wrong_ids": [
+    "thig16.1:37.4"
+   ],
+   "now": "upset",
+   "fix": "uncomfortable",
+   "why": "dukkhitā must keep pain/discomfort (not 'upset'); mild grief/family-trouble context takes 'uncomfortable'"
+  },
+  {
+   "pali": "dukkhassa jānāsi",
+   "wrong_ids": [
+    "mn82:7.7",
+    "mn82:8.3",
+    "mn82:10.3"
+   ],
+   "now": "pain",
+   "fix": "discomfort",
+   "why": "Same sheltered-life stock formula as pli-tv-bu-vb-pj1:5.2.6 (paired with sukhedhito 'comfort'); mild everyday-life context takes 'discomfort'"
+  }
+ ]
+}

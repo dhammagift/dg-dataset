@@ -1,0 +1,802 @@
+[
+ {
+  "id": "sn23.16:1.4",
+  "en_words": "suffer",
+  "en_swap": "What is subject to pain?”",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast"
+ },
+ {
+  "id": "sn24.1:3.13",
+  "en_words": "suffering",
+  "en_swap": "“But by not grasping what’s impermanent, liable to pain, and perishable, would the view arise:",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn24.8:3.4",
+  "en_words": "",
+  "en_swap": "“Impermanent, sir.” …",
+  "register": "pain",
+  "fits": null,
+  "flag": "no dukkha word in this English line"
+ },
+ {
+  "id": "sn24.9:3.17",
+  "en_words": "",
+  "en_swap": "“Impermanent, sir.” …",
+  "register": "pain",
+  "fits": null,
+  "flag": "no dukkha word in this English line"
+ },
+ {
+  "id": "sn24.18:3.9",
+  "en_words": "suffering",
+  "en_swap": "“But if it’s impermanent, is it liable to pain or happiness?”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn24.45:3.7",
+  "en_words": "suffering",
+  "en_swap": "“And so, what’s impermanent is liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn24.70:3.18",
+  "en_words": "suffering",
+  "en_swap": "“And so, what’s impermanent is liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn24.71:2.11",
+  "en_words": "suffering",
+  "en_swap": "“But if it’s impermanent, is it liable to pain or happiness?”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn24.96:3.16",
+  "en_words": "suffering",
+  "en_swap": "“But if it’s impermanent, liable to pain, and perishable, is it fit to be regarded thus:",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.1:2.16",
+  "en_words": "suffering",
+  "en_swap": "What’s impermanent is liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.2:1.4",
+  "en_words": "",
+  "en_swap": "The ear,",
+  "register": "pain",
+  "fits": null,
+  "flag": "no dukkha word in this English line"
+ },
+ {
+  "id": "sn35.4:1.10",
+  "en_words": "suffering",
+  "en_swap": "What’s impermanent is liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.5:1.8",
+  "en_words": "",
+  "en_swap": "And what’s not-self should be truly seen with right understanding like this: ‘This is not mine, I am not this, this is not my self.’ …”",
+  "register": "pain",
+  "fits": null,
+  "flag": "no dukkha word in this English line"
+ },
+ {
+  "id": "sn35.8:1.14",
+  "en_words": "",
+  "en_swap": "and they practice for disillusionment, dispassion, and cessation regarding the eye in the present. …”",
+  "register": "pain",
+  "fits": null,
+  "flag": "no dukkha word in this English line"
+ },
+ {
+  "id": "sn35.10:1.10",
+  "en_words": "",
+  "en_swap": "let alone the present. …”",
+  "register": "pain",
+  "fits": null,
+  "flag": "no dukkha word in this English line"
+ },
+ {
+  "id": "sn35.13:1.20",
+  "en_words": "suffering",
+  "en_swap": "That the mind is impermanent, liable to pain, and perishable: this is its drawback.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.19:1.3",
+  "en_words": "",
+  "en_swap": "If you take pleasure in the ear …",
+  "register": "pain",
+  "fits": null,
+  "flag": "no dukkha word in this English line"
+ },
+ {
+  "id": "sn35.26:2.7",
+  "en_words": "",
+  "en_swap": "By directly knowing and completely understanding the eye …",
+  "register": "pain",
+  "fits": null,
+  "flag": "no dukkha word in this English line"
+ },
+ {
+  "id": "sn35.28:1.8",
+  "en_words": "",
+  "en_swap": "The ear … nose … tongue … body …",
+  "register": "pain",
+  "fits": null,
+  "flag": "no dukkha word in this English line"
+ },
+ {
+  "id": "sn35.31:1.6",
+  "en_words": "painful, neutral",
+  "en_swap": "eye consciousness … eye contact. And they don’t conceive anything to be the pleasant, painful, or neither painful nor pleasant feeling that arises dependent on eye contact. They don’t conceive it in that, they don’t conceive it as that, and they don’t conceive that ‘that is mine.’",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "sn35.32:14.1",
+  "en_words": "suffering",
+  "en_swap": "“But if it’s impermanent, liable to pain, and perishable, is it fit to be regarded thus:",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.52:1.13",
+  "en_words": "",
+  "en_swap": "Seeing this, a learned noble disciple grows disillusioned …",
+  "register": "pain",
+  "fits": null,
+  "flag": "no dukkha word in this English line"
+ },
+ {
+  "id": "sn35.62:12.1",
+  "en_words": "painful, neutral",
+  "en_swap": "The pleasant, painful, or neither painful nor pleasant feeling that arises dependent on eye contact: is that permanent or impermanent?”",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "sn35.73:7.1",
+  "en_words": "suffering",
+  "en_swap": "“But if it’s impermanent, liable to pain, and perishable, is it fit to be regarded thus:",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.74:16.1",
+  "en_words": "suffering",
+  "en_swap": "“But if it’s impermanent, is it liable to pain or happiness?”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.75:15.1",
+  "en_words": "suffering",
+  "en_swap": "“But if it’s impermanent, liable to pain, and perishable, is it fit to be regarded thus:",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.77:1.3",
+  "en_words": "suffering",
+  "en_swap": "“Rādha, you should give up desire for what is liable to pain. …”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.81:2.11",
+  "en_words": "painful, neutral, suffering",
+  "en_swap": "The pleasant, painful, or neither painful nor pleasant feeling that arises dependent on mind contact is also liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "sn35.84:2.7",
+  "en_words": "painful, neutral",
+  "en_swap": "The mind … ideas … mind consciousness … mind contact is liable to wear out. The painful, pleasant, or neither painful nor pleasant feeling that arises dependent on mind contact is also liable to wear out.",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "sn35.86:22.1",
+  "en_words": "suffering",
+  "en_swap": "“But if it’s impermanent, liable to pain, and perishable, is it fit to be regarded thus:",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.89:13.1",
+  "en_words": "suffering",
+  "en_swap": "“But if it’s impermanent, liable to pain, and perishable, is it fit to be regarded thus:",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.94:8.2",
+  "en_words": "painful",
+  "en_swap": "and don’t tremble at a touch of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast"
+ },
+ {
+  "id": "sn35.105:7.1",
+  "en_words": "suffering, pain",
+  "en_swap": "“But by not grasping what’s impermanent, liable to pain, and perishable, would pleasure and pain arise in oneself?”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.105:19.1",
+  "en_words": "suffering, pain",
+  "en_swap": "“But by not grasping what’s impermanent, liable to pain, and perishable, would pleasure and pain arise in oneself?”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.108:14.1",
+  "en_words": "suffering",
+  "en_swap": "“But by not grasping what’s impermanent, liable to pain, and perishable, would people think ‘I’m better’ or ‘I’m equal’ or ‘I’m worse’?”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.121:7.1",
+  "en_words": "suffering",
+  "en_swap": "“But if it’s impermanent, liable to pain, and perishable, is it fit to be regarded thus:",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.129:1.10",
+  "en_words": "neutral",
+  "en_swap": "Neither painful nor pleasant feeling arises dependent on a contact to be experienced as neutral.",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→; second 'neutral' (contact to be experienced as neutral) is English expansion, left"
+ },
+ {
+  "id": "sn35.136:5.3",
+  "en_words": "suffering",
+  "en_swap": "What others say is liable to pain",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.144:1.8",
+  "en_words": "suffering",
+  "en_swap": "Ideas are liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.148:1.5",
+  "en_words": "",
+  "en_swap": "They see that the ear … nose … tongue … body …",
+  "register": "pain",
+  "fits": null,
+  "flag": "no dukkha word in this English line"
+ },
+ {
+  "id": "sn35.150:13.1",
+  "en_words": "suffering",
+  "en_swap": "“But if it’s impermanent, liable to pain, and perishable, is it fit to be regarded thus:",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.152:2.12",
+  "en_words": "",
+  "en_swap": "mind …",
+  "register": "pain",
+  "fits": null,
+  "flag": "no dukkha word in this English line"
+ },
+ {
+  "id": "sn35.152:2.14",
+  "en_words": "painful, neutral, suffering",
+  "en_swap": "The pleasant, painful, or neither painful nor pleasant feeling that arises dependent on mind contact is also liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "sn35.163:1.11",
+  "en_words": "",
+  "en_swap": "The mind,",
+  "register": "pain",
+  "fits": null,
+  "flag": "no dukkha word in this English line"
+ },
+ {
+  "id": "sn35.164:1.9",
+  "en_words": "painful, neutral",
+  "en_swap": "The pleasant, painful, or neither painful nor pleasant feeling that arises dependent on eye contact is also not-self: You should give up desire for it.",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "sn35.166:1.4",
+  "en_words": "suffering",
+  "en_swap": "“Mendicant, knowing and seeing the eye, sights, eye consciousness, and eye contact as liable to pain, substantialist view is given up. …",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.171-173:1.3",
+  "en_words": "",
+  "en_swap": "The eye, ear, nose,",
+  "register": "pain",
+  "fits": null,
+  "flag": "no dukkha word in this English line"
+ },
+ {
+  "id": "sn35.180-182:1.8",
+  "en_words": "suffering",
+  "en_swap": "and ideas are liable to pain …”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.189-191:1.1",
+  "en_words": "suffering",
+  "en_swap": "“Mendicants, in the past … future … present the eye, ear, nose, tongue, body, and mind are liable to pain …”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.204:1.10",
+  "en_words": "",
+  "en_swap": "And what’s not-self should be truly seen with right understanding like this: ‘This is not mine, I am not this, this is not my self.’ …”",
+  "register": "pain",
+  "fits": null,
+  "flag": "no dukkha word in this English line"
+ },
+ {
+  "id": "sn35.205:1.10",
+  "en_words": "suffering",
+  "en_swap": "What’s impermanent is liable to pain. …”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.206:1.2",
+  "en_words": "suffering",
+  "en_swap": "What’s impermanent is liable to pain. …”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.207-209:1.4",
+  "en_words": "suffering",
+  "en_swap": "What’s liable to pain is not-self …”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.213-215:1.10",
+  "en_words": "suffering",
+  "en_swap": "What’s impermanent is liable to pain. …”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.216-218:1.8",
+  "en_words": "suffering",
+  "en_swap": "What’s liable to pain is not-self …”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn35.235:13.2",
+  "en_words": "painful, neutral",
+  "en_swap": "They grow disillusioned with the ear … nose … tongue … body … mind … painful, pleasant, or neither painful nor pleasant feeling that arises dependent on mind contact.",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "sn36.2:1.3",
+  "en_words": "painful, neutral",
+  "en_swap": "Pleasant, painful, and neither painful nor pleasant feeling.",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "sn36.4:2.2",
+  "en_words": "painful",
+  "en_swap": "those painful physical feelings",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn36.5:1.5",
+  "en_words": "",
+  "en_swap": "When a mendicant has seen these three feelings in this way,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn36.7:7.7",
+  "en_words": "neutral",
+  "en_swap": "So how could a neither painful nor pleasant feeling be permanent, since it has arisen dependent on a body that is impermanent, conditioned, and dependently originated?’",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "sn36.9:1.3",
+  "en_words": "painful, neutral",
+  "en_swap": "Pleasant, painful, and neither painful nor pleasant feeling.",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "sn36.11:2.3",
+  "en_words": "painful, neutral",
+  "en_swap": "Pleasant, painful, and neither painful nor pleasant feeling.",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "sn36.14:1.2",
+  "en_words": "painful, neutral",
+  "en_swap": "In the same way, various feelings arise in this body: pleasant, painful, and neither painful nor pleasant feelings.",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "sn36.15:1.12",
+  "en_words": "suffering",
+  "en_swap": "That feeling is impermanent, liable to pain, and perishable: this is its drawback.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn36.16:1.9",
+  "en_words": "painful, neutral",
+  "en_swap": "pleasant, painful, and neither painful nor pleasant.",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "sn36.17:1.5",
+  "en_words": "painful, neutral",
+  "en_swap": "pleasant, painful, and neither painful nor pleasant.",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "sn36.18:1.7",
+  "en_words": "painful, neutral",
+  "en_swap": "pleasant, painful, and neither painful nor pleasant.",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "sn36.19:2.9",
+  "en_words": "",
+  "en_swap": "he’s spoken of two.”",
+  "register": "pain",
+  "fits": null,
+  "flag": "no dukkha word in this English line"
+ },
+ {
+  "id": "sn36.23:2.2",
+  "en_words": "painful, neutral",
+  "en_swap": "pleasant, painful, and neither painful nor pleasant.",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "sn36.26:1.6",
+  "en_words": "painful, neutral",
+  "en_swap": "pleasant, painful, and neither painful nor pleasant.",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "sn44.2:11.1",
+  "en_words": "suffering",
+  "en_swap": "“But if it’s impermanent, is it liable to pain or happiness?”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn45.169:1.3",
+  "en_words": "painful, neutral",
+  "en_swap": "Pleasant, painful, and neither painful nor pleasant feeling.",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "sn46.14:1.2",
+  "en_words": "suffering",
+  "en_swap": "Now at that time Venerable Mahākassapa was staying in the Pipphali cave, and he was sick, in pain, gravely ill.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn47.49:1.3",
+  "en_words": "painful, neutral",
+  "en_swap": "Pleasant, painful, and neither painful nor pleasant feeling.",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "sn54.8:20.3",
+  "en_words": "neutral",
+  "en_swap": "If they feel a neither painful nor pleasant feeling, they understand that it’s impermanent, that they’re not attached to it, and that they don’t take pleasure in it.",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "sn55.26:1.5",
+  "en_words": "suffering",
+  "en_swap": "‘Sir, the householder Anāthapiṇḍika is sick, in pain, gravely ill.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn55.27:1.5",
+  "en_words": "suffering",
+  "en_swap": "‘Sir, the householder Anāthapiṇḍika is sick, in pain, gravely ill.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "snp3.6:43.4",
+  "en_words": "suffering",
+  "en_swap": "ender of pain—you brought me across!",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "snp3.8:1.4",
+  "en_words": "pain",
+  "en_swap": "and bound to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "snp3.9:38.1",
+  "en_words": "",
+  "en_swap": "They understand for themselves",
+  "register": "pain",
+  "fits": null,
+  "flag": "no dukkha word in this English line"
+ },
+ {
+  "id": "snp3.12:64.6",
+  "en_words": "",
+  "en_swap": "And while this discourse was being spoken, the minds of sixty monks were freed from defilements by not grasping.",
+  "register": "pain",
+  "fits": null,
+  "flag": "no dukkha word in this English line"
+ },
+ {
+  "id": "thag1.25:1.4",
+  "en_words": "suffering",
+  "en_swap": "you’ll fall into pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "thag1.73:1.1",
+  "en_words": "suffering",
+  "en_swap": "Seeing an old person, and one in pain from disease,",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast"
+ },
+ {
+  "id": "thag1.84:1.4",
+  "en_words": "suffering",
+  "en_swap": "make an end of pain?",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "thag5.5:5.1",
+  "en_words": "suffering",
+  "en_swap": "Pain is at an end;",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "thag13.1:1.4",
+  "en_words": "suffering",
+  "en_swap": "Soṇa has gone beyond pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "thag16.5:2.5",
+  "en_words": "suffering",
+  "en_swap": "Heaping up pain like this,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "thag17.1:19.1",
+  "en_words": "",
+  "en_swap": "This awful lack of reflection",
+  "register": "pain",
+  "fits": null,
+  "flag": "no dukkha word in this English line"
+ },
+ {
+  "id": "thag21.1:46.2",
+  "en_words": "",
+  "en_swap": "taught me the Dhamma.",
+  "register": "pain",
+  "fits": null,
+  "flag": "no dukkha word in this English line"
+ },
+ {
+  "id": "thig9.1:1.4",
+  "en_words": "suffering",
+  "en_swap": "in pain again and again.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "thig13.3:20.1",
+  "en_words": "suffering",
+  "en_swap": "pain, pain’s origin,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "thig13.5:15.4",
+  "en_words": "painful",
+  "en_swap": "as liable to pain as a mass of fire.",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast"
+ },
+ {
+  "id": "thig14.1:23.2",
+  "en_words": "pain",
+  "en_swap": "or feel pleasure or pain: I stay mindful.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "thig16.1:45.1",
+  "en_words": "",
+  "en_swap": "Thus sensual pleasures have been explained",
+  "register": "pain",
+  "fits": null,
+  "flag": "no dukkha word in this English line"
+ },
+ {
+  "id": "ud2.8:1.4",
+  "en_words": "painful",
+  "en_swap": "While suffering painful, sharp, severe, acute feelings, three thoughts helped her endure:",
+  "register": "pain",
+  "fits": true,
+  "flag": "'suffering' there renders phuṭṭhā, not dukkha; kept"
+ },
+ {
+  "id": "ud3.10:7.1",
+  "en_words": "suffering",
+  "en_swap": "For this pain originates dependent on all attachment. With the ending of all grasping there is no origination of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "ud6.5:17.2",
+  "en_words": "pain",
+  "en_swap": "“Pleasure and pain have arisen anomalously, not made by oneself or another, and the self and the cosmos.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "ud6.6:14.2",
+  "en_words": "pain",
+  "en_swap": "“Pleasure and pain are made by oneself, and the self and the cosmos.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "ud6.6:16.2",
+  "en_words": "pain",
+  "en_swap": "“Pleasure and pain are made by both oneself and another, and the self and the cosmos.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "ud8.8:5.13",
+  "en_words": "",
+  "en_swap": "seven,",
+  "register": "pain",
+  "fits": null,
+  "flag": "no dukkha word in this English line"
+ }
+]

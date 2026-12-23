@@ -1,0 +1,36 @@
+{
+ "model": "gemini-4-neon-high",
+ "via": "agy",
+ "out": [
+  {
+   "pali": "dukkhā honti",
+   "wrong_ids": [
+    "pli-tv-kd15:14.2.2",
+    "pli-tv-kd15:16.2.20",
+    "pli-tv-kd15:27.2.2",
+    "pli-tv-kd15:27.2.6"
+   ],
+   "now": "hurt",
+   "fix": "were painful / were in pain",
+   "why": "Non-dukkha verb 'hurt' left for bodily dukkhā honti; bodily register requires 'painful' or 'pain' (cf. 'painful' in pli-tv-kd16:2.3.8)."
+  },
+  {
+   "pali": "dukkhā honti",
+   "wrong_ids": [
+    "pli-tv-kd5:6.2.1"
+   ],
+   "now": "hurting",
+   "fix": "making their feet painful / causing pain to their feet",
+   "why": "Non-dukkha word 'hurting' left for bodily dukkhā honti; bodily register requires 'painful' or 'pain'."
+  },
+  {
+   "pali": "dukkhā honti",
+   "wrong_ids": [
+    "pli-tv-kd15:11.5.2"
+   ],
+   "now": "(none) — 'They pricked their fingers.'",
+   "fix": "Their fingers were painful / were in pain",
+   "why": "Same bodily dukkhā honti idiom as the other pli-tv-kd15 lines, paraphrased away with no 'pain'/'painful' rendering."
+  }
+ ]
+}

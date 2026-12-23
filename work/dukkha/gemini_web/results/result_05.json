@@ -1,0 +1,23 @@
+[
+  {
+    "id": "mn101:14.2",
+    "field": "ru_term",
+    "now": "болезненная",
+    "fix": "болезненные",
+    "why": "dukkhā modifies accusative plural vedanā (object of vediyetha, matching mn101:12.6, 13.2, 15.1, 15.2), not singular."
+  },
+  {
+    "id": "mn10:45.1",
+    "field": "en_term",
+    "now": "pain; liable to pain (first-truth list); painful (dukkhadhamma)",
+    "fix": "pain; liable to pain (first-truth list); subject to pain (dukkhadhamma)",
+    "why": "Rule specifies dukkhadhamma -> 'subject to pain', not 'painful'."
+  },
+  {
+    "id": "mn10:45.3",
+    "field": "en_term",
+    "now": "pain; liable to pain (first-truth list); painful (dukkhadhamma); neither painful nor pleasant (adukkhamasukhaṃ)",
+    "fix": "pain; liable to pain (first-truth list); subject to pain (dukkhadhamma); neither painful nor pleasant (adukkhamasukhaṃ)",
+    "why": "Rule specifies dukkhadhamma -> 'subject to pain', not 'painful'."
+  }
+]

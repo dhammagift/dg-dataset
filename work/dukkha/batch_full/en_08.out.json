@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "dn27:29.3",
+  "en_words": "",
+  "en_swap": "peasant,",
+  "register": "",
+  "fits": null,
+  "flag": "no dukkha in English (abbreviated or other segment)"
+ },
+ {
+  "id": "dn27:29.4",
+  "en_words": "",
+  "en_swap": "menial,",
+  "register": "",
+  "fits": null,
+  "flag": "no dukkha in English (abbreviated or other segment)"
+ },
+ {
+  "id": "dn27:29.5",
+  "en_words": "pain",
+  "en_swap": "or ascetic may do mixed things by way of body, speech, and mind. They have mixed view, and they act out of that mixed view. And because of that, when their body breaks up, after death, they experience both pleasure and pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn28:10.2",
+  "en_words": "painful",
+  "en_swap": "Painful practice with slow insight,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn28:10.3",
+  "en_words": "painful",
+  "en_swap": "painful practice with swift insight,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn28:10.6",
+  "en_words": "painful",
+  "en_swap": "Of these, the painful practice with slow insight is said to be inferior both ways: because it’s painful and because it’s slow.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhattā rendered \"painful\"; left as is (abstract noun, no better word fits without recast)"
+ },
+ {
+  "id": "dn28:10.7",
+  "en_words": "painful",
+  "en_swap": "The painful practice with swift insight is said to be inferior because it’s painful.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhattā rendered \"painful\"; left as is"
+ },
+ {
+  "id": "dn28:13.6",
+  "en_words": "suffering",
+  "en_swap": "‘By practicing as instructed this individual will, with the ending of three fetters, and the weakening of greed, hate, and delusion, become a once-returner. They will come back to this world once only, then make an end of pain.’",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn28:14.5",
+  "en_words": "suffering",
+  "en_swap": "‘With the ending of three fetters, and the weakening of greed, hate, and delusion, this individual will become a once-returner. They will come back to this world once only, then make an end of pain.’",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn28:15.4",
+  "en_words": "",
+  "en_swap": "with features and details.",
+  "register": "",
+  "fits": null,
+  "flag": "no dukkha in English (abbreviated or other segment)"
+ },
+ {
+  "id": "dn28:15.11",
+  "en_words": "",
+  "en_swap": "with features and details.",
+  "register": "",
+  "fits": null,
+  "flag": "no dukkha in English (abbreviated or other segment)"
+ },
+ {
+  "id": "dn28:15.19",
+  "en_words": "",
+  "en_swap": "with features and details.",
+  "register": "",
+  "fits": null,
+  "flag": "no dukkha in English (abbreviated or other segment)"
+ },
+ {
+  "id": "dn28:16.4",
+  "en_words": "pain",
+  "en_swap": "‘There, I was named this, my clan was that, I looked like this, and that was my food. This was how I felt pleasure and pain, and that was how my life ended. When I passed away from that place I was reborn somewhere else. There, too, I was named this, my clan was that, I looked like this, and that was my food. This was how I felt pleasure and pain, and that was how my life ended. When I passed away from that place I was reborn here.’ And so they recollect their many kinds of past lives, with features and details.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkha only in other edition (BJT); English already \"pain\""
+ },
+ {
+  "id": "dn28:19.2",
+  "en_words": "painful",
+  "en_swap": "The Buddha doesn’t indulge in sensual pleasures, which are low, crude, ordinary, ignoble, and pointless. And he doesn’t indulge in self-mortification, which is liable to pain, ignoble, and pointless.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn29:24.13",
+  "en_words": "pain",
+  "en_swap": "Furthermore, with the giving up of pleasure and pain and the disappearance of former happiness and sadness, a mendicant enters and remains in the fourth absorption. It is without pleasure or pain, with pure equanimity and mindfulness.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn29:25.8",
+  "en_words": "suffering",
+  "en_swap": "Furthermore, a mendicant—with the ending of three fetters, and the weakening of greed, hate, and delusion—becomes a once-returner. They come back to this world once only, then make an end of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn29:32.4",
+  "en_words": "suffering, suffering, suffering, suffering",
+  "en_swap": "‘What has been declared by the Buddha is this: “This is pain”—“This is the origin of pain”—“This is the cessation of pain”—“This is the practice that leads to the cessation of pain.”’",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn29:34.17",
+  "en_words": "pain",
+  "en_swap": "Pleasure and pain are eternal,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn29:34.18",
+  "en_words": "",
+  "en_swap": "or not eternal,",
+  "register": "",
+  "fits": null,
+  "flag": "English has no dukkha word in this segment (split/merged)"
+ },
+ {
+  "id": "dn29:34.19",
+  "en_words": "",
+  "en_swap": "or both eternal and not eternal,",
+  "register": "",
+  "fits": null,
+  "flag": "English has no dukkha word in this segment (split/merged)"
+ },
+ {
+  "id": "dn29:34.20",
+  "en_words": "",
+  "en_swap": "or neither eternal nor not eternal.",
+  "register": "",
+  "fits": null,
+  "flag": "English has no dukkha word in this segment (split/merged)"
+ },
+ {
+  "id": "dn29:34.21",
+  "en_words": "pain",
+  "en_swap": "Pleasure and pain are made by oneself,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn29:34.22",
+  "en_words": "",
+  "en_swap": "or made by another,",
+  "register": "",
+  "fits": null,
+  "flag": "English has no dukkha word in this segment (split/merged)"
+ },
+ {
+  "id": "dn29:34.23",
+  "en_words": "",
+  "en_swap": "or made by both oneself and another,",
+  "register": "",
+  "fits": null,
+  "flag": "English has no dukkha word in this segment (split/merged)"
+ },
+ {
+  "id": "dn29:34.24",
+  "en_words": "",
+  "en_swap": "or they have arisen anomalously, not made by oneself or another. This is the only truth, anything else is futile.’",
+  "register": "",
+  "fits": null,
+  "flag": "English has no dukkha word in this segment (split/merged)"
+ },
+ {
+  "id": "dn29:36.9",
+  "en_words": "",
+  "en_swap": "Regarding this, I go up to the ascetics and brahmins who assert all the other views as described above.",
+  "register": "",
+  "fits": null,
+  "flag": "merged: English covers dn29:36.1 only, no dukkha word"
+ },
+ {
+  "id": "dn29:36.10",
+  "en_words": "",
+  "en_swap": "Regarding this, I go up to the ascetics and brahmins who assert all the other views as described above.",
+  "register": "",
+  "fits": null,
+  "flag": "merged: English covers dn29:36.1 only, no dukkha word"
+ },
+ {
+  "id": "dn29:36.11",
+  "en_words": "",
+  "en_swap": "Regarding this, I go up to the ascetics and brahmins who assert all the other views as described above.",
+  "register": "",
+  "fits": null,
+  "flag": "merged: English covers dn29:36.1 only, no dukkha word"
+ },
+ {
+  "id": "dn29:36.12",
+  "en_words": "",
+  "en_swap": "Regarding this, I go up to the ascetics and brahmins who assert all the other views as described above.",
+  "register": "",
+  "fits": null,
+  "flag": "merged: English covers dn29:36.1 only, no dukkha word"
+ },
+ {
+  "id": "dn29:36.13",
+  "en_words": "",
+  "en_swap": "Regarding this, I go up to the ascetics and brahmins who assert all the other views as described above.",
+  "register": "",
+  "fits": null,
+  "flag": "merged: English covers dn29:36.1 only, no dukkha word"
+ },
+ {
+  "id": "dn29:36.14",
+  "en_words": "",
+  "en_swap": "Regarding this, I go up to the ascetics and brahmins who assert all the other views as described above.",
+  "register": "",
+  "fits": null,
+  "flag": "merged: English covers dn29:36.1 only, no dukkha word"
+ },
+ {
+  "id": "dn29:36.15",
+  "en_words": "",
+  "en_swap": "Regarding this, I go up to the ascetics and brahmins who assert all the other views as described above.",
+  "register": "",
+  "fits": null,
+  "flag": "merged: English covers dn29:36.1 only, no dukkha word"
+ },
+ {
+  "id": "dn29:36.16",
+  "en_words": "",
+  "en_swap": "Regarding this, I go up to the ascetics and brahmins who assert all the other views as described above.",
+  "register": "",
+  "fits": null,
+  "flag": "merged: English covers dn29:36.1 only, no dukkha word"
+ },
+ {
+  "id": "dn29:36.19",
+  "en_words": "",
+  "en_swap": "Regarding this, I go up to the ascetics and brahmins who assert all the other views as described above.",
+  "register": "",
+  "fits": null,
+  "flag": "merged: English covers dn29:36.1 only, no dukkha word"
+ },
+ {
+  "id": "dn2:20.6",
+  "en_words": "pain",
+  "en_swap": "All sentient beings, all living creatures, all beings, all souls lack control, power, and energy. Molded by destiny, circumstance, and nature, they experience pleasure and pain in the six classes of rebirth.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn2:20.7",
+  "en_words": "suffering",
+  "en_swap": "There are 1.4 million main wombs, and 6,000, and 600; 500 deeds, and five, and three; deeds and half-deeds; 62 paths of practice, 62 sub-eons, six classes of rebirth, and eight stages in a person’s life; 4,900 Ājīvaka ascetics, 4,900 wanderers, and 4,900 dragon abodes; 2,000 lordships, 3,000 hells, and 36 realms of dusky sky; seven percipient embryos, seven non-percipient embryos, seven knotless embryos, seven gods, seven mental heavens, seven goblins, seven streams, seven castoff incarnations and 700 castoff incarnations, seven downfalls and 700 downfalls, seven dreams and 700 dreams, and 8.4 million great eons—through all of which the foolish and the astute transmigrate before making an end of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn2:20.9",
+  "en_words": "pain",
+  "en_swap": "Pleasure and pain are allotted. Transmigration lasts only for a limited period, so there’s no increase or decrease, no getting better or worse.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn2:20.11",
+  "en_words": "suffering",
+  "en_swap": "In the same way, after transmigrating the foolish and the astute will make an end of pain.’",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn2:26.3",
+  "en_words": "pain",
+  "en_swap": "They don’t move or deteriorate or obstruct each other. They’re unable to cause pleasure, pain, or both pleasure and pain to each other.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn2:26.5",
+  "en_words": "pain",
+  "en_swap": "The substances of earth, water, fire, air; pleasure, pain, and the soul is the seventh.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn2:26.7",
+  "en_words": "pain",
+  "en_swap": "They don’t move or deteriorate or obstruct each other. They’re unable to cause pleasure, pain, or both pleasure and pain to each other.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn2:70.1",
+  "en_words": "suffering",
+  "en_swap": "Suppose there was a person who was sick, in pain, gravely ill. They’d lose their appetite and get physically weak.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhita -> \"in pain\" (not ill)"
+ },
+ {
+  "id": "dn2:70.4",
+  "en_words": "",
+  "en_swap": "Thinking about this,",
+  "register": "",
+  "fits": null,
+  "flag": "merged: English covers dn2:70.3 only, no dukkha word"
+ },
+ {
+  "id": "dn2:81.1",
+  "en_words": "pain",
+  "en_swap": "Furthermore, with the giving up of pleasure and pain and the disappearance of former happiness and sadness, a mendicant enters and remains in the fourth absorption, without pleasure or pain, with pure equanimity and mindfulness.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn2:93.2",
+  "en_words": "pain",
+  "en_swap": "They recollect many kinds of past lives, that is, one, two, three, four, five, ten, twenty, thirty, forty, fifty, a hundred, a thousand, a hundred thousand rebirths; many eons of the world contracting, many eons of the world expanding, many eons of the world contracting and expanding. They remember: ‘There, I was named this, my clan was that, I looked like this, and that was my food. This was how I felt pleasure and pain, and that was how my life ended. When I passed away from that place I was reborn somewhere else. There, too, I was named this, my clan was that, I looked like this, and that was my food. This was how I felt pleasure and pain, and that was how my life ended. When I passed away from that place I was reborn here.’ And so they recollect their many kinds of past lives, with features and details.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn2:94.3",
+  "en_words": "",
+  "en_swap": "In the same way, when their mind has become immersed in samādhi like this—purified, bright, flawless, rid of corruptions, pliable, workable, steady, and imperturbable—they project it and extend it toward recollection of past lives.",
+  "register": "",
+  "fits": null,
+  "flag": "merged: English has no dukkha word"
+ },
+ {
+  "id": "dn2:97.2",
+  "en_words": "suffering x4",
+  "en_swap": "They truly understand: ‘This is pain’ … ‘This is the origin of pain’ … ‘This is the cessation of pain’ … ‘This is the practice that leads to the cessation of pain’.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn2:98.3",
+  "en_words": "",
+  "en_swap": "In the same way, when their mind has become immersed in samādhi like this—purified, bright, flawless, rid of corruptions, pliable, workable, steady, and imperturbable—they project it and extend it toward knowledge of the ending of defilements.",
+  "register": "",
+  "fits": null,
+  "flag": "merged: English has no dukkha word"
+ },
+ {
+  "id": "dn30:1.25.3",
+  "en_words": "suffering",
+  "en_swap": "‘Sirs, what is skillful? What is unskillful? What is blameworthy? What is blameless? What should be cultivated? What should not be cultivated? Doing what leads to my lasting harm and pain? Doing what leads to my lasting welfare and happiness?’",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn31:9.2",
+  "en_words": "suffering",
+  "en_swap": "Yourself, your partners and children, and your property are all left unguarded. You’re suspected of bad deeds. Untrue rumors spread about you. You’re at the forefront of many things that entail pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhadhammā compound rendered \"entail suffering\"; minimal swap"
+ },
+ {
+  "id": "dn31:21.2",
+  "en_words": "",
+  "en_swap": "the helper, the friend in good times and bad, the counselor, and the one who’s sympathetic.",
+  "register": "",
+  "fits": null,
+  "flag": "idiom \"good times and bad\" renders sukhadukkha; no separate dukkha word"
+ },
+ {
+  "id": "dn31:23.1",
+  "en_words": "",
+  "en_swap": "You can recognize a good-hearted friend who’s the same in good times and bad on four grounds.",
+  "register": "",
+  "fits": null,
+  "flag": "idiom \"good times and bad\" renders sukhadukkha; no separate dukkha word"
+ },
+ {
+  "id": "dn31:23.3",
+  "en_words": "",
+  "en_swap": "You can recognize a good-hearted friend who’s the same in good times and bad on these four grounds.",
+  "register": "",
+  "fits": null,
+  "flag": "idiom \"good times and bad\" renders sukhadukkha; no separate dukkha word"
+ },
+ {
+  "id": "dn31:26.2",
+  "en_words": "pain",
+  "en_swap": "one the same in both pleasure and pain,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn32:3.17",
+  "en_words": "suffering",
+  "en_swap": "that casts aside all pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn32:12.30",
+  "en_words": "",
+  "en_swap": "Then, when the night had passed, the Buddha told the mendicants all that had happened, repeating all the verses spoken. Then he added:",
+  "register": "",
+  "fits": null,
+  "flag": "merged: English has no dukkha word"
+ },
+ {
+  "id": "dn33:1.10.55",
+  "en_words": "pain",
+  "en_swap": "pleasure, pain, and neutral.",
+  "register": "pain",
+  "fits": true,
+  "flag": "already \"pain\"; elliptical list of feelings"
+ },
+ {
+  "id": "dn33:1.10.56",
+  "en_words": "suffering",
+  "en_swap": "<b>Three forms of pain:</b>",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn33:1.10.57",
+  "en_words": "suffering",
+  "en_swap": "the pain inherent in painful feeling, the pain inherent in conditions, and the pain inherent in perishing.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn33:1.11.23",
+  "en_words": "pain",
+  "en_swap": "With the giving up of pleasure and pain and the disappearance of former happiness and sadness, they enter and remain in the fourth absorption, without pleasure or pain, with pure equanimity and mindfulness.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn33:1.11.105",
+  "en_words": "suffering",
+  "en_swap": "knowing about pain, the origin of pain, the cessation of pain, and the practice that leads to the cessation of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn33:1.11.135",
+  "en_words": "painful",
+  "en_swap": "painful practice with slow insight, painful practice with swift insight, pleasant practice with slow insight, and pleasant practice with swift insight.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn33:1.11.141",
+  "en_words": "painful, pain",
+  "en_swap": "There is a way of taking up practices that is painful now and results in future pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhañceva paccuppannaṃ \"painful\"; dukkhavipāka \"results in pain\" kept as is"
+ },
+ {
+  "id": "dn33:1.11.142",
+  "en_words": "painful",
+  "en_swap": "There is a way of taking up practices that is painful now but results in future pleasure.",
+  "register": "pain",
+  "fits": true,
+  "flag": "kept as is"
+ },
+ {
+  "id": "dn33:1.11.143",
+  "en_words": "pain",
+  "en_swap": "There is a way of taking up practices that is pleasant now but results in future pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhavipāka \"results in pain\" kept as is"
+ },
+ {
+  "id": "dn33:2.1.71",
+  "en_words": "suffering",
+  "en_swap": "They’re wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn33:2.1.98",
+  "en_words": "pain",
+  "en_swap": "pleasure, pain, happiness, sadness, and equanimity.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn33:2.1.140",
+  "en_words": "suffering, suffering",
+  "en_swap": "the perception of impermanence, the perception of pain in impermanence, the perception of not-self in pain, the perception of giving up, and the perception of fading away.",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhasaññā / dukkhe: swapped to \"pain\" (noun) for both"
+ },
+ {
+  "id": "dn33:2.2.48",
+  "en_words": "suffering",
+  "en_swap": "They live according to the view shared with their spiritual companions, both in public and in private. That view is noble and emancipating, and delivers one who applies it to the complete ending of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn33:2.2.53",
+  "en_words": "suffering",
+  "en_swap": "They create a dispute in the Saṅgha, which is for the detriment and unhappiness of the people, for the harm, detriment, and pain of gods and humans.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn33:2.2.63",
+  "en_words": "",
+  "en_swap": "They’re attached to their own views, holding them tight, and refusing to let go.",
+  "register": "",
+  "fits": null,
+  "flag": "merged: English has no dukkha word"
+ },
+ {
+  "id": "dn33:2.2.128",
+  "en_words": "suffering, suffering",
+  "en_swap": "the perception of impermanence, the perception of pain in impermanence, the perception of not-self in pain, the perception of giving up, the perception of fading away, and the perception of cessation.",
+  "register": "pain",
+  "fits": true,
+  "flag": "as dn33:2.1.140"
+ },
+ {
+  "id": "dn33:3.1.138",
+  "en_words": "",
+  "en_swap": "<b>Eight assemblies:</b>",
+  "register": "",
+  "fits": null,
+  "flag": "English has no dukkha word"
+ },
+ {
+  "id": "dn33:3.1.141",
+  "en_words": "pain",
+  "en_swap": "gain and loss, fame and disgrace, blame and praise, pleasure and pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn33:3.2.76",
+  "en_words": "pain",
+  "en_swap": "With the giving up of pleasure and pain and the disappearance of former happiness and sadness, they enter and remain in the fourth absorption, without pleasure or pain, with pure equanimity and mindfulness.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn33:3.3.32",
+  "en_words": "suffering",
+  "en_swap": "Furthermore, a mendicant is wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn33:3.3.33",
+  "en_words": "suffering",
+  "en_swap": "Furthermore, a mendicant is wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": "merged with dn33:3.3.32; same English phrase swapped"
+ },
+ {
+  "id": "dn33:3.3.76",
+  "en_words": "pain",
+  "en_swap": "It’s when, with the giving up of pleasure and pain and the disappearance of former happiness and sadness, they enter and remain in the fourth absorption, without pleasure or pain, with pure equanimity and mindfulness.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn34:1.1.9",
+  "en_words": "suffering",
+  "en_swap": "for making an end of pain,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn34:1.4.11",
+  "en_words": "painful",
+  "en_swap": "pleasant, painful, and neutral.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn34:1.5.39",
+  "en_words": "suffering x4",
+  "en_swap": "pain, the origin of pain, the cessation of pain, and the practice that leads to the cessation of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn34:1.6.9",
+  "en_words": "suffering",
+  "en_swap": "They’re wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn34:1.7.10",
+  "en_words": "suffering",
+  "en_swap": "Furthermore, a mendicant lives according to the view shared with their spiritual companions, both in public and in private. That view is noble and emancipating, and delivers one who applies it to the complete ending of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn34:1.7.90",
+  "en_words": "",
+  "en_swap": "They recollect many kinds of past lives, with features and details.",
+  "register": "",
+  "fits": null,
+  "flag": "merged: English has no dukkha word"
+ },
+ {
+  "id": "dn34:2.1.36",
+  "en_words": "pain",
+  "en_swap": "gain and loss, fame and disgrace, blame and praise, pleasure and pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn34:2.2.64",
+  "en_words": "suffering, suffering",
+  "en_swap": "the perceptions of ugliness, death, repulsiveness in food, dissatisfaction with the whole world, impermanence, pain in impermanence, not-self in pain, giving up, and fading away.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn34:2.2.71",
+  "en_words": "",
+  "en_swap": "fourth absorption.",
+  "register": "",
+  "fits": null,
+  "flag": "English has no dukkha word"
+ },
+ {
+  "id": "dn34:2.3.31",
+  "en_words": "suffering",
+  "en_swap": "Furthermore, a mendicant is wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn34:2.3.32",
+  "en_words": "suffering",
+  "en_swap": "Furthermore, a mendicant is wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": "merged with dn34:2.3.31; same English phrase swapped"
+ },
+ {
+  "id": "dn34:2.3.94",
+  "en_words": "pain",
+  "en_swap": "With the giving up of pleasure and pain and the disappearance of former happiness and sadness, they enter and remain in the fourth absorption, without pleasure or pain, with pure equanimity and mindfulness.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn34:2.3.109",
+  "en_words": "suffering, suffering",
+  "en_swap": "the perceptions of ugliness, death, repulsiveness in food, dissatisfaction with the whole world, impermanence, pain in impermanence, not-self in pain, giving up, fading away, and cessation.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn34:2.4.8",
+  "en_words": "",
+  "en_swap": "Satisfied, the mendicants approved what Sāriputta said.",
+  "register": "",
+  "fits": null,
+  "flag": "English has no dukkha word (other edition / abbreviated)"
+ },
+ {
+  "id": "dn3:2.2.7",
+  "en_words": "",
+  "en_swap": "and reflect …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no dukkha word (other edition / abbreviated)"
+ },
+ {
+  "id": "dn3:2.2.14",
+  "en_words": "pain",
+  "en_swap": "Furthermore, with the giving up of pleasure and pain and the disappearance of former happiness and sadness, they enter and remain in the fourth absorption …",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkha only in other edition; English already \"pain\""
+ },
+ {
+  "id": "dn3:2.2.20",
+  "en_words": "",
+  "en_swap": "This pertains to their knowledge.",
+  "register": "",
+  "fits": null,
+  "flag": "English has no dukkha word (other edition / abbreviated)"
+ },
+ {
+  "id": "dn3:2.21.4",
+  "en_words": "suffering",
+  "en_swap": "pain, its origin, its cessation, and the path.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn5:27.6",
+  "en_words": "",
+  "en_swap": "They enter and remain in the first absorption …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no dukkha word (other edition / abbreviated)"
+ },
+ {
+  "id": "dn5:27.9",
+  "en_words": "",
+  "en_swap": "third absorption …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no dukkha word (other edition / abbreviated)"
+ },
+ {
+  "id": "dn5:27.13",
+  "en_words": "",
+  "en_swap": "This sacrifice has fewer obligations and undertakings than the former, yet is more fruitful and beneficial.",
+  "register": "",
+  "fits": null,
+  "flag": "English has no dukkha word (other edition / abbreviated)"
+ },
+ {
+  "id": "dn5:29.4",
+  "en_words": "suffering",
+  "en_swap": "pain, its origin, its cessation, and the path.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn6:13.4",
+  "en_words": "suffering",
+  "en_swap": "Furthermore, a mendicant—with the ending of three fetters, and the weakening of greed, hate, and delusion—is a once-returner. They come back to this world once only, then make an end of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn6:17.2",
+  "en_words": "",
+  "en_swap": "third absorption …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no dukkha word (abbreviated/merged)"
+ },
+ {
+  "id": "dn6:18.6",
+  "en_words": "",
+  "en_swap": "‘It would, reverend.’",
+  "register": "",
+  "fits": null,
+  "flag": "English has no dukkha word (abbreviated/merged)"
+ },
+ {
+  "id": "dn7:3.2",
+  "en_words": "",
+  "en_swap": "third absorption …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no dukkha word (abbreviated/merged)"
+ },
+ {
+  "id": "dn7:4.8",
+  "en_words": "",
+  "en_swap": "‘The soul and the body are one and the same’ or ‘The soul is one thing, the body another’. …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no dukkha word (abbreviated/merged)"
+ },
+ {
+  "id": "dn8:3.4",
+  "en_words": "",
+  "en_swap": "I see some fervent mortifier who takes it easy reborn in a place of loss.",
+  "register": "",
+  "fits": null,
+  "flag": "idiom \"takes it easy\" renders appadukkhavihārī; no dukkha word"
+ },
+ {
+  "id": "dn8:3.5",
+  "en_words": "",
+  "en_swap": "But I see another fervent mortifier who takes it easy reborn in a good place, a heavenly realm.",
+  "register": "",
+  "fits": null,
+  "flag": "idiom \"takes it easy\" renders appadukkhavihārī; no dukkha word"
+ },
+ {
+  "id": "dn8:19.10",
+  "en_words": "",
+  "en_swap": "This, Kassapa, is that accomplishment in ethics. …",
+  "register": "",
+  "fits": null,
+  "flag": "English has no dukkha word"
+ },
+ {
+  "id": "dn9:13.1",
+  "en_words": "pain",
+  "en_swap": "“Furthermore, with the giving up of pleasure and pain and the disappearance of former happiness and sadness, a mendicant enters and remains in the fourth absorption, without pleasure or pain, with pure equanimity and mindfulness.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn9:13.3",
+  "en_words": "",
+  "en_swap": "At that time they have a subtle and true perception of neutral feeling.",
+  "register": "",
+  "fits": null,
+  "flag": "adukkhamasukha rendered \"neutral\"; no dukkha word"
+ },
+ {
+  "id": "dn9:29.2",
+  "en_words": "suffering x4",
+  "en_swap": "“I have declared this: ‘This is pain’ … ‘This is the origin of pain’ … ‘This is the cessation of pain’ … ‘This is the practice that leads to the cessation of pain’.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn9:33.21",
+  "en_words": "suffering",
+  "en_swap": "‘This is pain’ … ‘This is the origin of suffering’ … ‘This is the cessation of suffering’ … ‘This is the practice that leads to the cessation of suffering’.",
+  "register": "pain",
+  "fits": true,
+  "flag": "merged: English covers dn9:33.21-24; only the first (idaṃ dukkhaṃ) swapped"
+ },
+ {
+  "id": "dn9:33.22",
+  "en_words": "suffering",
+  "en_swap": "‘This is suffering’ … ‘This is the origin of pain’ … ‘This is the cessation of suffering’ … ‘This is the practice that leads to the cessation of suffering’.",
+  "register": "pain",
+  "fits": true,
+  "flag": "merged: only the 2nd (dukkhasamudaya) swapped"
+ },
+ {
+  "id": "dn9:33.23",
+  "en_words": "suffering",
+  "en_swap": "‘This is suffering’ … ‘This is the origin of suffering’ … ‘This is the cessation of pain’ … ‘This is the practice that leads to the cessation of suffering’.",
+  "register": "pain",
+  "fits": true,
+  "flag": "merged: only the 3rd (dukkhanirodha) swapped"
+ },
+ {
+  "id": "dn9:33.24",
+  "en_words": "suffering",
+  "en_swap": "‘This is suffering’ … ‘This is the origin of suffering’ … ‘This is the cessation of suffering’ … ‘This is the practice that leads to the cessation of pain’.",
+  "register": "pain",
+  "fits": true,
+  "flag": "merged: only the 4th (dukkhanirodhagāminī) swapped"
+ },
+ {
+  "id": "dn9:40.4",
+  "en_words": "suffering",
+  "en_swap": "‘Corrupting qualities will be given up and cleansing qualities will grow. One will enter and remain in the fullness and abundance of wisdom, having realized it with one’s own insight in this very life. But such a life is liable to pain.’",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dn9:41.4",
+  "en_words": "",
+  "en_swap": "Corrupting qualities will be given up and cleansing qualities will grow. One will enter and remain in the fullness and abundance of wisdom, having realized it with one’s own insight in this very life. And there will be only joy and happiness, tranquility, mindfulness and awareness. Such a life is blissful.",
+  "register": "",
+  "fits": null,
+  "flag": "English translates the parallel passage (\"blissful\"); no dukkha word"
+ },
+ {
+  "id": "dn9:42.4",
+  "en_words": "",
+  "en_swap": "Corrupting qualities will be given up and cleansing qualities will grow. One will enter and remain in the fullness and abundance of wisdom, having realized it with one’s own insight in this very life. And there will be only joy and happiness, tranquility, mindfulness and awareness. Such a life is blissful.",
+  "register": "",
+  "fits": null,
+  "flag": "English has no dukkha word"
+ },
+ {
+  "id": "cp23:2.1",
+  "en_words": "painful",
+  "en_swap": "‘Your life has been one of pain,",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: dukkhena instrumental noun"
+ },
+ {
+  "id": "cp23:6.3",
+  "en_words": "suffering",
+  "en_swap": "Then to a viler pain",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "cp23:7.2",
+  "en_words": "suffering",
+  "en_swap": "appallingly dreadful pain,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "cp26:6.3",
+  "en_words": "suffering",
+  "en_swap": "saw me in pain",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: maṃ dukkhitaṃ = me in pain"
+ },
+ {
+  "id": "cp30:3.4",
+  "en_words": "suffering",
+  "en_swap": "can I free my relatives from this pain?’",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "cp31:9.3",
+  "en_words": "distraught",
+  "en_swap": "It put me in pain,",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast: dukkhito āsiṃ; translator \"distraught\""
+ },
+ {
+  "id": "cp31:9.4",
+  "en_words": "pain",
+  "en_swap": "the pain became as if mine.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "cp31:10.2",
+  "en_words": "suffering",
+  "en_swap": "in their pain and sorrow,",
+  "register": "pain",
+  "fits": true,
+  "flag": "dukkhite (adj.) -> \"pain\" minimal"
+ },
+ {
+  "id": "cp35:3.1",
+  "en_words": "pain",
+  "en_swap": "Those who brought me pain,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "cp35:4.1",
+  "en_words": "pain",
+  "en_swap": "I became balanced toward pleasure and pain,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "cp35:10.1",
+  "en_words": "suffering",
+  "en_swap": "Having thus experienced many kinds of pain",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "cp9:33.3",
+  "en_words": "hard",
+  "en_swap": "‘It will be painful for you,’ they explained,",
+  "register": "",
+  "fits": true,
+  "flag": "impersonal predicate: \"painful\" (rule)"
+ },
+ {
+  "id": "cp9:54.4",
+  "en_words": "sadness",
+  "en_swap": "they spoke of my happiness and pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": "sadness here renders dukkha (sukhaṃ dukkhaṃ), not domanassa"
+ },
+ {
+  "id": "cp9:58.2",
+  "en_words": "sadness",
+  "en_swap": "with no knowledge of happiness or pain,",
+  "register": "pain",
+  "fits": true,
+  "flag": "sadness here renders dukkha (sukhaṃ dukkhaṃ), not domanassa"
+ },
+ {
+  "id": "dhp117:4",
+  "en_words": "suffering",
+  "en_swap": "for piling up evil is liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dhp133:3",
+  "en_words": "painful",
+  "en_swap": "For aggressive speech is liable to pain,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dhp153:4",
+  "en_words": "painful",
+  "en_swap": "liable to pain is birth again and again.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dhp186:3",
+  "en_words": "",
+  "en_swap": "An astute person understands that sensual pleasures",
+  "register": "",
+  "fits": null,
+  "flag": "English has no dukkha word (in next line)"
+ },
+ {
+  "id": "dhp189:4",
+  "en_words": "suffering",
+  "en_swap": "you’re not released from all pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dhp191:1",
+  "en_words": "suffering, suffering",
+  "en_swap": "pain, pain’s origin,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dhp191:2",
+  "en_words": "suffering",
+  "en_swap": "pain’s transcendence,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dhp191:4",
+  "en_words": "suffering",
+  "en_swap": "that leads to the stilling of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dhp192:4",
+  "en_words": "suffering",
+  "en_swap": "you’re released from all pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dhp201:2",
+  "en_words": "badly",
+  "en_swap": "the defeated sleep uncomfortably.",
+  "register": "discomfort",
+  "fits": true,
+  "flag": "dukkhaṃ seti adverb; ru дискомфортно"
+ },
+ {
+  "id": "dhp202:3",
+  "en_words": "suffering",
+  "en_swap": "no pain like the aggregates,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dhp203:2",
+  "en_words": "worst suffering",
+  "en_swap": "conditions are the most liable to pain.",
+  "register": "",
+  "fits": true,
+  "flag": "superlative predicate paramā dukkhā: \"most liable to pain\", recast"
+ },
+ {
+  "id": "dhp207:3",
+  "en_words": "Painful",
+  "en_swap": "Liable to pain is living with fools,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dhp210:3",
+  "en_words": "suffering",
+  "en_swap": "For not seeing the liked is liable to pain,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dhp221:4",
+  "en_words": "",
+  "en_swap": "not clinging to name and form.",
+  "register": "",
+  "fits": null,
+  "flag": "English has no dukkha word"
+ },
+ {
+  "id": "dhp248:4",
+  "en_words": "pain",
+  "en_swap": "inflict pain on you for long.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dhp275:2",
+  "en_words": "suffering",
+  "en_swap": "you’ll make an end of pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "dhp277:3",
+  "en_words": "suffering",
+  "en_swap": "one grows disillusioned with pain:",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ }
+]

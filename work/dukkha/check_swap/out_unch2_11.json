@@ -1,0 +1,26 @@
+{
+ "model": "gemini-4-neon-high",
+ "via": "agy",
+ "ids": [
+  "pli-tv-kd6:9.2.4",
+  "pli-tv-kd8:26.5.2",
+  "pli-tv-kd8:26.6.2",
+  "pli-tv-kd15:14.3.12",
+  "pli-tv-kd15:35.1.7",
+  "pli-tv-kd15:35.2.22",
+  "pli-tv-kd15:35.3.12",
+  "pli-tv-kd15:35.4.18",
+  "pli-tv-kd15:37.1.91",
+  "pli-tv-kd15:37.1.164",
+  "pli-tv-kd15:37.1.170",
+  "pli-tv-kd15:37.1.175",
+  "pli-tv-kd15:37.1.189",
+  "pli-tv-kd16:2.1.11",
+  "pli-tv-kd16:2.3.8",
+  "pli-tv-kd16:21.3.56",
+  "pli-tv-kd17:3.12.10",
+  "pli-tv-pvr1.2:3.4",
+  "pli-tv-pvr7:100.2"
+ ],
+ "out": []
+}

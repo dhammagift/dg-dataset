@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ja546:266.3",
+    "field": "ru_term",
+    "now": "боль",
+    "fix": "боли",
+    "why": "In the tatpuruṣa compound dukkhūpanīto ('приведённый к боли'), dukkha requires Russian dative 'боли' (matching ja483:5.1, ja483:8.3, ja539:18.1), not nominative 'боль'."
+  },
+  {
+    "id": "ja546:290.3",
+    "field": "ru_term",
+    "now": "боль",
+    "fix": "боли",
+    "why": "In the tatpuruṣa compound dukkhūpanīto ('приведённый к боли'), dukkha requires Russian dative 'боли' (matching ja483:5.1, ja483:8.3, ja539:18.1), not nominative 'боль'."
+  }
+]

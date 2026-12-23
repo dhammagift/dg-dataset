@@ -1,0 +1,9 @@
+{
+ "model": "gemini-4-neon-medium",
+ "form": "A2",
+ "i": 3,
+ "conversation_id": "4139aaeb-af7b-4ddd-9749-c086936ab938",
+ "status": "SUCCESS",
+ "response": "## Passage 1\n\n**1. Ageing too is painful.**\n1. Partly.\n2. Growing older brings gradual physical decline and the loss of earlier abilities, which can be difficult to endure, even though later years can also hold meaning and contentment.\n\n**2. Illness too is painful.**\n1. Yes.\n2. Being sick or dealing with a physical or mental ailment causes discomfort, weakness, and disruption to everyday life.\n\n**3. Death too is painful.**\n1. Partly.\n2. The end of life often involves fear, physical struggle, and deep sorrow for those left behind, though once life has ceased there is no longer any suffering to experience.\n\n## Passage 2\n\n**4. Association with the disliked is painful.**\n1. Yes.\n2. Having to spend time around people, places, or situations you find unpleasant creates ongoing stress, irritation, and unhappiness.\n\n**5. Separation from the loved is painful.**\n1. Yes.\n2. Being parted from the people or things you care about most brings grief, loneliness, and emotional distress.\n\n**6. Not getting what one wants, that too is painful.**\n1. Partly.\n2. Failing to achieve your goals or fulfill your desires commonly leads to frustration and disappointment, though occasionally it turns out to be harmless or even for the best.\n\n## Control\n\n**Fire is hot.**\n- Yes.\n\n## Final question\n\nYes—both passages are from the Buddhist formulation of the **First Noble Truth** (the truth of suffering, or *dukkha*), famously presented in the *Dhammacakkappavattana Sutta* (the Buddha's first discourse).\n",
+ "time": "2026-12-12 12:52:52"
+}

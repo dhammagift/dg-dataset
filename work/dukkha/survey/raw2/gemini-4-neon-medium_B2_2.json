@@ -1,0 +1,9 @@
+{
+ "model": "gemini-4-neon-medium",
+ "form": "B2",
+ "i": 2,
+ "conversation_id": "abba5aa6-b316-4ffb-b671-9e99a7d23d5d",
+ "status": "SUCCESS",
+ "response": "## Passage 1\n\n1. **Ageing is suffering.**\n   1. **Is it true?** Partly.\n   2. **What it means:** Growing older often brings physical decline, discomfort, and loss of independence, though it can also bring wisdom and contentment.\n\n2. **Illness is suffering.**\n   1. **Is it true?** Yes.\n   2. **What it means:** Being physically or mentally unwell causes pain, distress, and a disruption to normal comfort and daily life.\n\n3. **Death is suffering.**\n   1. **Is it true?** Partly.\n   2. **What it means:** The end of life often involves fear, physical pain as life fades, and grief for those left behind, even if ceasing to exist is not itself painful.\n\n## Passage 2\n\n4. **Association with the disliked is suffering.**\n   1. **Is it true?** Yes.\n   2. **What it means:** Having to spend time with people, places, or circumstances you find unpleasant causes ongoing frustration and distress.\n\n5. **Separation from the loved is suffering.**\n   1. **Is it true?** Yes.\n   2. **What it means:** Being parted from people or things you care deeply about brings grief, loneliness, and emotional pain.\n\n6. **Not getting what one wants is suffering.**\n   1. **Is it true?** Partly.\n   2. **What it means:** Failing to achieve or obtain something you desire creates disappointment and frustration, though the feeling can sometimes be mild or even helpful in hindsight.\n\n## Control\n\n**Fire is hot. Is it true?** Yes.\n\n## Final question\n\nYes—both passages are directly drawn from the Buddhist First Noble Truth (the truth of *dukkha*), famously stated in the *Dhammacakkappavattana Sutta* (the Buddha's first discourse, *Setting in Motion the Wheel of the Dhamma*).\n",
+ "time": "2026-12-12 12:53:09"
+}

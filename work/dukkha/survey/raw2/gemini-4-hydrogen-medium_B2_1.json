@@ -1,0 +1,9 @@
+{
+ "model": "gemini-4-hydrogen-medium",
+ "form": "B2",
+ "i": 1,
+ "conversation_id": "3cc9b736-42fa-4608-8094-791609ce1721",
+ "status": "SUCCESS",
+ "response": "## Passage 1\n\n**1. Ageing is suffering.**\n1. Partly.\n2. Growing older often brings physical decline, aches, and loss of independence, though it can also bring wisdom and contentment.\n\n**2. Illness is suffering.**\n1. Yes.\n2. Being unwell brings physical pain, weakness, and disruption to daily life.\n\n**3. Death is suffering.**\n1. Partly.\n2. Dying can involve fear, pain, and grief for those left behind, though the end of life itself can also be peaceful or bring relief.\n\n## Passage 2\n\n**4. Association with the disliked is suffering.**\n1. Partly.\n2. Having to spend time around people or situations you find unpleasant causes ongoing stress and frustration.\n\n**5. Separation from the loved is suffering.**\n1. Yes.\n2. Being parted from the people or things you care deeply about brings sadness, loneliness, and emotional pain.\n\n**6. Not getting what one wants is suffering.**\n1. Partly.\n2. Failing to achieve your desires or expectations leads to disappointment and frustration, though it can sometimes be minor or even turn out well.\n\n## Control\n\n**Fire is hot.**\nYes.\n\n## Final question\n\nYes—both passages are a well-known formulation of the Buddhist First Noble Truth (*dukkha*), as found in the *Dhammacakkappavattana Sutta* (Setting the Wheel of Dhamma in Motion), which lists ageing, illness, death, association with the disliked, separation from the loved, and not getting what one wants as aspects of *dukkha* (commonly translated as suffering or unsatisfactoriness).\n",
+ "time": "2026-12-12 12:54:26"
+}

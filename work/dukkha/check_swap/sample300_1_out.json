@@ -1,0 +1,8 @@
+[
+ {"ref": "ja18:1.2", "field": "en_edited", "problem": "dukkhāyaṁ = dukkho ayaṁ, an adjective predicate agreeing with the masculine jātisambhavo (ayaṁ cannot go with a neuter noun dukkhaṁ), but the edit keeps the translator's noun ('this pain is created by birth').", "fix": "how painful this arising through birth is,"},
+ {"ref": "ja18:1.2", "field": "term_label", "problem": "Labelled as a noun; the Pāli has the adjective as a predicate of an experience (repeated birth, as in Dhp 153: 'painful').", "fix": "adjective: painful / uncomfortable; recast"},
+ {"ref": "ja18:1.2", "field": "change_type", "problem": "The fix needs the phrase reworded (subject and verb change), not only the word swapped.", "fix": "adjective:painful, recast"},
+ {"ref": "dn9:40.4", "field": "term_label", "problem": "'dukkho ca kho vihāro' is the adjective predicate of vihāro, not dukkhī/dukkhita.", "fix": "adjective: painful / uncomfortable"},
+ {"ref": "dn9:40.4", "field": "change_type", "problem": "Wrong category: adjective dukkho, not dukkhita.", "fix": "adjective:painful"},
+ {"ref": "sn35.130:2.9", "field": "status", "problem": "This line's adukkhamasukhavedaniyaṁ is rendered in the next English line (2.10 'a contact to be experienced as neither painful nor pleasant'; Pāli 2.10 has no vedaniya word), so the line is not without a rendering.", "fix": "unchanged: dukkha is rendered in a neighbouring English line"}
+]

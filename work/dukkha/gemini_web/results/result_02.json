@@ -1,0 +1,205 @@
+[
+  {
+    "id": "an4.167:3.3",
+    "field": "en_term",
+    "now": "painful",
+    "fix": "painful; painful",
+    "why": "Two dukkha words in words ('dukkhā, dukkhā') require one label per word."
+  },
+  {
+    "id": "an4.167:3.3",
+    "field": "ru_term",
+    "now": "болезненная",
+    "fix": "болезненная; болезненная",
+    "why": "Two dukkha words in words ('dukkhā, dukkhā') require one label per word."
+  },
+  {
+    "id": "an4.168:3.3",
+    "field": "en_term",
+    "now": "painful",
+    "fix": "painful; painful",
+    "why": "Two dukkha words in words ('dukkhā, dukkhā') require one label per word."
+  },
+  {
+    "id": "an4.168:3.3",
+    "field": "ru_term",
+    "now": "болезненная",
+    "fix": "болезненная; болезненная",
+    "why": "Two dukkha words in words ('dukkhā, dukkhā') require one label per word."
+  },
+  {
+    "id": "an4.171:2.4",
+    "field": "words",
+    "now": "",
+    "fix": "sukhadukkhaṃ",
+    "why": "sukhadukkhaṁ is present in pali but missing from words."
+  },
+  {
+    "id": "an5.49:3.1",
+    "field": "en_term",
+    "now": "experiencing pain",
+    "fix": "uncomfortable",
+    "why": "Mild emotional grief context (dukkhiṁ dummanaṁ); rule specifies 'uncomfortable' for dukkhī dummano."
+  },
+  {
+    "id": "an5.49:3.1",
+    "field": "ru_term",
+    "now": "испытывающего боль",
+    "fix": "испытывающего дискомфорт",
+    "why": "Mild emotional grief context (dukkhiṁ dummanaṁ), not physical pain."
+  },
+  {
+    "id": "an5.76:11.3",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'; strong context with harsh similes."
+  },
+  {
+    "id": "an5.76:11.3",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "an5.76:11.4",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'; strong context with harsh similes."
+  },
+  {
+    "id": "an5.76:11.4",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "an5.76:11.5",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'; strong context with harsh similes."
+  },
+  {
+    "id": "an5.76:11.5",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "an5.76:11.6",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'; strong context with harsh similes."
+  },
+  {
+    "id": "an5.76:11.6",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "an5.76:11.7",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'; strong context with harsh similes."
+  },
+  {
+    "id": "an5.76:11.7",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "an5.76:11.8",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'; strong context with harsh similes."
+  },
+  {
+    "id": "an5.76:11.8",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "an5.76:11.9",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'; strong context with harsh similes."
+  },
+  {
+    "id": "an5.76:11.9",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "an5.76:11.10",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'; strong context with harsh similes."
+  },
+  {
+    "id": "an5.76:11.10",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "an5.76:11.11",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'; strong context with harsh similes."
+  },
+  {
+    "id": "an5.76:11.11",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "an5.76:15.3",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'; strong context with harsh similes."
+  },
+  {
+    "id": "an5.76:15.3",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "an7.20:2.3",
+    "field": "words",
+    "now": "dukkhā",
+    "fix": "dukkhaṃ",
+    "why": "pali has neuter singular 'dukkhaṁ' ('Aniccaṁ dukkhaṁ anattā ca'), not plural 'dukkhā'."
+  },
+  {
+    "id": "an7.20:2.3",
+    "field": "ru_term",
+    "now": "болезненные",
+    "fix": "болезненное",
+    "why": "dukkhaṁ in pali is neuter singular, not plural."
+  }
+]

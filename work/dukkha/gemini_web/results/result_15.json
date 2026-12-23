@@ -1,0 +1,324 @@
+[
+  {
+    "id": "sn56.42:2.4",
+    "field": "en_term",
+    "now": "pain",
+    "fix": "pain; pain",
+    "why": "Two dukkha words are listed in words; one label per word is required."
+  },
+  {
+    "id": "sn56.42:2.4",
+    "field": "ru_term",
+    "now": "боли",
+    "fix": "боли; боли",
+    "why": "Two dukkha words are listed in words; one label per word is required."
+  },
+  {
+    "id": "sn56.42:3.3",
+    "field": "en_term",
+    "now": "pain",
+    "fix": "pain; pain",
+    "why": "Two dukkha words are listed in words; one label per word is required."
+  },
+  {
+    "id": "sn56.42:3.3",
+    "field": "ru_term",
+    "now": "боли",
+    "fix": "боли; боли",
+    "why": "Two dukkha words are listed in words; one label per word is required."
+  },
+  {
+    "id": "sn56.43:3.4",
+    "field": "en_term",
+    "now": "pain",
+    "fix": "pain; pain",
+    "why": "Two dukkha words are listed in words; one label per word is required."
+  },
+  {
+    "id": "sn56.43:3.4",
+    "field": "ru_term",
+    "now": "боли",
+    "fix": "боли; боли",
+    "why": "Two dukkha words are listed in words; one label per word is required."
+  },
+  {
+    "id": "sn56.46:3.4",
+    "field": "en_term",
+    "now": "pain",
+    "fix": "pain; pain",
+    "why": "Two dukkha words are listed in words; one label per word is required."
+  },
+  {
+    "id": "sn56.46:3.4",
+    "field": "ru_term",
+    "now": "боли",
+    "fix": "боли; боли",
+    "why": "Two dukkha words are listed in words; one label per word is required."
+  },
+  {
+    "id": "pli-tv-bu-vb-pc68:1.15",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English)."
+  },
+  {
+    "id": "pli-tv-bu-vb-pc68:1.15",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны')."
+  },
+  {
+    "id": "pli-tv-kd11:32.2.8",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English)."
+  },
+  {
+    "id": "pli-tv-kd11:32.2.8",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны')."
+  },
+  {
+    "id": "pli-tv-kd11:32.2.9",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English)."
+  },
+  {
+    "id": "pli-tv-kd11:32.2.9",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны')."
+  },
+  {
+    "id": "pli-tv-kd11:32.2.10",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English)."
+  },
+  {
+    "id": "pli-tv-kd11:32.2.10",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны')."
+  },
+  {
+    "id": "pli-tv-kd11:32.2.11",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English)."
+  },
+  {
+    "id": "pli-tv-kd11:32.2.11",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны')."
+  },
+  {
+    "id": "pli-tv-kd11:32.2.12",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English)."
+  },
+  {
+    "id": "pli-tv-kd11:32.2.12",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны')."
+  },
+  {
+    "id": "pli-tv-kd11:32.2.13",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English)."
+  },
+  {
+    "id": "pli-tv-kd11:32.2.13",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны')."
+  },
+  {
+    "id": "pli-tv-kd11:32.2.14",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English)."
+  },
+  {
+    "id": "pli-tv-kd11:32.2.14",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны')."
+  },
+  {
+    "id": "pli-tv-kd11:32.2.15",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English)."
+  },
+  {
+    "id": "pli-tv-kd11:32.2.15",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны')."
+  },
+  {
+    "id": "pli-tv-kd11:32.2.16",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English)."
+  },
+  {
+    "id": "pli-tv-kd11:32.2.16",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны')."
+  },
+  {
+    "id": "pli-tv-kd11:32.3.10",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English)."
+  },
+  {
+    "id": "pli-tv-kd11:32.3.10",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны')."
+  },
+  {
+    "id": "pli-tv-kd11:32.3.11",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English)."
+  },
+  {
+    "id": "pli-tv-kd11:32.3.11",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны')."
+  },
+  {
+    "id": "pli-tv-kd11:32.3.12",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English)."
+  },
+  {
+    "id": "pli-tv-kd11:32.3.12",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны')."
+  },
+  {
+    "id": "pli-tv-kd11:32.3.13",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English)."
+  },
+  {
+    "id": "pli-tv-kd11:32.3.13",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны')."
+  },
+  {
+    "id": "pli-tv-kd11:32.3.14",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English)."
+  },
+  {
+    "id": "pli-tv-kd11:32.3.14",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны')."
+  },
+  {
+    "id": "pli-tv-kd11:32.3.15",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English)."
+  },
+  {
+    "id": "pli-tv-kd11:32.3.15",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны')."
+  },
+  {
+    "id": "pli-tv-kd11:32.3.16",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English)."
+  },
+  {
+    "id": "pli-tv-kd11:32.3.16",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны')."
+  },
+  {
+    "id": "pli-tv-kd11:32.3.17",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English)."
+  },
+  {
+    "id": "pli-tv-kd11:32.3.17",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны')."
+  },
+  {
+    "id": "pli-tv-kd11:32.3.18",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English)."
+  },
+  {
+    "id": "pli-tv-kd11:32.3.18",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны')."
+  }
+]

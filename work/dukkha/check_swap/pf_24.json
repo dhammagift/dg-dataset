@@ -1,0 +1,212 @@
+[
+{
+"id": "pli-tv-kd1:6.23.1",
+"also": [],
+"n": 1,
+"pali": "Idaṁ dukkhaṁ ariyasaccanti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi.",
+"en_original": "I knew that this is the noble truth of suffering. Vision, knowledge, wisdom, understanding, and light arose in me regarding things I had never heard before.",
+"en_edited": "I knew that this is the noble truth of pain. Vision, knowledge, wisdom, understanding, and light arose in me regarding things I had never heard before.",
+"prev": {
+"pali": "sammādiṭṭhi, sammāsaṅkappo, sammāvācā, sammākammanto, sammāājīvo, sammāvāyāmo, sammāsati, sammāsamādhi.",
+"en": "that is, right view, right aim, right speech, right action, right livelihood, right effort, right mindfulness, and right stillness."
+},
+"next": {
+"pali": "Taṁ kho panidaṁ dukkhaṁ ariyasaccaṁ pariññeyyanti me, bhikkhave, pubbe ananussutesu dhammesu cakkhuṁ udapādi, ñāṇaṁ udapādi, paññā udapādi, vijjā udapādi, āloko udapādi.",
+"en": "I knew that this noble truth of pain should be fully understood. Vision, knowledge, wisdom, understanding, and light arose in me regarding things I had never heard before."
+}
+},
+{
+"id": "snp1.9:21.4",
+"also": [
+"dhp192:4"
+],
+"n": 2,
+"pali": "Evaṁ dukkhā pamuccati.",
+"en_original": "you’re released from all suffering.",
+"en_edited": "you’re released from all pain.",
+"prev": {
+"pali": "Ettha chandaṁ virājetvā,",
+"en": "When you’ve discarded desire for these,"
+},
+"next": {
+"pali": "Etaṁ lokassa niyyānaṁ,",
+"en": "This is the exit from the world,"
+}
+},
+{
+"id": "dn29:25.8",
+"also": [],
+"n": 1,
+"pali": "Puna caparaṁ, āvuso, bhikkhu tiṇṇaṁ saṁyojanānaṁ parikkhayā rāgadosamohānaṁ tanuttā sakadāgāmī hoti, sakideva imaṁ lokaṁ āgantvā dukkhassantaṁ karoti.",
+"en_original": "Furthermore, a mendicant—with the ending of three fetters, and the weakening of greed, hate, and delusion—becomes a once-returner. They come back to this world once only, then make an end of suffering.",
+"en_edited": "Furthermore, a mendicant—with the ending of three fetters, and the weakening of greed, hate, and delusion—becomes a once-returner. They come back to this world once only, then make an end of pain.",
+"prev": {
+"pali": "Idaṁ paṭhamaṁ phalaṁ, paṭhamo ānisaṁso.",
+"en": "This is the first fruit and benefit."
+},
+"next": {
+"pali": "Idaṁ dutiyaṁ phalaṁ, dutiyo ānisaṁso.",
+"en": "This is the second fruit and benefit."
+}
+},
+{
+"id": "sn10.7:5.4",
+"also": [],
+"n": 1,
+"pali": "dukkhā moceti pāṇinaṁ.",
+"en_original": "frees living creatures from suffering.",
+"en_edited": "frees living creatures from pain.",
+"prev": {
+"pali": "Yathā saddhammassavanaṁ,",
+"en": "as listening to the true teaching"
+},
+"next": {
+"pali": "Loke dukkhaparetasmiṁ,",
+"en": "In this world mired in pain,"
+}
+},
+{
+"id": "dn31:23.3",
+"also": [],
+"n": 1,
+"pali": "Imehi kho, gahapatiputta, catūhi ṭhānehi samānasukhadukkho mitto suhado veditabbo.",
+"en_original": "You can recognize a good-hearted friend who’s the same in good times and bad on these four grounds.",
+"en_edited": "You can recognize a good-hearted friend who’s the same in pleasure and pain on these four grounds.",
+"prev": {
+"pali": "Guyhamassa ācikkhati, guyhamassa parigūhati, āpadāsu na vijahati, jīvitaṁpissa atthāya pariccattaṁ hoti.",
+"en": "They tell you secrets. They keep your secrets. They don’t abandon you in times of trouble. They’d even give their life for your welfare."
+},
+"next": {
+"pali": "Catūhi kho, gahapatiputta, ṭhānehi atthakkhāyī mitto suhado veditabbo.",
+"en": "You can recognize a good-hearted friend who’s a counselor on four grounds."
+}
+},
+{
+"id": "sn35.94:1.2",
+"also": [],
+"n": 1,
+"pali": "“Chayime, bhikkhave, phassāyatanā adantā aguttā arakkhitā asaṁvutā dukkhādhivāhā honti.",
+"en_original": "“Mendicants, these six fields of contact bring suffering when they’re untamed, unguarded, unprotected, and unrestrained.",
+"en_edited": "“Mendicants, these six fields of contact bring pain when they’re untamed, unguarded, unprotected, and unrestrained.",
+"prev": {
+"pali": "Sāvatthinidānaṁ.",
+"en": "At Sāvatthī."
+},
+"next": {
+"pali": "Katame cha?",
+"en": "What six?"
+}
+},
+{
+"id": "snp4.16:16.2",
+"also": [],
+"n": 1,
+"pali": "Dukkhaṁ vata settha kvajja sessaṁ;",
+"en_original": "Oh, I slept badly! Where will I sleep?’",
+"en_edited": "Oh, I slept uncomfortably! Where will I sleep?’",
+"prev": {
+"pali": "Kiṁsū asissāmi kuva vā asissaṁ,",
+"en": "‘What will I eat? Where will I eat?"
+},
+"next": {
+"pali": "Ete vitakke paridevaneyye,",
+"en": "The trainee, the migrant without abode,"
+}
+},
+{
+"id": "snp3.12:30.4",
+"also": [],
+"n": 1,
+"pali": "Upādānānaṁ tveva asesavirāganirodhā natthi dukkhassa sambhavoti, ayaṁ dutiyānupassanā.",
+"en_original": "‘When grasping has faded away and ceased with no residue left behind, there is no origination of suffering’: this is the second contemplation.",
+"en_edited": "‘When grasping has faded away and ceased with no residue left behind, there is no origination of pain’: this is the second contemplation.",
+"prev": {
+"pali": "Yaṁ kiñci dukkhaṁ sambhoti sabbaṁ upādānapaccayāti, ayamekānupassanā.",
+"en": "‘All the pain that originates is caused by grasping’: this is one contemplation."
+},
+"next": {
+"pali": "Evaṁ sammā …pe…",
+"en": "When a mendicant meditates in this way they can expect enlightenment or non-return.”"
+}
+},
+{
+"id": "mn9:14.2",
+"also": [],
+"n": 1,
+"pali": "Yato kho, āvuso, ariyasāvako dukkhañca pajānāti, dukkhasamudayañca pajānāti, dukkhanirodhañca pajānāti, dukkhanirodhagāminiṁ paṭipadañca pajānāti—",
+"en_original": "A noble disciple understands suffering, its origin, its cessation, and the practice that leads to its cessation.",
+"en_edited": "A noble disciple understands pain, its origin, its cessation, and the practice that leads to its cessation.",
+"prev": {
+"pali": "“Siyā, āvuso.",
+"en": "“There might, reverends."
+},
+"next": {
+"pali": "ettāvatāpi kho, āvuso, ariyasāvako sammādiṭṭhi hoti, ujugatāssa diṭṭhi, dhamme aveccappasādena samannāgato, āgato imaṁ saddhammaṁ.",
+"en": "When they’ve done this, they’re defined as a noble disciple who … has come to the true teaching."
+}
+},
+{
+"id": "snp3.12:54.4",
+"also": [],
+"n": 1,
+"pali": "Yaṁ, bhikkhave, sadevakassa lokassa samārakassa sabrahmakassa sassamaṇabrāhmaṇiyā pajāya sadevamanussāya idaṁ sukhanti upanijjhāyitaṁ, tadamariyānaṁ etaṁ dukkhanti yathābhūtaṁ sammappaññāya sudiṭṭhaṁ, ayamekānupassanā.",
+"en_original": "‘What this world—with its gods, Māras, and divinities, this population with its ascetics and brahmins, its gods and humans—focuses on as happiness, the noble ones have clearly seen with right wisdom to be actually suffering’: this is the first contemplation.",
+"en_edited": "‘What this world—with its gods, Māras, and divinities, this population with its ascetics and brahmins, its gods and humans—focuses on as pleasure, the noble ones have clearly seen with right wisdom to be actually pain’: this is the first contemplation.",
+"prev": {
+"pali": "Kathañca siyā?",
+"en": "And how could there be?"
+},
+"next": {
+"pali": "Yaṁ, bhikkhave, sadevakassa …pe… sadevamanussāya idaṁ dukkhanti upanijjhāyitaṁ tadamariyānaṁ etaṁ sukhanti yathābhūtaṁ sammappaññāya sudiṭṭhaṁ, ayaṁ dutiyānupassanā.",
+"en": "‘What this world focuses on as pain, the noble ones have clearly seen with right wisdom to be actually pleasure’: this is the second contemplation."
+}
+},
+{
+"id": "an3.69:13.2",
+"also": [],
+"n": 1,
+"pali": "Tathāhāyaṁ, bhikkhave, puggalo na parassa asatā dukkhaṁ uppādayati vadhena vā bandhanena vā jāniyā vā garahāya vā pabbājanāya vā balavamhi balattho itipi.",
+"en_original": "This individual doesn’t cause another to suffer under a false pretext—by execution or imprisonment or confiscation or condemnation or banishment—thinking ‘I’m powerful, I want power’.",
+"en_edited": "This individual doesn’t cause another pain under a false pretext—by execution or imprisonment or confiscation or condemnation or banishment—thinking ‘I’m powerful, I want power’.",
+"prev": {
+"pali": "Kasmā cāyaṁ, bhikkhave, evarūpo puggalo vuccati kālavādītipi, bhūtavādītipi, atthavādītipi, dhammavādītipi, vinayavādītipi?",
+"en": "Why is this?"
+},
+"next": {
+"pali": "Bhūtena kho pana vuccamāno paṭijānāti no avajānāti;",
+"en": "So when someone makes a valid criticism, they admit it and aren’t scornful."
+}
+},
+{
+"id": "an3.88:2.14",
+"also": [],
+"n": 1,
+"pali": "Taṁ vā pana anabhisambhavaṁ appaṭivijjhaṁ tiṇṇaṁ saṁyojanānaṁ parikkhayā kolaṅkolo hoti, dve vā tīṇi vā kulāni sandhāvitvā saṁsaritvā dukkhassantaṁ karoti.",
+"en_original": "If they don’t penetrate so far, with the ending of three fetters, they go from family to family. They will transmigrate between two or three families and then make an end of suffering.",
+"en_edited": "If they don’t penetrate so far, with the ending of three fetters, they go from family to family. They will transmigrate between two or three families and then make an end of pain.",
+"prev": {
+"pali": "Taṁ vā pana anabhisambhavaṁ appaṭivijjhaṁ tiṇṇaṁ saṁyojanānaṁ parikkhayā ekabījī hoti, ekaṁyeva mānusakaṁ bhavaṁ nibbattetvā dukkhassantaṁ karoti.",
+"en": "If they don’t penetrate so far, with the ending of three fetters, they’re a one-seeder. They will be reborn just one time in a human existence, then make an end of pain."
+},
+"next": {
+"pali": "Taṁ vā pana anabhisambhavaṁ appaṭivijjhaṁ tiṇṇaṁ saṁyojanānaṁ parikkhayā sattakkhattuparamo hoti, sattakkhattuparamaṁ deve ca manusse ca sandhāvitvā saṁsaritvā dukkhassantaṁ karoti.",
+"en": "If they don’t penetrate so far, with the ending of three fetters, they have at most seven rebirths. They will transmigrate at most seven times among gods and humans and then make an end of pain."
+}
+},
+{
+"id": "sn11.23:1.3",
+"also": [],
+"n": 1,
+"pali": "“bhūtapubbaṁ, bhikkhave, vepacitti asurindo ābādhiko ahosi dukkhito bāḷhagilāno.",
+"en_original": "“Once upon a time, mendicants, Vepacitti, lord of titans, was sick, suffering, gravely ill.",
+"en_edited": "“Once upon a time, mendicants, Vepacitti, lord of titans, was sick, experiencing pain, gravely ill.",
+"prev": {
+"pali": "bhagavā etadavoca:",
+"en": "The Buddha said this:"
+},
+"next": {
+"pali": "Atha kho, bhikkhave, sakko devānamindo yena vepacitti asurindo tenupasaṅkami gilānapucchako.",
+"en": "So Sakka went to see him to ask after his illness."
+}
+}
+]

@@ -1,0 +1,5309 @@
+{
+"same_orig": [
+{
+"orig": "When there’s no tranquility, there’s suffering.",
+"edited": [
+"When there’s no tranquility, one lives uncomfortably.",
+"When there’s no tranquility, there’s pain."
+]
+}
+],
+"clusters": [
+{
+"pali": "dukkhāya devamanussānaṁ",
+"renderings": {
+"pain / unpleasantness": {
+"n": 31,
+"ids": [
+"an1.150:1.1",
+"an1.151:1.1",
+"an1.152-159:1.1",
+"an1.316:1.1"
+],
+"example": "“Mendicants, those mendicants who explain a non-offense as an offense are acting for the detriment and unpleasantness of the people, against the people, for the harm, detriment, and pain of gods and h"
+},
+"pain": {
+"n": 2,
+"ids": [
+"an3.11:1.1",
+"an3.11:1.4"
+],
+"example": "“Mendicants, a well-known mendicant with three qualities is acting for the detriment and pain of the people, against the people, for the harm, detriment, and pain of gods and humans."
+},
+"(none)": {
+"n": 1,
+"ids": [
+"dn33:2.2.63"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhāya saṁvattanti",
+"renderings": {
+"painful": {
+"n": 4,
+"ids": [
+"an1.314:1.1",
+"an1.314:1.7",
+"an10.104:1.2",
+"an10.104:2.5"
+],
+"example": "“Mendicants, when an individual has wrong view, whatever bodily, verbal, or mental deeds they undertake in line with that view, their intentions, aims, wishes, and choices all lead to what is unlikabl"
+},
+"pain": {
+"n": 8,
+"ids": [
+"an3.65:23.1",
+"an3.66:21.1",
+"an4.193:6.7",
+"an4.193:6.9"
+],
+"example": "“When you undertake them, do they lead to harm and pain, or not?"
+}
+}
+},
+{
+"pali": "dukkhaṁ viharati",
+"renderings": {
+"uncomfortably": {
+"n": 11,
+"ids": [
+"an1.324:1.1",
+"an1.325:1.1",
+"an2.190-194:1.1",
+"an2.190-194:1.4"
+],
+"example": "“Mendicants, in a poorly explained teaching and training an energetic person lives uncomfortably."
+},
+"distress / uncomfortably": {
+"n": 9,
+"ids": [
+"an3.69:6.1",
+"an3.69:7.5",
+"an5.3:1.1",
+"an5.3:1.4"
+],
+"example": "Such an individual—overcome with bad, unskillful qualities born of greed, hate, and delusion—lives uncomfortably in this very life, with distress, anguish, and fever."
+},
+"(none)": {
+"n": 6,
+"ids": [
+"an3.69:7.2",
+"an3.69:8.2",
+"mn29:2.20",
+"mn29:4.12"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "sokaparidevadukkhadomanassupāyāsadhammā sattā",
+"renderings": {
+"distress / pain / sadness / sorrow": {
+"n": 7,
+"ids": [
+"an10.107:2.1",
+"an10.107:6.4",
+"an10.108:2.1",
+"an10.109:2.1"
+],
+"example": "I will teach a noble washing that leads solely to disillusionment, dispassion, cessation, peace, insight, awakening, and extinguishment. Relying on that washing, sentient beings who are liable to rebi"
+},
+"(none)": {
+"n": 3,
+"ids": [
+"an10.107:3.1",
+"an10.108:3.1",
+"an10.109:3.1"
+],
+"example": "“And what is that noble washing?"
+}
+}
+},
+{
+"pali": "sokaparidevadukkhadomanassupāyāsehi parimuccanti",
+"renderings": {
+"distress / pain / sadness / sorrow": {
+"n": 6,
+"ids": [
+"an10.107:2.1",
+"an10.108:2.1",
+"an10.109:2.1",
+"sn3.18:6.1"
+],
+"example": "I will teach a noble washing that leads solely to disillusionment, dispassion, cessation, peace, insight, awakening, and extinguishment. Relying on that washing, sentient beings who are liable to rebi"
+},
+"(none)": {
+"n": 3,
+"ids": [
+"an10.107:3.1",
+"an10.108:3.1",
+"an10.109:3.1"
+],
+"example": "“And what is that noble washing?"
+}
+}
+},
+{
+"pali": "dukkhakkhayagāminiyā",
+"renderings": {
+"pain": {
+"n": 32,
+"ids": [
+"an10.11:2.7",
+"an10.17:10.1",
+"an10.18:11.1",
+"an10.50:13.1"
+],
+"example": "They’re wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of pain."
+},
+"(none)": {
+"n": 4,
+"ids": [
+"an10.17:10.2",
+"an10.50:13.2",
+"an9.1:13.2",
+"ud4.1:20.1"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhaṁ bhikkhave",
+"renderings": {
+"painful / uncomfortable": {
+"n": 4,
+"ids": [
+"an10.17:1.2",
+"an10.17:11.2",
+"an10.18:2.2",
+"an10.18:12.2"
+],
+"example": "Living without a protector is painful and uncomfortable."
+},
+"discomfort / pain": {
+"n": 3,
+"ids": [
+"an6.63:7.1",
+"an6.63:39.1",
+"an6.63:44.2"
+],
+"example": "Pain and discomfort should be known. And their source, diversity, result, cessation, and the practice that leads to their cessation should be known."
+},
+"uncomfortably": {
+"n": 1,
+"ids": [
+"sn12.22:3.1"
+],
+"example": "A lazy person lives uncomfortably, mixed up with bad, unskillful qualities, neglecting their heart’s great goal."
+},
+"pain": {
+"n": 1,
+"ids": [
+"sn56.29:2.2"
+],
+"example": "The noble truth of pain should be completely understood. The noble truth of the origin of pain should be given up. The noble truth of the cessation of pain should be realized. The noble truth of the p"
+}
+}
+},
+{
+"pali": "dukkhassa ca",
+"renderings": {
+"pain / sadness": {
+"n": 55,
+"ids": [
+"an10.20:10.2",
+"an2.13:2.5",
+"an3.58:4.4",
+"an3.63:6.8"
+],
+"example": "It’s when, with the giving up of pleasure and pain and the disappearance of former happiness and sadness, they enter and remain in the fourth absorption, without pleasure or pain, with pure equanimity"
+},
+"pain": {
+"n": 14,
+"ids": [
+"an6.60:7.1",
+"an6.60:7.8",
+"dhp191:2",
+"iti24:5.4"
+],
+"example": "And take an individual who, giving up pleasure and pain … enters and remains in the fourth absorption."
+},
+"(none)": {
+"n": 7,
+"ids": [
+"an9.36:4.5",
+"dn10:2.18.6",
+"thig10.1:3.2",
+"mn138:19.1"
+],
+"example": ""
+},
+"hurt": {
+"n": 1,
+"ids": [
+"mn13:33-35.3"
+],
+"example": "fourth absorption. At that time a mendicant doesn’t intend to hurt themselves, hurt others, or hurt both;"
+}
+}
+},
+{
+"pali": "adukkhamasukhaṁ upekkhāsatipārisuddhiṁ",
+"renderings": {
+"pain / sadness": {
+"n": 53,
+"ids": [
+"an10.20:10.2",
+"an2.13:2.5",
+"an3.58:4.4",
+"an3.63:6.8"
+],
+"example": "It’s when, with the giving up of pleasure and pain and the disappearance of former happiness and sadness, they enter and remain in the fourth absorption, without pleasure or pain, with pure equanimity"
+},
+"(none)": {
+"n": 5,
+"ids": [
+"an9.36:4.5",
+"dn10:2.18.6",
+"mn138:19.1",
+"sn40.4:1.6"
+],
+"example": ""
+},
+"hurt": {
+"n": 1,
+"ids": [
+"mn13:33-35.3"
+],
+"example": "fourth absorption. At that time a mendicant doesn’t intend to hurt themselves, hurt others, or hurt both;"
+},
+"pain": {
+"n": 1,
+"ids": [
+"pli-tv-bu-vb-pj1:1.5.6"
+],
+"example": "Through the abandoning of pleasure and pain and the earlier ending of joy and aversion, I entered and remained in the fourth absorption, which has neither pain nor pleasure, but consists of purity of "
+}
+}
+},
+{
+"pali": "dukkhassantakiriyaṁ vadāmi",
+"renderings": {
+"pain": {
+"n": 5,
+"ids": [
+"an10.217:1.3",
+"an10.217:18.3",
+"an10.218:1.3",
+"an10.218:7.3"
+],
+"example": "But in any case, there is no making an end of pain without experiencing intentional deeds that have been performed and accumulated, I say."
+},
+"(none)": {
+"n": 1,
+"ids": [
+"an4.46:4.2"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhudrayā dukkhavipākā",
+"renderings": {
+"painful": {
+"n": 6,
+"ids": [
+"an10.217:2.1",
+"an10.217:2.2",
+"an10.217:2.3",
+"an10.218:2.1"
+],
+"example": "Now, there are three kinds of corruption and failure of bodily action that have unskillful intention, with a painful outcome and result."
+},
+"(none)": {
+"n": 12,
+"ids": [
+"an10.217:3.1",
+"an10.217:6.1",
+"an10.217:7.1",
+"an10.217:11.1"
+],
+"example": "And what are the three kinds of corruption and failure of bodily action?"
+}
+}
+},
+{
+"pali": "dukkhaṁ phusissatīti",
+"renderings": {
+"pain": {
+"n": 3,
+"ids": [
+"an10.219:5.3",
+"an10.219:10.3",
+"an3.65:45.2"
+],
+"example": "For if they don’t do any bad deed, from where would pain afflict them?”"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"an3.65:50.1"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "evaṁsukhadukkhappaṭisaṁvedī evamāyupariyanto",
+"renderings": {
+"pain": {
+"n": 54,
+"ids": [
+"an10.21:10.1",
+"an10.21:10.1",
+"an10.30:11.1",
+"an10.30:11.1"
+],
+"example": "Furthermore, the Realized One recollects many kinds of past lives. That is: one, two, three, four, five, ten, twenty, thirty, forty, fifty, a hundred, a thousand, a hundred thousand rebirths; many eon"
+},
+"(none)": {
+"n": 14,
+"ids": [
+"dn1:1.31.8",
+"dn1:1.31.8",
+"dn1:1.32.9",
+"dn1:1.32.9"
+],
+"example": "with features and details."
+},
+"misery / pain": {
+"n": 2,
+"ids": [
+"pli-tv-pvr7:100.2",
+"pli-tv-pvr7:100.2"
+],
+"example": "(1) He knows the offenses. (2) He knows the non-offenses. (3) He knows the light offenses. (4) He knows the heavy offenses. (5) He recollects many past lives, that is, one birth, two births, three bir"
+}
+}
+},
+{
+"pali": "dukkhassantakaro hoti",
+"renderings": {
+"pain": {
+"n": 18,
+"ids": [
+"an10.27:10.3",
+"an10.27:10.6",
+"an10.27:19.3",
+"an10.27:19.6"
+],
+"example": "Becoming completely disillusioned, dispassionate, and freed regarding one thing, seeing its limits and fully comprehending its meaning, a mendicant makes an end of pain in this very life."
+},
+"(none)": {
+"n": 32,
+"ids": [
+"an10.27:11.3",
+"an10.27:11.6",
+"an10.27:12.3",
+"an10.27:12.6"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhā paṭipadā",
+"renderings": {
+"painful": {
+"n": 26,
+"ids": [
+"an10.29:15.3",
+"an10.29:15.4",
+"an4.161:1.3",
+"an4.161:1.4"
+],
+"example": "Painful practice with slow insight,"
+},
+"(none)": {
+"n": 4,
+"ids": [
+"an4.167:3.3",
+"an4.167:3.3",
+"an4.168:3.3",
+"an4.168:3.3"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhito bāḷhagilāno",
+"renderings": {
+"pain": {
+"n": 51,
+"ids": [
+"an10.60:1.2",
+"an10.60:2.1",
+"an5.162:6.2",
+"an5.194:6.1"
+],
+"example": "Now at that time Venerable Girimānanda was sick, experiencing pain, gravely ill."
+},
+"(none)": {
+"n": 14,
+"ids": [
+"an6.56:1.3",
+"dn10:2.8.4",
+"dn2:70.4",
+"mn143:2.12"
+],
+"example": "“Sir, Venerable Phagguna is sick."
+}
+}
+},
+{
+"pali": "dukkhanti",
+"renderings": {
+"pain": {
+"n": 33,
+"ids": [
+"an10.65:2.1",
+"an10.66:2.1",
+"iti109:2.3",
+"ud2.8:15.2"
+],
+"example": "“Reverend Sāriputta, what is pleasure and what is pain?”"
+},
+"hurt": {
+"n": 2,
+"ids": [
+"ud4.4:5.5",
+"ud4.4:6.6"
+],
+"example": "but my head does hurt a little.”"
+},
+"(none)": {
+"n": 2,
+"ids": [
+"ud6.8:3.3",
+"sn35.105:13.1"
+],
+"example": ""
+},
+"pain / painful": {
+"n": 2,
+"ids": [
+"sn35.105:7.1",
+"sn35.105:19.1"
+],
+"example": "“But by not grasping what’s impermanent, painful, and perishable, would pleasure and pain arise in oneself?”"
+}
+}
+},
+{
+"pali": "dukkhānaṁ tibbānaṁ",
+"renderings": {
+"pain / unpleasant": {
+"n": 14,
+"ids": [
+"an10.71:8.1",
+"an3.49:1.3",
+"an3.49:2.1",
+"an4.114:9.2"
+],
+"example": "A mendicant might wish: ‘May I endure cold, heat, hunger, and thirst. May I endure the touch of flies, mosquitoes, wind, sun, and reptiles. May I endure rude and unwelcome criticism. And may I put up "
+},
+"painful": {
+"n": 7,
+"ids": [
+"pli-tv-bi-vb-pc65:1.4",
+"pli-tv-bi-vb-pc65:1.12",
+"pli-tv-bi-vb-pc71:1.4",
+"pli-tv-bu-vb-pc65:1.48"
+],
+"example": "and they were unable to bear up with bodily feelings that are painful, severe, sharp, and destructive of life."
+},
+"(none)": {
+"n": 1,
+"ids": [
+"pli-tv-kd1:49.6.2"
+],
+"example": "But a person who’s twenty is able to endure these things."
+}
+}
+},
+{
+"pali": "dukkhāya",
+"renderings": {
+"pain": {
+"n": 21,
+"ids": [
+"an10.75:11.3",
+"an10.75:24.3",
+"an3.99:2.4",
+"an3.99:2.13"
+],
+"example": "This will be for their lasting harm and pain."
+},
+"(none)": {
+"n": 3,
+"ids": [
+"mn95:17.10",
+"mn95:18.8",
+"mn95:19.8"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhaṁ domanassaṁ",
+"renderings": {
+"pain / sadness": {
+"n": 56,
+"ids": [
+"an10.92:3.2",
+"an10.92:3.2",
+"an10.92:4.4",
+"an10.92:4.4"
+],
+"example": "Anyone who kills living creatures brims with fear and enmity both in this life and in lives to come, and experiences mental pain and sadness. Anyone who refrains from killing living creatures does not"
+},
+"hurt / pain / sadness": {
+"n": 18,
+"ids": [
+"an3.53:2.1",
+"an3.53:2.2",
+"an3.53:3.1",
+"an3.53:3.2"
+],
+"example": "“A greedy person, overcome and overwhelmed by greed, intends to hurt themselves, hurt others, and hurt both. They experience mental pain and sadness."
+},
+"(none)": {
+"n": 39,
+"ids": [
+"an4.162:2.3",
+"an4.162:2.4",
+"an4.162:3.3",
+"an4.162:3.4"
+],
+"example": ""
+},
+"distress / pain": {
+"n": 8,
+"ids": [
+"mn129:8.20",
+"mn129:8.21",
+"mn129:9.5",
+"sn12.63:6.20"
+],
+"example": "Would that man experience pain and distress from being struck with three hundred spears?”"
+}
+}
+},
+{
+"pali": "sokaparidevadukkhadomanassupāyāsā sambhavanti",
+"renderings": {
+"distress / pain / sadness / sorrow": {
+"n": 30,
+"ids": [
+"an10.92:6.15",
+"an3.61:15.12",
+"dn14:2.19.4",
+"dn15:3.1"
+],
+"example": "Rebirth is a requirement for old age and death, sorrow, lamentation, pain, sadness, and distress to come to be."
+},
+"distress / grief / pain / sorrow": {
+"n": 1,
+"ids": [
+"pli-tv-kd1:1.2.2"
+],
+"example": "“Ignorance is the condition for intentional activities; intentional activities are the condition for consciousness; consciousness is the condition for name and form; name and form are the condition fo"
+}
+}
+},
+{
+"pali": "dukkhakkhandhassa nirodho",
+"renderings": {
+"pain": {
+"n": 68,
+"ids": [
+"an10.92:6.18",
+"an3.61:16.13",
+"dn14:2.21.4",
+"ud1.2:2.13"
+],
+"example": "That is how this entire mass of pain ceases.’"
+},
+"(none)": {
+"n": 2,
+"ids": [
+"sn22.5:9.5",
+"sn22.5:10.6"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhaṁ",
+"renderings": {
+"pain": {
+"n": 134,
+"ids": [
+"an10.93:9.8",
+"an10.93:10.7",
+"an10.93:11.14",
+"an10.93:12.5"
+],
+"example": "And what’s impermanent is liable to pain."
+},
+"painful": {
+"n": 13,
+"ids": [
+"an6.45:14.3",
+"an6.45:21.1",
+"dn22:18.33",
+"dn22:18.37"
+],
+"example": "Such imprisonment is truly painful"
+},
+"(none)": {
+"n": 22,
+"ids": [
+"dn22:18.40",
+"dn22:18.42",
+"dn22:18.44",
+"snp5.5:10.1"
+],
+"example": ""
+},
+"sorrow": {
+"n": 1,
+"ids": [
+"snp5.5:8.4"
+],
+"example": "of rebirth, old age, sorrow and lamenting right here.”"
+},
+"pain / painful": {
+"n": 4,
+"ids": [
+"sn35.152:2.9",
+"sn35.152:2.14",
+"sn35.81:2.8",
+"sn35.81:2.11"
+],
+"example": "The pleasant, painful, or neither-painful-nor-pleasant feeling that arises dependent on eye contact is also liable to pain."
+}
+}
+},
+{
+"pali": "dukkhadomanassānaṁ atthaṅgamāya",
+"renderings": {
+"pain / sadness / sorrow / suffering": {
+"n": 1,
+"ids": [
+"an10.95:7.1"
+],
+"example": "“Uttiya, I teach my disciples from my own insight in order to purify sentient beings, to get past sorrow and crying, to make an end of pain and sadness, to end the cycle of suffering, and to realize e"
+},
+"(none)": {
+"n": 7,
+"ids": [
+"an10.95:8.1",
+"an3.74:4.4",
+"an6.30:3.5",
+"an6.30:4.5"
+],
+"example": "“But when the worthy Gotama teaches in this way, is the whole world saved, or half, or a third?”"
+},
+"pain / sadness / sorrow": {
+"n": 22,
+"ids": [
+"an3.74:2.1",
+"an4.194:2.1",
+"an4.194:7.1",
+"an6.26:1.7"
+],
+"example": "“Abhaya, these three kinds of purification by wearing away have been rightly explained by the Blessed One, who knows and sees, the perfected one, the fully awakened Buddha. They are in order to purify"
+}
+}
+},
+{
+"pali": "dukkhāyāti",
+"renderings": {
+"pain": {
+"n": 25,
+"ids": [
+"an10.95:9.4",
+"an3.65:7.1",
+"an3.65:11.1",
+"an3.65:15.1"
+],
+"example": "That would be for his lasting harm and pain.”"
+},
+"(none)": {
+"n": 4,
+"ids": [
+"an3.91:6.4",
+"mn50:4.6",
+"mn50:5.10",
+"mn50:6.6"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhehi domanassehi",
+"renderings": {
+"distress / pain / sadness / sorrow": {
+"n": 56,
+"ids": [
+"an2.6:1.5",
+"an2.6:2.2",
+"an3.38:3.3",
+"an3.38:6.2"
+],
+"example": "When these are not given up, you’re not freed from rebirth, old age, and death, from sorrow, lamentation, pain, sadness, and distress."
+},
+"(none)": {
+"n": 16,
+"ids": [
+"an4.122:3.3",
+"an4.122:4.3",
+"an4.122:5.3",
+"mn29:2.15"
+],
+"example": ""
+},
+"pain": {
+"n": 1,
+"ids": [
+"sn22.42:1.3"
+],
+"example": "They’re freed from pain, I say.”"
+},
+"distress / grief / pain / sorrow": {
+"n": 6,
+"ids": [
+"pli-tv-kd1:21.2.6",
+"pli-tv-kd1:21.3.3",
+"pli-tv-kd1:21.3.6",
+"pli-tv-kd1:21.3.9"
+],
+"example": "Burning with the fire of sensual desire, the fire of ill will, and the fire of confusion; burning with birth, old age, and death; burning with grief, sorrow, pain, aversion, and distress, I say."
+}
+}
+},
+{
+"pali": "dukkhasmāti vadāmi",
+"renderings": {
+"pain": {
+"n": 29,
+"ids": [
+"an2.6:1.6",
+"an2.6:2.3",
+"an8.6:4.7",
+"an8.6:6.7"
+],
+"example": "You’re not freed from pain, I say."
+},
+"distress / pain / sadness / sorrow": {
+"n": 17,
+"ids": [
+"an3.38:3.3",
+"an7.50:2.5",
+"an7.50:8.5",
+"an7.54:2.7"
+],
+"example": "Because Sakka, lord of gods, is not exempt from rebirth, old age, and death, from sorrow, lamentation, pain, sadness, and distress. He is not exempt from pain, I say."
+},
+"(none)": {
+"n": 5,
+"ids": [
+"sn35.19:1.6",
+"sn35.19:2.6",
+"sn35.20:1.8",
+"sn35.20:2.2"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhanti yathābhūtaṁ",
+"renderings": {
+"pain": {
+"n": 99,
+"ids": [
+"an2.45:1.5",
+"an2.45:2.2",
+"an3.12:5.1",
+"an3.133:3.2"
+],
+"example": "An assembly where the mendicants don’t truly understand: ‘This is pain’ … ‘This is the origin of pain’ … ‘This is the cessation of pain’ … ‘This is the practice that leads to the cessation of pain’."
+},
+"(none)": {
+"n": 2,
+"ids": [
+"dn10:2.36.4",
+"dn2:98.3"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhasamudayoti yathābhūtaṁ",
+"renderings": {
+"pain": {
+"n": 42,
+"ids": [
+"an2.45:1.5",
+"an2.45:2.2",
+"an3.12:5.1",
+"an3.133:3.2"
+],
+"example": "An assembly where the mendicants don’t truly understand: ‘This is pain’ … ‘This is the origin of pain’ … ‘This is the cessation of pain’ … ‘This is the practice that leads to the cessation of pain’."
+},
+"(none)": {
+"n": 1,
+"ids": [
+"dn2:98.3"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhanirodhoti yathābhūtaṁ",
+"renderings": {
+"pain": {
+"n": 42,
+"ids": [
+"an2.45:1.5",
+"an2.45:2.2",
+"an3.12:5.1",
+"an3.133:3.2"
+],
+"example": "An assembly where the mendicants don’t truly understand: ‘This is pain’ … ‘This is the origin of pain’ … ‘This is the cessation of pain’ … ‘This is the practice that leads to the cessation of pain’."
+},
+"(none)": {
+"n": 1,
+"ids": [
+"dn2:98.3"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhanirodhagāminī paṭipadāti",
+"renderings": {
+"pain": {
+"n": 114,
+"ids": [
+"an2.45:1.5",
+"an2.45:2.2",
+"an3.12:5.1",
+"an3.133:3.2"
+],
+"example": "An assembly where the mendicants don’t truly understand: ‘This is pain’ … ‘This is the origin of pain’ … ‘This is the cessation of pain’ … ‘This is the practice that leads to the cessation of pain’."
+},
+"(none)": {
+"n": 52,
+"ids": [
+"dn2:98.3",
+"dn9:33.24",
+"sn56.10:3.1",
+"sn56.14:6.1"
+],
+"example": ""
+},
+"distress / pain / sadness / sorrow": {
+"n": 1,
+"ids": [
+"sn56.42:3.2"
+],
+"example": "They don’t take pleasure in choices that lead to rebirth, old age, and death, to sorrow, lamentation, pain, sadness, and distress."
+}
+}
+},
+{
+"pali": "appadukkhavihārī",
+"renderings": {
+"pain": {
+"n": 1,
+"ids": [
+"an3.100:2.2"
+],
+"example": "An individual who hasn’t developed their physical endurance, ethics, mind, or wisdom. They’re small-minded and mean-spirited, living in pain."
+},
+"(none)": {
+"n": 3,
+"ids": [
+"an3.100:6.2",
+"an3.100:11.2",
+"an3.100:16.2"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhassa antakiriyāyāti",
+"renderings": {
+"pain": {
+"n": 22,
+"ids": [
+"an3.100:18.4",
+"an3.49:2.2",
+"an6.14:5.4",
+"an6.15:4.8"
+],
+"example": "‘No matter how this person performs a deed, they experience the result as it should be experienced.’ This being so, the spiritual life can be lived, and there is a chance of making a complete end of p"
+},
+"(none)": {
+"n": 2,
+"ids": [
+"pli-tv-kd1:43.1.9",
+"pli-tv-kd1:47.1.6"
+],
+"example": "King Bimbisāra has declared that nothing should be done to anyone gone forth with the Sakyan monastics.”"
+}
+}
+},
+{
+"pali": "dukkhavipākaṁ taṁ",
+"renderings": {
+"painful": {
+"n": 5,
+"ids": [
+"an3.111:1.4",
+"mn46:6.1",
+"mn46:7.1",
+"mn46:10.1"
+],
+"example": "Any deed that emerges from greed, hate, or delusion—born, sourced, and originated from greed, hate, or delusion—is unskillful, blameworthy, has a painful result, and leads to the creation of more deed"
+},
+"(none)": {
+"n": 2,
+"ids": [
+"an3.111:1.5",
+"an3.111:1.6"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhā",
+"renderings": {
+"pain": {
+"n": 14,
+"ids": [
+"an3.136:1.7",
+"dhp202:3",
+"snp3.12:10.1",
+"snp5.5:2.4"
+],
+"example": "all conditions are liable to pain."
+},
+"distress / pain / painful / sadness / sorrow": {
+"n": 6,
+"ids": [
+"an3.61:14.2",
+"an6.63:39.3",
+"dn22:18.2",
+"mn141:10.2"
+],
+"example": "Rebirth too is painful; old age too is painful; death too is painful; sorrow, lamentation, pain, sadness, and distress too are painful; being coupled with the disliked is painful; separation from the "
+},
+"(none)": {
+"n": 11,
+"ids": [
+"an5.10:3.1",
+"dhp221:4",
+"sn1.34:5.4",
+"sn22.10:1.7"
+],
+"example": ""
+},
+"painful": {
+"n": 6,
+"ids": [
+"dn22:18.48",
+"dn22:18.50",
+"mn141:20.1",
+"mn141:20.3"
+],
+"example": "And what is meant by ‘in brief, the five grasping aggregates are painful’?"
+},
+"hurt": {
+"n": 1,
+"ids": [
+"pli-tv-kd15:37.1.128"
+],
+"example": "Cutting, the fingers hurt;"
+}
+}
+},
+{
+"pali": "dukkhitaṁ bāḷhagilānaṁ",
+"renderings": {
+"pain": {
+"n": 4,
+"ids": [
+"an3.36:6.6",
+"dn14:2.6.1",
+"mn130:6.6",
+"mn13:20.1"
+],
+"example": "‘My man, did you not see among human beings a woman or a man, sick, experiencing pain, gravely ill, collapsed in their own urine and feces, being picked up by some and put down by others?’"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"dn14:2.7.5"
+],
+"example": "And the charioteer told the king about seeing the sick man and the prince’s reaction."
+}
+}
+},
+{
+"pali": "dukkhā tibbā",
+"renderings": {
+"painful / suffer": {
+"n": 31,
+"ids": [
+"an3.36:13.4",
+"an3.36:15.6",
+"mn100:14.11",
+"mn100:14.11"
+],
+"example": "And there they suffer painful, sharp, severe, acute feelings—but they don’t die until that bad deed is eliminated."
+},
+"(none)": {
+"n": 30,
+"ids": [
+"an3.36:14.2",
+"mn100:27.3",
+"mn100:27.4",
+"mn101:7.18"
+],
+"example": ""
+},
+"painful": {
+"n": 23,
+"ids": [
+"mn100:27.2",
+"mn101:7.2",
+"mn101:7.5",
+"mn101:7.7"
+],
+"example": "‘Whatever ascetics and brahmins have experienced painful, sharp, severe, acute feelings due to exertion—whether in the past, future, or present—this is as far as it goes, no-one has done more than thi"
+},
+"pain": {
+"n": 4,
+"ids": [
+"mn101:22.4",
+"mn101:22.6",
+"mn101:22.8",
+"mn101:22.10"
+],
+"example": "clearly the Jains have done bad deeds in the past, since they now experience such intense pain."
+},
+"badly / pain": {
+"n": 1,
+"ids": [
+"mn101:22.12"
+],
+"example": "clearly the Jains exert themselves badly in this life, since they now experience such intense pain."
+},
+"painful / pains / unpleasant": {
+"n": 2,
+"ids": [
+"sn1.38:1.4",
+"sn4.13:1.4"
+],
+"example": "The Buddha was stricken by harrowing pains; physical feelings that were painful, sharp, severe, acute, unpleasant, and disagreeable."
+},
+"painful / unpleasant": {
+"n": 1,
+"ids": [
+"sn1.38:2.4"
+],
+"example": "And as an elephant, he endures painful physical feelings that have come up—sharp, severe, acute, unpleasant, and disagreeable—unbothered, with mindfulness and situational awareness.”"
+}
+}
+},
+{
+"pali": "dukkhasmāti vadāmīti",
+"renderings": {
+"distress / pain / sadness / sorrow": {
+"n": 4,
+"ids": [
+"an3.38:6.2",
+"sn12.66:14.6",
+"sn22.146:1.5",
+"sn22.39:1.6"
+],
+"example": "Because that mendicant is exempt from rebirth, old age, and death, from sorrow, lamentation, pain, sadness, and distress. He is exempt from pain, I say.”"
+},
+"pain": {
+"n": 10,
+"ids": [
+"sn14.35:2.6",
+"sn22.117:2.8",
+"sn22.147:1.8",
+"sn22.148:1.8"
+],
+"example": "If you don’t take pleasure in what’s liable to pain, you’re free from pain, I say.”"
+}
+}
+},
+{
+"pali": "dukkhotiṇṇo dukkhapareto",
+"renderings": {
+"distress / pain / sadness / sorrow": {
+"n": 13,
+"ids": [
+"an3.40:1.8",
+"an3.40:2.5",
+"an3.40:3.5",
+"an4.122:2.3"
+],
+"example": "But I was swamped by rebirth, old age, and death; by sorrow, lamentation, pain, sadness, and distress. I was swamped by pain, mired in pain."
+},
+"(none)": {
+"n": 13,
+"ids": [
+"an4.122:3.3",
+"an4.122:4.3",
+"an4.122:5.3",
+"mn29:2.15"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhakkhandhassa antakiriyā",
+"renderings": {
+"pain": {
+"n": 15,
+"ids": [
+"an3.40:1.9",
+"an3.40:2.6",
+"an3.40:3.6",
+"an4.122:2.4"
+],
+"example": "And I thought, “Hopefully I can make an end to this entire mass of pain.”"
+},
+"(none)": {
+"n": 13,
+"ids": [
+"an4.122:3.4",
+"an4.122:4.4",
+"an4.122:5.4",
+"mn29:2.16"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhaṁ vā",
+"renderings": {
+"painful": {
+"n": 205,
+"ids": [
+"an3.61:1.4",
+"an3.61:1.6",
+"an3.61:1.8",
+"an7.61:13.5"
+],
+"example": "‘Everything this individual person experiences—pleasurable, painful, or neither painful nor pleasant—is because of past deeds.’"
+},
+"(none)": {
+"n": 58,
+"ids": [
+"an3.61:2.2",
+"an3.61:2.4",
+"an3.61:4.2",
+"an3.61:4.4"
+],
+"example": "everything an individual person experiences is because of past deeds, and I said to them:"
+},
+"pain": {
+"n": 3,
+"ids": [
+"mn35:21.2",
+"sn35.67:1.2",
+"pli-tv-bu-vb-pj1:10.15.2"
+],
+"example": "Consider someone who resorts, draws near, and clings to what’s liable to pain, regarding it thus: ‘This is mine, I am this, this is my self.’ Would they be able to completely understand pain themselve"
+},
+"pain / painful": {
+"n": 12,
+"ids": [
+"sn35.148:1.4",
+"sn35.148:1.6",
+"sn35.152:2.9",
+"sn35.152:2.14"
+],
+"example": "It’s when a mendicant sees that the eye, sights, eye consciousness, and eye contact are liable to pain. And they see that the painful, pleasant, or neither-painful-nor-pleasant feeling that arises dep"
+}
+}
+},
+{
+"pali": "adukkhamasukhaṁ vā",
+"renderings": {
+"painful": {
+"n": 118,
+"ids": [
+"an3.61:1.4",
+"an3.61:1.6",
+"an3.61:1.8",
+"an7.61:13.5"
+],
+"example": "‘Everything this individual person experiences—pleasurable, painful, or neither painful nor pleasant—is because of past deeds.’"
+},
+"(none)": {
+"n": 50,
+"ids": [
+"an3.61:2.2",
+"an3.61:2.4",
+"an3.61:4.2",
+"an3.61:4.4"
+],
+"example": "everything an individual person experiences is because of past deeds, and I said to them:"
+},
+"pain / painful": {
+"n": 12,
+"ids": [
+"sn35.148:1.4",
+"sn35.148:1.6",
+"sn35.152:2.9",
+"sn35.152:2.14"
+],
+"example": "It’s when a mendicant sees that the eye, sights, eye consciousness, and eye contact are liable to pain. And they see that the painful, pleasant, or neither-painful-nor-pleasant feeling that arises dep"
+}
+}
+},
+{
+"pali": "dukkhaṁ ariyasaccaṁ",
+"renderings": {
+"pain": {
+"n": 43,
+"ids": [
+"an3.61:14.1",
+"an3.61:14.3",
+"dn16:2.2.8",
+"dn22:18.1"
+],
+"example": "And what is the noble truth of pain?"
+},
+"(none)": {
+"n": 2,
+"ids": [
+"mn77:14.5",
+"mn77:14.5"
+],
+"example": "Since this is so,"
+}
+}
+},
+{
+"pali": "dukkhā jarāpi",
+"renderings": {
+"distress / pain / painful / sadness / sorrow": {
+"n": 6,
+"ids": [
+"an3.61:14.2",
+"an6.63:39.3",
+"dn22:18.2",
+"mn141:10.2"
+],
+"example": "Rebirth too is painful; old age too is painful; death too is painful; sorrow, lamentation, pain, sadness, and distress too are painful; being coupled with the disliked is painful; separation from the "
+},
+"painful": {
+"n": 2,
+"ids": [
+"sn56.11:4.2",
+"pli-tv-kd1:6.19.2"
+],
+"example": "Rebirth too is painful; old age too is painful; illness too is painful; death too is painful; being coupled with the disliked is painful; separation from the liked is painful; not getting what you wis"
+}
+}
+},
+{
+"pali": "dukkho piyehi",
+"renderings": {
+"distress / pain / painful / sadness / sorrow": {
+"n": 3,
+"ids": [
+"an3.61:14.2",
+"dn22:18.2",
+"mn9:15.2"
+],
+"example": "Rebirth too is painful; old age too is painful; death too is painful; sorrow, lamentation, pain, sadness, and distress too are painful; being coupled with the disliked is painful; separation from the "
+},
+"painful": {
+"n": 2,
+"ids": [
+"sn56.11:4.2",
+"pli-tv-kd1:6.19.2"
+],
+"example": "Rebirth too is painful; old age too is painful; illness too is painful; death too is painful; being coupled with the disliked is painful; separation from the liked is painful; not getting what you wis"
+}
+}
+},
+{
+"pali": "dukkho yampicchaṁ",
+"renderings": {
+"distress / pain / painful / sadness / sorrow": {
+"n": 3,
+"ids": [
+"an3.61:14.2",
+"dn22:18.2",
+"mn9:15.2"
+],
+"example": "Rebirth too is painful; old age too is painful; death too is painful; sorrow, lamentation, pain, sadness, and distress too are painful; being coupled with the disliked is painful; separation from the "
+},
+"painful": {
+"n": 2,
+"ids": [
+"sn56.11:4.2",
+"pli-tv-kd1:6.19.2"
+],
+"example": "Rebirth too is painful; old age too is painful; illness too is painful; death too is painful; being coupled with the disliked is painful; separation from the liked is painful; not getting what you wis"
+}
+}
+},
+{
+"pali": "dukkhasamudayaṁ ariyasaccaṁ",
+"renderings": {
+"pain": {
+"n": 31,
+"ids": [
+"an3.61:15.1",
+"an3.61:15.14",
+"dn16:2.2.8",
+"dn22:19.1"
+],
+"example": "And what is the noble truth of the origin of pain?"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"sn56.14:3.3"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhanirodhaṁ ariyasaccaṁ",
+"renderings": {
+"pain": {
+"n": 31,
+"ids": [
+"an3.61:16.1",
+"an3.61:16.14",
+"dn16:2.2.8",
+"dn22:20.1"
+],
+"example": "And what is the noble truth of the cessation of pain?"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"sn56.14:4.3"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "sokaparidevadukkhadomanassupāyāsā nirujjhanti",
+"renderings": {
+"distress / pain / sadness / sorrow": {
+"n": 23,
+"ids": [
+"an3.61:16.12",
+"dn14:2.21.3",
+"ud1.2:2.12",
+"ud1.3:3.11"
+],
+"example": "When rebirth ceases, old age and death, sorrow, lamentation, pain, sadness, and distress cease."
+},
+"distress / pain / sorrow": {
+"n": 1,
+"ids": [
+"pli-tv-kd1:1.2.4"
+],
+"example": "But with the complete fading away and end of ignorance comes the end of intentional activities; with the end of intentional activities comes the end of consciousness; with the end of consciousness com"
+}
+}
+},
+{
+"pali": "dukkhanirodhagāminī paṭipadā",
+"renderings": {
+"pain": {
+"n": 45,
+"ids": [
+"an3.61:17.1",
+"an3.61:17.4",
+"dn16:2.2.8",
+"dn22:21.1"
+],
+"example": "And what is the noble truth of the practice that leads to the cessation of pain?"
+},
+"discomfort / pain": {
+"n": 3,
+"ids": [
+"an6.63:7.1",
+"an6.63:39.1",
+"an6.63:44.2"
+],
+"example": "Pain and discomfort should be known. And their source, diversity, result, cessation, and the practice that leads to their cessation should be known."
+},
+"(none)": {
+"n": 1,
+"ids": [
+"sn56.14:5.4"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhakkhayo dukkhakkhayā",
+"renderings": {
+"pain": {
+"n": 4,
+"ids": [
+"an3.74:1.6",
+"mn101:2.7",
+"mn101:10.8",
+"mn14:17.8"
+],
+"example": "So with the ending of deeds, pain ends; with the ending of pain, feeling ends; and with the ending of feeling, all pain will have been worn away."
+},
+"(none)": {
+"n": 8,
+"ids": [
+"mn101:3.5",
+"mn101:5.10",
+"mn101:6.10",
+"mn101:8.10"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhaṁ nijjiṇṇaṁ",
+"renderings": {
+"pain": {
+"n": 12,
+"ids": [
+"an3.74:1.6",
+"mn101:2.7",
+"mn101:4.12",
+"mn101:4.12"
+],
+"example": "So with the ending of deeds, pain ends; with the ending of pain, feeling ends; and with the ending of feeling, all pain will have been worn away."
+},
+"(none)": {
+"n": 18,
+"ids": [
+"mn101:3.5",
+"mn101:5.5",
+"mn101:5.5",
+"mn101:5.10"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhasamphasso ca",
+"renderings": {
+"unpleasant": {
+"n": 1,
+"ids": [
+"an3.99:1.1"
+],
+"example": "“Jute canvas is ugly, unpleasant to touch, and worthless whether it’s new, worn in, or worn out."
+},
+"(none)": {
+"n": 2,
+"ids": [
+"an3.99:1.2",
+"an3.99:1.3"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhito vā",
+"renderings": {
+"pain": {
+"n": 4,
+"ids": [
+"an4.113:5.4",
+"an4.113:6.2",
+"an4.113:7.2",
+"an4.113:7.2"
+],
+"example": "the pain or death of a woman or man in such-and-such village or town."
+},
+"pain / unpleasant": {
+"n": 2,
+"ids": [
+"an4.113:8.2",
+"an4.113:8.2"
+],
+"example": "the pain or death of a woman or man in such-and-such village or town, nor do they see it themselves, nor does it happen to their own relative or family member, but they themselves are afflicted with p"
+}
+}
+},
+{
+"pali": "dukkhitaṁ vā",
+"renderings": {
+"pain": {
+"n": 2,
+"ids": [
+"an4.113:6.2",
+"an4.113:7.2"
+],
+"example": "the pain or death of a woman or man in such-and-such village or town, but they see it themselves."
+},
+"pain / unpleasant": {
+"n": 1,
+"ids": [
+"an4.113:8.2"
+],
+"example": "the pain or death of a woman or man in such-and-such village or town, nor do they see it themselves, nor does it happen to their own relative or family member, but they themselves are afflicted with p"
+}
+}
+},
+{
+"pali": "dukkhāhi tibbāhi",
+"renderings": {
+"pain / unpleasant": {
+"n": 1,
+"ids": [
+"an4.113:8.2"
+],
+"example": "the pain or death of a woman or man in such-and-such village or town, nor do they see it themselves, nor does it happen to their own relative or family member, but they themselves are afflicted with p"
+},
+"painful / suffering": {
+"n": 3,
+"ids": [
+"ud2.6:5.2",
+"ud2.8:1.4",
+"ud2.8:2.6"
+],
+"example": "He rolled to and fro, suffering painful, sharp, severe, acute feelings."
+},
+"(none)": {
+"n": 2,
+"ids": [
+"ud2.6:6.2",
+"ud2.8:3.6"
+],
+"example": "He saw the wanderer in agony."
+}
+}
+},
+{
+"pali": "dukkhato rogato",
+"renderings": {
+"pain": {
+"n": 15,
+"ids": [
+"an4.124:1.4",
+"an4.124:2.2",
+"an4.126:1.4",
+"an4.126:2.4"
+],
+"example": "They contemplate the phenomena there—included in form, feeling, perception, choices, and consciousness—as impermanent, as liable to pain, as diseased, as a boil, as a dart, as gloom, as an affliction,"
+},
+"(none)": {
+"n": 2,
+"ids": [
+"an9.36:4.6",
+"mn74:9.2"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhitā bāḷhagilānā",
+"renderings": {
+"pain": {
+"n": 4,
+"ids": [
+"an4.159:1.5",
+"dn23:6.9",
+"dn23:8.9",
+"dn23:10.7"
+],
+"example": "‘Sir, the nun named so-and-so is sick, experiencing pain, and gravely ill."
+},
+"(none)": {
+"n": 1,
+"ids": [
+"an4.159:2.1"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "sukhadukkhaṁ",
+"renderings": {
+"pain": {
+"n": 17,
+"ids": [
+"an4.171:1.1",
+"an4.171:1.2",
+"an4.171:2.1",
+"an4.171:5.2"
+],
+"example": "“Mendicants, as long as there’s a body, the intention that gives rise to bodily action causes pleasure and pain to arise in oneself."
+},
+"(none)": {
+"n": 32,
+"ids": [
+"an4.171:2.2",
+"an4.171:2.3",
+"an4.171:2.4",
+"an4.171:3.1"
+],
+"example": "Or else others instigate the choice …"
+}
+}
+},
+{
+"pali": "sukhadukkhanti",
+"renderings": {
+"pain": {
+"n": 11,
+"ids": [
+"an4.171:5.3",
+"sn12.18:2.1",
+"sn12.18:2.3",
+"sn12.18:2.5"
+],
+"example": "That field does not exist, that ground does not exist, that dimension does not exist, that foundation does not exist, dependent on which that pleasure and pain arise in oneself.”"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"dn29:36.19"
+],
+"example": ""
+},
+"pain / painful": {
+"n": 2,
+"ids": [
+"sn22.150:1.14",
+"sn22.150:1.23"
+],
+"example": "“But by not grasping what’s impermanent, painful, and perishable, would pleasure and pain arise in oneself?”"
+}
+}
+},
+{
+"pali": "dukkhā vipariṇāmadhammāti",
+"renderings": {
+"pain": {
+"n": 9,
+"ids": [
+"an4.185:5.2",
+"iti77:2.1",
+"ud3.10:7.4",
+"mn137:11.2"
+],
+"example": "‘All sensual pleasures are impermanent, liable to pain, and perishable.’"
+},
+"distress / pain / sadness / sorrow": {
+"n": 1,
+"ids": [
+"sn22.43:3.3"
+],
+"example": "Sorrow, lamentation, pain, sadness, and distress are given up when you understand the impermanence of feeling …"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"sn22.43:3.6"
+],
+"example": "choices …"
+}
+}
+},
+{
+"pali": "dukkhavedaniyā āsavā",
+"renderings": {
+"painful": {
+"n": 6,
+"ids": [
+"an4.195:2.2",
+"an4.195:2.5",
+"an4.195:6.4",
+"an4.195:7.5"
+],
+"example": "Do you see any reason why defilements giving rise to painful feelings would defile that person in the next life?”"
+},
+"(none)": {
+"n": 2,
+"ids": [
+"an4.195:4.4",
+"an4.195:4.8"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhaṁ kho",
+"renderings": {
+"uncomfortably": {
+"n": 2,
+"ids": [
+"an4.21:2.3",
+"sn6.2:1.4"
+],
+"example": "‘One without respect and reverence lives uncomfortably."
+},
+"pain": {
+"n": 2,
+"ids": [
+"sn56.15:2.3",
+"sn56.16:3.3"
+],
+"example": "Pain is the first noble truth I’ve taught, and that’s how you should remember it."
+}
+}
+},
+{
+"pali": "dukkhakkhayāya",
+"renderings": {
+"pain": {
+"n": 49,
+"ids": [
+"an4.245:2.1",
+"an4.245:3.2",
+"an4.245:4.2",
+"dn24:1.4.16"
+],
+"example": "Furthermore, I laid down for my disciples the training that deals with the fundamentals of the spiritual life in order to rightly end pain in every way."
+},
+"(none)": {
+"n": 20,
+"ids": [
+"sn22.24:1.3",
+"sn22.24:1.5",
+"sn22.97:3.2",
+"sn22.97:3.3"
+],
+"example": "Without directly knowing and completely understanding feeling …"
+},
+"pain / painful": {
+"n": 2,
+"ids": [
+"sn35.26:1.18",
+"sn35.26:2.18"
+],
+"example": "painful, pleasant, or neither-painful-nor-pleasant feeling that arises dependent on mind contact, without dispassion for it and giving it up, you can’t end pain."
+}
+}
+},
+{
+"pali": "dukkhassantaṁ karissanti",
+"renderings": {
+"(none)": {
+"n": 7,
+"ids": [
+"an4.25:3.3",
+"dn18:2.5",
+"dn18:3.5",
+"dn18:5.6"
+],
+"example": "doing the Teacher’s bidding,"
+},
+"pain": {
+"n": 11,
+"ids": [
+"dn16:2.7.14",
+"dn18:1.6",
+"dn19:62.3",
+"dn2:20.7"
+],
+"example": "More than ninety laymen in Ñātika have passed away having ended three fetters, and weakened greed, hate, and delusion. They’re once-returners, who will come back to this world once only, then make an "
+}
+}
+},
+{
+"pali": "dukkhassa antakiriyaṁ",
+"renderings": {
+"pain": {
+"n": 9,
+"ids": [
+"an4.45:6.2",
+"an9.38:4.14",
+"sn2.26:5.1",
+"sn22.99:1.5"
+],
+"example": "But I also say there’s no making an end of pain without reaching the end of the world."
+},
+"(none)": {
+"n": 5,
+"ids": [
+"sn35.116:1.7",
+"sn35.116:4.3",
+"sn35.116:4.7",
+"sn35.116:10.3"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhā atthi",
+"renderings": {
+"pain": {
+"n": 2,
+"ids": [
+"an4.45:7.4",
+"sn2.26:6.4"
+],
+"example": "there’s no release from pain."
+},
+"(none)": {
+"n": 1,
+"ids": [
+"an4.46:5.4"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhena sahāpi",
+"renderings": {
+"pain / sadness": {
+"n": 6,
+"ids": [
+"an4.5:2.2",
+"an5.5:2.1",
+"an5.5:2.4",
+"mn45:6.5"
+],
+"example": "It’s an individual who doesn’t indulge in sensual pleasures or do bad deeds. They live the full and pure spiritual life in pain and sadness, weeping, with tearful faces."
+},
+"(none)": {
+"n": 18,
+"ids": [
+"mn46:14.3",
+"mn46:14.4",
+"mn46:14.5",
+"mn46:14.6"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhaṁ seti",
+"renderings": {
+"badly": {
+"n": 3,
+"ids": [
+"an4.70:4.5",
+"dhp201:2",
+"sn3.14:5.2"
+],
+"example": "The whole nation sleeps badly,"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"sn3.14:4.3"
+],
+"example": "Yet on this day King Pasenadi will have a bad night’s sleep as one defeated.”"
+}
+}
+},
+{
+"pali": "sokaparidevadukkhadomanassupāyāsā",
+"renderings": {
+"distress / pain / sadness / sorrow": {
+"n": 25,
+"ids": [
+"an5.30:4.6",
+"dn1:3.21.5",
+"mn22:23.1",
+"mn22:24.1"
+],
+"example": "When loved ones decay and perish, sorrow, lamentation, pain, sadness, and distress arise."
+},
+"(none)": {
+"n": 5,
+"ids": [
+"mn22:23.5",
+"mn22:24.5",
+"mn63:6.7",
+"sn22.2:8.14"
+],
+"example": "I also can’t see any such theory of self."
+}
+}
+},
+{
+"pali": "sabbadukkhāpanūdanaṁ",
+"renderings": {
+"pain": {
+"n": 5,
+"ids": [
+"an5.35:3.2",
+"an5.38:7.2",
+"dn32:3.17",
+"pli-tv-kd16:1.5.21"
+],
+"example": "that casts aside all pain."
+},
+"(none)": {
+"n": 1,
+"ids": [
+"dn32:12.30"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhī dummano",
+"renderings": {
+"sad / uncomfortable": {
+"n": 32,
+"ids": [
+"an5.49:2.4",
+"dn14:2.2.12",
+"dn14:2.6.12",
+"dn14:2.10.18"
+],
+"example": "When this was said, King Pasenadi was uncomfortable and sad. He sat with his shoulders drooping, downcast, depressed, with nothing to say."
+},
+"(none)": {
+"n": 4,
+"ids": [
+"dn14:2.3.15",
+"dn14:2.7.15",
+"dn14:2.11.22",
+"pli-tv-bu-vb-pj1:5.10.7"
+],
+"example": ""
+},
+"distress / sad / uncomfortable": {
+"n": 1,
+"ids": [
+"pli-tv-kd1:63.4.4"
+],
+"example": "When he heard this, the dragon wept. Sad and uncomfortable, he cried out in distress and left."
+}
+}
+},
+{
+"pali": "bahudukkhā bahupāyāsā",
+"renderings": {
+"discomfort / distress / pain": {
+"n": 19,
+"ids": [
+"an5.76:11.2",
+"an5.76:11.12",
+"an5.76:12.2",
+"an5.76:15.2"
+],
+"example": "‘Reverend, the Buddha says that sensual pleasures give little gratification and are liable to much pain, discomfort, and distress, and they are all the more full of drawbacks."
+},
+"(none)": {
+"n": 26,
+"ids": [
+"an5.76:11.3",
+"an5.76:11.4",
+"an5.76:11.5",
+"an5.76:11.6"
+],
+"example": "With the similes of a skeleton …"
+},
+"discomfort / pain": {
+"n": 11,
+"ids": [
+"pli-tv-bu-vb-pc68:1.14",
+"pli-tv-bu-vb-pc68:1.24",
+"pli-tv-bu-vb-pc68:1.34",
+"pli-tv-bu-vb-pc68:1.44"
+],
+"example": "The Buddha has said that the enjoyment provided by worldly pleasures is small, whereas they are liable to much pain and discomfort, and the trouble with them is huge, and so their drawbacks are greate"
+}
+}
+},
+{
+"pali": "dukkhā gahapati",
+"renderings": {
+"painful": {
+"n": 2,
+"ids": [
+"an6.16:2.2",
+"an6.16:7.7"
+],
+"example": "Such concern is painful,"
+},
+"(none)": {
+"n": 5,
+"ids": [
+"an6.16:2.10",
+"an6.16:3.6",
+"an6.16:4.6",
+"an6.16:5.7"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhaṁ loke",
+"renderings": {
+"painful": {
+"n": 1,
+"ids": [
+"an6.45:13.1"
+],
+"example": "Poverty is said to be painful in the world,"
+},
+"pain": {
+"n": 4,
+"ids": [
+"sn12.51:3.2",
+"sn12.51:3.6",
+"sn12.66:3.2",
+"sn12.66:3.5"
+],
+"example": "‘The pain that arises in the world starting with old age and death takes many and diverse forms."
+}
+}
+},
+{
+"pali": "dukhā",
+"renderings": {
+"(none)": {
+"n": 1,
+"ids": [
+"an6.45:19.2"
+],
+"example": "they’re prosecuted"
+},
+"pain": {
+"n": 2,
+"ids": [
+"dhp203:2",
+"thig16.1:43.2"
+],
+"example": "conditions are the worst pain."
+},
+"painful": {
+"n": 4,
+"ids": [
+"dhp302:2",
+"thig13.5:15.4",
+"sn36.4:2.2",
+"sn36.4:4.2"
+],
+"example": "life at home is hard too, and painful,"
+}
+}
+},
+{
+"pali": "dukkhī dummanā",
+"renderings": {
+"sad / uncomfortable": {
+"n": 9,
+"ids": [
+"an6.54:11.4",
+"an6.54:12.2",
+"an8.51:4.1",
+"an8.51:5.6"
+],
+"example": "Then the deity haunting the tree stood to one side, uncomfortable and sad, weeping, with a tearful face."
+},
+"(none)": {
+"n": 1,
+"ids": [
+"pli-tv-kd20:1.2.9"
+],
+"example": "“Why are you standing outside the gatehouse like this?”"
+}
+}
+},
+{
+"pali": "dukkhā vedanā",
+"renderings": {
+"pain": {
+"n": 46,
+"ids": [
+"an6.56:2.1",
+"an6.56:2.2",
+"an6.56:6.2",
+"mn143:3.2"
+],
+"example": "“I hope you’re keeping well, Phagguna; I hope you’re all right. I hope your pain is fading, not growing; that its fading is evident, not its growing.”"
+},
+"(none)": {
+"n": 27,
+"ids": [
+"an6.56:3.2",
+"an6.56:4.2",
+"an6.56:5.2",
+"iti53:2.7"
+],
+"example": "I’m not keeping well."
+},
+"painful": {
+"n": 73,
+"ids": [
+"an6.61:5.2",
+"an6.63:15.4",
+"an6.63:17.2",
+"an6.63:17.2"
+],
+"example": "“Pleasant feeling, reverends, is one end. Painful feeling is the second end. Neither-painful-nor-pleasant feeling is the middle. And craving is the seamstress …"
+},
+"pain / painful": {
+"n": 2,
+"ids": [
+"dn33:1.10.55",
+"sn36.5:1.4"
+],
+"example": "pleasure, pain, and neither painful nor pleasant."
+}
+}
+},
+{
+"pali": "adukkhamasukhā vedanā",
+"renderings": {
+"painful": {
+"n": 60,
+"ids": [
+"an6.61:5.2",
+"an6.63:15.4",
+"an6.63:17.2",
+"an6.63:17.2"
+],
+"example": "“Pleasant feeling, reverends, is one end. Painful feeling is the second end. Neither-painful-nor-pleasant feeling is the middle. And craving is the seamstress …"
+},
+"pain / painful": {
+"n": 2,
+"ids": [
+"dn33:1.10.55",
+"sn36.5:1.4"
+],
+"example": "pleasure, pain, and neither painful nor pleasant."
+},
+"(none)": {
+"n": 13,
+"ids": [
+"iti53:2.7",
+"mn102:22.2",
+"mn140:19.20",
+"mn59:2.4"
+],
+"example": "When a mendicant has seen these three feelings in this way,"
+}
+}
+},
+{
+"pali": "dukkhā byādhipi",
+"renderings": {
+"distress / pain / painful / sadness / sorrow": {
+"n": 1,
+"ids": [
+"an6.63:39.3"
+],
+"example": "Rebirth too is painful; old age too is painful; illness too is painful; death too is painful; sorrow, lamentation, pain, sadness, and distress too are painful; not getting what you wish for, that too "
+},
+"painful": {
+"n": 2,
+"ids": [
+"sn56.11:4.2",
+"pli-tv-kd1:6.19.2"
+],
+"example": "Rebirth too is painful; old age too is painful; illness too is painful; death too is painful; being coupled with the disliked is painful; separation from the liked is painful; not getting what you wis"
+}
+}
+},
+{
+"pali": "dukkho maraṇampi",
+"renderings": {
+"distress / pain / painful / sadness / sorrow": {
+"n": 1,
+"ids": [
+"an6.63:39.3"
+],
+"example": "Rebirth too is painful; old age too is painful; illness too is painful; death too is painful; sorrow, lamentation, pain, sadness, and distress too are painful; not getting what you wish for, that too "
+},
+"painful": {
+"n": 2,
+"ids": [
+"sn56.11:4.2",
+"pli-tv-kd1:6.19.2"
+],
+"example": "Rebirth too is painful; old age too is painful; illness too is painful; death too is painful; being coupled with the disliked is painful; separation from the liked is painful; not getting what you wis"
+}
+}
+},
+{
+"pali": "dukkhanirodhagāminiṁ paṭipadaṁ",
+"renderings": {
+"discomfort / pain": {
+"n": 1,
+"ids": [
+"an6.63:44.1"
+],
+"example": "When a noble disciple understands pain and discomfort in this way … they understand that this penetrative spiritual life is the cessation of pain and discomfort."
+},
+"pain": {
+"n": 18,
+"ids": [
+"mn77:14.4",
+"mn77:14.4",
+"mn9:19.1",
+"sn56.15:1.8"
+],
+"example": "and the practice that leads to the cessation of pain apply to the pain  in which they are swamped and mired. And I provide them with satisfying answers to their questions."
+},
+"(none)": {
+"n": 2,
+"ids": [
+"mn77:14.8",
+"mn77:14.9"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhanirodhaṁ",
+"renderings": {
+"discomfort / pain": {
+"n": 1,
+"ids": [
+"an6.63:44.1"
+],
+"example": "When a noble disciple understands pain and discomfort in this way … they understand that this penetrative spiritual life is the cessation of pain and discomfort."
+},
+"pain": {
+"n": 1,
+"ids": [
+"mn77:14.3"
+],
+"example": "the cessation of pain,"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"mn77:14.7"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhasaññā bhikkhave",
+"renderings": {
+"pain": {
+"n": 2,
+"ids": [
+"an7.49:12.1",
+"sn46.72:1.1"
+],
+"example": "‘When the perception of pain in impermanence is developed and cultivated it’s very fruitful and beneficial. It has freedom from death as its objective and culmination.’ That’s what I said, but why did"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"an7.49:13.7"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhaṁ na",
+"renderings": {
+"pain": {
+"n": 12,
+"ids": [
+"an7.72:3.3",
+"an7.72:6.3",
+"an7.72:8.3",
+"an7.72:10.3"
+],
+"example": "Because that might result in death or deadly pain. But when his body breaks up, after death, it would not cause him to be reborn in a place of loss, a bad place, the underworld, hell."
+},
+"(none)": {
+"n": 3,
+"ids": [
+"ud2.8:3.9",
+"sn12.17:4.6",
+"sn12.17:4.6"
+],
+"example": ""
+},
+"discomfort": {
+"n": 10,
+"ids": [
+"ud4.5:1.4",
+"ud4.5:1.7",
+"ud4.5:3.2",
+"ud4.5:3.4"
+],
+"example": "Crowded, he lived in discomfort, not at ease."
+},
+"painful": {
+"n": 2,
+"ids": [
+"sn1.20:28.4",
+"sn1.40:4.4"
+],
+"example": "you shouldn’t keep doing  <j>what’s painful and pointless.”"
+}
+}
+},
+{
+"pali": "bahudukkhaṁ bahupāyāsaṁ",
+"renderings": {
+"distress / pain": {
+"n": 5,
+"ids": [
+"an7.74:1.4",
+"an7.74:2.2",
+"an7.74:8.2",
+"an7.74:9.5"
+],
+"example": "‘Brahmins, life as a human is short, brief, and fleeting, liable to much pain and distress. Be thoughtful and wake up! Do what’s good and lead the spiritual life, for no one born can escape death."
+},
+"(none)": {
+"n": 1,
+"ids": [
+"an7.74:3.2"
+],
+"example": "In the same way, life as a human is like a bubble. …"
+}
+}
+},
+{
+"pali": "dukkhaṁ samudayaṁ",
+"renderings": {
+"pain": {
+"n": 20,
+"ids": [
+"an8.12:28.4",
+"an8.21:4.5",
+"an8.22:4.5",
+"dn14:3.11.4"
+],
+"example": "pain, its origin, its cessation, and the path."
+},
+"(none)": {
+"n": 1,
+"ids": [
+"dn14:3.19.4"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhaṁ vipariṇāmadhammanti",
+"renderings": {
+"pain": {
+"n": 3,
+"ids": [
+"an8.6:3.17",
+"an8.6:5.14",
+"sn22.43:3.8"
+],
+"example": "It’s impermanent, liable to pain, and perishable.’ They don’t truly understand it."
+},
+"distress / pain / sadness / sorrow": {
+"n": 1,
+"ids": [
+"sn22.43:3.1"
+],
+"example": "Sorrow, lamentation, pain, sadness, and distress are given up when you understand the impermanence of form—its perishing, fading away, and cessation—and you truly see with right understanding that all"
+}
+}
+},
+{
+"pali": "dukkhavedanīyaṁ hotūti",
+"renderings": {
+"painful": {
+"n": 3,
+"ids": [
+"an9.13:3.1",
+"an9.13:13.1",
+"mn101:17.1"
+],
+"example": "“Is the spiritual life led under the Buddha for this goal: ‘May deeds to be experienced as pleasant be experienced by me as painful’?”"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"mn101:21.1"
+],
+"example": "‘So it seems that exertion cannot change the way deeds are experienced in any of these ways."
+}
+}
+},
+{
+"pali": "dukkhavedanīyaṁ taṁ",
+"renderings": {
+"painful": {
+"n": 3,
+"ids": [
+"an9.13:4.1",
+"an9.13:14.1",
+"mn101:17.3"
+],
+"example": "“Then is the spiritual life led under the Buddha for this goal: ‘May deeds to be experienced as painful be experienced by me as pleasant’?”"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"mn101:21.1"
+],
+"example": "‘So it seems that exertion cannot change the way deeds are experienced in any of these ways."
+}
+}
+},
+{
+"pali": "sammādukkhakkhayagāminiyā",
+"renderings": {
+"(none)": {
+"n": 2,
+"ids": [
+"an9.3:18.1",
+"dn33:3.3.33"
+],
+"example": "A mendicant with good friends, companions, and associates can expect to be wise …"
+},
+"pain": {
+"n": 4,
+"ids": [
+"dn33:2.1.71",
+"dn33:3.3.32",
+"mn85:58.8",
+"mn90:10.13"
+],
+"example": "They’re wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of pain."
+}
+}
+},
+{
+"pali": "sabbadukkhavītivatte jātitopi",
+"renderings": {
+"pain": {
+"n": 2,
+"ids": [
+"dn14:1.13.3",
+"dn14:3.33.1"
+],
+"example": "For he is able to recollect the birth, names, clans, lifespan, chief disciples, and gatherings of disciples of the Buddhas of the past who have become fully quenched, cut off proliferation, cut off th"
+},
+"(none)": {
+"n": 8,
+"ids": [
+"dn14:1.13.5",
+"dn14:1.13.6",
+"dn14:1.14.7",
+"dn14:1.14.9"
+],
+"example": "Is it because the Realized One has clearly penetrated the principle of the teachings that he can recollect all these things?"
+}
+}
+},
+{
+"pali": "dukkhaṁ vedanaṁ",
+"renderings": {
+"painful": {
+"n": 38,
+"ids": [
+"dn15:28.7",
+"dn15:28.9",
+"dn15:28.11",
+"dn15:29.6"
+],
+"example": "Ānanda, at a time when you feel a pleasant feeling, you don’t feel a painful or neither-painful-nor-pleasant feeling;"
+},
+"(none)": {
+"n": 5,
+"ids": [
+"mn140:19.18",
+"mn140:19.18",
+"sn22.55:4.2",
+"sn22.85:17.2"
+],
+"example": ""
+},
+"painful / suffer": {
+"n": 2,
+"ids": [
+"mn36:4.2",
+"mn36:4.8"
+],
+"example": "They suffer painful physical feelings."
+}
+}
+},
+{
+"pali": "adukkhamasukhaṁ vedanaṁ",
+"renderings": {
+"painful": {
+"n": 33,
+"ids": [
+"dn15:28.7",
+"dn15:28.9",
+"dn15:28.11",
+"dn15:29.8"
+],
+"example": "Ānanda, at a time when you feel a pleasant feeling, you don’t feel a painful or neither-painful-nor-pleasant feeling;"
+},
+"(none)": {
+"n": 2,
+"ids": [
+"mn140:19.21",
+"mn140:19.21"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhāya vedanāya",
+"renderings": {
+"painful": {
+"n": 15,
+"ids": [
+"dn15:29.7",
+"mn44:25.2",
+"mn44:27.2",
+"sn36.3:1.4"
+],
+"example": "When their painful feeling ceases they think: ‘My self has expired.’"
+},
+"painful / sorrow": {
+"n": 10,
+"ids": [
+"mn148:28.4",
+"mn148:29-33.8",
+"mn148:34.4",
+"mn148:39.4"
+],
+"example": "When you experience a painful feeling, if you sorrow and wail and lament, beating your breast and falling into confusion,"
+},
+"pain / painful": {
+"n": 4,
+"ids": [
+"mn148:28.8",
+"mn148:29-33.12",
+"mn148:34.8",
+"mn148:39.8"
+],
+"example": "Mendicants, without giving up the underlying tendency to greed for pleasant feeling, without dispelling the underlying tendency to aversion toward painful feeling, without eradicating ignorance in the"
+},
+"(none)": {
+"n": 8,
+"ids": [
+"mn36:4.3",
+"mn36:4.9",
+"mn44:25.1",
+"mn44:26.1"
+],
+"example": "This happened to someone once. Their thighs became paralyzed, their heart burst, hot blood gushed from their mouth, and they went mad and lost their mind."
+},
+"painful / sorrow / suffer": {
+"n": 2,
+"ids": [
+"mn36:8.6",
+"mn36:9.6"
+],
+"example": "When they suffer painful feeling, they sorrow and wail and lament, beating their breast and falling into confusion."
+},
+"pain": {
+"n": 1,
+"ids": [
+"sn36.3:1.5"
+],
+"example": "When a mendicant has given up these underlying tendencies, they’re called a mendicant without underlying tendencies, who sees rightly, has cut off craving, cast off the fetters, and by rightly compreh"
+}
+}
+},
+{
+"pali": "adukkhamasukhāya vedanāya",
+"renderings": {
+"painful": {
+"n": 14,
+"ids": [
+"dn15:29.9",
+"mn102:21.4",
+"mn102:22.7",
+"mn102:23.1"
+],
+"example": "When their neither-painful-nor-pleasant feeling ceases they think: ‘My self has expired.’"
+},
+"(none)": {
+"n": 7,
+"ids": [
+"mn102:22.2",
+"mn44:25.1",
+"mn44:26.1",
+"mn44:26.2"
+],
+"example": ""
+},
+"pain / painful": {
+"n": 4,
+"ids": [
+"mn148:28.8",
+"mn148:29-33.12",
+"mn148:34.8",
+"mn148:39.8"
+],
+"example": "Mendicants, without giving up the underlying tendency to greed for pleasant feeling, without dispelling the underlying tendency to aversion toward painful feeling, without eradicating ignorance in the"
+},
+"pain": {
+"n": 1,
+"ids": [
+"sn36.3:1.5"
+],
+"example": "When a mendicant has given up these underlying tendencies, they’re called a mendicant without underlying tendencies, who sees rightly, has cut off craving, cast off the fetters, and by rightly compreh"
+}
+}
+},
+{
+"pali": "ekantadukkhī attā",
+"renderings": {
+"pain": {
+"n": 4,
+"ids": [
+"dn1:2.38.16",
+"mn102:14.15",
+"mn102:16.14",
+"sn24.42:1.1"
+],
+"example": "experiences absolute pain …"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"sn24.44:7.1"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "sukhadukkhī attā",
+"renderings": {
+"pain": {
+"n": 4,
+"ids": [
+"dn1:2.38.17",
+"mn102:14.16",
+"mn102:16.15",
+"sn24.43:1.1"
+],
+"example": "experiences both pleasure and pain …"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"sn24.44:7.2"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "adukkhamasukhī attā",
+"renderings": {
+"pain": {
+"n": 12,
+"ids": [
+"dn1:2.38.18",
+"mn102:14.17",
+"mn102:16.16",
+"sn24.44:1.1"
+],
+"example": "experiences neither pleasure nor pain.’"
+},
+"(none)": {
+"n": 9,
+"ids": [
+"sn24.44:2.2",
+"sn24.44:2.7",
+"sn24.44:3.4",
+"sn24.44:3.7"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhā vipariṇāmadhammā",
+"renderings": {
+"distress / pain / sadness / sorrow": {
+"n": 1,
+"ids": [
+"dn1:3.21.5"
+],
+"example": "Because sensual pleasures are impermanent, liable to pain, and perishable. Their decay and perishing give rise to sorrow, lamentation, pain, sadness, and distress."
+},
+"pain": {
+"n": 6,
+"ids": [
+"sn14.31:2.3",
+"sn14.31:2.8",
+"sn22.57:7.3",
+"sn36.15:1.12"
+],
+"example": "That the earth element is impermanent, liable to pain, and perishable: this is its drawback."
+},
+"(none)": {
+"n": 6,
+"ids": [
+"sn22.26:1.13",
+"sn22.26:1.17",
+"sn22.57:12.3",
+"sn35.13:1.16"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhadhammena phuṭṭhassa",
+"renderings": {
+"pain / sorrow / sorrowing": {
+"n": 2,
+"ids": [
+"dn22:18.13",
+"mn141:14.2"
+],
+"example": "The sorrow, sorrowing, state of sorrow, inner sorrow, inner deep sorrow in someone who has undergone misfortune, who has experienced pain."
+},
+"pain": {
+"n": 2,
+"ids": [
+"dn22:18.16",
+"mn141:15.2"
+],
+"example": "The wail, lament, wailing, lamenting, state of wailing and lamentation in someone who has undergone misfortune, who has experienced pain."
+},
+"distress / pain / stress": {
+"n": 2,
+"ids": [
+"dn22:18.25",
+"mn141:18.2"
+],
+"example": "The stress, distress, state of stress and distress in someone who has undergone misfortune, who has experienced pain."
+}
+}
+},
+{
+"pali": "dukkhaṁ asātaṁ",
+"renderings": {
+"pain / painful / unpleasant / unpleasantness": {
+"n": 5,
+"ids": [
+"dn22:18.19",
+"mn141:16.2",
+"sn48.36:3.2",
+"sn48.37:3.2"
+],
+"example": "Physical pain, physical unpleasantness, the painful, unpleasant feeling that’s born from physical contact."
+},
+"pain / painful / unpleasant": {
+"n": 5,
+"ids": [
+"dn22:18.22",
+"mn141:17.2",
+"sn48.36:5.2",
+"sn48.37:5.2"
+],
+"example": "Mental pain, mental displeasure, the painful, unpleasant feeling that’s born from mind contact."
+},
+"painful / unpleasant": {
+"n": 1,
+"ids": [
+"mn44:23.4"
+],
+"example": "Anything felt physically or mentally as painful or unpleasant."
+}
+}
+},
+{
+"pali": "dukkho",
+"renderings": {
+"painful": {
+"n": 4,
+"ids": [
+"dn22:18.27",
+"dn22:18.29",
+"dn22:18.30",
+"dn22:18.32"
+],
+"example": "And what is meant by ‘being coupled with the disliked is painful’?"
+},
+"pain": {
+"n": 9,
+"ids": [
+"sn22.19:1.3",
+"sn22.19:1.9",
+"sn35.141:1.2",
+"sn35.141:1.7"
+],
+"example": "The cause and reason that gives rise to form is also liable to pain."
+},
+"(none)": {
+"n": 5,
+"ids": [
+"sn35.141:1.5",
+"sn35.152:2.7",
+"sn35.152:2.12",
+"sn35.2:1.7"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhakkhayāyāti",
+"renderings": {
+"pain": {
+"n": 20,
+"ids": [
+"dn24:1.4.14",
+"dn24:1.5.14",
+"iti10:2.2",
+"iti7:2.2"
+],
+"example": "Whether or not there is a demonstration of psychic power, and regardless of the goal for which I taught the Dhamma, does it deliver one who applies it to the complete ending of pain?’"
+},
+"(none)": {
+"n": 4,
+"ids": [
+"dn24:1.4.15",
+"dn24:1.5.15",
+"mn12:3.5",
+"mn12:3.11"
+],
+"example": "‘It does, sir.’"
+}
+}
+},
+{
+"pali": "dukkhavipākā āyatiṁ",
+"renderings": {
+"hurtful / painful": {
+"n": 15,
+"ids": [
+"dn25:23.22",
+"mn122:22.6",
+"mn122:23.7",
+"mn122:24.11"
+],
+"example": "Nigrodha, there are things that are unskillful, corrupting, leading to future lives, hurtful, with a painful result, and leading to future rebirth, old age, and death. I teach Dhamma so that those thi"
+},
+"(none)": {
+"n": 8,
+"ids": [
+"mn36:47.7",
+"mn39:24.2",
+"mn39:25.2",
+"mn39:26.2"
+],
+"example": "in the same way, the Realized One has given up the defilements so they are unable to arise in the future.”"
+}
+}
+},
+{
+"pali": "dukkhaṁ anariyaṁ",
+"renderings": {
+"painful": {
+"n": 4,
+"ids": [
+"dn28:19.2",
+"mn139:3.1",
+"mn139:4.1",
+"mn139:4.7"
+],
+"example": "The Buddha doesn’t indulge in sensual pleasures, which are low, crude, ordinary, ignoble, and pointless. And he doesn’t indulge in self-mortification, which is painful, ignoble, and pointless."
+},
+"pain / stress": {
+"n": 4,
+"ids": [
+"mn139:4.6",
+"mn139:7.8",
+"mn139:8.17",
+"mn139:13.10"
+],
+"example": "Breaking off such indulgence is a principle free of pain, harm, stress, and fever, and it is the right way."
+},
+"pain / painful / stress": {
+"n": 2,
+"ids": [
+"mn139:7.6",
+"mn139:8.12"
+],
+"example": "‘All those who indulge in self-mortification—painful, ignoble, and pointless—are beset by pain, harm, stress, and fever, and they are practicing the wrong way.’"
+}
+}
+},
+{
+"pali": "dukkhasamudayoti kho",
+"renderings": {
+"pain": {
+"n": 2,
+"ids": [
+"dn29:32.4",
+"dn9:29.2"
+],
+"example": "‘What has been declared by the Buddha is this: “This is pain”—“This is the origin of pain”—“This is the cessation of pain”—“This is the practice that leads to the cessation of pain.”’"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"dn9:33.22"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhanirodhoti kho",
+"renderings": {
+"pain": {
+"n": 2,
+"ids": [
+"dn29:32.4",
+"dn9:29.2"
+],
+"example": "‘What has been declared by the Buddha is this: “This is pain”—“This is the origin of pain”—“This is the cessation of pain”—“This is the practice that leads to the cessation of pain.”’"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"dn9:33.23"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "sukhadukkhaṁ paṭisaṁvedenti",
+"renderings": {
+"pain": {
+"n": 13,
+"ids": [
+"dn2:20.6",
+"mn101:22.3",
+"mn101:22.5",
+"mn101:22.7"
+],
+"example": "All sentient beings, all living creatures, all beings, all souls lack control, power, and energy. Molded by destiny, circumstance, and nature, they experience pleasure and pain in the six classes of r"
+},
+"(none)": {
+"n": 18,
+"ids": [
+"mn101:22.14",
+"mn101:22.15",
+"mn101:22.16",
+"mn101:22.17"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "sukhadukkhe pariyantakate",
+"renderings": {
+"pain": {
+"n": 3,
+"ids": [
+"dn2:20.9",
+"mn76:16.13",
+"sn24.8:1.13"
+],
+"example": "Pleasure and pain are allotted. Transmigration lasts only for a limited period, so there’s no increase or decrease, no getting better or worse."
+},
+"(none)": {
+"n": 1,
+"ids": [
+"mn76:17.15"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhassantaṁ karissantīti",
+"renderings": {
+"pain": {
+"n": 3,
+"ids": [
+"dn2:20.11",
+"mn76:16.15",
+"sn55.52:6.3"
+],
+"example": "In the same way, after transmigrating the foolish and the astute will make an end of pain.’"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"mn76:17.17"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhāya vā",
+"renderings": {
+"pain": {
+"n": 6,
+"ids": [
+"dn2:26.3",
+"dn2:26.7",
+"mn76:16.3",
+"mn76:16.7"
+],
+"example": "They don’t move or deteriorate or obstruct each other. They’re unable to cause pleasure, pain, or both pleasure and pain to each other."
+},
+"(none)": {
+"n": 2,
+"ids": [
+"mn76:17.5",
+"mn76:17.10"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "sukhadukkhāya vā",
+"renderings": {
+"pain": {
+"n": 6,
+"ids": [
+"dn2:26.3",
+"dn2:26.7",
+"mn76:16.3",
+"mn76:16.7"
+],
+"example": "They don’t move or deteriorate or obstruct each other. They’re unable to cause pleasure, pain, or both pleasure and pain to each other."
+},
+"(none)": {
+"n": 2,
+"ids": [
+"mn76:17.5",
+"mn76:17.10"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhe jīve",
+"renderings": {
+"pain": {
+"n": 3,
+"ids": [
+"dn2:26.5",
+"mn76:16.5",
+"sn24.8:1.6"
+],
+"example": "The substances of earth, water, fire, air; pleasure, pain, and the soul is the seventh."
+},
+"(none)": {
+"n": 1,
+"ids": [
+"mn76:17.7"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "paccuppannadukkhaṁ āyatiṁ",
+"renderings": {
+"painful": {
+"n": 10,
+"ids": [
+"dn33:1.11.142",
+"mn45:2.5",
+"mn45:6.1",
+"mn45:6.7"
+],
+"example": "There is a way of taking up practices that is painful now but results in future pleasure."
+},
+"(none)": {
+"n": 2,
+"ids": [
+"mn46:8.2",
+"mn46:12.2"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhassantakiriyāya",
+"renderings": {
+"pain": {
+"n": 4,
+"ids": [
+"dn34:1.1.9",
+"snp3.3:8.3",
+"thag21.1:22.3",
+"sn8.5:8.3"
+],
+"example": "for making an end of pain,"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"thig9.1:3.3"
+],
+"example": "for the attainment of vision,"
+}
+}
+},
+{
+"pali": "dukkho ca",
+"renderings": {
+"uncomfortable": {
+"n": 1,
+"ids": [
+"dn9:40.4"
+],
+"example": "‘Corrupting qualities will be given up and cleansing qualities will grow. One will enter and remain in the fullness and abundance of wisdom, having realized it with one’s own insight in this very life"
+},
+"(none)": {
+"n": 2,
+"ids": [
+"dn9:41.4",
+"dn9:42.4"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukhaṁ",
+"renderings": {
+"sadness": {
+"n": 2,
+"ids": [
+"cp9:54.4",
+"cp9:58.2"
+],
+"example": "they spoke of my happiness and sadness."
+},
+"pain": {
+"n": 2,
+"ids": [
+"thag16.2:9.4",
+"thag16.2:13.4"
+],
+"example": "many kinds of pain because of lust."
+},
+"(none)": {
+"n": 1,
+"ids": [
+"thag16.2:12.2"
+],
+"example": "the sweetness of honey turns bitter,"
+}
+}
+},
+{
+"pali": "dukkhaṁ nigacchati",
+"renderings": {
+"pain": {
+"n": 7,
+"ids": [
+"dhp69:4",
+"snp2.6:5.4",
+"snp3.12:31.2",
+"snp3.8:13.2"
+],
+"example": "they fall into pain."
+},
+"misery": {
+"n": 1,
+"ids": [
+"thig7.3:3.4"
+],
+"example": "killing, caging, misery."
+}
+}
+},
+{
+"pali": "jātijarāmaraṇadukkhasamudayasambhavo na",
+"renderings": {
+"pain": {
+"n": 4,
+"ids": [
+"iti94:2.2",
+"mn138:3.2",
+"mn138:9.5",
+"mn138:22.3"
+],
+"example": "When consciousness is neither scattered nor diffused externally, nor stuck internally, and they are not anxious because of grasping, there is no coming to be of the origin of pain—of rebirth, old age,"
+},
+"(none)": {
+"n": 5,
+"ids": [
+"mn138:5.4",
+"mn138:6.5",
+"mn138:6.9",
+"mn138:23.4"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhaṁ so",
+"renderings": {
+"(none)": {
+"n": 6,
+"ids": [
+"iti28:4.4",
+"sn35.19:1.5",
+"sn35.19:2.5",
+"sn35.20:1.7"
+],
+"example": "both physical and mental."
+},
+"pain": {
+"n": 16,
+"ids": [
+"thag1.93:1.4",
+"thag1.93:1.6",
+"mn136:2.14",
+"sn14.35:1.2"
+],
+"example": "enjoys what’s liable to pain, Eraka!"
+}
+}
+},
+{
+"pali": "dukkhassa pāragū",
+"renderings": {
+"pain": {
+"n": 2,
+"ids": [
+"thag13.1:1.4",
+"thig13.4:9.4"
+],
+"example": "Soṇa has gone beyond pain."
+},
+"(none)": {
+"n": 1,
+"ids": [
+"thag21.1:46.2"
+],
+"example": "taught me the Dhamma."
+}
+}
+},
+{
+"pali": "sabbadukkhappahānāya",
+"renderings": {
+"(none)": {
+"n": 2,
+"ids": [
+"thig13.3:16.3",
+"thig13.4:6.3"
+],
+"example": "teaches the Dhamma so that living creatures"
+},
+"pain": {
+"n": 1,
+"ids": [
+"sn5.6:4.3"
+],
+"example": "for giving up all pain;"
+}
+}
+},
+{
+"pali": "dukkhitā",
+"renderings": {
+"(none)": {
+"n": 1,
+"ids": [
+"thig16.1:4.4"
+],
+"example": "they are beaten and tortured."
+},
+"upset": {
+"n": 1,
+"ids": [
+"thig16.1:37.4"
+],
+"example": "your parents are upset.”"
+},
+"pain": {
+"n": 1,
+"ids": [
+"thig2.6:1.1"
+],
+"example": "Though in pain,"
+}
+}
+},
+{
+"pali": "dukkhassa pahānāya",
+"renderings": {
+"pain": {
+"n": 4,
+"ids": [
+"ud2.8:1.5",
+"ud2.8:1.6",
+"ud2.8:2.7",
+"ud2.8:2.8"
+],
+"example": "“Oh! The Blessed One is indeed a fully awakened Buddha, who teaches the Dhamma for giving up pain such as this."
+},
+"(none)": {
+"n": 2,
+"ids": [
+"ud2.8:3.7",
+"ud2.8:3.8"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhāni",
+"renderings": {
+"pains": {
+"n": 1,
+"ids": [
+"ud8.8:5.1"
+],
+"example": "“Those who have a hundred loved ones, Visākhā, have a hundred pains."
+},
+"(none)": {
+"n": 17,
+"ids": [
+"ud8.8:5.2",
+"ud8.8:5.3",
+"ud8.8:5.4",
+"ud8.8:5.5"
+],
+"example": "Those who have ninety loved ones,"
+}
+}
+},
+{
+"pali": "dukkhaṁ nijjīretabbaṁ",
+"renderings": {
+"pain": {
+"n": 2,
+"ids": [
+"mn101:4.12",
+"mn14:18.12"
+],
+"example": "that so much pain has already been worn away? Or that so much pain still remains to be worn away? Or that when so much pain is worn away all pain will have been worn away?’"
+},
+"(none)": {
+"n": 5,
+"ids": [
+"mn101:5.5",
+"mn101:6.5",
+"mn101:8.5",
+"mn101:9.5"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhe nijjiṇṇe",
+"renderings": {
+"pain": {
+"n": 2,
+"ids": [
+"mn101:4.12",
+"mn14:18.12"
+],
+"example": "that so much pain has already been worn away? Or that so much pain still remains to be worn away? Or that when so much pain is worn away all pain will have been worn away?’"
+},
+"(none)": {
+"n": 5,
+"ids": [
+"mn101:5.5",
+"mn101:6.5",
+"mn101:8.5",
+"mn101:9.5"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhanidānassa saṅkhāraṁ",
+"renderings": {
+"pain": {
+"n": 4,
+"ids": [
+"mn101:23.4",
+"mn101:23.7",
+"mn101:26.3",
+"mn101:26.6"
+],
+"example": "‘When I actively strive I become dispassionate toward this source of pain. But when I develop equanimity I become dispassionate toward this other source of pain.’"
+},
+"(none)": {
+"n": 2,
+"ids": [
+"mn101:23.5",
+"mn101:26.4"
+],
+"example": "So they either actively strive or develop equanimity as appropriate."
+}
+}
+},
+{
+"pali": "dukkhanidānassa ajjhupekkhato",
+"renderings": {
+"pain": {
+"n": 4,
+"ids": [
+"mn101:23.4",
+"mn101:23.9",
+"mn101:26.3",
+"mn101:26.8"
+],
+"example": "‘When I actively strive I become dispassionate toward this source of pain. But when I develop equanimity I become dispassionate toward this other source of pain.’"
+},
+"(none)": {
+"n": 2,
+"ids": [
+"mn101:23.6",
+"mn101:26.5"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "sokaparidevadukkhadomanassūpāyāsāti",
+"renderings": {
+"distress / pain / sadness / sorrow": {
+"n": 2,
+"ids": [
+"mn101:24.4",
+"mn101:25.8"
+],
+"example": "Would that give rise to sorrow, lamentation, pain, sadness, and distress for him?”"
+},
+"(none)": {
+"n": 2,
+"ids": [
+"mn101:24.8",
+"mn101:25.12"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhāya attānaṁ",
+"renderings": {
+"painfully": {
+"n": 5,
+"ids": [
+"mn101:27.4",
+"mn101:27.7",
+"mn101:27.9",
+"mn101:29.8"
+],
+"example": "Why don’t I strive painfully?’"
+},
+"(none)": {
+"n": 7,
+"ids": [
+"mn101:27.5",
+"mn101:27.6",
+"mn101:27.10",
+"mn101:29.9"
+],
+"example": "So that’s what they do,"
+}
+}
+},
+{
+"pali": "dukkhaṁ vipariṇāmadhammaṁ",
+"renderings": {
+"pain": {
+"n": 11,
+"ids": [
+"mn109:12.7",
+"mn109:12.13",
+"sn22.26:1.10",
+"sn22.26:1.20"
+],
+"example": "That form is impermanent, liable to pain, and perishable: this is its drawback."
+},
+"painful": {
+"n": 85,
+"ids": [
+"mn109:15.6",
+"mn109:16.9",
+"mn146:6.6",
+"mn146:6.22"
+],
+"example": "“But if it’s impermanent, painful, and perishable, is it fit to be regarded thus:"
+},
+"(none)": {
+"n": 13,
+"ids": [
+"mn146:8.6",
+"mn146:17-18.5",
+"mn146:17-18.18",
+"mn146:19-20.5"
+],
+"example": ""
+},
+"pain / painful": {
+"n": 4,
+"ids": [
+"sn22.150:1.14",
+"sn22.150:1.23",
+"sn35.105:7.1",
+"sn35.105:19.1"
+],
+"example": "“But by not grasping what’s impermanent, painful, and perishable, would pleasure and pain arise in oneself?”"
+}
+}
+},
+{
+"pali": "dukkhaṁ bhante",
+"renderings": {
+"painful": {
+"n": 86,
+"ids": [
+"mn109:15.5",
+"mn109:16.8",
+"mn146:6.5",
+"mn146:6.21"
+],
+"example": "“Painful, sir.”"
+},
+"(none)": {
+"n": 9,
+"ids": [
+"mn146:8.5",
+"mn146:17-18.4",
+"mn146:17-18.17",
+"mn146:19-20.4"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "ekantadukkhā tibbā",
+"renderings": {
+"painful": {
+"n": 2,
+"ids": [
+"mn12:37.3",
+"mn12:37.8"
+],
+"example": "Some time later I see that they have indeed been reborn in hell, where they experience absolutely painful feelings, sharp and severe."
+},
+"(none)": {
+"n": 1,
+"ids": [
+"mn12:37.11"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhabahulā vedanā",
+"renderings": {
+"painful": {
+"n": 2,
+"ids": [
+"mn12:39.3",
+"mn12:39.8"
+],
+"example": "Some time later I see that they have indeed been reborn in the ghost realm, where they experience mostly painful feelings."
+},
+"(none)": {
+"n": 1,
+"ids": [
+"mn12:39.11"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhāya hoti",
+"renderings": {
+"pain": {
+"n": 2,
+"ids": [
+"mn135:17.5",
+"mn135:18.5"
+],
+"example": "What kind of action will lead to my lasting harm and pain? Or what kind of action will lead to my lasting welfare and pleasure?’"
+},
+"(none)": {
+"n": 2,
+"ids": [
+"mn135:17.13",
+"mn135:18.13"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhasminti",
+"renderings": {
+"pain": {
+"n": 4,
+"ids": [
+"mn136:6.3",
+"sn12.32:13.3",
+"sn36.11:1.7",
+"sn36.11:2.6"
+],
+"example": "‘What’s liable to pain includes whatever is felt.’”"
+},
+"(none)": {
+"n": 3,
+"ids": [
+"sn36.11:1.9",
+"sn36.11:2.8",
+"sn36.11:2.14"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "sadukkho eso",
+"renderings": {
+"pain / stress": {
+"n": 12,
+"ids": [
+"mn139:4.3",
+"mn139:8.4",
+"mn139:8.14",
+"mn139:13.1"
+],
+"example": "Indulging in the happiness of the pleasure linked to sensuality is low, crude, ordinary, ignoble, and pointless. It is a principle beset by pain, harm, stress, and fever, and it is the wrong way."
+},
+"pain / painful / stress": {
+"n": 2,
+"ids": [
+"mn139:4.5",
+"mn139:13.7"
+],
+"example": "Indulging in self-mortification is painful, ignoble, and pointless. It is a principle beset by pain, harm, stress, and fever, and it is the wrong way."
+}
+}
+},
+{
+"pali": "dukkho anariyo",
+"renderings": {
+"pain / painful / stress": {
+"n": 2,
+"ids": [
+"mn139:4.5",
+"mn139:13.7"
+],
+"example": "Indulging in self-mortification is painful, ignoble, and pointless. It is a principle beset by pain, harm, stress, and fever, and it is the wrong way."
+},
+"painful": {
+"n": 3,
+"ids": [
+"sn42.12:2.2",
+"sn56.11:2.3",
+"pli-tv-kd1:6.17.4"
+],
+"example": "Indulgence in sensual pleasures, which is low, crude, ordinary, ignoble, and pointless. And indulgence in self-mortification, which is painful, ignoble, and pointless."
+}
+}
+},
+{
+"pali": "sadukkhā saupaghātā",
+"renderings": {
+"pain / stress": {
+"n": 4,
+"ids": [
+"mn139:7.2",
+"mn139:7.10",
+"mn139:8.2",
+"mn139:8.22"
+],
+"example": "‘All those who indulge in the happiness of the pleasure linked to sensuality—low, crude, ordinary, ignoble, and pointless—are beset by pain, harm, stress, and fever, and they are practicing the wrong "
+},
+"pain / painful / stress": {
+"n": 2,
+"ids": [
+"mn139:7.6",
+"mn139:8.12"
+],
+"example": "‘All those who indulge in self-mortification—painful, ignoble, and pointless—are beset by pain, harm, stress, and fever, and they are practicing the wrong way.’"
+}
+}
+},
+{
+"pali": "dukkhavedaniyassa phassassa",
+"renderings": {
+"painful": {
+"n": 3,
+"ids": [
+"mn140:19.9",
+"sn12.62:3.7",
+"sn36.10:1.7"
+],
+"example": "They know: ‘With the cessation of that contact to be experienced as painful, the corresponding painful feeling ceases and stops.’"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"mn140:19.19"
+],
+"example": ""
+},
+"pain / painful": {
+"n": 1,
+"ids": [
+"sn48.39:2.3"
+],
+"example": "With the cessation of that contact to be experienced as painful, you understand that the corresponding faculty of pain that had arisen ceases and stops."
+}
+}
+},
+{
+"pali": "dukkhavedaniyaṁ phassaṁ",
+"renderings": {
+"painful": {
+"n": 4,
+"ids": [
+"mn140:19.9",
+"sn12.62:3.7",
+"sn12.62:4.4",
+"sn36.10:1.7"
+],
+"example": "They know: ‘With the cessation of that contact to be experienced as painful, the corresponding painful feeling ceases and stops.’"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"mn140:19.19"
+],
+"example": ""
+},
+"pain / painful": {
+"n": 1,
+"ids": [
+"sn48.39:2.3"
+],
+"example": "With the cessation of that contact to be experienced as painful, you understand that the corresponding faculty of pain that had arisen ceases and stops."
+}
+}
+},
+{
+"pali": "dukkhena kho",
+"renderings": {
+"pain": {
+"n": 3,
+"ids": [
+"mn14:20.1",
+"mn85:9.5",
+"mn85:10.2"
+],
+"example": "‘Reverend Gotama, pleasure is not gained through pleasure; pleasure is gained through pain."
+},
+"(none)": {
+"n": 2,
+"ids": [
+"mn14:20.4",
+"mn14:20.8"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "sokaparidevadukkhadomanassupāyāsāti",
+"renderings": {
+"(none)": {
+"n": 12,
+"ids": [
+"mn22:23.2",
+"mn22:24.2",
+"mn87:25.4",
+"mn87:25.5"
+],
+"example": "But do you see any such theory of self?”"
+},
+"distress / pain / sadness / sorrow": {
+"n": 18,
+"ids": [
+"mn82:22.7",
+"mn87:24.5",
+"mn87:24.6",
+"mn87:27.4"
+],
+"example": "Because this will bring you nothing but sorrow, lamentation, pain, sadness, and distress.”"
+},
+"sorrow": {
+"n": 1,
+"ids": [
+"sn42.11:2.6"
+],
+"example": "“What’s the cause, chief, what’s the reason why, if this was to happen to some people it could cause you sorrow, while if it happens to others it does not?”"
+}
+}
+},
+{
+"pali": "adukkhamasukhā vedanāti",
+"renderings": {
+"painful": {
+"n": 2,
+"ids": [
+"mn44:22.3",
+"mn44:23.7"
+],
+"example": "pleasant, painful, and neither-painful-nor-pleasant feeling.”"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"mn44:23.1"
+],
+"example": "“What are these three feelings?”"
+}
+}
+},
+{
+"pali": "dukkhavipākanti",
+"renderings": {
+"painful": {
+"n": 2,
+"ids": [
+"mn46:6.2",
+"mn46:10.2"
+],
+"example": "‘This is the way of taking up practices that is painful now and has a painful result in the future.’"
+},
+"(none)": {
+"n": 2,
+"ids": [
+"mn46:7.2",
+"mn46:11.2"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "sukhadukkhaṁ paṭisaṁvedentīti",
+"renderings": {
+"pain": {
+"n": 6,
+"ids": [
+"mn60:21.7",
+"mn60:22.8",
+"mn76:13.7",
+"sn24.7:1.8"
+],
+"example": "All sentient beings, all living creatures, all beings, all souls lack control, power, and energy. Molded by destiny, circumstance, and nature, they experience pleasure and pain in the six classes of r"
+},
+"(none)": {
+"n": 6,
+"ids": [
+"mn60:23.6",
+"mn60:26.6",
+"mn76:14.5",
+"sn24.7:3.6"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhudrayaṁ dukkhavipākanti",
+"renderings": {
+"painful": {
+"n": 8,
+"ids": [
+"mn61:9.3",
+"mn61:9.6",
+"mn61:10.3",
+"mn61:10.6"
+],
+"example": "Is it unskillful, with a painful outcome and result?’"
+},
+"(none)": {
+"n": 10,
+"ids": [
+"mn61:12.3",
+"mn61:12.6",
+"mn61:13.3",
+"mn61:13.6"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhassantakaroti",
+"renderings": {
+"pain": {
+"n": 2,
+"ids": [
+"mn71:11.2",
+"mn71:13.1"
+],
+"example": "“Worthy Gotama, are there any laypeople who, without giving up the fetter of lay life, make an end of pain when the body breaks up?”"
+},
+"(none)": {
+"n": 2,
+"ids": [
+"mn71:11.3",
+"mn71:13.2"
+],
+"example": "“No, Vaccha.”"
+}
+}
+},
+{
+"pali": "sukhadukkhī vāti",
+"renderings": {
+"pain": {
+"n": 3,
+"ids": [
+"mn79:22.2",
+"mn79:22.9",
+"mn79:22.12"
+],
+"example": "On an occasion when someone refrains from killing living creatures, is their self experiencing absolute pleasure at that time, or does it have both pleasure and pain?”"
+},
+"(none)": {
+"n": 2,
+"ids": [
+"mn79:22.5",
+"mn79:22.7"
+],
+"example": "On an occasion when someone refrains from stealing …"
+}
+}
+},
+{
+"pali": "sukhadukkhī bhante",
+"renderings": {
+"pain": {
+"n": 3,
+"ids": [
+"mn79:22.3",
+"mn79:22.10",
+"mn79:22.13"
+],
+"example": "“It has both pleasure and pain.”"
+},
+"(none)": {
+"n": 2,
+"ids": [
+"mn79:22.6",
+"mn79:22.8"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhassa jānāsi",
+"renderings": {
+"pain": {
+"n": 3,
+"ids": [
+"mn82:7.7",
+"mn82:8.3",
+"mn82:10.3"
+],
+"example": "You know nothing of pain."
+},
+"(none)": {
+"n": 3,
+"ids": [
+"mn82:7.17",
+"mn82:8.16",
+"mn82:10.14"
+],
+"example": ""
+},
+"discomfort": {
+"n": 1,
+"ids": [
+"pli-tv-bu-vb-pj1:5.2.6"
+],
+"example": "“But, Sudinna, you’re our only child, and we love you dearly. You live in comfort and we care for you. You don’t have any discomfort."
+}
+}
+},
+{
+"pali": "sokaparidevadukkhadomanassupāyāsā piyappabhavikāti",
+"renderings": {
+"distress / pain / sadness / sorrow": {
+"n": 12,
+"ids": [
+"mn87:3.9",
+"mn87:5.4",
+"mn87:6.6",
+"mn87:6.14"
+],
+"example": "For our loved ones are a source of sorrow, lamentation, pain, sadness, and distress.”"
+},
+"(none)": {
+"n": 5,
+"ids": [
+"mn87:3.11",
+"mn87:4.12",
+"mn87:15-21.5",
+"mn87:25.7"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhavipāko",
+"renderings": {
+"painful": {
+"n": 2,
+"ids": [
+"mn88:10.8",
+"mn88:10.9"
+],
+"example": "“Behavior that has a painful result.”"
+},
+"(none)": {
+"n": 2,
+"ids": [
+"mn88:12.2",
+"mn88:12.3"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhanti iti",
+"renderings": {
+"(none)": {
+"n": 4,
+"ids": [
+"sn12.17:4.1",
+"sn12.17:4.2",
+"sn12.17:4.3",
+"sn12.17:4.4"
+],
+"example": "“Worthy Gotama, when asked these questions, you say ‘not so’."
+},
+"pain": {
+"n": 3,
+"ids": [
+"sn12.17:4.5",
+"sn12.17:5.1",
+"sn12.17:5.2"
+],
+"example": "Yet you say that there is such a thing as pain."
+}
+}
+},
+{
+"pali": "sukhadukkhaṁ na",
+"renderings": {
+"pain": {
+"n": 5,
+"ids": [
+"sn12.18:2.12",
+"sn12.18:2.13",
+"sn35.133:5.4",
+"sn35.133:6.1"
+],
+"example": "“Then does the worthy Gotama not know or see pain?”"
+},
+"(none)": {
+"n": 3,
+"ids": [
+"sn12.18:3.7",
+"sn12.18:3.7",
+"sn35.133:6.2"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "sukhadukkhanti iti",
+"renderings": {
+"(none)": {
+"n": 4,
+"ids": [
+"sn12.18:3.1",
+"sn12.18:3.2",
+"sn12.18:3.3",
+"sn12.18:3.4"
+],
+"example": "“Worthy Gotama, when asked these questions, you say ‘not so’."
+},
+"pain": {
+"n": 1,
+"ids": [
+"sn12.18:3.5"
+],
+"example": "Yet you say that there is such a thing as pleasure and pain."
+}
+}
+},
+{
+"pali": "dukkhaṁ paññapenti",
+"renderings": {
+"pain": {
+"n": 24,
+"ids": [
+"sn12.24:3.1",
+"sn12.24:3.2",
+"sn12.24:3.3",
+"sn12.24:3.4"
+],
+"example": "“Reverend Sāriputta, there are ascetics and brahmins who teach the efficacy of deeds. Some of them assert that pain is made by oneself."
+},
+"(none)": {
+"n": 8,
+"ids": [
+"sn12.24:13.1",
+"sn12.24:13.2",
+"sn12.24:13.3",
+"sn12.24:13.4"
+],
+"example": "(The wanderers asked the Buddha the very same questions, and he gave the same answers.)"
+}
+}
+},
+{
+"pali": "dukkhaṁ vuttaṁ",
+"renderings": {
+"pain": {
+"n": 3,
+"ids": [
+"sn12.24:4.1",
+"sn12.24:8.2",
+"sn12.26:3.1"
+],
+"example": "“Reverends, the Buddha has said that pain is dependently originated."
+},
+"(none)": {
+"n": 1,
+"ids": [
+"sn12.24:14.2"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "sukhadukkhaṁ paññapenti",
+"renderings": {
+"pain": {
+"n": 15,
+"ids": [
+"sn12.25:2.1",
+"sn12.25:2.2",
+"sn12.25:2.3",
+"sn12.25:2.4"
+],
+"example": "“Reverend Sāriputta, there are ascetics and brahmins who teach the efficacy of deeds. Some of them assert that pleasure and pain are made by oneself."
+},
+"(none)": {
+"n": 1,
+"ids": [
+"sn35.133:6.2"
+],
+"example": "When there’s an ear … nose … tongue … body …"
+}
+}
+},
+{
+"pali": "dukkhassa samudayo",
+"renderings": {
+"pain": {
+"n": 6,
+"ids": [
+"sn12.43:2.1",
+"sn12.43:2.5",
+"sn12.43:3.8",
+"sn35.106:1.3"
+],
+"example": "“And what, mendicants, is the origin of pain?"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"sn35.106:1.11"
+],
+"example": "Mind consciousness arises dependent on the mind and ideas."
+}
+}
+},
+{
+"pali": "dukkhavedaniyaṁ bhikkhave",
+"renderings": {
+"painful": {
+"n": 2,
+"ids": [
+"sn12.62:3.6",
+"sn36.10:1.6"
+],
+"example": "Painful feeling arises dependent on a contact to be experienced as painful."
+},
+"pain / painful": {
+"n": 1,
+"ids": [
+"sn48.39:2.1"
+],
+"example": "The faculty of pain arises dependent on a contact to be experienced as painful."
+},
+"pain": {
+"n": 1,
+"ids": [
+"sn48.39:7.1"
+],
+"example": "The faculty of pain …"
+}
+}
+},
+{
+"pali": "dukkhaṁ vaḍḍhenti",
+"renderings": {
+"pain": {
+"n": 2,
+"ids": [
+"sn12.66:8.4",
+"sn12.66:9.15"
+],
+"example": "As their attachments grow, their pain grows."
+},
+"distress / pain / sadness / sorrow": {
+"n": 2,
+"ids": [
+"sn12.66:8.5",
+"sn12.66:9.16"
+],
+"example": "And as their pain grows, they are not freed from rebirth, old age, and death, from sorrow, lamentation, pain, sadness, and distress. They are not freed from pain, I say."
+}
+}
+},
+{
+"pali": "dukkhaṁ pajahiṁsu",
+"renderings": {
+"pain": {
+"n": 2,
+"ids": [
+"sn12.66:10.4",
+"sn12.66:13.16"
+],
+"example": "Giving up attachments, they gave up pain."
+},
+"distress / pain / sadness / sorrow": {
+"n": 2,
+"ids": [
+"sn12.66:10.5",
+"sn12.66:13.17"
+],
+"example": "Giving up pain, they were freed from rebirth, old age, and death, from sorrow, lamentation, pain, sadness, and distress. They were freed from pain, I say."
+}
+}
+},
+{
+"pali": "dukkhaṁ pajahanti",
+"renderings": {
+"pain": {
+"n": 2,
+"ids": [
+"sn12.66:12.4",
+"sn12.66:14.5"
+],
+"example": "Giving up attachments, they give up pain."
+},
+"distress / pain / sadness / sorrow": {
+"n": 2,
+"ids": [
+"sn12.66:12.5",
+"sn12.66:14.6"
+],
+"example": "Giving up pain, they are freed from rebirth, old age, and death, from sorrow, lamentation, pain, sadness, and distress. They are freed from pain, I say."
+}
+}
+},
+{
+"pali": "ekantadukkhā abhavissa",
+"renderings": {
+"pain / painful": {
+"n": 1,
+"ids": [
+"sn14.34:1.2"
+],
+"example": "“Mendicants, if the earth element were absolutely painful—soaked and steeped in pain and not steeped in pleasure—sentient beings wouldn’t be aroused by it."
+},
+"(none)": {
+"n": 2,
+"ids": [
+"sn14.34:2.3",
+"sn22.60:6.1"
+],
+"example": "If the air element …"
+}
+}
+},
+{
+"pali": "dukkhānupatitā dukkhāvakkantā",
+"renderings": {
+"pain / painful": {
+"n": 1,
+"ids": [
+"sn14.34:1.2"
+],
+"example": "“Mendicants, if the earth element were absolutely painful—soaked and steeped in pain and not steeped in pleasure—sentient beings wouldn’t be aroused by it."
+},
+"(none)": {
+"n": 3,
+"ids": [
+"sn14.34:2.3",
+"sn22.60:6.1",
+"sn22.60:7.2"
+],
+"example": "If the air element …"
+}
+}
+},
+{
+"pali": "dukkhena tasmā",
+"renderings": {
+"pain": {
+"n": 3,
+"ids": [
+"sn14.34:1.3",
+"sn22.60:5.2",
+"sn22.60:8.2"
+],
+"example": "But because the earth element is pleasurable—soaked and steeped in pleasure and not steeped in pain—sentient beings are aroused by it."
+},
+"(none)": {
+"n": 3,
+"ids": [
+"sn14.34:2.4",
+"sn22.60:6.2",
+"sn22.60:7.3"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhaṁ abhinandati",
+"renderings": {
+"pain": {
+"n": 7,
+"ids": [
+"sn14.35:1.3",
+"sn14.35:1.7",
+"sn22.29:1.3",
+"sn22.29:1.8"
+],
+"example": "If you take pleasure in what’s liable to pain, you’re not free from pain, I say."
+},
+"(none)": {
+"n": 2,
+"ids": [
+"sn35.19:1.6",
+"sn35.20:1.8"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhaṁ nābhinandati",
+"renderings": {
+"pain": {
+"n": 6,
+"ids": [
+"sn14.35:2.2",
+"sn14.35:2.6",
+"sn22.29:1.10",
+"sn22.29:1.15"
+],
+"example": "If you don’t take pleasure in what’s liable to pain, you’re free from pain, I say."
+},
+"(none)": {
+"n": 3,
+"ids": [
+"sn35.19:2.6",
+"sn35.20:2.2",
+"sn35.20:2.8"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhasseso uppādo",
+"renderings": {
+"pain": {
+"n": 15,
+"ids": [
+"sn14.36:1.2",
+"sn14.36:1.5",
+"sn22.30:1.2",
+"sn22.30:1.6"
+],
+"example": "“Mendicants, the arising, continuation, and manifestation and regeneration of the earth element is the arising of pain, the continuation of diseases, and the manifestation of old age and death."
+},
+"(none)": {
+"n": 3,
+"ids": [
+"sn26.6:1.4",
+"sn26.7:1.4",
+"sn26.8:1.4"
+],
+"example": "perception of ideas … is the manifestation of old age and death."
+}
+}
+},
+{
+"pali": "dukkhasseso nirodho",
+"renderings": {
+"pain": {
+"n": 13,
+"ids": [
+"sn14.36:2.1",
+"sn14.36:2.4",
+"sn22.30:1.7",
+"sn22.30:1.11"
+],
+"example": "The cessation, settling, and disappearance of the earth element is the cessation of pain, the settling of diseases, and the disappearance of old age and death."
+},
+"(none)": {
+"n": 6,
+"ids": [
+"sn26.2:1.8",
+"sn26.5:2.5",
+"sn26.6:1.7",
+"sn26.7:1.7"
+],
+"example": "The cessation, settling, and disappearance of sights,"
+}
+}
+},
+{
+"pali": "dukkhaṁ tatra",
+"renderings": {
+"pain": {
+"n": 13,
+"ids": [
+"sn22.140:1.2",
+"sn22.141:1.2",
+"sn22.142:1.2",
+"sn22.67:1.4"
+],
+"example": "“Mendicants, you should give up desire for what is liable to pain. …”"
+},
+"(none)": {
+"n": 13,
+"ids": [
+"sn22.140:1.3",
+"sn22.141:1.3",
+"sn22.142:1.3",
+"sn35.163:1.5"
+],
+"example": ""
+},
+"pain / painful": {
+"n": 2,
+"ids": [
+"sn35.163:1.9",
+"sn35.163:1.15"
+],
+"example": "The pleasant, painful, or neither-painful-nor-pleasant feeling that arises dependent on eye contact is also liable to pain; you should give up desire for it."
+}
+}
+},
+{
+"pali": "dukkhānupassī vihareyya",
+"renderings": {
+"pain": {
+"n": 2,
+"ids": [
+"sn22.148:1.3",
+"sn22.41:1.2"
+],
+"example": "They should meditate observing pain in form,"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"sn22.148:1.7"
+],
+"example": "and consciousness. …"
+}
+}
+},
+{
+"pali": "dukkhaṁ tadanattā",
+"renderings": {
+"pain": {
+"n": 21,
+"ids": [
+"sn22.15:1.4",
+"sn22.15:1.14",
+"sn22.16:1.3",
+"sn22.16:1.9"
+],
+"example": "What’s liable to pain is not-self."
+},
+"(none)": {
+"n": 15,
+"ids": [
+"sn22.15:1.8",
+"sn35.1:2.11",
+"sn35.204:1.7",
+"sn35.204:1.11"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "sokaparidevadukkhadomanassupāyāsā te",
+"renderings": {
+"distress / pain / sadness / sorrow": {
+"n": 2,
+"ids": [
+"sn22.43:3.1",
+"sn22.43:3.3"
+],
+"example": "Sorrow, lamentation, pain, sadness, and distress are given up when you understand the impermanence of form—its perishing, fading away, and cessation—and you truly see with right understanding that all"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"sn22.43:3.6"
+],
+"example": "choices …"
+},
+"pain": {
+"n": 1,
+"ids": [
+"sn22.43:3.8"
+],
+"example": "consciousness—its perishing, fading away, and cessation—and you truly see with right understanding that all consciousness, whether past or present, is impermanent, liable to pain, and perishable."
+}
+}
+},
+{
+"pali": "dukkhanti na",
+"renderings": {
+"pain": {
+"n": 2,
+"ids": [
+"sn22.87:8.20",
+"sn22.87:8.33"
+],
+"example": "I’m certain that what is impermanent is liable to pain."
+},
+"(none)": {
+"n": 4,
+"ids": [
+"sn22.87:8.24",
+"sn22.87:8.29",
+"sn22.87:9.7",
+"sn22.87:9.14"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhaṁ pe",
+"renderings": {
+"pain": {
+"n": 11,
+"ids": [
+"sn23.27:1.1",
+"sn23.39:1.1",
+"sn35.105:3.1",
+"sn35.223:1.1"
+],
+"example": "“… liable to pain …”"
+},
+"(none)": {
+"n": 4,
+"ids": [
+"sn35.236:1.6",
+"sn35.2:1.4",
+"sn35.8:1.6",
+"sn35.8:1.7"
+],
+"example": "When there’s an ear … nose … tongue … body …"
+}
+}
+},
+{
+"pali": "dukkhe sati",
+"renderings": {
+"pain": {
+"n": 4,
+"ids": [
+"sn24.19:3.7",
+"sn24.19:3.17",
+"sn24.36:3.7",
+"sn24.36:3.17"
+],
+"example": "“And so, when pain exists, because of grasping pain and insisting on pain, the view arises:"
+},
+"(none)": {
+"n": 4,
+"ids": [
+"sn24.37:3.6",
+"sn24.37:3.10",
+"sn24.44:3.6",
+"sn24.44:3.16"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhaṁ upādāya",
+"renderings": {
+"pain": {
+"n": 4,
+"ids": [
+"sn24.19:3.7",
+"sn24.19:3.17",
+"sn24.36:3.7",
+"sn24.36:3.17"
+],
+"example": "“And so, when pain exists, because of grasping pain and insisting on pain, the view arises:"
+},
+"(none)": {
+"n": 4,
+"ids": [
+"sn24.37:3.6",
+"sn24.37:3.10",
+"sn24.44:3.6",
+"sn24.44:3.16"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhaṁ abhinivissa",
+"renderings": {
+"pain": {
+"n": 4,
+"ids": [
+"sn24.19:3.7",
+"sn24.19:3.17",
+"sn24.36:3.7",
+"sn24.36:3.17"
+],
+"example": "“And so, when pain exists, because of grasping pain and insisting on pain, the view arises:"
+},
+"(none)": {
+"n": 4,
+"ids": [
+"sn24.37:3.6",
+"sn24.37:3.10",
+"sn24.44:3.6",
+"sn24.44:3.16"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "sukhadukkhaṁ palentīti",
+"renderings": {
+"pain": {
+"n": 3,
+"ids": [
+"sn24.8:1.15",
+"sn24.8:2.3",
+"sn24.8:2.9"
+],
+"example": "In the same way, after transmigrating the foolish and the astute roll away unraveling as far as pleasure and pain extend’?”"
+},
+"(none)": {
+"n": 2,
+"ids": [
+"sn24.8:3.6",
+"sn24.8:3.12"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhāya aphāsuvihārāya",
+"renderings": {
+"discomfort / pain": {
+"n": 2,
+"ids": [
+"sn3.23:1.4",
+"sn3.2:2.1"
+],
+"example": "“Great king, three things arise in the world for its harm, pain, and discomfort."
+},
+"(none)": {
+"n": 6,
+"ids": [
+"sn3.23:1.6",
+"sn3.23:1.7",
+"sn3.23:1.8",
+"sn3.2:2.3"
+],
+"example": "Greed,"
+}
+}
+},
+{
+"pali": "dukkhakkhayāya pe",
+"renderings": {
+"pain": {
+"n": 2,
+"ids": [
+"sn35.111:1.7",
+"sn35.232:6.3"
+],
+"example": "By directly knowing and completely understanding the eye, having dispassion for it and giving it up, you can end pain."
+},
+"(none)": {
+"n": 2,
+"ids": [
+"sn35.232:7.2",
+"sn35.26:2.7"
+],
+"example": ""
+},
+"pain / painful": {
+"n": 1,
+"ids": [
+"sn35.26:1.7"
+],
+"example": "painful, pleasant, or neither-painful-nor-pleasant feeling that arises dependent on eye contact, without dispassion for it and giving it up, you can’t end pain."
+}
+}
+},
+{
+"pali": "dukkhā bhikkhave",
+"renderings": {
+"pain": {
+"n": 3,
+"ids": [
+"sn35.136:1.2",
+"sn35.136:1.9",
+"sn35.137:1.2"
+],
+"example": "But when sights perish, fade away, and cease, gods and humans live in pain."
+},
+"(none)": {
+"n": 2,
+"ids": [
+"sn35.136:1.4",
+"sn35.137:1.8"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "dukkhasambhūtā bhikkhave",
+"renderings": {
+"(none)": {
+"n": 1,
+"ids": [
+"sn35.141:1.6"
+],
+"example": ""
+},
+"pain": {
+"n": 2,
+"ids": [
+"sn35.144:1.3",
+"sn35.144:1.10"
+],
+"example": "Since sights are produced by what is liable to pain, how could they be pleasant?"
+}
+}
+},
+{
+"pali": "dukkhāti passati",
+"renderings": {
+"pain / painful": {
+"n": 2,
+"ids": [
+"sn35.148:1.4",
+"sn35.148:1.6"
+],
+"example": "It’s when a mendicant sees that the eye, sights, eye consciousness, and eye contact are liable to pain. And they see that the painful, pleasant, or neither-painful-nor-pleasant feeling that arises dep"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"sn35.148:1.5"
+],
+"example": "They see that the ear … nose … tongue … body …"
+}
+}
+},
+{
+"pali": "dukkhā tatra",
+"renderings": {
+"(none)": {
+"n": 4,
+"ids": [
+"sn35.163:1.6",
+"sn35.163:1.10",
+"sn35.163:1.12",
+"sn35.180-182:1.3"
+],
+"example": "sights,"
+},
+"pain": {
+"n": 1,
+"ids": [
+"sn35.180-182:1.8"
+],
+"example": "and ideas are liable to pain …”"
+}
+}
+},
+{
+"pali": "dukkho tatra",
+"renderings": {
+"pain": {
+"n": 3,
+"ids": [
+"sn35.163:1.8",
+"sn35.163:1.14",
+"sn35.171-173:1.5"
+],
+"example": "and eye contact are liable to pain: you should give up desire for them."
+},
+"(none)": {
+"n": 1,
+"ids": [
+"sn35.163:1.11"
+],
+"example": "The mind,"
+}
+}
+},
+{
+"pali": "dukkhato jānato",
+"renderings": {
+"pain": {
+"n": 1,
+"ids": [
+"sn35.166:1.4"
+],
+"example": "“Mendicant, knowing and seeing the eye, sights, eye consciousness, and eye contact as liable to pain, substantialist view is given up. …"
+},
+"(none)": {
+"n": 3,
+"ids": [
+"sn35.166:1.5",
+"sn35.166:1.6",
+"sn35.166:1.7"
+],
+"example": ""
+},
+"pain / painful": {
+"n": 1,
+"ids": [
+"sn35.166:1.8"
+],
+"example": "And also knowing and seeing the pleasant, painful, or neither-painful-nor-pleasant feeling that arises dependent on mind contact as liable to pain, substantialist view is given up."
+}
+}
+},
+{
+"pali": "dukkhā pe",
+"renderings": {
+"(none)": {
+"n": 2,
+"ids": [
+"sn35.171-173:1.4",
+"sn35.207-209:1.4"
+],
+"example": "tongue, body,"
+},
+"pain": {
+"n": 1,
+"ids": [
+"sn35.223:1.1"
+],
+"example": "“Mendicants, the eye, ear, nose, tongue, body, and mind are liable to pain."
+}
+}
+},
+{
+"pali": "dukkhā atītā",
+"renderings": {
+"pain": {
+"n": 4,
+"ids": [
+"sn35.189-191:1.1",
+"sn35.198-200:1.1",
+"sn35.198-200:1.1",
+"sn35.216-218:1.1"
+],
+"example": "“Mendicants, in the past … future … present the eye, ear, nose, tongue, body, and mind are liable to pain …”"
+},
+"(none)": {
+"n": 1,
+"ids": [
+"sn35.216-218:1.8"
+],
+"example": ""
+}
+}
+},
+{
+"pali": "sabbadukkhavītivaṭṭe paññāpayamāno",
+"renderings": {
+"pain": {
+"n": 2,
+"ids": [
+"sn35.83:2.1",
+"sn35.83:3.1"
+],
+"example": "“Sir, suppose someone were to describe the Buddhas of the past who have become fully quenched, cut off proliferation, cut off the course, finished off the cycle, and passed beyond all pain. Does the e"
+},
+"(none)": {
+"n": 4,
+"ids": [
+"sn35.83:2.2",
+"sn35.83:2.3",
+"sn35.83:3.2",
+"sn35.83:3.3"
+],
+"example": "Does the ear … nose … tongue … body exist …?"
+}
+}
+},
+{
+"pali": "dukkhādhivāhaṁ hoti",
+"renderings": {
+"pain": {
+"n": 2,
+"ids": [
+"sn35.94:1.4",
+"sn35.94:1.6"
+],
+"example": "The field of eye contact brings pain when it’s untamed, unguarded, unprotected, and unrestrained."
+},
+"(none)": {
+"n": 1,
+"ids": [
+"sn35.94:1.5"
+],
+"example": "The field of ear contact … nose contact … tongue contact … body contact …"
+}
+}
+},
+{
+"pali": "dukkhatānaṁ pariññāyāti",
+"renderings": {
+"painfulness": {
+"n": 1,
+"ids": [
+"sn38.14:1.6"
+],
+"example": "“But, reverend, is there a path and a practice for completely understanding these forms of painfulness?”"
+},
+"(none)": {
+"n": 3,
+"ids": [
+"sn38.14:1.7",
+"sn38.14:1.8",
+"sn38.14:1.11"
+],
+"example": "“There is.” …"
+}
+}
+},
+{
+"pali": "dukkhassa pariññāyāti",
+"renderings": {
+"pain": {
+"n": 3,
+"ids": [
+"sn38.4:1.3",
+"sn45.5:3.4",
+"sn45.5:4.4"
+],
+"example": "“But, reverend, is there a path and a practice for completely understanding this pain?”"
+},
+"(none)": {
+"n": 5,
+"ids": [
+"sn38.4:1.4",
+"sn38.4:1.5",
+"sn38.4:2.3",
+"sn45.5:3.5"
+],
+"example": "“There is.” …"
+}
+}
+},
+{
+"pali": "dukkhatā tisso",
+"renderings": {
+"(none)": {
+"n": 2,
+"ids": [
+"sn46.111-120:2.2",
+"sn46.165-174:2.2"
+],
+"example": ""
+},
+"painfulness": {
+"n": 7,
+"ids": [
+"sn47.85-94:2.2",
+"sn48.105-114:2.2",
+"sn49.35-44:2.2",
+"sn50.35-44:2.2"
+],
+"example": "states of existence, three kinds of painfulness,"
+}
+}
+},
+{
+"pali": "dukkhindriyaṁ",
+"renderings": {
+"pain": {
+"n": 7,
+"ids": [
+"sn48.36:3.1",
+"sn48.36:3.3",
+"sn48.37:3.1",
+"sn48.37:3.3"
+],
+"example": "And what is the faculty of pain?"
+},
+"pain / painful": {
+"n": 1,
+"ids": [
+"sn48.39:2.1"
+],
+"example": "The faculty of pain arises dependent on a contact to be experienced as painful."
+}
+}
+},
+{
+"pali": "dukkhanti yogo",
+"renderings": {
+"(none)": {
+"n": 44,
+"ids": [
+"sn56.10:3.1",
+"sn56.14:6.1",
+"sn56.15:3.1",
+"sn56.16:4.1"
+],
+"example": "That’s why you should practice meditation …”"
+},
+"pain": {
+"n": 5,
+"ids": [
+"sn56.131:2.1",
+"sn56.13:6.1",
+"sn56.1:2.1",
+"sn56.2:2.1"
+],
+"example": "That’s why you should practice meditation to understand: ‘This is pain’ … ‘This is the origin of pain’ … ‘This is the cessation of pain’ … ‘This is the practice that leads to the cessation of pain’.”"
+}
+}
+},
+{
+"pali": "sokaparidevadukkhadomanassupāyāsasaṁvattanikesu saṅkhāresu",
+"renderings": {
+"distress / pain / sadness / sorrow": {
+"n": 2,
+"ids": [
+"sn56.42:2.3",
+"sn56.42:3.2"
+],
+"example": "They take pleasure in choices that lead to rebirth, old age, and death, to sorrow, lamentation, pain, sadness, and distress."
+},
+"(none)": {
+"n": 2,
+"ids": [
+"sn56.42:2.4",
+"sn56.42:3.3"
+],
+"example": "Since they take pleasure in such choices, they continue to make them."
+}
+}
+},
+{
+"pali": "sokaparidevadukkhadomanassupāyāsasaṁvattanikepi saṅkhāre",
+"renderings": {
+"(none)": {
+"n": 2,
+"ids": [
+"sn56.42:2.4",
+"sn56.42:3.3"
+],
+"example": "Since they take pleasure in such choices, they continue to make them."
+},
+"distress / pain / sadness / sorrow": {
+"n": 2,
+"ids": [
+"sn56.42:2.5",
+"sn56.42:3.4"
+],
+"example": "Having made choices that lead to rebirth, old age, and death, to sorrow, lamentation, pain, sadness, and distress, they fall down the cliff of rebirth, old age, and death, of sorrow, lamentation, pain"
+}
+}
+},
+{
+"pali": "dukkhitaṁ sahajīviniṁ",
+"renderings": {
+"pain": {
+"n": 7,
+"ids": [
+"pli-tv-bi-pm:103.1",
+"pli-tv-bi-vb-pc34:1.2",
+"pli-tv-bi-vb-pc34:1.4",
+"pli-tv-bi-vb-pc34:1.11.1"
+],
+"example": "If a nun neither nurses a disciple experiencing pain, nor makes any effort to have someone else nurse her, she commits an offense entailing confession."
+},
+"(none)": {
+"n": 2,
+"ids": [
+"pli-tv-bi-vb-pc34:1.5",
+"pli-tv-bi-vb-pc34:1.8"
+],
+"example": "“Is it true, monks, that the nun Thullanandā didn’t do this?”"
+}
+}
+},
+{
+"pali": "dukkhitā na",
+"renderings": {
+"uncomfortable": {
+"n": 2,
+"ids": [
+"pli-tv-bu-vb-ss5:1.3.5",
+"pli-tv-bu-vb-ss5:1.3.23"
+],
+"example": "“Mom, I’m unhappy and uncomfortable."
+},
+"miserable / uncomfortable": {
+"n": 1,
+"ids": [
+"pli-tv-bu-vb-ss5:1.4.2"
+],
+"example": "“May Venerable Udāyī be miserable and uncomfortable, just as my girl is miserable and uncomfortable because of her nasty mother-in-law, father-in-law, and husband.”"
+}
+}
+},
+{
+"pali": "dukkhā honti",
+"renderings": {
+"(none)": {
+"n": 1,
+"ids": [
+"pli-tv-kd15:11.5.2"
+],
+"example": "They pricked their fingers."
+},
+"hurt": {
+"n": 5,
+"ids": [
+"pli-tv-kd15:14.2.2",
+"pli-tv-kd15:16.2.20",
+"pli-tv-kd15:27.2.2",
+"pli-tv-kd15:27.2.6"
+],
+"example": "As a result their feet hurt."
+},
+"painful": {
+"n": 1,
+"ids": [
+"pli-tv-kd16:2.3.8"
+],
+"example": "The benches were painful to lie on."
+},
+"hurting": {
+"n": 1,
+"ids": [
+"pli-tv-kd5:6.2.1"
+],
+"example": "Then, when the monks were walking to the observance hall or to a meeting in the dark of night, they stepped on stumps and thorns, hurting their feet."
+}
+}
+}
+]
+}

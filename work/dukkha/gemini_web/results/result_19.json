@@ -1,0 +1,44 @@
+[
+  {
+    "id": "pv36:10.2",
+    "field": "ru_term",
+    "now": "боль",
+    "fix": "боли",
+    "why": "In the tatpuruṣa compound dukkhūpanīto ('приведённый к боли'), dukkha requires Russian dative 'боли', not nominative 'боль'."
+  },
+  {
+    "id": "pv38:34.1",
+    "field": "en_term",
+    "now": "pleasure and pain",
+    "fix": "pleasures and pains",
+    "why": "sukhadukkhāni is neuter plural, requiring EN plural 'pleasures and pains' (matching RU 'удовольствия и боли')."
+  },
+  {
+    "id": "tha-ap393:31.1",
+    "field": "en_term",
+    "now": "pain",
+    "fix": "pain, pain",
+    "why": "Two dukkha words are listed in words; one label per word is required."
+  },
+  {
+    "id": "tha-ap393:31.1",
+    "field": "ru_term",
+    "now": "боль-дискомфорт",
+    "fix": "боль-дискомфорт, боль-дискомфорт",
+    "why": "Two dukkha words are listed in words; one label per word is required."
+  },
+  {
+    "id": "tha-ap394:54.1",
+    "field": "en_term",
+    "now": "liable to much pain",
+    "fix": "much pain",
+    "why": "Klesabyādhibahudukkha-sabbatamavinodano is a split tatpuruṣa noun compound (matching tha-ap394:53.4 and 54.2), not a bahuvrīhi adjective."
+  },
+  {
+    "id": "tha-ap394:54.1",
+    "field": "ru_term",
+    "now": "многоболезненные",
+    "fix": "многой боли",
+    "why": "Klesabyādhibahudukkha-sabbatamavinodano is a split tatpuruṣa noun compound (matching tha-ap394:53.4 and 54.2), not a bahuvrīhi adjective."
+  }
+]

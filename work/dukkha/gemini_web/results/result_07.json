@@ -1,0 +1,65 @@
+[
+  {
+    "id": "mn30:11.2",
+    "field": "en_term",
+    "now": "pain; overwhelmed by pain; beset by pain; mass of pain",
+    "fix": "pains; overwhelmed by pain; beset by pain; mass of pain",
+    "why": "dukkhehi is plural ('pains')."
+  },
+  {
+    "id": "mn54:16.7",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'."
+  },
+  {
+    "id": "mn54:16.7",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "mn54:17.6",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'."
+  },
+  {
+    "id": "mn54:17.6",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "mn54:19.4",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'."
+  },
+  {
+    "id": "mn54:19.4",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "mn54:20.11",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'."
+  },
+  {
+    "id": "mn54:20.11",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  }
+]

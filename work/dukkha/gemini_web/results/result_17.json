@@ -1,0 +1,37 @@
+[
+  {
+    "id": "ja465:8.4",
+    "field": "ru_term",
+    "now": "болезненная",
+    "fix": "болезненна",
+    "why": "Predicate of maraṇaṃ ('смерть') requires the short form, not the long form 'болезненная'."
+  },
+  {
+    "id": "ja477:2.3",
+    "field": "ru_term",
+    "now": "дискомфортное",
+    "fix": "дискомфортно",
+    "why": "Predicate of vāso ('пребывание') requires the short form, not the long form 'дискомфортное'."
+  },
+  {
+    "id": "ja521:14.4",
+    "field": "ru_term",
+    "now": "боли-дискомфорта",
+    "fix": "боли-дискомфорту",
+    "why": "dukhāya is dative singular, requiring Russian dative 'боли-дискомфорту', not genitive 'боли-дискомфорта'."
+  },
+  {
+    "id": "ja528:22.2",
+    "field": "en_term",
+    "now": "pain",
+    "fix": "pleasure and pain",
+    "why": "words is the dvandva compound sukhadukkhaṃ; per rules, sukha next to dukkha in a compound must be included."
+  },
+  {
+    "id": "ja528:22.2",
+    "field": "ru_term",
+    "now": "боль",
+    "fix": "удовольствие и боль",
+    "why": "words is the dvandva compound sukhadukkhaṃ; sukha next to dukkha in a compound must be included."
+  }
+]

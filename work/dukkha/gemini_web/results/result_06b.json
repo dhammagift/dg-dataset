@@ -1,0 +1,436 @@
+[
+  {
+    "id": "mn135:17.13",
+    "field": "ru_term",
+    "now": "боли-дискомфорта",
+    "fix": "боли-дискомфорту",
+    "why": "dukkhāya is dative singular (ahitāya dukkhāya); Russian without preposition needs dative, not genitive."
+  },
+  {
+    "id": "mn135:18.13",
+    "field": "ru_term",
+    "now": "боли-дискомфорта",
+    "fix": "боли-дискомфорту",
+    "why": "dukkhāya is dative singular (ahitāya dukkhāya); Russian without preposition needs dative, not genitive."
+  },
+  {
+    "id": "mn140:19.17",
+    "field": "ru_term",
+    "now": "болезненным (переживаемым как болезненное); болезненное",
+    "fix": "болезненный (переживаемый как болезненное); болезненное",
+    "why": "dukkhavedaniyaṁ is acc. sg. m. modifying phassaṁ, not instrumental."
+  },
+  {
+    "id": "mn140:19.18",
+    "field": "en_term",
+    "now": "painful",
+    "fix": "painful; painful",
+    "why": "Two dukkha words in words ('dukkhaṃ, dukkhaṃ') require one label per word."
+  },
+  {
+    "id": "mn140:19.18",
+    "field": "ru_term",
+    "now": "болезненное",
+    "fix": "болезненное; болезненное",
+    "why": "Two dukkha words in words ('dukkhaṃ, dukkhaṃ') require one label per word."
+  },
+  {
+    "id": "mn140:19.19",
+    "field": "en_term",
+    "now": "painful (to be experienced as painful); painful",
+    "fix": "painful (to be experienced as painful); painful (to be experienced as painful); painful",
+    "why": "Three dukkha words in words ('dukkhavedanīyassa, dukkhavedanīyaṃ, dukkhā') require three labels in order."
+  },
+  {
+    "id": "mn140:19.19",
+    "field": "ru_term",
+    "now": "болезненным (переживаемым как болезненное); болезненное",
+    "fix": "болезненного (переживаемого как болезненное); болезненный (переживаемый как болезненное); болезненное",
+    "why": "Three words in words (gen. sg. m., acc. sg. m., nom. sg.) require three labels with matching cases, not two with instrumental."
+  },
+  {
+    "id": "mn140:19.20",
+    "field": "ru_term",
+    "now": "ни болезненное ни приятное (переживаемым как ни болезненное ни приятное); ни болезненное ни приятное",
+    "fix": "ни болезненный ни приятный (переживаемый как ни болезненное ни приятное); ни болезненное ни приятное",
+    "why": "adukkhamasukhavedaniyaṁ is acc. sg. m. modifying phassaṁ, not instrumental."
+  },
+  {
+    "id": "mn140:19.21",
+    "field": "en_term",
+    "now": "neither painful nor pleasant",
+    "fix": "neither painful nor pleasant; neither painful nor pleasant",
+    "why": "Two dukkha words in words ('adukkhamasukhaṃ, adukkhamasukhaṃ') require one label per word."
+  },
+  {
+    "id": "mn140:19.21",
+    "field": "ru_term",
+    "now": "ни болезненное ни приятное",
+    "fix": "ни болезненное ни приятное; ни болезненное ни приятное",
+    "why": "Two dukkha words in words ('adukkhamasukhaṃ, adukkhamasukhaṃ') require one label per word."
+  },
+  {
+    "id": "mn146:8.4",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful",
+    "why": "Catechism pair dukkhaṁ vā taṁ sukhaṁ vā takes 'painful' (painful or pleasant), not 'liable to pain'."
+  },
+  {
+    "id": "mn146:8.5",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful",
+    "why": "Answer to catechism pair dukkhaṁ vā taṁ sukhaṁ vā takes 'painful', not 'liable to pain'."
+  },
+  {
+    "id": "mn146:17-18.3",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful",
+    "why": "Catechism pair dukkhaṁ vā taṁ sukhaṁ vā takes 'painful' (painful or pleasant), not 'liable to pain'."
+  },
+  {
+    "id": "mn146:17-18.4",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful",
+    "why": "Answer to catechism pair dukkhaṁ vā taṁ sukhaṁ vā takes 'painful', not 'liable to pain'."
+  },
+  {
+    "id": "mn146:17-18.16",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful",
+    "why": "Catechism pair dukkhaṁ vā taṁ sukhaṁ vā takes 'painful' (painful or pleasant), not 'liable to pain'."
+  },
+  {
+    "id": "mn146:17-18.17",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful",
+    "why": "Answer to catechism pair dukkhaṁ vā taṁ sukhaṁ vā takes 'painful', not 'liable to pain'."
+  },
+  {
+    "id": "mn14:4.4",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'."
+  },
+  {
+    "id": "mn14:4.4",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "mn14:5.5",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'."
+  },
+  {
+    "id": "mn14:5.5",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "mn14:17.5",
+    "field": "words",
+    "now": "dukkhāya",
+    "fix": "dukkarakārikāya",
+    "why": "dukkhāya is absent from pali; the segment only has dukkarakārikāya (from dukkara, 'difficult')."
+  },
+  {
+    "id": "mn14:17.5",
+    "field": "not_dukkha",
+    "now": false,
+    "fix": true,
+    "why": "dukkarakārikāya is from dukkara ('difficult'), not dukkha."
+  },
+  {
+    "id": "mn14:17.5",
+    "field": "en_term",
+    "now": "painful",
+    "fix": "",
+    "why": "Not dukkha (dukkarakārikāya is from dukkara)."
+  },
+  {
+    "id": "mn14:17.5",
+    "field": "ru_term",
+    "now": "болезненной",
+    "fix": "",
+    "why": "Not dukkha (dukkarakārikāya is from dukkara)."
+  },
+  {
+    "id": "mn14:19.5",
+    "field": "en_term",
+    "now": "pain",
+    "fix": "pain; pain; pain; pain",
+    "why": "Four dukkha words in words ('dukkhaṃ, dukkhaṃ, dukkhe, dukkhaṃ') require four labels."
+  },
+  {
+    "id": "mn14:19.5",
+    "field": "ru_term",
+    "now": "боль, боли",
+    "fix": "боль; боль; боли; боль",
+    "why": "Four dukkha words in words ('dukkhaṃ, dukkhaṃ, dukkhe, dukkhaṃ') require four labels in matching cases."
+  },
+  {
+    "id": "mn22:3.9",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'."
+  },
+  {
+    "id": "mn22:3.9",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "mn22:3.35",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'."
+  },
+  {
+    "id": "mn22:3.35",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "mn22:3.36",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'."
+  },
+  {
+    "id": "mn22:3.36",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "mn22:3.37",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'."
+  },
+  {
+    "id": "mn22:3.37",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "mn22:8.7",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'."
+  },
+  {
+    "id": "mn22:8.7",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "mn22:8.11",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'."
+  },
+  {
+    "id": "mn22:8.11",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "mn22:8.12",
+    "field": "en_term",
+    "now": "liable to much pain and discomfort",
+    "fix": "liable to much pain",
+    "why": "Rule specifies bahudukkha -> 'liable to much pain'."
+  },
+  {
+    "id": "mn22:8.12",
+    "field": "ru_term",
+    "now": "многоболезненны-дискомфортны",
+    "fix": "многоболезненны",
+    "why": "Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны')."
+  },
+  {
+    "id": "mn22:26.10",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "3x catechism has dukkhaṁ vā taṁ sukhaṁ vā ('painful') and answer Dukkhaṁ, bhante ('painful') before predicate Yaṁ panāniccaṁ dukkhaṁ ('liable to pain')."
+  },
+  {
+    "id": "mn22:26.11",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "3x catechism has dukkhaṁ vā taṁ sukhaṁ vā ('painful') and answer Dukkhaṁ, bhante ('painful') before predicate Yaṁ panāniccaṁ dukkhaṁ ('liable to pain')."
+  },
+  {
+    "id": "mn22:26.12",
+    "field": "en_term",
+    "now": "liable to pain",
+    "fix": "painful; painful; liable to pain",
+    "why": "3x catechism has dukkhaṁ vā taṁ sukhaṁ vā ('painful') and answer Dukkhaṁ, bhante ('painful') before predicate Yaṁ panāniccaṁ dukkhaṁ ('liable to pain')."
+  },
+  {
+    "id": "mn29:2.15",
+    "field": "en_term",
+    "now": "pain",
+    "fix": "pains; overwhelmed by pain; beset by pain",
+    "why": "Three dukkha words in words (dukkhehi is plural 'pains', followed by dukkhotiṇṇo and dukkhapareto) require three labels."
+  },
+  {
+    "id": "mn29:2.15",
+    "field": "ru_term",
+    "now": "болью",
+    "fix": "болями; охваченный болью; поражённый болью",
+    "why": "Three dukkha words in words (dukkhehi is instr. pl. 'болями', followed by dukkhotiṇṇo and dukkhapareto) require three labels."
+  },
+  {
+    "id": "mn29:3.2",
+    "field": "en_term",
+    "now": "pain",
+    "fix": "pains; overwhelmed by pain; beset by pain",
+    "why": "Three dukkha words in words (dukkhehi is plural 'pains', followed by dukkhotiṇṇo and dukkhapareto) require three labels."
+  },
+  {
+    "id": "mn29:3.2",
+    "field": "ru_term",
+    "now": "болью",
+    "fix": "болями; охваченный болью; поражённый болью",
+    "why": "Three dukkha words in words (dukkhehi is instr. pl. 'болями', followed by dukkhotiṇṇo and dukkhapareto) require three labels."
+  },
+  {
+    "id": "mn29:4.2",
+    "field": "en_term",
+    "now": "pain",
+    "fix": "pains; overwhelmed by pain; beset by pain",
+    "why": "Three dukkha words in words (dukkhehi is plural 'pains', followed by dukkhotiṇṇo and dukkhapareto) require three labels."
+  },
+  {
+    "id": "mn29:4.2",
+    "field": "ru_term",
+    "now": "болью",
+    "fix": "болями; охваченный болью; поражённый болью",
+    "why": "Three dukkha words in words (dukkhehi is instr. pl. 'болями', followed by dukkhotiṇṇo and dukkhapareto) require three labels."
+  },
+  {
+    "id": "mn29:4.16",
+    "field": "en_term",
+    "now": "pain",
+    "fix": "pains; overwhelmed by pain; beset by pain",
+    "why": "Three dukkha words in words (dukkhehi is plural 'pains', followed by dukkhotiṇṇo and dukkhapareto) require three labels."
+  },
+  {
+    "id": "mn29:4.16",
+    "field": "ru_term",
+    "now": "болью",
+    "fix": "болями; охваченный болью; поражённый болью",
+    "why": "Three dukkha words in words (dukkhehi is instr. pl. 'болями', followed by dukkhotiṇṇo and dukkhapareto) require three labels."
+  },
+  {
+    "id": "mn29:4.35",
+    "field": "en_term",
+    "now": "pain",
+    "fix": "pains; overwhelmed by pain; beset by pain",
+    "why": "Three dukkha words in words (dukkhehi is plural 'pains', followed by dukkhotiṇṇo and dukkhapareto) require three labels."
+  },
+  {
+    "id": "mn29:4.35",
+    "field": "ru_term",
+    "now": "болью",
+    "fix": "болями; охваченный болью; поражённый болью",
+    "why": "Three dukkha words in words (dukkhehi is instr. pl. 'болями', followed by dukkhotiṇṇo and dukkhapareto) require three labels."
+  },
+  {
+    "id": "mn29:5.2",
+    "field": "en_term",
+    "now": "pain",
+    "fix": "pains; overwhelmed by pain; beset by pain",
+    "why": "Three dukkha words in words (dukkhehi is plural 'pains', followed by dukkhotiṇṇo and dukkhapareto) require three labels."
+  },
+  {
+    "id": "mn29:5.2",
+    "field": "ru_term",
+    "now": "болью",
+    "fix": "болями; охваченный болью; поражённый болью",
+    "why": "Three dukkha words in words (dukkhehi is instr. pl. 'болями', followed by dukkhotiṇṇo and dukkhapareto) require three labels."
+  },
+  {
+    "id": "mn29:5.26",
+    "field": "en_term",
+    "now": "pain; overwhelmed by pain; beset by pain",
+    "fix": "pains; overwhelmed by pain; beset by pain",
+    "why": "dukkhehi in pali is plural ('pains')."
+  },
+  {
+    "id": "mn29:5.26",
+    "field": "ru_term",
+    "now": "болью; охваченный болью; поражённый болью",
+    "fix": "болями; охваченный болью; поражённый болью",
+    "why": "dukkhehi in pali is instrumental plural ('болями')."
+  },
+  {
+    "id": "mn29:6.24",
+    "field": "en_term",
+    "now": "pain; overwhelmed by pain; beset by pain",
+    "fix": "pains; overwhelmed by pain; beset by pain",
+    "why": "dukkhehi in pali is plural ('pains')."
+  },
+  {
+    "id": "mn29:6.24",
+    "field": "ru_term",
+    "now": "болью; охваченный болью; поражённый болью",
+    "fix": "болями; охваченный болью; поражённый болью",
+    "why": "dukkhehi in pali is instrumental plural ('болями')."
+  },
+  {
+    "id": "mn30:9.2",
+    "field": "en_term",
+    "now": "pain; overwhelmed by pain; beset by pain",
+    "fix": "pains; overwhelmed by pain; beset by pain",
+    "why": "dukkhehi in pali is plural ('pains')."
+  },
+  {
+    "id": "mn30:9.2",
+    "field": "ru_term",
+    "now": "болью; охваченный болью; поражённый болью",
+    "fix": "болями; охваченный болью; поражённый болью",
+    "why": "dukkhehi in pali is instrumental plural ('болями')."
+  },
+  {
+    "id": "mn30:10.2",
+    "field": "en_term",
+    "now": "pain; overwhelmed by pain; beset by pain",
+    "fix": "pains; overwhelmed by pain; beset by pain",
+    "why": "dukkhehi is plural ('pains'), matching ru_term 'болями'."
+  }
+]

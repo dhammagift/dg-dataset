@@ -1,0 +1,919 @@
+
+## an4.167:3.3 | Dukkhā paṭipadā dandhābhiññā, dukkhā paṭipadā khippābhiññā, sukhā paṭipadā dandhābhiññā, sukhā paṭipadā khippābhiññā.
+   words=dukkhā, dukkhā | gram=adj., nom. sg. f., attribute of paṭipadā | en=painful | ru=болезненная
+   -> en_term: 'painful' => 'painful; painful'  (Two dukkha words in words ('dukkhā, dukkhā') require one label per word.)
+   -> ru_term: 'болезненная' => 'болезненная; болезненная'  (Two dukkha words in words ('dukkhā, dukkhā') require one label per word.)
+
+## an4.168:3.3 | Dukkhā paṭipadā dandhābhiññā, dukkhā paṭipadā khippābhiññā, sukhā paṭipadā dandhābhiññā, sukhā paṭipadā khippābhiññā.
+   words=dukkhā, dukkhā | gram=adj., nom. sg. f., attribute of paṭipadā | en=painful | ru=болезненная
+   -> en_term: 'painful' => 'painful; painful'  (Two dukkha words in words ('dukkhā, dukkhā') require one label per word.)
+   -> ru_term: 'болезненная' => 'болезненная; болезненная'  (Two dukkha words in words ('dukkhā, dukkhā') require one label per word.)
+
+## an4.171:2.4 | Asampajāno vā taṁ, bhikkhave, kāyasaṅkhāraṁ abhisaṅkharoti, yaṁpaccayāssa taṁ uppajjati ajjhattaṁ sukhadukkhaṁ.
+   words= | gram=noun (dvandva), nom. sg. n. (in variant edition) | en=pleasure and pain | ru=удовольствие и боль
+   -> words: '' => 'sukhadukkhaṃ'  (sukhadukkhaṁ is present in pali but missing from words.)
+
+## an5.49:3.1 | Atha kho bhagavā rājānaṁ pasenadiṁ kosalaṁ dukkhiṁ dummanaṁ pattakkhandhaṁ adhomukhaṁ pajjhāyantaṁ appaṭibhānaṁ viditvā rājānaṁ pasenadiṁ kosalaṁ etadavoca:
+   words=dukkhiṃ | gram=прил. м. р., вин. п. ед. ч. (dukkhin, к rājānaṃ) | en=experiencing pain | ru=испытывающего боль
+   -> en_term: 'experiencing pain' => 'uncomfortable'  (Mild emotional grief context (dukkhiṁ dummanaṁ); rule specifies 'uncomfortable' for dukkhī dummano.)
+   -> ru_term: 'испытывающего боль' => 'испытывающего дискомфорт'  (Mild emotional grief context (dukkhiṁ dummanaṁ), not physical pain.)
+
+## an5.76:11.3 | Aṭṭhikaṅkalūpamā kāmā vuttā bhagavatā bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo.
+   words=bahudukkhā | gram=прил. м. р., им. п. мн. ч. (бахуврихи, предикат к kāmā) | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'; strong context with harsh similes.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## an5.76:11.4 | Maṁsapesūpamā kāmā vuttā bhagavatā bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo.
+   words=bahudukkhā | gram=прил. м. р., им. п. мн. ч. (бахуврихи, предикат к kāmā) | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'; strong context with harsh similes.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## an5.76:11.5 | Tiṇukkūpamā kāmā vuttā bhagavatā bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo.
+   words=bahudukkhā | gram=прил. м. р., им. п. мн. ч. (бахуврихи, предикат к kāmā) | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'; strong context with harsh similes.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## an5.76:11.6 | Aṅgārakāsūpamā kāmā vuttā bhagavatā bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo.
+   words=bahudukkhā | gram=прил. м. р., им. п. мн. ч. (бахуврихи, предикат к kāmā) | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'; strong context with harsh similes.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## an5.76:11.7 | Supinakūpamā kāmā vuttā bhagavatā bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo.
+   words=bahudukkhā | gram=прил. м. р., им. п. мн. ч. (бахуврихи, предикат к kāmā) | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'; strong context with harsh similes.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## an5.76:11.8 | Yācitakūpamā kāmā vuttā bhagavatā bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo.
+   words=bahudukkhā | gram=прил. м. р., им. п. мн. ч. (бахуврихи, предикат к kāmā) | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'; strong context with harsh similes.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## an5.76:11.9 | Rukkhaphalūpamā kāmā vuttā bhagavatā bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo.
+   words=bahudukkhā | gram=прил. м. р., им. п. мн. ч. (бахуврихи, предикат к kāmā) | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'; strong context with harsh similes.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## an5.76:11.10 | Asisūnūpamā kāmā vuttā bhagavatā bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo.
+   words=bahudukkhā | gram=прил. м. р., им. п. мн. ч. (бахуврихи, предикат к kāmā) | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'; strong context with harsh similes.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## an5.76:11.11 | Sattisūlūpamā kāmā vuttā bhagavatā bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo.
+   words=bahudukkhā | gram=прил. м. р., им. п. мн. ч. (бахуврихи, предикат к kāmā) | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'; strong context with harsh similes.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## an5.76:15.3 | Aṭṭhikaṅkalūpamā kāmā vuttā bhagavatā bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo.
+   words=bahudukkhā | gram=прил. м. р., им. п. мн. ч. (бахуврихи, предикат к kāmā) | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'; strong context with harsh similes.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## an7.20:2.3 | Aniccaṁ dukkhaṁ anattā ca,
+   words=dukkhā | gram=прил., им. п. мн. ч., характеристика в уддане | en=liable to pain | ru=болезненные
+   -> words: 'dukkhā' => 'dukkhaṃ'  (pali has neuter singular 'dukkhaṁ' ('Aniccaṁ dukkhaṁ anattā ca'), not plural 'dukkhā'.)
+   -> ru_term: 'болезненные' => 'болезненное'  (dukkhaṁ in pali is neuter singular, not plural.)
+
+## dn12:63-77.4 | …pe…
+   words=dukkhaṃ, dukkhasamudayo, dukkhanirodho, dukkhanirodhagāminī | gram=dukkhaṃ: сущ., ср.р. ед.ч. им.п.; в dukkhasamudayo, dukkhanirodho, dukkhanirodhagāminī: су | en=pain | ru=боль, боли (в слож. словах)
+   -> en_term: 'pain' => 'pain; origin of pain; cessation of pain; leading to the cessation of pain'  (Four dukkha words in words require four labels in order (matching dn2:98.3).)
+   -> ru_term: 'боль; боли (в слож. словах)' => 'боль; возникновение боли; прекращение боли; ведущая к прекращению боли'  (Four dukkha words in words require four labels in order (matching dn2:98.3).)
+
+## dn28:15.11 | Seyyathidaṁ—ekampi saṁvaṭṭavivaṭṭaṁ dvepi saṁvaṭṭavivaṭṭāni tīṇipi saṁvaṭṭavivaṭṭāni cattāripi saṁvaṭṭavivaṭṭāni pañcapi saṁvaṭṭavivaṭṭāni dasapi saṁvaṭṭavivaṭṭāni, ‘amutrāsiṁ evaṁnāmo evaṅgotto evaṁvaṇṇo evamāhāro evaṁsukhadukkhappaṭisaṁvedī evamāyupariyanto,
+   words=evaṃsukhadukkhapaṭisaṃvedī | gram=comp. adj. nom. sg. m. (сущ. sukha-dukkha в составе сложного прил.) | en=experiencing such pleasure and pain | ru=испытывающий такое-то удовольствие и боль
+   -> words: 'evaṃsukhadukkhapaṭisaṃvedī' => 'evaṃsukhadukkhapaṭisaṃvedī (2x)'  (evaṁsukhadukkhappaṭisaṁvedī occurs twice in pali (as in dn28:15.4).)
+
+## dn28:15.19 | Seyyathidaṁ—dasapi saṁvaṭṭavivaṭṭāni vīsampi saṁvaṭṭavivaṭṭāni tiṁsampi saṁvaṭṭavivaṭṭāni cattālīsampi saṁvaṭṭavivaṭṭāni, ‘amutrāsiṁ evaṁnāmo evaṅgotto evaṁvaṇṇo evamāhāro evaṁsukhadukkhappaṭisaṁvedī evamāyupariyanto, so tato cuto amutra udapādiṁ; tatrāpāsiṁ e
+   words=evaṃsukhadukkhapaṭisaṃvedī | gram=comp. adj. nom. sg. m. (сущ. sukha-dukkha в составе сложного прил.) | en=experiencing such pleasure and pain | ru=испытывающий такое-то удовольствие и боль
+   -> words: 'evaṃsukhadukkhapaṭisaṃvedī' => 'evaṃsukhadukkhapaṭisaṃvedī (2x)'  (evaṁsukhadukkhappaṭisaṁvedī occurs twice in pali (as in dn28:15.4).)
+
+## dn31:23.3 | Imehi kho, gahapatiputta, catūhi ṭhānehi samānasukhadukkho mitto suhado veditabbo.
+   words=samānasukhadukkho | gram=noun in dvandva inside bahuvrīhi adj., nom. sg. m. (mitto) | en=pain (the same in pleasure and pain) | ru=боль (одинаковый в удовольствии и боли)
+   -> en_term: 'pain (the same in pleasure and pain)' => 'same in pleasure and pain'  (samānasukhadukkho is a bahuvrīhi adjective (modifying mitto), not a bare noun (matching dn31:21.2, 23.1).)
+   -> ru_term: 'боль (одинаковый в удовольствии и боли)' => 'одинаковый в удовольствии и боли'  (samānasukhadukkho is a bahuvrīhi adjective (modifying mitto), not a bare noun.)
+
+## dn9:41.4 | ‘saṅkilesikā dhammā pahīyissanti, vodāniyā dhammā abhivaḍḍhissanti, paññāpāripūriṁ vepullattañca diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharissati, dukkho ca kho vihāro’ti.
+   words=dukkho | gram=adj., nom. sg. m., predicate of vihāro | en=uncomfortable | ru=дискомфортен
+   -> ru_term: 'дискомфортный' => 'дискомфортен'  (Predicate adjective to vihāro requires short form (matching dn9:42.4).)
+
+## thig16.1:14.1 | Mātā dukkhitā rodati pitā ca,
+   words=dukkhitā | gram=pp./adj., nom. sg. f., agreeing with mātā | en=experiencing pain | ru=испытывающая боль
+   -> en_term: 'experiencing pain' => 'uncomfortable'  (Emotional upset/grief context (mother upset over daughter's ordination); rule specifies 'uncomfortable' for mild dukkhita.)
+   -> ru_term: 'испытывающая боль' => 'испытывающая дискомфорт'  (Emotional upset/grief context (mother upset over daughter's ordination), not physical pain.)
+
+## thig16.1:14.2 | Assā sabbaso samabhihato;
+   words=dukkhito | gram=pp./adj., nom. sg. m., agreeing with pitā | en=experiencing pain | ru=испытывающий боль
+   -> en_term: 'experiencing pain' => 'uncomfortable'  (Emotional upset/grief context (father upset over daughter's ordination); rule specifies 'uncomfortable' for mild dukkhita.)
+   -> ru_term: 'испытывающий боль' => 'испытывающий дискомфорт'  (Emotional upset/grief context (father upset over daughter's ordination), not physical pain.)
+
+## thig16.1:37.4 | Mātāpitaro te dukkhitā”.
+   words=dukkhitā | gram=pp./adj., nom. pl. m., predicate of mātāpitaro | en=experiencing pain | ru=испытывающие боль
+   -> en_term: 'experiencing pain' => 'uncomfortable'  (Mild emotional upset context paired with 'mā dummanā ahosi' ('your parents are upset').)
+   -> ru_term: 'испытывающие боль' => 'испытывающие дискомфорт'  (Mild emotional upset context ('your parents are upset'), not physical pain.)
+
+## thig16.1:45.1 | Evaṁ bahudukkhā kāmā,
+   words=bahudukkhā | gram=bahuvrīhi adj., nom. pl. m., predicate of kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## ud4.4:5.5 | api ca me sīsaṁ thokaṁ dukkhan”ti.
+   words=dukkhaṃ | gram=noun, nom. sg. n. | en=pain | ru=боль
+   -> en_term: 'pain' => 'painful'  (In 'sīsaṁ thokaṁ dukkhaṁ', dukkhaṁ is a predicate adjective to sīsaṁ ('head is a little painful'), not a noun.)
+   -> ru_term: 'боль' => 'болезненна'  (Predicate adjective to sīsaṁ ('голова болезненна'), not a noun.)
+
+## ud4.4:6.6 | api ca me sīsaṁ thokaṁ dukkhan’”ti.
+   words=dukkhaṃ | gram=noun, nom. sg. n. | en=pain | ru=боль
+   -> en_term: 'pain' => 'painful'  (In 'sīsaṁ thokaṁ dukkhaṁ', dukkhaṁ is a predicate adjective to sīsaṁ ('head is a little painful'), not a noun.)
+   -> ru_term: 'боль' => 'болезненна'  (Predicate adjective to sīsaṁ ('голова болезненна'), not a noun.)
+
+## mn101:14.2 | yasmiṁ pana vo samaye na tibbo upakkamo hoti na tibbaṁ padhānaṁ, tibbā tasmiṁ samaye opakkamikā dukkhā tibbā kaṭukā vedanā vediyetha;
+   words=dukkhā | gram=прил., ж. р., ед. ч., им. п. (определение к vedanā при гл. tiṭṭheyya) | en=painful | ru=болезненная
+   -> ru_term: 'болезненная' => 'болезненные'  (dukkhā modifies accusative plural vedanā (object of vediyetha, matching mn101:12.6, 13.2, 15.1, 15.2), not singular.)
+
+## mn10:45.1 | Iti ajjhattaṁ vā dhammesu dhammānupassī viharati, bahiddhā vā dhammesu dhammānupassī viharati, ajjhattabahiddhā vā dhammesu dhammānupassī viharati;
+   words=dukkhasaccaniddeso, dukkhaṃ, dukkhā/dukkhaṃ/dukkho (first-truth list), -dukkha- (in sokaparidevadukkha-), dukkhadhammena, dukkhaṃ (kāyikaṃ) | gram=noun in compound; noun nom. sg.; adj. predicates (first-truth list); noun in dvandva; adj. | en=pain, liable to pain (first-truth list), painful (dukkhadhamma) | ru=боль, болезненно/болезненны (первая истина), болезненным (dukkhadhamma)
+   -> en_term: 'pain; liable to pain (first-truth list); painful (dukkhadhamma)' => 'pain; liable to pain (first-truth list); subject to pain (dukkhadhamma)'  (Rule specifies dukkhadhamma -> 'subject to pain', not 'painful'.)
+
+## mn10:45.3 | ‘Atthi dhammā’ti vā panassa sati paccupaṭṭhitā hoti. Yāvadeva ñāṇamattāya paṭissatimattāya anissito ca viharati, na ca kiñci loke upādiyati.
+   words=dukkhaṃ, dukkhā/dukkhaṃ/dukkho (first-truth list), -dukkha- (in sokaparidevadukkha-), dukkhadhammena, dukkhasamudayo/e, dukkhanirodho/e, dukkhanirodhagāminī/yā, dukkhe, dukkhassa, adukkhamasukhaṃ | gram=noun nom./loc./gen. sg. and in tatpuruṣa/dvandva compounds; adj. predicates (first-truth l | en=pain, liable to pain (first-truth list), painful (dukkhadhamma), neither painful nor pleasant (adukkhamasukhaṃ) | ru=боль/боли, болезненно/болезненны (первая истина), болезненным (dukkhadhamma), ни болезненное ни приятное (adukkhamasukhaṃ)
+   -> en_term: 'pain; liable to pain (first-truth list); painful (dukkhadhamma); neither painful nor pleasant (adukkhamasukhaṃ)' => 'pain; liable to pain (first-truth list); subject to pain (dukkhadhamma); neither painful nor pleasant (adukkhamasukhaṃ)'  (Rule specifies dukkhadhamma -> 'subject to pain', not 'painful'.)
+
+## mn135:17.13 | kiṁ me karīyamānaṁ dīgharattaṁ ahitāya dukkhāya hoti, kiṁ vā pana me karīyamānaṁ dīgharattaṁ hitāya sukhāya hotī’ti?
+   words=dukkhāya | gram=noun dat. sg. (formula ahitāya dukkhāya) | en=pain | ru=боли-дискомфорта
+   -> ru_term: 'боли-дискомфорта' => 'боли-дискомфорту'  (dukkhāya is dative singular (ahitāya dukkhāya); Russian without preposition needs dative, not genitive.)
+
+## mn135:18.13 | kiṁ me karīyamānaṁ dīgharattaṁ ahitāya dukkhāya hoti, kiṁ vā pana me karīyamānaṁ dīgharattaṁ hitāya sukhāya hotī’ti?
+   words=dukkhāya | gram=noun dat. sg. (formula ahitāya dukkhāya) | en=pain | ru=боли-дискомфорта
+   -> ru_term: 'боли-дискомфорта' => 'боли-дискомфорту'  (dukkhāya is dative singular (ahitāya dukkhāya); Russian without preposition needs dative, not genitive.)
+
+## mn140:19.17 | Dukkhavedaniyaṁ, bhikkhu, phassaṁ paṭicca uppajjati dukkhā vedanā.
+   words=dukkhavedanīyaṃ, dukkhā | gram=adj. in compound acc. sg. (with phassaṃ); adj. fem. nom. sg. (with vedanā) | en=painful (to be experienced as painful), painful | ru=болезненным (переживаемым как болезненное), болезненное
+   -> ru_term: 'болезненным (переживаемым как болезненное); болезненное' => 'болезненный (переживаемый как болезненное); болезненное'  (dukkhavedaniyaṁ is acc. sg. m. modifying phassaṁ, not instrumental.)
+
+## mn140:19.18 | So dukkhaṁ vedanaṁ vedayamāno ‘dukkhaṁ vedanaṁ vedayāmī’ti pajānāti.
+   words=dukkhaṃ, dukkhaṃ | gram=adj. fem. acc. sg., attribute of vedanaṃ (x2) | en=painful | ru=болезненное
+   -> en_term: 'painful' => 'painful; painful'  (Two dukkha words in words ('dukkhaṃ, dukkhaṃ') require one label per word.)
+   -> ru_term: 'болезненное' => 'болезненное; болезненное'  (Two dukkha words in words ('dukkhaṃ, dukkhaṃ') require one label per word.)
+
+## mn140:19.19 | ‘Tasseva dukkhavedaniyassa phassassa nirodhā yaṁ tajjaṁ vedayitaṁ dukkhavedaniyaṁ phassaṁ paṭicca uppannā dukkhā vedanā sā nirujjhati, sā vūpasammatī’ti pajānāti.
+   words=dukkhavedanīyassa, dukkhavedanīyaṃ, dukkhā | gram=adj. in compound gen./acc. sg. (with phassa); adj. fem. nom. sg. (with vedanā) | en=painful (to be experienced as painful), painful | ru=болезненным (переживаемым как болезненное), болезненное
+   -> en_term: 'painful (to be experienced as painful); painful' => 'painful (to be experienced as painful); painful (to be experienced as painful); painful'  (Three dukkha words in words ('dukkhavedanīyassa, dukkhavedanīyaṃ, dukkhā') require three labels in order.)
+   -> ru_term: 'болезненным (переживаемым как болезненное); болезненное' => 'болезненного (переживаемого как болезненное); болезненный (переживаемый как болезненное); болезненное'  (Three words in words (gen. sg. m., acc. sg. m., nom. sg.) require three labels with matching cases, not two with instrumental.)
+
+## mn140:19.20 | Adukkhamasukhavedaniyaṁ, bhikkhu, phassaṁ paṭicca uppajjati adukkhamasukhā vedanā.
+   words=adukkhamasukhavedanīyaṃ, adukkhamasukhā | gram=adj. in compound acc. sg. (with phassaṃ); adj. fem. nom. sg. (with vedanā) | en=neither painful nor pleasant (to be experienced as neither painful nor pleasant), neither painful nor pleasant | ru=ни болезненное ни приятное (переживаемым как ни болезненное ни приятное), ни болезненное ни приятное
+   -> ru_term: 'ни болезненное ни приятное (переживаемым как ни болезненное ни приятное); ни болезненное ни приятное' => 'ни болезненный ни приятный (переживаемый как ни болезненное ни приятное); ни болезненное ни приятное'  (adukkhamasukhavedaniyaṁ is acc. sg. m. modifying phassaṁ, not instrumental.)
+
+## mn140:19.21 | So adukkhamasukhaṁ vedanaṁ vedayamāno ‘adukkhamasukhaṁ vedanaṁ vedayāmī’ti pajānāti.
+   words=adukkhamasukhaṃ, adukkhamasukhaṃ | gram=adj. fem. acc. sg., attribute of vedanaṃ (x2) | en=neither painful nor pleasant | ru=ни болезненное ни приятное
+   -> en_term: 'neither painful nor pleasant' => 'neither painful nor pleasant; neither painful nor pleasant'  (Two dukkha words in words ('adukkhamasukhaṃ, adukkhamasukhaṃ') require one label per word.)
+   -> ru_term: 'ни болезненное ни приятное' => 'ни болезненное ни приятное; ни болезненное ни приятное'  (Two dukkha words in words ('adukkhamasukhaṃ, adukkhamasukhaṃ') require one label per word.)
+
+## mn146:8.4 | “Yaṁ panāniccaṁ dukkhaṁ vā taṁ sukhaṁ vā”ti?
+   words=dukkhaṃ | gram=adj. neut. nom. sg., predicate of a thing (eye consciousness) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful'  (Catechism pair dukkhaṁ vā taṁ sukhaṁ vā takes 'painful' (painful or pleasant), not 'liable to pain'.)
+
+## mn146:8.5 | “Dukkhaṁ, bhante”.
+   words=dukkhaṃ | gram=adj. neut. nom. sg., predicate of a thing (eye consciousness) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful'  (Answer to catechism pair dukkhaṁ vā taṁ sukhaṁ vā takes 'painful', not 'liable to pain'.)
+
+## mn146:17-18.3 | “Yaṁ panāniccaṁ dukkhaṁ vā taṁ sukhaṁ vā”ti?
+   words=dukkhaṃ | gram=прил., им. п. ед. ч. ср. р., предикат | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful'  (Catechism pair dukkhaṁ vā taṁ sukhaṁ vā takes 'painful' (painful or pleasant), not 'liable to pain'.)
+
+## mn146:17-18.4 | “Dukkhaṁ, bhante”.
+   words=dukkhaṃ | gram=прил., им. п. ед. ч. ср. р., предикат | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful'  (Answer to catechism pair dukkhaṁ vā taṁ sukhaṁ vā takes 'painful', not 'liable to pain'.)
+
+## mn146:17-18.16 | “Yaṁ panāniccaṁ dukkhaṁ vā taṁ sukhaṁ vā”ti?
+   words=dukkhaṃ | gram=прил., им. п. ед. ч. ср. р., предикат | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful'  (Catechism pair dukkhaṁ vā taṁ sukhaṁ vā takes 'painful' (painful or pleasant), not 'liable to pain'.)
+
+## mn146:17-18.17 | “Dukkhaṁ, bhante”.
+   words=dukkhaṃ | gram=прил., им. п. ед. ч. ср. р., предикат | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful'  (Answer to catechism pair dukkhaṁ vā taṁ sukhaṁ vā takes 'painful', not 'liable to pain'.)
+
+## mn14:4.4 | Yato ca kho, mahānāma, ariyasāvakassa ‘appassādā kāmā bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo’ti—evametaṁ yathābhūtaṁ sammappaññāya sudiṭṭhaṁ hoti, so ca aññatreva kāmehi aññatra akusalehi dhammehi pītisukhaṁ adhigacchati aññaṁ vā tato santataraṁ;
+   words=bahudukkhā | gram=прил. (бахуврихи), им. п. мн. ч. м. р., предикат к kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## mn14:5.5 | Yato ca kho me, mahānāma, ‘appassādā kāmā bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo’ti—evametaṁ yathābhūtaṁ sammappaññāya sudiṭṭhaṁ ahosi, so ca aññatreva kāmehi aññatra akusalehi dhammehi pītisukhaṁ ajjhagamaṁ, aññaṁ vā tato santataraṁ;
+   words=bahudukkhā | gram=прил. (бахуврихи), им. п. мн. ч. м. р., предикат к kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## mn14:19.5 | ettakaṁ vā dukkhaṁ nijjiṇṇaṁ, ettakaṁ vā dukkhaṁ nijjīretabbaṁ, ettakamhi vā dukkhe nijjiṇṇe sabbaṁ dukkhaṁ nijjiṇṇaṁ bhavissatīti.
+   words=dukkhaṃ, dukkhaṃ, dukkhe, dukkhaṃ | gram=сущ., им. п. ед. ч. ср. р. (x3), местн. п. ед. ч. ср. р. (dukkhe) | en=pain | ru=боль, боли
+   -> en_term: 'pain' => 'pain; pain; pain; pain'  (Four dukkha words in words ('dukkhaṃ, dukkhaṃ, dukkhe, dukkhaṃ') require four labels in order.)
+   -> ru_term: 'боль, боли' => 'боль; боль; боли; боль'  (Four dukkha words in words ('dukkhaṃ, dukkhaṃ, dukkhe, dukkhaṃ') require four labels in order.)
+
+## mn22:3.9 | Aṭṭhikaṅkalūpamā kāmā vuttā bhagavatā …
+   words=bahudukkhā | gram=прил. (бахуврихи), им. п. мн. ч. м. р., предикат к kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## mn22:3.35 | Appassādā kāmā vuttā bhagavatā bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo.
+   words=bahudukkhā | gram=прил. (бахуврихи), им. п. мн. ч. м. р., предикат к kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## mn22:3.36 | Aṭṭhikaṅkalūpamā kāmā vuttā bhagavatā …pe…
+   words=bahudukkhā | gram=прил. (бахуврихи), им. п. мн. ч. м. р., предикат к kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## mn22:3.37 | sappasirūpamā kāmā vuttā bhagavatā bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo’ti.
+   words=bahudukkhā | gram=прил. (бахуврихи), им. п. мн. ч. м. р., предикат к kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## mn22:8.7 | Aṭṭhikaṅkalūpamā kāmā vuttā bhagavatā …pe…
+   words=bahudukkhā | gram=прил. (бахуврихи), им. п. мн. ч. м. р., предикат к kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## mn22:8.11 | Appassādā kāmā vuttā mayā, bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo.
+   words=bahudukkhā | gram=прил. (бахуврихи), им. п. мн. ч. м. р., предикат к kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## mn22:8.12 | Aṭṭhikaṅkalūpamā kāmā vuttā mayā …pe…
+   words=bahudukkhā | gram=прил. (бахуврихи), им. п. мн. ч. м. р., предикат к kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## mn22:26.10 | vedanā …pe…
+   words=dukkhaṃ (x3) | gram=прил., им. п. ед. ч. ср. р., предикат | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (Three occurrences in the abbreviated catechism: first two are dukkhaṁ vā sukhaṁ vā + answer ('painful'), third is predicate of impermanent ('liable to)
+
+## mn22:26.11 | saññā …
+   words=dukkhaṃ (x3) | gram=прил., им. п. ед. ч. ср. р., предикат | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (Three occurrences in the abbreviated catechism: first two are dukkhaṁ vā sukhaṁ vā + answer ('painful'), third is predicate of impermanent ('liable to)
+
+## mn22:26.12 | saṅkhārā …
+   words=dukkhaṃ (x3) | gram=прил., им. п. ед. ч. ср. р., предикат | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (Three occurrences in the abbreviated catechism: first two are dukkhaṁ vā sukhaṁ vā + answer ('painful'), third is predicate of impermanent ('liable to)
+
+## mn29:2.15 | ‘otiṇṇomhi jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi, dukkhotiṇṇo dukkhapareto,
+   words=dukkha, dukkhotiṇṇo, dukkhapareto | gram=сущ. в сложн. слове (двандва, тв. п. мн. ч.; в др. изд. dukkhehi); сущ. в татпуруше (x2) | en=pain | ru=болью
+   -> words: 'dukkha, dukkhotiṇṇo, dukkhapareto' => 'dukkhehi, dukkhotiṇṇo, dukkhapareto'  (pali has standalone plural instrumental dukkhehi, not dukkha in a compound.)
+   -> en_term: 'pain' => 'pains; overwhelmed by pain; beset by pain'  (Three words in words require three labels in order, and dukkhehi is plural ('pains').)
+   -> ru_term: 'болью' => 'болями; охваченный болью; поражённый болью'  (Three words in words require three labels in order, and dukkhehi is plural ('болями').)
+
+## mn29:3.2 | ‘otiṇṇomhi jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi, dukkhotiṇṇo dukkhapareto,
+   words=dukkha, dukkhotiṇṇo, dukkhapareto | gram=сущ. в сложн. слове (двандва, тв. п. мн. ч.; в др. изд. dukkhehi); сущ. в татпуруше (x2) | en=pain | ru=болью
+   -> words: 'dukkha, dukkhotiṇṇo, dukkhapareto' => 'dukkhehi, dukkhotiṇṇo, dukkhapareto'  (pali has standalone plural instrumental dukkhehi, not dukkha in a compound.)
+   -> en_term: 'pain' => 'pains; overwhelmed by pain; beset by pain'  (Three words in words require three labels in order, and dukkhehi is plural ('pains').)
+   -> ru_term: 'болью' => 'болями; охваченный болью; поражённый болью'  (Three words in words require three labels in order, and dukkhehi is plural ('болями').)
+
+## mn29:4.2 | ‘otiṇṇomhi jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi, dukkhotiṇṇo dukkhapareto,
+   words=dukkha, dukkhotiṇṇo, dukkhapareto | gram=сущ. в сложн. слове (двандва, тв. п. мн. ч.; в др. изд. dukkhehi); сущ. в татпуруше (x2) | en=pain | ru=болью
+   -> words: 'dukkha, dukkhotiṇṇo, dukkhapareto' => 'dukkhehi, dukkhotiṇṇo, dukkhapareto'  (pali has standalone plural instrumental dukkhehi, not dukkha in a compound.)
+   -> en_term: 'pain' => 'pains; overwhelmed by pain; beset by pain'  (Three words in words require three labels in order, and dukkhehi is plural ('pains').)
+   -> ru_term: 'болью' => 'болями; охваченный болью; поражённый болью'  (Three words in words require three labels in order, and dukkhehi is plural ('болями').)
+
+## mn29:4.16 | ‘otiṇṇomhi jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi, dukkhotiṇṇo dukkhapareto,
+   words=dukkha, dukkhotiṇṇo, dukkhapareto | gram=сущ. в сложн. слове (двандва, тв. п. мн. ч.; в др. изд. dukkhehi); сущ. в татпуруше (x2) | en=pain | ru=болью
+   -> words: 'dukkha, dukkhotiṇṇo, dukkhapareto' => 'dukkhehi, dukkhotiṇṇo, dukkhapareto'  (pali has standalone plural instrumental dukkhehi, not dukkha in a compound.)
+   -> en_term: 'pain' => 'pains; overwhelmed by pain; beset by pain'  (Three words in words require three labels in order, and dukkhehi is plural ('pains').)
+   -> ru_term: 'болью' => 'болями; охваченный болью; поражённый болью'  (Three words in words require three labels in order, and dukkhehi is plural ('болями').)
+
+## mn29:4.35 | ‘otiṇṇomhi jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi, dukkhotiṇṇo dukkhapareto,
+   words=dukkha, dukkhotiṇṇo, dukkhapareto | gram=сущ. в сложн. слове (двандва, тв. п. мн. ч.; в др. изд. dukkhehi); сущ. в татпуруше (x2) | en=pain | ru=болью
+   -> words: 'dukkha, dukkhotiṇṇo, dukkhapareto' => 'dukkhehi, dukkhotiṇṇo, dukkhapareto'  (pali has standalone plural instrumental dukkhehi, not dukkha in a compound.)
+   -> en_term: 'pain' => 'pains; overwhelmed by pain; beset by pain'  (Three words in words require three labels in order, and dukkhehi is plural ('pains').)
+   -> ru_term: 'болью' => 'болями; охваченный болью; поражённый болью'  (Three words in words require three labels in order, and dukkhehi is plural ('болями').)
+
+## mn29:5.2 | ‘otiṇṇomhi jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi, dukkhotiṇṇo dukkhapareto,
+   words=dukkha, dukkhotiṇṇo, dukkhapareto | gram=сущ. в сложн. слове (двандва, тв. п. мн. ч.; в др. изд. dukkhehi); сущ. в татпуруше (x2) | en=pain | ru=болью
+   -> words: 'dukkha, dukkhotiṇṇo, dukkhapareto' => 'dukkhehi, dukkhotiṇṇo, dukkhapareto'  (pali has standalone plural instrumental dukkhehi, not dukkha in a compound.)
+   -> en_term: 'pain' => 'pains; overwhelmed by pain; beset by pain'  (Three words in words require three labels in order, and dukkhehi is plural ('pains').)
+   -> ru_term: 'болью' => 'болями; охваченный болью; поражённый болью'  (Three words in words require three labels in order, and dukkhehi is plural ('болями').)
+
+## mn29:5.26 | ‘otiṇṇomhi jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi, dukkhotiṇṇo dukkhapareto,
+   words=dukkha (в сложн. слове), dukkhotiṇṇo, dukkhapareto | gram=сущ. в сложн. слове (тв. п., мн. ч. в BJT/VRI/MS: dukkhehi); татпуруша (м. р., им. п., ед. | en=pain, overwhelmed by pain, beset by pain | ru=болью, охваченный болью, поражённый болью
+   -> words: 'dukkha (в сложн. слове), dukkhotiṇṇo, dukkhapareto' => 'dukkhehi, dukkhotiṇṇo, dukkhapareto'  (pali has standalone plural instrumental dukkhehi, not dukkha in a compound.)
+   -> en_term: 'pain; overwhelmed by pain; beset by pain' => 'pains; overwhelmed by pain; beset by pain'  (dukkhehi is plural ('pains').)
+   -> ru_term: 'болью; охваченный болью; поражённый болью' => 'болями; охваченный болью; поражённый болью'  (dukkhehi is plural ('болями').)
+
+## mn29:6.24 | ‘otiṇṇomhi jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi, dukkhotiṇṇo dukkhapareto,
+   words=dukkha (в сложн. слове), dukkhotiṇṇo, dukkhapareto | gram=сущ. в сложн. слове (тв. п., мн. ч. в др. изд.: dukkhehi); татпуруша (м. р., им. п., ед. ч | en=pain, overwhelmed by pain, beset by pain | ru=болью, охваченный болью, поражённый болью
+   -> words: 'dukkha (в сложн. слове), dukkhotiṇṇo, dukkhapareto' => 'dukkhehi, dukkhotiṇṇo, dukkhapareto'  (pali has standalone plural instrumental dukkhehi, not dukkha in a compound.)
+   -> en_term: 'pain; overwhelmed by pain; beset by pain' => 'pains; overwhelmed by pain; beset by pain'  (dukkhehi is plural ('pains').)
+   -> ru_term: 'болью; охваченный болью; поражённый болью' => 'болями; охваченный болью; поражённый болью'  (dukkhehi is plural ('болями').)
+
+## mn30:9.2 | ‘otiṇṇomhi jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi, dukkhotiṇṇo dukkhapareto,
+   words=dukkha (в сложн. слове), dukkhotiṇṇo, dukkhapareto | gram=сущ. в сложн. слове (тв. п., мн. ч. в др. изд.: dukkhehi); татпуруша (м. р., им. п., ед. ч | en=pain, overwhelmed by pain, beset by pain | ru=болью, охваченный болью, поражённый болью
+   -> words: 'dukkha (в сложн. слове), dukkhotiṇṇo, dukkhapareto' => 'dukkhehi, dukkhotiṇṇo, dukkhapareto'  (pali has standalone plural instrumental dukkhehi, not dukkha in a compound.)
+   -> en_term: 'pain; overwhelmed by pain; beset by pain' => 'pains; overwhelmed by pain; beset by pain'  (dukkhehi is plural ('pains').)
+   -> ru_term: 'болью; охваченный болью; поражённый болью' => 'болями; охваченный болью; поражённый болью'  (dukkhehi is plural ('болями').)
+
+## mn30:10.2 | ‘otiṇṇomhi jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi, dukkhotiṇṇo dukkhapareto,
+   words=dukkhehi, dukkhotiṇṇo, dukkhapareto | gram=сущ., ср. р., тв. п., мн. ч.; татпуруша (м. р., им. п., ед. ч.) | en=pains, immersed in pain, overcome by pain | ru=болями, погрязший в боли, одолеваемый болью
+   -> en_term: 'pain; overwhelmed by pain; beset by pain' => 'pains; overwhelmed by pain; beset by pain'  (dukkhehi is plural ('pains').)
+
+## mn14:17.5 | “atthi kho vo, nigaṇṭhā, pubbe pāpakammaṁ kataṁ, taṁ imāya kaṭukāya dukkarakārikāya nijjīretha;
+   words=dukkhāya | gram=прил., тв. п. ед. ч. ж. р., определение к dukkarakārikāya | en=painful | ru=болезненной
+   -> words: 'dukkhāya' => 'dukkarakārikāya'  (dukkhāya is absent from pali; the segment only has dukkarakārikāya (from dukkara, 'difficult').)
+   -> not_dukkha: False => True  (dukkarakārikāya is from dukkara ('difficult'), not dukkha.)
+   -> en_term: 'painful' => ''  (Not dukkha (dukkarakārikāya is from dukkara).)
+   -> ru_term: 'болезненной' => ''  (Not dukkha (dukkarakārikāya is from dukkara).)
+
+## mn30:11.2 | ‘otiṇṇomhi jātiyā jarāya maraṇena …pe…
+   words=dukkhehi, dukkhotiṇṇo, dukkhapareto, dukkhakkhandhassa | gram=сущ. (тв. п., мн. ч.); татпуруша (м. р., им. п., ед. ч.); татпуруша (м. р., род. п., ед. ч | en=pain, overwhelmed by pain, beset by pain, mass of pain | ru=болями, охваченный болью, поражённый болью, груды боли
+   -> en_term: 'pain; overwhelmed by pain; beset by pain; mass of pain' => 'pains; overwhelmed by pain; beset by pain; mass of pain'  (dukkhehi is plural ('pains').)
+
+## mn54:16.7 | ‘maṁsapesūpamā kāmā vuttā bhagavatā bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo’ti.
+   words=bahudukkhā | gram=прил. (бахуврихи, к kāmā), м. р., им. п., мн. ч. | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## mn54:17.6 | ‘tiṇukkūpamā kāmā vuttā bhagavatā bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo’ti.
+   words=bahudukkhā | gram=прил. (бахуврихи, к kāmā), м. р., им. п., мн. ч. | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## mn54:19.4 | ‘supinakūpamā kāmā vuttā bhagavatā bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo’ti …pe…
+   words=bahudukkhā | gram=прил. (бахуврихи, к kāmā), м. р., им. п., мн. ч. | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## mn54:20.11 | ‘yācitakūpamā kāmā vuttā bhagavatā bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo’ti …pe…
+   words=bahudukkhā | gram=прил. (бахуврихи, к kāmā), м. р., им. п., мн. ч. | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## sn1.20:14.4 | Kālikā hi, āvuso, kāmā vuttā bhagavatā bahudukkhā bahupāyāsā; ādīnavo ettha bhiyyo.
+   words=bahudukkhā | gram=прилаг. (бахуврихи), м. р., мн. ч., им. п., предикат к kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## sn1.20:15.2 | ‘kathañca, bhikkhu, kālikā kāmā vuttā bhagavatā bahudukkhā bahupāyāsā; ādīnavo ettha bhiyyo?
+   words=ḷahudukkhā (bahudukkhā) | gram=прилаг. (бахуврихи), м. р., мн. ч., им. п., предикат к kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Rule specifies bahudukkha -> 'liable to much pain'.)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Rule specifies bahudukkha -> 'многоболезненный' (short pl. 'многоболезненны').)
+
+## sn12.66:9.11 | Evameva kho, bhikkhave, ye hi keci atītamaddhānaṁ samaṇā vā brāhmaṇā vā yaṁ loke piyarūpaṁ …pe…
+   words=dukkhaṃ, dukkhehi, dukkhasmā | gram=dukkhaṃ: сущ., вин. п. ед. ч.; dukkhehi: сущ., твор. п. мн. ч. (в списке); dukkhasmā: сущ. | en=pain, pain, pain | ru=боль, болями, от боли
+   -> en_term: 'pain, pain, pain' => 'pain, pains, pain'  (dukkhehi is plural ('pains'), matching ru_term 'болями'.)
+
+## sn12.66:14.1 | Yepi hi keci, bhikkhave, anāgatamaddhānaṁ …pe…
+   words=dukkhehi, dukkhasmā | gram=dukkhehi: сущ., твор. п. мн. ч. (в списке); dukkhasmā: сущ., отл. п. ед. ч. | en=pain, pain | ru=болями, от боли
+   -> en_term: 'pain, pain' => 'pains, pain'  (dukkhehi is plural ('pains'), matching ru_term 'болями'.)
+
+## sn18.10:1.9 | “Aniccaṁ, bhante” …
+   words=dukkhaṃ, dukkhaṃ, dukkhaṃ | gram=прил.-предикат, им. п. ед. ч. ср. р. (к viññāṇaṃ / yaṃ panāniccaṃ), 3 вхождения | en=liable to pain, liable to pain, liable to pain | ru=болезненно, болезненно, болезненно
+   -> en_term: 'liable to pain, liable to pain, liable to pain' => 'painful, painful, liable to pain'  (Catechism sequence: first two occurrences are dukkhaṁ vā taṁ sukhaṁ vā + answer ('painful'), third is yaṁ panāniccaṁ dukkhaṁ vipariṇāmadhammaṁ ('liabl)
+
+## sn22.147:1.7 | viññāṇe aniccānupassī vihareyya …pe…
+   words=dukkhehi | gram=noun, instr./abl. pl. n. | en=pain | ru=болей
+   -> en_term: 'pain' => 'pains'  (dukkhehi is plural ('pains'), matching ru_term 'болей'.)
+
+## sn22.149:1.1 | Sāvatthinidānaṁ.
+   words=dukkhānupassī, dukkhehi, dukkhasmā | gram=cpd. adj. nom. sg. m.; noun instr./abl. pl. n.; noun abl. sg. n. | en=observing painfulness, pain, pain | ru=созерцающий болезненность, болей, боли
+   -> en_term: 'observing painfulness; pain; pain' => 'observing painfulness; pains; pain'  (dukkhehi is plural ('pains'), matching ru_term 'болей'.)
+
+## sn22.149:1.15 | So rūpaṁ parijānaṁ vedanaṁ parijānaṁ saññaṁ parijānaṁ saṅkhāre parijānaṁ viññāṇaṁ parijānaṁ parimuccati rūpamhā, parimuccati vedanāya, parimuccati saññāya, parimuccati saṅkhārehi, parimuccati viññāṇamhā, parimuccati jātiyā jarāya maraṇena sokehi paridevehi duk
+   words=dukkhehi | gram=noun, instr./abl. pl. n. | en=pain | ru=болей
+   -> en_term: 'pain' => 'pains'  (dukkhehi is plural ('pains'), matching ru_term 'болей'.)
+
+## sn22.154:1.12 | “Yaṁ panāniccaṁ …pe…
+   words=dukkhaṃ (×3) | gram=adj., nom. sg. n., predicate | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (Three occurrences in the catechism: first two are dukkhaṁ vā taṁ sukhaṁ vā + answer ('painful'), third is predicate of impermanent ('liable to pain').)
+
+## sn22.155:1.12 | “Yaṁ panāniccaṁ …pe…
+   words=dukkhaṃ (×3) | gram=adj., nom. sg. n., predicate | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (Three occurrences in the catechism: first two are dukkhaṁ vā taṁ sukhaṁ vā + answer ('painful'), third is predicate of impermanent ('liable to pain').)
+
+## sn22.155:1.20 | “Yaṁ panāniccaṁ …pe…
+   words=dukkhaṃ (×3) | gram=adj., nom. sg. n., predicate | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (Three occurrences in the catechism: first two are dukkhaṁ vā taṁ sukhaṁ vā + answer ('painful'), third is predicate of impermanent ('liable to pain').)
+
+## sn22.156:1.12 | “Yaṁ panāniccaṁ …pe…
+   words=dukkhaṃ (×3) | gram=adj., nom. sg. n., predicate | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (Three occurrences in the catechism: first two are dukkhaṁ vā taṁ sukhaṁ vā + answer ('painful'), third is predicate of impermanent ('liable to pain').)
+
+## sn22.156:1.20 | “Yaṁ panāniccaṁ …pe…
+   words=dukkhaṃ (×3) | gram=adj., nom. sg. n., predicate | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (Three occurrences in the catechism: first two are dukkhaṁ vā taṁ sukhaṁ vā + answer ('painful'), third is predicate of impermanent ('liable to pain').)
+
+## sn22.157:1.12 | “Yaṁ panāniccaṁ …pe…
+   words=dukkhaṃ (×3) | gram=adj., nom. sg. n., predicate | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (Three occurrences in the catechism: first two are dukkhaṁ vā taṁ sukhaṁ vā + answer ('painful'), third is predicate of impermanent ('liable to pain').)
+
+## sn22.157:1.14 | “No hetaṁ, bhante” …pe…
+   words=dukkhaṃ (×2), dukkhuṃ | gram=adj., nom. sg. n., predicate | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (Three occurrences in the catechism: first two are dukkhaṁ vā taṁ sukhaṁ vā + answer ('painful'), third is predicate of impermanent ('liable to pain').)
+
+## sn22.158:1.12 | “Yaṁ panāniccaṁ …pe…
+   words=dukkhaṃ (×3) | gram=adj., nom. sg. n., predicate | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (Three occurrences in the catechism: first two are dukkhaṁ vā taṁ sukhaṁ vā + answer ('painful'), third is predicate of impermanent ('liable to pain').)
+
+## sn22.40:1.2 | “Dhammānudhammappaṭipannassa, bhikkhave, bhikkhuno ayamanudhammo hoti yaṁ rūpe aniccānupassī vihareyya …pe…
+   words=dukkhehi | gram=noun, instr./abl. pl. n. | en=pain | ru=болей
+   -> en_term: 'pain' => 'pains'  (dukkhehi is plural ('pains'), matching ru_term 'болей'.)
+
+## sn22.49:4.11 | “saññā …
+   words=dukkhaṃ (×3) | gram=adj., nom. sg. n., predicate | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (Three occurrences in the catechism: first two are dukkhaṁ vā taṁ sukhaṁ vā + answer ('painful'), third is predicate of impermanent ('liable to pain').)
+
+## sn22.77:1.5 | yadanattā taṁ ‘netaṁ mama, nesohamasmi, na meso attā’ti …pe… evametaṁ yathābhūtaṁ sammappaññāya daṭṭhabbaṁ.
+   words=dukkhaṃ, dukkhaṃ | gram=прил., им. п. ед. ч. ср. р., предикат к taṃ / yaṃ (×2) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'liable to pain; what is liable to pain'  (Two dukkha words are listed in words (taṃ dukkhaṃ, yaṃ dukkhaṃ); one label per word is required, and the second (yaṃ dukkhaṃ) is substantivized.)
+   -> ru_term: 'болезненно' => 'болезненно; болезненное'  (Two dukkha words are listed in words (taṃ dukkhaṃ, yaṃ dukkhaṃ); one label per word is required, and the second (yaṃ dukkhaṃ) is substantivized.)
+
+## sn22.82:14.4 | “Vedanā …
+   words=dukkhaṃ ×3 | gram=прил., им. п. ед. ч. ср. р., предикат к taṃ / yaṃ | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn22.83:4.3 | ‘Aniccaṁ, āvuso’.
+   words=dukkhaṃ ×3 | gram=прил., им. п. ед. ч. ср. р., предикат к taṃ / yaṃ | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn22.83:4.8 | ‘Aniccaṁ, āvuso’ …pe….
+   words=dukkhaṃ ×3 | gram=прил., им. п. ед. ч. ср. р., предикат к taṃ / yaṃ | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn22.84:8.7 | “Vedanā …
+   words=dukkhaṃ ×3 | gram=прил., им. п. ед. ч. ср. р., предикат к taṃ / yaṃ | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn22.84:8.11 | “Aniccaṁ, bhante”.
+   words=dukkhaṃ ×3 | gram=прил., им. п. ед. ч. ср. р., предикат к taṃ / yaṃ | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn22.85:7.4 | “Vedanā niccā …
+   words=dukkhaṃ ×3 | gram=прил., им. п. ед. ч. ср. р., предикат к taṃ / yaṃ | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn22.85:7.9 | “Tasmātiha …pe…
+   words=dukkhaṃ ×3 | gram=прил., им. п. ед. ч. ср. р., предикат к taṃ / yaṃ | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn22.86:7.13 | “Aniccaṁ, bhante” …pe…
+   words=dukkhaṃ ×3 | gram=прил., им. п. ед. ч. ср. р., предикат к taṃ / yaṃ | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn22.87:8.26 | Saññā …
+   words=dukkhaṃ (dukkhanti), dukkhaṃ | gram=прил., им. п. ед. ч. ср. р., предикат к taṃ / yaṃ (×2) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'liable to pain; liable to pain'  (Two dukkha words are listed in words; one label per word is required.)
+   -> ru_term: 'болезненно' => 'болезненно; болезненно'  (Two dukkha words are listed in words; one label per word is required.)
+
+## sn22.93:1.15 | “Aniccaṁ, bhante”.
+   words=dukkhaṃ (3x) | gram=adj. nom. sg. n., predicate (of rūpaṃ / yaṃ panāniccaṃ) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn23.18:1.7 | nāparaṁ itthattāyāti pajānātī”ti.
+   words=dukkhehi | gram=subst. adj. instr. pl. (uddāna, referring to Dukkha and Dukkhadhamma suttas) | en=what is liable to pain | ru=болезненным
+   -> ru_term: 'болезненным' => 'болезненными'  (dukkhehi is instrumental plural; Russian 'болезненным' is singular instead of plural 'болезненными'.)
+
+## sn23.22:2.3 | Dukkhena ca duve vuttā,
+   words=dukkhehi | gram=subst. adj. instr. pl. (uddāna, referring to Dukkha and Dukkhadhamma suttas) | en=what is liable to pain | ru=болезненным
+   -> words: 'dukkhehi' => 'dukkhena'  (The Pali segment reads Dukkhena (instr. sg., matching RU 'болезненным'), not dukkhehi.)
+
+## sn23.34:3.3 | Dukkhena ca duve vuttā,
+   words=dukkhehi | gram=subst. adj. instr. pl. (uddāna, referring to Dukkha and Dukkhadhamma suttas) | en=what is liable to pain | ru=болезненным
+   -> words: 'dukkhehi' => 'dukkhena'  (The Pali segment reads Dukkhena (instr. sg., matching RU 'болезненным'), not dukkhehi.)
+
+## sn23.46:2.3 | Dukkhena ca duve vuttā,
+   words=dukkhehi | gram=subst. adj. instr. pl. (uddāna, referring to Dukkha and Dukkhadhamma suttas) | en=what is liable to pain | ru=болезненным
+   -> words: 'dukkhehi' => 'dukkhena'  (The Pali segment reads Dukkhena (instr. sg., matching RU 'болезненным'), not dukkhehi.)
+
+## sn24.19:3.3 | “Aniccaṁ, bhante” …pe… vipariṇāmadhammaṁ,
+   words=dukkhaṃ (3x) | gram=adj. nom. sg. n., predicate (of rūpaṃ / yaṃ panāniccaṃ) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn24.2:2.3 | “Aniccaṁ, bhante” …pe…
+   words=dukkhaṃ (3x) | gram=adj. nom. sg. n., predicate (of rūpaṃ / yaṃ panāniccaṃ) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn24.2:2.8 | “Aniccaṁ, bhante” …pe…
+   words=dukkhaṃ (3x) | gram=adj. nom. sg. n., predicate (of viññāṇaṃ / yaṃ panāniccaṃ) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn24.37:3.6 | “Iti kho, bhikkhave, dukkhe sati, dukkhaṁ upādāya, dukkhaṁ abhinivissa evaṁ diṭṭhi uppajjati:
+   words=dukkhe, dukkhaṃ, dukkhaṃ | gram=subst. adj. loc. sg. n. (dukkhe) and acc. sg. n. (dukkhaṃ 2x) | en=what is liable to pain | ru=болезненном, болезненное
+   -> en_term: 'what is liable to pain' => 'what is liable to pain; what is liable to pain; what is liable to pain'  (Three dukkha words are listed in words (dukkhe, dukkhaṃ, dukkhaṃ); one label per word is required.)
+   -> ru_term: 'болезненном; болезненное' => 'болезненном; болезненное; болезненное'  (Three dukkha words are listed in words (dukkhe, dukkhaṃ, dukkhaṃ); only two labels are given.)
+
+## sn24.37:3.10 | “Iti kho, bhikkhave, dukkhe sati, dukkhaṁ upādāya, dukkhaṁ abhinivissa evaṁ diṭṭhi uppajjati:
+   words=dukkhe, dukkhaṃ, dukkhaṃ | gram=subst. adj. loc. sg. n. (dukkhe) and acc. sg. n. (dukkhaṃ 2x) | en=what is liable to pain | ru=болезненном, болезненное
+   -> en_term: 'what is liable to pain' => 'what is liable to pain; what is liable to pain; what is liable to pain'  (Three dukkha words are listed in words (dukkhe, dukkhaṃ, dukkhaṃ); one label per word is required.)
+   -> ru_term: 'болезненном; болезненное' => 'болезненном; болезненное; болезненное'  (Three dukkha words are listed in words (dukkhe, dukkhaṃ, dukkhaṃ); only two labels are given.)
+
+## sn24.3:3.3 | “Aniccaṁ, bhante” …pe…
+   words=dukkhaṃ (3x) | gram=adj. nom. sg. n., predicate (of rūpaṃ / yaṃ panāniccaṃ) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn24.3:3.12 | “Aniccaṁ bhante …pe…
+   words=dukkhaṃ (3x) | gram=adj. nom. sg. n., predicate (of viññāṇaṃ / yaṃ panāniccaṃ) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn24.3:3.18 | “Aniccaṁ, bhante …pe…
+   words=dukkhaṃ (3x) | gram=adj. nom. sg. n., predicate (of yampidaṃ diṭṭhaṃ... / yaṃ panāniccaṃ) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn24.40:1.1 | “Neva rūpī nārūpī attā hoti arogo paraṁ maraṇā”ti …pe….
+   words=ekantadukkhī, sukhadukkhī, adukkhamasukhī, dukkhe, dukkhaṃ | gram=adj. nom. sg. m. (-dukkhī compounds, predicate of attā); subst. adj. loc./acc. sg. n. (duk | en=exclusively experiencing pain, experiencing pleasure and pain, experiencing neither pain nor pleasure, what is liable to pain | ru=испытывающий исключительно боль, испытывающий удовольствие и боль, не испытывающий ни боли, ни удовольствия, болезненном, болезненное
+   -> en_term: 'exclusively experiencing pain; experiencing pleasure and pain; experiencing neither pain nor pleasure; what is liable to pain' => 'exclusively experiencing pain; experiencing pleasure and pain; experiencing neither pain nor pleasure; what is liable to pain; what is liable to pain'  (Five dukkha words are listed in words (ending with dukkhe, dukkhaṃ), but only four English labels are given.)
+
+## sn24.4:3.3 | “Aniccaṁ, bhante” …pe…
+   words=dukkhaṃ (3x) | gram=adj. nom. sg. n., predicate (of rūpaṃ / yaṃ panāniccaṃ) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn24.4:3.16 | “Aniccaṁ, bhante …pe…
+   words=dukkhaṃ (3x) | gram=adj. nom. sg. n., predicate (of yampidaṃ diṭṭhaṃ... / yaṃ panāniccaṃ) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn24.9:3.17 | “Yaṁ panāniccaṁ dukkhaṁ vā taṁ sukhaṁ vā”ti?
+   words=dukkhaṃ | gram=adj., nom. sg. n. (predicate of taṃ) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful'  (Catechism pair dukkhaṃ vā taṃ sukhaṃ vā requires EN 'painful' (painful or pleasant), not 'liable to pain'.)
+
+## sn24.9:3.18 | “Dukkhaṁ, bhante”.
+   words=dukkhaṃ | gram=adj., nom. sg. n. (predicate) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful'  (Catechism answer Dukkhaṃ, bhante requires EN 'painful', not 'liable to pain'.)
+
+## sn35.105:11.1 | “Yaṁ panāniccaṁ dukkhaṁ vā taṁ sukhaṁ vā”ti?
+   words=dukkhaṃ | gram=adj., nom. sg. n. (predicate of taṃ) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful'  (Catechism pair dukkhaṃ vā taṃ sukhaṃ vā requires EN 'painful' (painful or pleasant), not 'liable to pain'.)
+
+## sn35.105:12.1 | “Dukkhaṁ, bhante”.
+   words=dukkhaṃ | gram=adj., nom. sg. n. (predicate) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful'  (Catechism answer Dukkhaṃ, bhante requires EN 'painful', not 'liable to pain'.)
+
+## sn35.121:29.1 | “Yaṁ panāniccaṁ dukkhaṁ vā taṁ sukhaṁ vā”ti?
+   words=dukkhaṃ | gram=adj., nom. sg. n. (predicate of taṃ) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful'  (Catechism pair dukkhaṃ vā taṃ sukhaṃ vā requires EN 'painful' (painful or pleasant), not 'liable to pain'.)
+
+## sn35.121:30.1 | “Dukkhaṁ, bhante”.
+   words=dukkhaṃ | gram=adj., nom. sg. n. (predicate) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful'  (Catechism answer Dukkhaṃ, bhante requires EN 'painful', not 'liable to pain'.)
+
+## sn35.13:1.16 | Yaṁ jivhā aniccā dukkhā vipariṇāmadhammā, ayaṁ jivhāya ādīnavo.
+   words=dukkhā | gram=adj., nom. sg. f. (predicate of jivhā) | en=liable to pain | ru=болезненна
+   -> ru_term: 'болезненна' => 'болезнен'  (Predicate of jivhā ('язык', masculine in Russian), not feminine.)
+
+## sn35.141:1.4 | jivhā dukkhā.
+   words=dukkhā | gram=adj., nom. sg. f. (predicate of jivhā) | en=liable to pain | ru=болезнен
+   -> ru_term: 'болезненна' => 'болезнен'  (Predicate of jivhā ('язык', masculine in Russian), not feminine.)
+
+## sn35.141:1.6 | Dukkhasambhūtā, bhikkhave, jivhā kuto sukhā bhavissati …pe…
+   words=dukkhasambhūtā | gram=adj., nom. sg. f. (tatpuruṣa compound, modifying jivhā) | en=arisen from what is liable to pain | ru=возникшая из болезненного
+   -> ru_term: 'возникшая из болезненного' => 'возникший из болезненного'  (Modifies jivhā ('язык', masculine in Russian), not feminine.)
+
+## sn35.145:1.14 | Dvādasamaṁ.
+   words=bāhiradukkhasuttaṃ, dukkhā (×2), dukkho (×2), dukkhasambhūtā (×2) | gram=bāhiradukkhasuttaṃ: compound title; dukkhā: adj., nom. pl. m. (predicate of rūpā/dhammā);  | en=liable to pain, liable to pain, arisen from what is liable to pain | ru=болезненны, болезнен, возникшие из болезненного
+   -> en_term: 'liable to pain; liable to pain; arisen from what is liable to pain' => 'liable to pain; liable to pain; liable to pain; arisen from what is liable to pain'  (Four dukkha items are listed in words (starting with bāhiradukkhasuttaṃ), but only three labels are given.)
+   -> ru_term: 'болезненны; болезнен; возникшие из болезненного' => 'болезненное; болезненны; болезнен; возникшие из болезненного'  (Four dukkha items are listed in words (starting with bāhiradukkhasuttaṃ), but only three labels are given.)
+
+## sn35.148:1.5 | jivhā dukkhāti passati …pe…
+   words=dukkhā | gram=adj., nom. sg. f. (predicate of jivhā) | en=liable to pain | ru=болезненна
+   -> ru_term: 'болезненна' => 'болезнен'  (Predicate of jivhā ('язык', masculine in Russian), not feminine.)
+
+## sn35.150:9.2 | cakkhusamphasso …pe…
+   words=dukkhaṃ, adukkhamasukhaṃ, dukkhaṃ (×3) | gram=dukkhaṃ, adukkhamasukhaṃ: adj., nom. sg. n. (attributes of vedayitaṃ); dukkhaṃ (×3): adj., | en=painful, neither painful nor pleasant, liable to pain | ru=болезненное, ни болезненное ни приятное, болезненно
+   -> en_term: 'painful; neither painful nor pleasant; liable to pain' => 'painful; neither painful nor pleasant; painful; painful; liable to pain'  (The 3x catechism dukkhaṃ (×3) has dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ )
+
+## sn35.152:2.10 | tassa pariññāya bhagavati brahmacariyaṁ vussati …pe…
+   words=dukkhaṃ (×2) | gram=adj., nom. sg. n. (predicate of sotaṃ, ghānaṃ) | en=liable to pain | ru=болезненно
+   -> ru_term: 'болезненно' => 'болезненно; болезнен'  (Predicates sotaṃ ('ухо', neuter -> болезненно) and ghānaṃ ('нос', masculine -> болезнен).)
+
+## sn35.152:2.11 | jivhā dukkhā …
+   words=dukkhā | gram=adj., nom. sg. f. (predicate of jivhā) | en=liable to pain | ru=болезнен
+   -> ru_term: 'болезненна' => 'болезнен'  (Predicate of jivhā ('язык', masculine in Russian), not feminine.)
+
+## sn35.163:1.5 | Cakkhu kho, koṭṭhika, dukkhaṁ; tatra te chando pahātabbo.
+   words=dukkhaṃ | gram=adj., nom. sg. n. (predicate of cakkhuṃ) | en=liable to pain | ru=болезненно
+   -> ru_term: 'болезненно' => 'болезнен'  (Predicate of cakkhu ('глаз', masculine in Russian: 'глаз болезнен'), not neuter.)
+
+## sn35.163:1.10 | jivhā dukkhā; tatra te chando pahātabbo …pe…
+   words=dukkhā | gram=adj., nom. sg. f. (predicate of jivhā) | en=liable to pain | ru=болезненна
+   -> ru_term: 'болезненна' => 'болезнен'  (Predicate of jivhā ('язык', masculine in Russian), not feminine.)
+
+## sn35.171-173:1.3 | Cakkhu, bhikkhave, dukkhaṁ; tatra vo chando pahātabbo, rāgo pahātabbo, chandarāgo pahātabbo …pe…
+   words=dukkhaṃ | gram=adj., nom. sg. n. (predicate of cakkhuṃ) | en=liable to pain | ru=болезненно
+   -> ru_term: 'болезненно' => 'болезнен'  (Predicate of cakkhu ('глаз', masculine in Russian: 'глаз болезнен'), not neuter.)
+
+## sn35.171-173:1.4 | jivhā dukkhā …pe…
+   words=dukkhā | gram=adj., nom. sg. f. (predicate of jivhā) | en=liable to pain | ru=болезненна
+   -> ru_term: 'болезненна' => 'болезнен'  (Predicate of jivhā ('язык', masculine in Russian), not feminine.)
+
+## sn35.248:8.3 | Dukkhadhammā kiṁsukā vīṇā,
+   words=dukkhadhammā | gram=nom. pl. m., прил. в сложном слове | en=liable to pain | ru=болезненные
+   -> en_term: 'liable to pain' => 'subject to pain'  (dukkhadhammā (from SN 35.244 Dukkhadhammasutta) takes EN 'subject to pain' per rule for dukkhadhamma.)
+
+## sn35.28:1.10 | ‘Rāgagginā, dosagginā, mohagginā ādittaṁ, jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi ādittan’ti vadāmi …pe…
+   words=dukkhehi | gram=instr. pl. n., сущ. | en=pain | ru=болями
+   -> en_term: 'pain' => 'pains'  (dukkhehi is instrumental plural, requiring EN plural 'pains' (matching RU 'болями').)
+
+## sn35.29:1.11 | ‘Jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi addhabhūtan’ti vadāmi.
+   words=dukkhehi | gram=instr. pl. n., сущ. | en=pain | ru=болями
+   -> en_term: 'pain' => 'pains'  (dukkhehi is instrumental plural, requiring EN plural 'pains' (matching RU 'болями').)
+
+## sn35.32:8.1 | “Rūpā …pe…
+   words=dukkhaṃ, dukkhaṃ, dukkhaṃ | gram=nom. sg. n., прил.-предикат (×3) | en=liable to pain, liable to pain, liable to pain | ru=болезненно, болезненно, болезненно
+   -> en_term: 'liable to pain, liable to pain, liable to pain' => 'painful, painful, liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn35.32:8.2 | cakkhuviññāṇaṁ …
+   words=dukkhaṃ, dukkhaṃ, dukkhaṃ | gram=nom. sg. n., прил.-предикат (×3) | en=liable to pain, liable to pain, liable to pain | ru=болезненно, болезненно, болезненно
+   -> en_term: 'liable to pain, liable to pain, liable to pain' => 'painful, painful, liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn35.32:9.1 | “Anicco, bhante” …pe….
+   words=dukkhaṃ, dukkhaṃ, dukkhaṃ | gram=nom. sg. n., прил.-предикат (×3) | en=liable to pain, liable to pain, liable to pain | ru=болезненно, болезненно, болезненно
+   -> en_term: 'liable to pain, liable to pain, liable to pain' => 'painful, painful, liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn35.32:16.1 | “Jivhā niccā vā aniccā vā”ti?
+   words=dukkhaṃ | gram=nom. sg. n., прил.-предикат | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful'  (In BJT this segment contains the catechism pair yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti, which requires EN 'painful'.)
+
+## sn35.32:17.1 | “Aniccā, bhante” …pe….
+   words=dukkhaṃ, dukkhaṃ | gram=nom. sg. n., прил.-предикат (×2) | en=liable to pain, liable to pain | ru=болезненно, болезненно
+   -> en_term: 'liable to pain, liable to pain' => 'painful, liable to pain'  (In BJT the two occurrences are the catechism answer dukkhaṃ bhante (painful) and the predicate yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ (liable to pai)
+
+## sn35.32:18.1 | “Rasā …
+   words=dukkhaṃ (×3) | gram=прил., ср. р., ед. ч., им. п., предикат к yaṃ/taṃ | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn35.32:18.2 | jivhāviññāṇaṁ …
+   words=dukkhaṃ (×3) | gram=прил., ср. р., ед. ч., им. п., предикат к yaṃ/taṃ | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn35.32:18.3 | jivhāsamphasso …pe…
+   words=dukkhaṃ (×3) | gram=прил., ср. р., ед. ч., им. п., предикат к yaṃ/taṃ | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn35.32:19.1 | “Aniccaṁ, bhante” …pe…
+   words=dukkhaṃ (×2) | gram=прил., ср. р., ед. ч., им. п., предикат к yaṃ/taṃ | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; liable to pain'  (In BJT the two occurrences are the catechism answer dukkhaṃ bhante (painful) and the predicate yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ (liable to pai)
+
+## sn35.32:20.1 | dhammā …
+   words=dukkhaṃ (×6) | gram=прил., ср. р., ед. ч., им. п., предикат к yaṃ/taṃ | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain; painful; painful; liable to pain'  (In BJT the six occurrences are two full 3x catechisms (for mano and dhammā): painful, painful, liable to pain each.)
+
+## sn35.32:20.2 | manoviññāṇaṁ …
+   words=dukkhaṃ (×3) | gram=прил., ср. р., ед. ч., им. п., предикат к yaṃ/taṃ | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn35.32:21.1 | “Anicco, bhante”.
+   words=dukkhaṃ (×3) | gram=прил., ср. р., ед. ч., им. п., предикат к yaṃ/taṃ | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn35.33:1.15 | Kāyo …pe…
+   words=dukkhaṃ, adukkhamukhaṃ | gram=прил., ср. р., ед. ч., им. п., определения к vedayitaṃ | en=painful, neither painful nor pleasant | ru=болезненное, ни болезненное ни приятное
+   -> words: 'dukkhaṃ, adukkhamukhaṃ' => 'dukkhaṃ, adukkhamasukhaṃ'  (Typo in words: adukkhamukhaṃ is missing -as- (should be adukkhamasukhaṃ).)
+
+## sn35.74:13.1 | “Aniccaṁ, bhante”.
+   words=dukkhaṃ (×3) | gram=прил., ср. р., ед. ч., им. п., предикат к yaṃ/taṃ | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn35.75:9.1 | Taṁ kiṁ maññasi, bhikkhu,
+   words=dukkhaṃ (×3) | gram=прил., ср. р., ед. ч., им. п., предикат к yaṃ/taṃ | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful; painful; liable to pain'  (The 3x catechism includes dukkhaṃ vā taṃ sukhaṃ vā (painful) and answer Dukkhaṃ, bhante (painful) before the predicate Yaṃ panāniccaṃ dukkhaṃ (liable )
+
+## sn35.8:1.7 | ghānaṁ dukkhaṁ …pe…
+   words=dukkhaṁ | gram=adj. nom. sg. n., predicate of ghānaṁ | en=liable to pain | ru=болезненно
+   -> ru_term: 'болезненно' => 'болезнен'  (Predicate of ghānaṃ ('нос', masculine in Russian), not neuter.)
+
+## sn35.8:1.8 | jivhā dukkhā atītānāgatā;
+   words=dukkhā | gram=adj. nom. sg. f., predicate of jivhā | en=liable to pain | ru=болезненна
+   -> ru_term: 'болезненна' => 'болезнен'  (Predicate of jivhā ('язык', masculine in Russian), not feminine.)
+
+## sn35.8:1.13 | Kāyo dukkho …pe…
+   words=dukkho | gram=adj. nom. sg. m., predicate of kāyo | en=liable to pain | ru=болезненный
+   -> ru_term: 'болезненный' => 'болезненно'  (Predicate of kāyo ('тело', neuter in Russian) requires neuter short form 'болезненно', not masculine long form.)
+
+## sn35.8:1.14 | mano dukkho atītānāgato;
+   words=dukkho | gram=adj. nom. sg. m., predicate of mano | en=liable to pain | ru=болезненный
+   -> ru_term: 'болезненный' => 'болезнен'  (Predicate of mano ('ум') requires short form 'болезнен', not long form 'болезненный'.)
+
+## sn36.16:1.11 | phassasamudayā …pe…
+   words=dukkhā | gram=adj. nom. sg. f., predicate of vedanā | en=liable to pain | ru=болезненна
+   -> ru_term: 'болезненна' => 'болезненно'  (Predicate of vedanā ('чувство/ощущение', neuter in Russian), not feminine.)
+
+## sn36.8:6.9 | (Yathā purimasutte, tathā vitthāretabbo.)
+   words=dukkhā, dukkhāya, adukkhamasukhā, adukkhamasukhāya | gram=adj. nom./loc. sg. f., attributes of vedanā | en=painful, neither painful nor pleasant | ru=болезненное, ни болезненное ни приятное
+   -> en_term: 'painful, neither painful nor pleasant' => 'painful, painful, neither painful nor pleasant, neither painful nor pleasant'  (Four dukkha words are listed in words; one label per word is required in order.)
+   -> ru_term: 'болезненное, ни болезненное ни приятное' => 'болезненное, болезненном, ни болезненное ни приятное, ни болезненном ни приятном'  (Four dukkha words (nom. and loc. forms) are listed in words; one label per word in matching case is required.)
+
+## sn4.21:2.10 | Kālikā hi, brāhmaṇa, kāmā vuttā bhagavatā bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo.
+   words=bahudukkhā | gram=bahuvrīhi adj. nom. pl. m., predicate of kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English).)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны').)
+
+## sn56.42:2.4 | Te jātisaṁvattanikesu saṅkhāresu abhiratā jarāsaṁvattanikesu saṅkhāresu abhiratā maraṇasaṁvattanikesu saṅkhāresu abhiratā sokaparidevadukkhadomanassupāyāsasaṁvattanikesu saṅkhāresu abhiratā jātisaṁvattanikepi saṅkhāre abhisaṅkharonti, jarāsaṁvattanikepi saṅkhā
+   words=sokaparidevadukkhadomanassupāyāsasaṃvattanikesu, sokaparidevadukkhadomanassupāyāsasaṃvattanikepi | gram=сущ. в составе сложного слова (список soka-parideva-dukkha-domanassa-upāyāsa), оба вхожден | en=pain | ru=боли
+   -> en_term: 'pain' => 'pain; pain'  (Two dukkha words are listed in words; one label per word is required.)
+   -> ru_term: 'боли' => 'боли; боли'  (Two dukkha words are listed in words; one label per word is required.)
+
+## sn56.42:3.3 | Te jātisaṁvattanikesu saṅkhāresu anabhiratā, jarāsaṁvattanikesu saṅkhāresu anabhiratā, maraṇasaṁvattanikesu saṅkhāresu anabhiratā, sokaparidevadukkhadomanassupāyāsasaṁvattanikesu saṅkhāresu anabhiratā, jātisaṁvattanikepi saṅkhāre nābhisaṅkharonti, jarāsaṁvatta
+   words=sokaparidevadukkhadomanassupāyāsasaṃvattanikesu, sokaparidevadukkhadomanassupāyāsasaṃvattanikepi | gram=сущ. в составе сложного слова (список soka-parideva-dukkha-domanassa-upāyāsa), оба вхожден | en=pain | ru=боли
+   -> en_term: 'pain' => 'pain; pain'  (Two dukkha words are listed in words; one label per word is required.)
+   -> ru_term: 'боли' => 'боли; боли'  (Two dukkha words are listed in words; one label per word is required.)
+
+## sn56.43:3.4 | abhiratā …pe… abhisaṅkharonti …pe…
+   words=sokaparidevadukkhadomanassupāyāsasaṃvattanikesu, sokaparidevadukkhadomanassupāyāsasaṃvattanikepi | gram=сущ. в составе сложного слова (список soka-parideva-dukkha-domanassa-upāyāsa) | en=pain | ru=боли
+   -> en_term: 'pain' => 'pain; pain'  (Two dukkha words are listed in words; one label per word is required.)
+   -> ru_term: 'боли' => 'боли; боли'  (Two dukkha words are listed in words; one label per word is required.)
+
+## sn56.46:3.4 | abhiratā …pe… abhisaṅkharonti …pe…
+   words=sokaparidevadukkhadomanassupāyāsasaṃvattanikesu, sokaparidevadukkhadomanassupāyāsasaṃvattanikepi | gram=сущ. в составе сложного слова (список soka-parideva-dukkha-domanassa-upāyāsa) | en=pain | ru=боли
+   -> en_term: 'pain' => 'pain; pain'  (Two dukkha words are listed in words; one label per word is required.)
+   -> ru_term: 'боли' => 'боли; боли'  (Two dukkha words are listed in words; one label per word is required.)
+
+## pli-tv-bu-vb-pc68:1.15 | Aṭṭhikaṅkalūpamā kāmā vuttā bhagavatā bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo.
+   words=bahudukkhā | gram=прил. (бахуврихи, предикатив) им.п. мн.ч. м.р. к kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English).)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны').)
+
+## pli-tv-kd11:32.2.8 | Aṭṭhikaṅkalūpamā kāmā vuttā bhagavatā, bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo.
+   words=bahudukkhā | gram=прил. (бахуврихи, предикатив) им.п. мн.ч. м.р. к kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English).)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны').)
+
+## pli-tv-kd11:32.2.9 | Maṁsapesūpamā kāmā vuttā bhagavatā …pe…
+   words=bahudukkhā | gram=прил. (бахуврихи, предикатив) им.п. мн.ч. м.р. к kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English).)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны').)
+
+## pli-tv-kd11:32.2.10 | tiṇukkūpamā kāmā vuttā bhagavatā …pe…
+   words=bahudukkhā | gram=прил. (бахуврихи, предикатив) им.п. мн.ч. м.р. к kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English).)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны').)
+
+## pli-tv-kd11:32.2.11 | aṅgārakāsūpamā kāmā vuttā bhagavatā …
+   words=bahudukkhā | gram=прил. (бахуврихи, предикатив) им.п. мн.ч. м.р. к kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English).)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны').)
+
+## pli-tv-kd11:32.2.12 | supinakūpamā kāmā vuttā bhagavatā …
+   words=bahudukkhā | gram=прил. (бахуврихи, предикатив) им.п. мн.ч. м.р. к kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English).)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны').)
+
+## pli-tv-kd11:32.2.13 | yācitakūpamā kāmā vuttā bhagavatā …
+   words=bahudukkhā | gram=прил. (бахуврихи, предикатив) им.п. мн.ч. м.р. к kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English).)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны').)
+
+## pli-tv-kd11:32.2.14 | rukkhaphalūpamā kāmā vuttā bhagavatā …
+   words=bahudukkhā | gram=прил. (бахуврихи, предикатив) им.п. мн.ч. м.р. к kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English).)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны').)
+
+## pli-tv-kd11:32.2.15 | asisūnūpamā kāmā vuttā bhagavatā …
+   words=bahudukkhā | gram=прил. (бахуврихи, предикатив) им.п. мн.ч. м.р. к kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English).)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны').)
+
+## pli-tv-kd11:32.2.16 | sattisūlūpamā kāmā vuttā bhagavatā …
+   words=bahudukkhā | gram=прил. (бахуврихи, предикатив) им.п. мн.ч. м.р. к kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English).)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны').)
+
+## pli-tv-kd11:32.3.10 | Aṭṭhikaṅkalūpamā kāmā vuttā mayā, bahudukkhā bahupāyāsā, ādīnavo ettha bhiyyo.
+   words=bahudukkhā | gram=прил. (бахуврихи, предикатив) им.п. мн.ч. м.р. к kāmā | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English).)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны').)
+
+## pli-tv-kd11:32.3.11 | Maṁsapesūpamā kāmā vuttā mayā …pe…
+   words=bahudukkhā | gram=прил. (бахуврихи), им. п. мн. ч. м. р. (к kāmā) | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English).)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны').)
+
+## pli-tv-kd11:32.3.12 | tiṇukkūpamā kāmā vuttā mayā …
+   words=bahudukkhā | gram=прил. (бахуврихи), им. п. мн. ч. м. р. (к kāmā) | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English).)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны').)
+
+## pli-tv-kd11:32.3.13 | aṅgārakāsūpamā kāmā vuttā mayā …
+   words=bahudukkhā | gram=прил. (бахуврихи), им. п. мн. ч. м. р. (к kāmā) | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English).)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны').)
+
+## pli-tv-kd11:32.3.14 | supinakūpamā kāmā vuttā mayā …
+   words=bahudukkhā | gram=прил. (бахуврихи), им. п. мн. ч. м. р. (к kāmā) | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English).)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны').)
+
+## pli-tv-kd11:32.3.15 | yācitakūpamā kāmā vuttā mayā …
+   words=bahudukkhā | gram=прил. (бахуврихи), им. п. мн. ч. м. р. (к kāmā) | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English).)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны').)
+
+## pli-tv-kd11:32.3.16 | rukkhaphalūpamā kāmā vuttā mayā …
+   words=bahudukkhā | gram=прил. (бахуврихи), им. п. мн. ч. м. р. (к kāmā) | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English).)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны').)
+
+## pli-tv-kd11:32.3.17 | asisūnūpamā kāmā vuttā mayā …
+   words=bahudukkhā | gram=прил. (бахуврихи), им. п. мн. ч. м. р. (к kāmā) | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English).)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны').)
+
+## pli-tv-kd11:32.3.18 | sattisūlūpamā kāmā vuttā mayā …
+   words=bahudukkhā | gram=прил. (бахуврихи), им. п. мн. ч. м. р. (к kāmā) | en=liable to much pain and discomfort | ru=многоболезненны-дискомфортны
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English).)
+   -> ru_term: 'многоболезненны-дискомфортны' => 'многоболезненны'  (Per rules, bahudukkha in Russian is 'многоболезненный' (short pl. predicate 'многоболезненны').)
+
+## pli-tv-kd20:1.2.7 | Addasā kho āyasmā ānando mahāpajāpatiṁ gotamiṁ sūnehi pādehi rajokiṇṇena gattena dukkhiṁ dummanaṁ assumukhiṁ rudamānaṁ bahidvārakoṭṭhake ṭhitaṁ.
+   words=dukkhiṃ | gram=прил. (dukkhī), вин. п. ед. ч. ж. р., к mahāpajāpatiṃ gotamiṃ | en=experiencing pain | ru=испытывающую боль
+   -> en_term: 'experiencing pain' => 'uncomfortable'  (dukkhiṃ dummanaṃ is the mild grief/upset formula (per rules: dukkhī dummano -> 'uncomfortable and sad'), matching pli-tv-kd20:1.2.9 right below.)
+   -> ru_term: 'испытывающую боль' => 'испытывающую дискомфорт'  (dukkhiṃ dummanaṃ is the mild grief/upset formula, matching pli-tv-kd20:1.2.9 ('испытывающая дискомфорт').)
+
+## bv2:6.3 | ‘Dukkho punabbhavo nāma,
+   words=dukkho | gram=прил., им. п. ед. ч. м. р., предикат к punabbhavo | en=liable to pain | ru=болезненный
+   -> ru_term: 'болезненный' => 'болезненно'  (Predicate of punabbhavo ('перерождение') requires the short form, matching ja480:2.1.)
+
+## ja207:2.1 | Navena sukhadukkhena,
+   words=sukhadukkhena | gram=сущ. в двандве (sukha-dukkha), тв. п. ед. ч. ср. р. | en=pain | ru=болью
+   -> en_term: 'pain' => 'pleasure and pain'  (words is the dvandva compound sukhadukkhena; per rules, sukha next to dukkha in a compound must be included.)
+   -> ru_term: 'болью' => 'удовольствием и болью'  (words is the dvandva compound sukhadukkhena; sukha next to dukkha in a compound must be included.)
+
+## ja423:5.1 | “Dakkhaṁ gahapatī sādhu,
+   words=dukkhaṃ | gram=прил. (предикатив к gahapataṃ), им. ед. ср.р. | en=liable to pain | ru=болезненно
+   -> not_dukkha: False => True  (MS/MY/MSO/TH read dakkhaṃ ('diligent/skillful is good'); BJT/PTS dukkhaṃ is a scribal corruption of dakkha, which is not dukkha.)
+   -> en_term: 'liable to pain' => ''  (Word is dakkha (not dukkha), so en_term should be empty.)
+   -> ru_term: 'болезненно' => ''  (Word is dakkha (not dukkha), so ru_term should be empty.)
+
+## ja431:8.2 | Bahudukkhe mahāvise;
+   words=bahudukkhe | gram=прил. (бахуврихи, к kāme), вин. мн. м.р. | en=liable to much pain and discomfort | ru=многоболезненные-дискомфортные
+   -> en_term: 'liable to much pain and discomfort' => 'liable to much pain'  (Per rules, bahudukkha is 'liable to much pain' (do not combine 'pain and discomfort' in English).)
+   -> ru_term: 'многоболезненные-дискомфортные' => 'многоболезненные'  (Per rules, bahudukkha in Russian is 'многоболезненный' (acc. pl. 'многоболезненные').)
+
+## ja465:8.4 | Taṁ dukkhaṁ maraṇaṁ siyā.
+   words=dukkhaṃ | gram=adj., nom. sg. n. (maraṇaṃ) | en=painful | ru=болезненная
+   -> ru_term: 'болезненная' => 'болезненна'  (Predicate of maraṇaṃ ('смерть') requires the short form, not the long form 'болезненная'.)
+
+## ja477:2.3 | Dukkho vāso araññasmiṁ,
+   words=dukkho | gram=adj., nom. sg. m., predicate (vāso) | en=uncomfortable | ru=дискомфортно
+   -> ru_term: 'дискомфортное' => 'дискомфортно'  (Predicate of vāso ('пребывание') requires the short form, not the long form 'дискомфортное'.)
+
+## ja521:14.4 | amittānaṁ dukhāya ca”.
+   words=dukhāya | gram=noun, dat. sg. n. | en=pain | ru=боли-дискомфорта
+   -> ru_term: 'боли-дискомфорта' => 'боли-дискомфорту'  (dukhāya is dative singular, requiring Russian dative 'боли-дискомфорту', not genitive 'боли-дискомфорта'.)
+
+## ja528:22.2 | sukhadukkhaṁ nigacchati;
+   words=sukhadukkhaṃ | gram=существительное во второй части сложного слова двандва, вин. п. ед. ч. ср. р. | en=pain | ru=боль
+   -> en_term: 'pain' => 'pleasure and pain'  (words is the dvandva compound sukhadukkhaṃ; per rules, sukha next to dukkha in a compound must be included.)
+   -> ru_term: 'боль' => 'удовольствие и боль'  (words is the dvandva compound sukhadukkhaṃ; sukha next to dukkha in a compound must be included.)
+
+## ja546:266.3 | Dukkhūpanītopi tayā samecca,
+   words=dukkhūpanītopi | gram=татпуруша (сущ. dukkha + upanīta), им. п. ед. ч. м. р., к poso | en=pain | ru=боль
+   -> ru_term: 'боль' => 'боли'  (In the tatpuruṣa compound dukkhūpanīto ('приведённый к боли'), dukkha requires Russian dative 'боли' (matching ja483:5.1, ja483:8.3, ja539:18.1), not )
+
+## ja546:290.3 | Dukkhūpanītopi tayā samecca,
+   words=dukkhūpanītopi | gram=татпуруша (сущ. dukkha + upanīta), им. п. ед. ч. м. р., к poso | en=pain | ru=боль
+   -> ru_term: 'боль' => 'боли'  (In the tatpuruṣa compound dukkhūpanīto ('приведённый к боли'), dukkha requires Russian dative 'боли' (matching ja483:5.1, ja483:8.3, ja539:18.1), not )
+
+## pv36:10.2 | Dukkhūpanīto vijaheyya pāṇaṁ;
+   words=dukkhūpanīto | gram=noun in tatpuruṣa compound (dukkha-upanīto), nom. sg. m. | en=pain | ru=боль
+   -> ru_term: 'боль' => 'боли'  (In the tatpuruṣa compound dukkhūpanīto ('приведённый к боли'), dukkha requires Russian dative 'боли', not nominative 'боль'.)
+
+## pv38:34.1 | Mitāni sukhadukkhāni,
+   words=sukhadukkhāni | gram=noun in dvandva compound, nom. pl. n. | en=pleasure and pain | ru=удовольствия и боли
+   -> en_term: 'pleasure and pain' => 'pleasures and pains'  (sukhadukkhāni is neuter plural, requiring EN plural 'pleasures and pains' (matching RU 'удовольствия и боли').)
+
+## tha-ap393:31.1 | ‘Tava dukkhaṁ mama dukkhaṁ,
+   words=dukkhaṃ, dukkhaṃ | gram=noun, nom. sg. n. (x2) | en=pain | ru=боль-дискомфорт
+   -> en_term: 'pain' => 'pain, pain'  (Two dukkha words are listed in words; one label per word is required.)
+   -> ru_term: 'боль-дискомфорт' => 'боль-дискомфорт, боль-дискомфорт'  (Two dukkha words are listed in words; one label per word is required.)
+
+## tha-ap394:54.1 | Klesabyādhibahudukkha,
+   words=bahudukkhā | gram=adj. (bahuvrīhi), nom./acc. pl. | en=liable to much pain | ru=многоболезненные
+   -> en_term: 'liable to much pain' => 'much pain'  (Klesabyādhibahudukkha-sabbatamavinodano is a split tatpuruṣa noun compound (matching tha-ap394:53.4 and 54.2), not a bahuvrīhi adjective.)
+   -> ru_term: 'многоболезненные' => 'многой боли'  (Klesabyādhibahudukkha-sabbatamavinodano is a split tatpuruṣa noun compound (matching tha-ap394:53.4 and 54.2), not a bahuvrīhi adjective.)
+
+## vv40:5.2 | Aparaddhaṁ dukkhitañca me bhante;
+   words=dukkhitañca | gram=adj./pp. nom. sg. n. (dukkhitaṃ) | en=experiencing pain | ru=испытывающее боль
+   -> not_dukkha: False => True  (BJT and PTS read aparaddhaṃ dukkatañca ('transgressed and done wrong'); MS/TH dukkhitañca is a variant/misprint for dukkata, not dukkha.)
+   -> en_term: 'experiencing pain' => ''  (Word is a variant/misprint for dukkata (not dukkha), so en_term should be empty.)
+   -> ru_term: 'испытывающее боль' => ''  (Word is a variant/misprint for dukkata (not dukkha), so ru_term should be empty.)
+
+## mn146:19-20.3 | “Yaṁ panāniccaṁ dukkhaṁ vā taṁ sukhaṁ vā”ti?
+   words=dukkhaṃ | gram=прил., им. п., ед. ч., ср. р., предикат (к taṃ) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful'  (Catechism pair dukkhaṃ vā taṃ sukhaṃ vā requires EN 'painful' (painful or pleasant), not 'liable to pain'.)
+
+## mn146:19-20.4 | “Dukkhaṁ, bhante”.
+   words=dukkhaṃ | gram=прил., им. п., ед. ч., ср. р., предикат | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful'  (Catechism answer Dukkhaṃ, bhante requires EN 'painful', not 'liable to pain'.)
+
+## mn146:19-20.18 | “Yaṁ panāniccaṁ dukkhaṁ vā taṁ sukhaṁ vā”ti?
+   words=dukkhaṃ | gram=прил., им. п., ед. ч., ср. р., предикат (к taṃ) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful'  (Catechism pair dukkhaṃ vā taṃ sukhaṃ vā requires EN 'painful' (painful or pleasant), not 'liable to pain'.)
+
+## mn146:19-20.19 | “Dukkhaṁ, bhante”.
+   words=dukkhaṃ | gram=прил., им. п., ед. ч., ср. р., предикат | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful'  (Catechism answer Dukkhaṃ, bhante requires EN 'painful', not 'liable to pain'.)
+
+## mn146:21.2 | “Aniccaṁ, bhante …pe…
+   words=dukkhaṃ, dukkhaṃ, dukkhaṃ | gram=прил., им. п., ед. ч., ср. р., предикат (3 раза) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful, painful, liable to pain'  (Three dukkha words are listed in words (the 3x catechism: painful, painful, liable to pain); one label per word is required.)
+   -> ru_term: 'болезненно' => 'болезненно, болезненно, болезненно'  (Three dukkha words are listed in words; one label per word is required.)
+
+## mn146:21.13 | “Yaṁ panāniccaṁ dukkhaṁ vā taṁ sukhaṁ vā”ti?
+   words=dukkhaṃ | gram=прил., им. п., ед. ч., ср. р., предикат (к taṃ) | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful'  (Catechism pair dukkhaṁ vā taṁ sukhaṁ vā takes 'painful' (painful or pleasant), not 'liable to pain'.)
+
+## mn146:21.14 | “Dukkhaṁ, bhante”.
+   words=dukkhaṃ | gram=прил., им. п., ед. ч., ср. р., предикат | en=liable to pain | ru=болезненно
+   -> en_term: 'liable to pain' => 'painful'  (Answer to catechism pair dukkhaṁ vā taṁ sukhaṁ vā takes 'painful', not 'liable to pain'.)

@@ -1,0 +1,2 @@
+{"id": "dhammagift/dukkha-review", "title": "dukkha review", "code_file": "review.py", "language": "python", "kernel_type": "script",
+ "is_private": true, "enable_gpu": true, "enable_internet": true, "dataset_sources": ["dhammagift/dukkha-review-lines"], "machine_shape": "NvidiaTeslaT4"}

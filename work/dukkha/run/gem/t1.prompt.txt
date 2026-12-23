@@ -1,0 +1,99 @@
+# English substitution for dukkha (owner's decisions 2026-12-09, from HANDOFF.md)
+
+Input: a JSON list of lines; each has `id`, `pali` (with `pali_prev` / `pali_next` for context), `ru_dg` (the
+Dhamma.Gift Russian translation of the line, may be empty) and `en` (Sujato for the suttas, Brahmali for the Vinaya,
+CC0).
+
+The base is the translator's English as it stands. Change ONLY the word(s) by which the translator rendered dukkha
+(suffering / suffer / stress / unsatisfactory / ill / miserable / unhappy / hard …). Everything else stays as the
+translator has it: samudaya "origin", nirodha "cessation" and so on ("the origin of suffering" → "the origin of pain").
+Around a changed word fix only what would otherwise be ungrammatical (article, number, verb).
+
+Find which English word renders dukkha by aligning with the Pali. Words that render OTHER Pali terms stay untouched,
+even if they look similar: in "sorrow, lamentation, pain, sadness, and distress" sorrow = soka, distress = upāyāsa,
+sadness = domanassa; only "pain" is dukkha there (and it is already right).
+
+## Matrix (only for the word dukkha)
+- noun: pain (strong, bodily) / discomfort (mild: desires, emotions, everyday life);
+- adjective: predicate of a thing "liable to pain"; attribute "painful" / "uncomfortable" (see below);
+- adverb (dukkhaṁ seti, viharati): uncomfortably; painfully only where idiomatic;
+- dukkhī / dukkhita: "in pain" / "experiencing pain" / "experiencing discomfort", by context; the word must keep
+  "pain" or "discomfort": never "ill", "sick" or "suffering" for dukkha, also not in the illness formula ("sick,
+  suffering, gravely ill" → "sick, in pain, gravely ill"; where "in pain" does not fit, "painfully ill") (owner
+  2026-12-09: «ill – это не дукха»);
+- "suffering" is left nowhere.
+
+Register: keep "pain" for the body (wounds, illness, blows, feeling: dukkhā vedanā "painful feeling"), for the
+definition lists (soka-parideva-dukkha-domanassa-upāyāsā), the first-truth list (jāti … dukkhā) and the fixed
+formulas (dukkha ariyasacca, dukkhasamudaya, dukkhanirodha, dukkhakkhandha "mass of pain", dukkhassa anta "end of
+pain", sabbadukkha "all pain", sukha/dukkha "pleasure and pain"). Results of deeds, which can lead as far as hell, and the formula ahitāya dukkhāya ("for the harm and pain of many") keep "pain" (owner 2026-12-09: a being fallen into hell is not "discomfort"). Lower to "discomfort" / "uncomfortable" only for the clearly mild: desire,
+longing, worry, social life, kāmā bahudukkhā "sensual pleasures are liable to much pain and discomfort" (RU «многоболезненны-дискомфортны», owner 2026-12-09). The Russian `ru_dg` shows the register the project chose
+(«боль» and «боль-дискомфорт» → pain, «дискомфорт» → discomfort):
+follow it unless it is clearly wrong.
+
+## Follow the Pali grammar, not the translator's (owner 2026-12-09)
+The replacement takes the part of speech dukkha has in the Pali, not the translator's:
+- Pali noun → "pain" / "discomfort";
+- Pali adjective as a predicate of a thing (jātipi dukkhā, jarāpi dukkhā, byādhipi dukkho, pañcupādānakkhandhā dukkhā,
+  rūpaṁ dukkhaṁ, yad aniccaṁ taṁ dukkhaṁ, loko anicco dukkho) → "liable to pain", even where the translator has a noun
+  ("Rebirth is suffering" → "Rebirth is liable to pain") or "painful" ("what's impermanent is painful" → "is liable to
+  pain"). NOT "subject to" (that is -dhamma, "subject to aging"). Reason (owner 2026-12-09): "painful feeling",
+  "a painful image" name what can hurt, but "the eye is painful" says in English that it hurts now; "liable to pain" keeps
+  the potential;
+- substantivized adjective (dukkhaṁ so abhinandati "takes pleasure in what’s liable to pain", yaṁ dukkhaṁ
+  "what’s liable to pain", taṁ dukkhasmiṁ "within what’s liable to pain"): RU «в болезненном»; not the noun "pain"
+  (owner's table, doc 07: SN 35.19, 35.20, 14.35, MN 136:6.3);
+- Pali adjective as an attribute (dukkhā vedanā "painful feeling") → "painful" / "uncomfortable";
+- impersonal or clausal predicate ("it is painful to …", "how painful for us": dukkhañhetaṁ yaṁ …, aho vata no dukkhaṁ)
+  is not a property of a thing: "painful" stays as it is, no change, fits = true;
+- adverb → "uncomfortably"; dukkhī / dukkhita → "in pain" / "experiencing pain / discomfort", never "ill".
+- dukkha in a compound: follow the compound. In a tatpuruṣa it is the noun (dukkhakkhandha "mass of pain", dukkhanirodha,
+  sabbadukkha "all pain"). In a bahuvrīhi that describes a thing it is adjectival: bahudukkha "full of potential for
+  pain" (owner 2026-12-09: «многоболезненно, много возможностей для проявления боли»), so "This body has much suffering
+  and many drawbacks" (bahudukkho kāyo bahuādīnavo) → "This body is liable to much pain and has many drawbacks"
+  (keep the rest); dukkhavipāka "with a painful result", dukkhudraya "with a painful outcome". Keep the translator's
+  construction as far as grammar allows; change only the word.
+- number and case come from the Pali: dukkhassa (sg.) is "pain", not "pains", even where the translator has a plural;
+- where the Suttas analyse dukkha as a whole (AN 6.63 dukkhassa nidāna / vemattatā / vipāka), "pain and discomfort".
+The smallest grammatical change that gives the Pali's part of speech is allowed; nothing else.
+
+If the line's dukkha has no English counterpart (abbreviated, merged into a neighbouring segment, or rendered with an
+unrelated word), leave `en_swap` equal to `en` and say so in `flag`. If unsure, flag it, do not guess.
+Never "suffering", "stress", "unsatisfactory". No long dash «—» added by you (keep the translator's punctuation).
+
+## sukha in the same line (owner 2026-12-10)
+dukkha's pair sukha is swapped the same way, only where the Pali has sukha (align: Sujato also uses "happiness" for
+somanassa and "bliss"/"rapture" for pīti; those stay): "happiness" / "happy" / "bliss" for sukha → "pleasure" /
+"pleasant" (bodily, the defined term, SN 48.36), "comfort" / "comfortable" / "comfortably" for the mild and everyday
+(sukhaṁ viharati "lives comfortably", sukhaṁ seti). Already "pleasure" / "pleasant": no change. Give the sukha words in
+`en_words` too, prefixed "sukha:". sukhī (a person): "someone experiencing pleasure" ("feeling" is kept for vedanā; owner 2026-12-10), or "in comfort" for the mild; never "happy", "at ease"
+(mental, owner 2026-12-10), never "a comfortable person" (odd English).
+
+appadukkhavihārī: "living with little discomfort" (not "takes it easy"); sukhavihārī: "living in comfort" (owner 2026-12-10).
+
+## Natural English (owner 2026-12-10)
+The result must read as natural English, not a word-for-word swap: choose the idiomatic form of pain / painful /
+liable to pain / comfort / pleasure that keeps the bodily sense, and recast minimally where a literal swap is odd.
+
+## Other editions
+`variants` gives this line in the other editions where they differ from the main Pali (`pali`, edition `pali_source`),
+`dukkha_in` the editions that have dukkha in this line, `dukkha_counts` how many times each has it.
+`dukkha_not_in_main` true: the main Pali has no dukkha here, another edition has it. A translator may have followed
+another edition: align the translation with the edition it follows and say which in the note (e.g. "per BJT").
+
+## Output
+A JSON list, same order, one object per input line:
+{"id": ..., "en_words": "the translator's word(s) that render dukkha, comma-separated ('' if none)",
+ "en_swap": "the full English line after the swap", "register": "pain" | "discomfort" | "mixed",
+ "flag": "" or a short note}
+
+
+# Task (this run: dukkha ONLY)
+Each item: `id`, `en` (the translator's English, already partly edited: phrases with "pain" / "liable to pain" are done,
+leave them), `pali` (the Pali of the segment and of any segments merged into it). Replace every remaining English word
+that renders dukkha (suffering, suffer, …) by the rules above. Do NOT touch sukha (happiness, happy, bliss stay as they
+are in this run) and do not touch any other word. Do not use any tools. Reply with ONLY a JSON array, same order, one
+object per item: {"id", "en_words": the replaced word(s), "en_swap": the full line after the change,
+"grammar": short note: the Pali form and its part of speech, "fits": true/false, "flag": "" or a short note}.
+
+[{"id": "sn35.108:6.1", "en": "“Suffering, sir.” ", "pali": "“Dukkhaṁ, bhante”. "}, {"id": "sn56.51:1.6", "en": "“In the same way, for an individual with comprehension, a noble disciple accomplished in view, the suffering that’s over and done with is more, what’s left is tiny. ", "pali": "“Evameva kho, bhikkhave, ariyasāvakassa diṭṭhisampannassa puggalassa abhisametāvino etadeva bahutaraṁ dukkhaṁ yadidaṁ parikkhīṇaṁ pariyādinnaṁ; appamattakaṁ avasiṭṭhaṁ. "}, {"id": "sn35.150:4.1", "en": "“Suffering, sir.” ", "pali": "“Dukkhaṁ, bhante”. "}, {"id": "sn35.106:2.20", "en": "This is the disappearance of suffering.” ", "pali": "Ayaṁ kho, bhikkhave, dukkhassa atthaṅgamo”ti.  | Tatiyaṁ. "}, {"id": "sn35.94:1.7", "en": "These six fields of contact bring suffering when they’re untamed, unguarded, unprotected, and unrestrained. ", "pali": "Ime kho, bhikkhave, cha phassāyatanā adantā aguttā arakkhitā asaṁvutā dukkhādhivāhā honti”. "}, {"id": "snp3.4:25.3", "en": "he has fully understood suffering <j>with its field and ground: ", "pali": "Dukkhaṁ pariññāya sakhettavatthuṁ, "}, {"id": "snp3.12:34.1", "en": "“All the suffering that originates ", "pali": "“Yaṁ kiñci dukkhaṁ sambhoti, "}, {"id": "sn35.95:25.5", "en": "Eroding suffering like this, ", "pali": "Evaṁ apacinato dukkhaṁ, "}, {"id": "sn35.180-182:1.1", "en": "“Mendicants, you should give up desire … greed … desire and greed for what is suffering. ", "pali": "“Yaṁ, bhikkhave, dukkhaṁ, tatra vo chando pahātabbo, rāgo pahātabbo, chandarāgo pahātabbo. "}, {"id": "snp3.12:41.3", "en": "‘All the suffering that originates is caused by perturbation’: this is one contemplation. ", "pali": "Yaṁ kiñci dukkhaṁ sambhoti sabbaṁ iñjitapaccayāti, ayamekānupassanā. "}, {"id": "an6.45:5.2", "en": "Isn’t being prosecuted suffering in the world for a person who enjoys sensual pleasures?” ", "pali": "anucariyāpi, bhikkhave, dukkhā lokasmiṁ kāmabhogino”ti? "}, {"id": "sn3.23:1.4", "en": "“Great king, three things arise in the world for its harm, suffering, and discomfort. ", "pali": "“Tayo kho, mahārāja, lokassa dhammā uppajjamānā uppajjanti ahitāya dukkhāya aphāsuvihārāya. "}, {"id": "mn36:17.11", "en": "“In the same way, there are ascetics and brahmins who don’t live withdrawn in body and mind from sensual pleasures. They haven’t internally given up or stilled desire, affection, infatuation, thirst, and passion for sensual pleasures. Regardless of whether or not they suffer painful, sharp, severe, acute feelings due to exertion, they are incapable of knowledge and vision, of supreme awakening. ", "pali": "“Evameva kho, aggivessana, ye hi keci samaṇā vā brāhmaṇā vā kāyena ceva cittena ca kāmehi avūpakaṭṭhā viharanti, yo ca nesaṁ kāmesu kāmacchando kāmasneho kāmamucchā kāmapipāsā kāmapariḷāho, so ca ajjhattaṁ na suppahīno hoti, na suppaṭippassaddho, opakkamikā cepi te bhonto samaṇabrāhmaṇā dukkhā tibbā kharā kaṭukā vedanā vedayanti, abhabbāva te ñāṇāya dassanāya anuttarāya sambodhāya.  | No cepi te bhonto samaṇabrāhmaṇā opakkamikā dukkhā tibbā kharā kaṭukā vedanā vedayanti, abhabbāva te ñāṇāya dassanāya anuttarāya sambodhāya. "}, {"id": "dn22:18.47", "en": "This is what is meant by ‘not getting what you wish for is suffering’. ", "pali": "idampi yampicchaṁ na labhati tampi dukkhaṁ. "}, {"id": "an6.23:5.4", "en": "and risen above all suffering.” ", "pali": "sabbadukkhaṁ upaccagun”ti.  | Tatiyaṁ. "}, {"id": "sn45.5:4.4", "en": "This is the path and the practice for completely understanding suffering. ", "pali": "Ayaṁ, bhikkhave, maggo, ayaṁ paṭipadā etassa dukkhassa pariññāyāti. "}, {"id": "an10.18:12.2", "en": "Living without a protector is suffering. ", "pali": "Dukkhaṁ, bhikkhave, anātho viharati. "}, {"id": "sn22.150:1.13", "en": "“Suffering, sir.” ", "pali": "“Dukkhaṁ, bhante”. "}, {"id": "sn35.108:13.1", "en": "“Suffering, sir.” ", "pali": "“Dukkhaṁ, bhante”. "}, {"id": "dhp210:3", "en": "For not seeing the liked is suffering, ", "pali": "Piyānaṁ adassanaṁ dukkhaṁ, "}, {"id": "pli-tv-kd1:6.19.3", "en": "In brief, the five aspects of existence affected by grasping are suffering. ", "pali": "Saṅkhittena, pañcupādānakkhandhā dukkhā. "}, {"id": "sn4.21:4.1", "en": "“When a personage has seen where suffering comes from ", "pali": "“Yo dukkhamaddakkhi yatonidānaṁ, "}, {"id": "an3.65:45.2", "en": "and since I’m not doing anything bad, how can suffering touch me?’ This is the third consolation they’ve won. ", "pali": "Akarontaṁ kho pana maṁ pāpakammaṁ kuto dukkhaṁ phusissatī’ti, ayamassa tatiyo assāso adhigato hoti. "}, {"id": "an3.137:3.2", "en": "In the same way that futile man the bamboo-staffed ascetic is a trap for humans, it seems to me. He has come into the world for the harm, suffering, calamity, and disaster of many beings.” ", "pali": "evamevaṁ kho, bhikkhave, makkhali moghapuriso manussakhippaṁ maññe loke uppanno bahūnaṁ sattānaṁ ahitāya dukkhāya anayāya byasanāyā”ti.  | Pañcamaṁ. "}, {"id": "an10.144:1.3", "en": "And what principle results in suffering? ", "pali": "katamo ca, bhikkhave, dukkhavipāko dhammo? "}]

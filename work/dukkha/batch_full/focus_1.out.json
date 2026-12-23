@@ -1,0 +1,802 @@
+[
+ {
+  "id": "dhp354:4",
+  "en_words": "suffering",
+  "en_swap": "the ending of craving surmounts all pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "iti7:2.2",
+  "en_words": "suffering",
+  "en_swap": "By directly knowing and completely understanding the all, having dispassion for it and giving it up, you can end pain.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "iti8:2.2",
+  "en_words": "suffering",
+  "en_swap": "By directly knowing and completely understanding conceit, having dispassion for it and giving it up, you can end pain.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "iti18:2.1",
+  "en_words": "suffering",
+  "en_swap": "“One thing, mendicants, arises in the world for the detriment and unhappiness of the people, against the people, for the harm, detriment, and pain of gods and humans.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "iti28:2.1",
+  "en_words": "unhappily",
+  "en_swap": "“Mendicants, when a mendicant has two qualities they live uncomfortably in this very life—with distress, anguish, and fever—",
+  "register": "discomfort",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "iti36:4.5",
+  "en_words": "",
+  "en_swap": "doing the Teacher’s bidding,",
+  "register": "",
+  "fits": null,
+  "flag": "no English word for this dukkha"
+ },
+ {
+  "id": "iti41:2.2",
+  "en_words": "unhappily",
+  "en_swap": "They live uncomfortably in this very life—with distress, anguish, and fever—",
+  "register": "discomfort",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "iti44:3.3",
+  "en_words": "pain",
+  "en_swap": "Their five sense faculties still remain. So long as their senses have not gone they continue to experience the agreeable and disagreeable, to feel pleasure and pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "iti52:2.3",
+  "en_words": "painful, neutral",
+  "en_swap": "Pleasant, painful, and neither painful nor pleasant feeling.",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "iti53:2.4",
+  "en_words": "suffering",
+  "en_swap": "Pleasant feeling should be seen as liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "iti91:2.5",
+  "en_words": "suffering, suffering",
+  "en_swap": "Rather, because they think: ‘I’m swamped by rebirth, old age, and death; by sorrow, lamentation, pain, sadness, and distress. I’m swamped by pain, mired in pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "iti97:9.1",
+  "en_words": "",
+  "en_swap": "Who understands for themselves",
+  "register": "",
+  "fits": null,
+  "flag": "no English word for this dukkha"
+ },
+ {
+  "id": "iti103:6.3",
+  "en_words": "suffering",
+  "en_swap": "and where all pain",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "iti109:12.1",
+  "en_words": "pain",
+  "en_swap": "“In pain they’d give up sensual pleasures,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "mn4:22-26.5",
+  "en_words": "pain, pain, pain",
+  "en_swap": "With the giving up of pleasure and pain, and the disappearance of former happiness and sadness, I entered and remained in the fourth absorption, without pleasure or pain, with pure equanimity and mindfulness.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "mn9:15.2",
+  "en_words": "suffering",
+  "en_swap": "Rebirth is liable to pain; old age is liable to pain; death is liable to pain; sorrow, lamentation, pain, sadness, and distress are liable to pain; being coupled with the disliked is liable to pain; separation from the liked is liable to pain; not getting what you wish for is liable to pain. In brief, the five grasping aggregates are liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "mn10:45.3",
+  "en_words": "",
+  "en_swap": "Or mindfulness is established that principles exist, to the extent necessary for knowledge and mindfulness. They meditate independent, not grasping at anything in the world.",
+  "register": "",
+  "fits": null,
+  "flag": "no English word for this dukkha"
+ },
+ {
+  "id": "mn13:33-35.3",
+  "en_words": "",
+  "en_swap": "fourth absorption. At that time a mendicant doesn’t intend to hurt themselves, hurt others, or hurt both;",
+  "register": "",
+  "fits": null,
+  "flag": "no English word for this dukkha"
+ },
+ {
+  "id": "mn20:4.7",
+  "en_words": "",
+  "en_swap": "In the same way, a mendicant … should examine the drawbacks of those thoughts …",
+  "register": "",
+  "fits": null,
+  "flag": "no English word for this dukkha"
+ },
+ {
+  "id": "mn29:3.12",
+  "en_words": "suffering",
+  "en_swap": "And so they become indulgent and fall into negligence regarding their accomplishment in ethics. And being negligent they live uncomfortably.",
+  "register": "discomfort",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "mn35:20.7",
+  "en_words": "suffering",
+  "en_swap": "“But if it’s impermanent, is it liable to pain or happiness?”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "mn37:15.10",
+  "en_words": "",
+  "en_swap": "“I do, Moggallāna.” And the Buddha retold all that happened when Sakka came to visit him, adding:",
+  "register": "",
+  "fits": null,
+  "flag": "no English word for this dukkha"
+ },
+ {
+  "id": "mn39:25.2",
+  "en_words": "",
+  "en_swap": "They have bathed off the bad, unskillful qualities.",
+  "register": "",
+  "fits": null,
+  "flag": "no English word for this dukkha"
+ },
+ {
+  "id": "mn44:23.1",
+  "en_words": "",
+  "en_swap": "“What are these three feelings?”",
+  "register": "",
+  "fits": null,
+  "flag": "no English word for this dukkha"
+ },
+ {
+  "id": "mn44:23.7",
+  "en_words": "neutral",
+  "en_swap": "This is neither painful nor pleasant feeling.”",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "mn46:16.9",
+  "en_words": "pain, pain",
+  "en_swap": "It’s when someone in pain and sadness doesn’t kill living creatures, steal, or commit sexual misconduct. They don’t use speech that’s false, backbiting, harsh, or nonsensical. And they’re contented, kind-hearted, with right view. Because of these things they experience pain and sadness.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "mn59:2.4",
+  "en_words": "",
+  "en_swap": "he’s spoken of three.”",
+  "register": "",
+  "fits": null,
+  "flag": "no English word for this dukkha"
+ },
+ {
+  "id": "mn61:9.3",
+  "en_words": "suffering",
+  "en_swap": "Is it unskillful, with a painful outcome and result?’",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast"
+ },
+ {
+  "id": "mn70:10.8",
+  "en_words": "neutral",
+  "en_swap": "‘When someone feels that kind of neither painful nor pleasant feeling, unskillful qualities decline and skillful qualities grow.’",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "mn74:12.1",
+  "en_words": "painful, neutral",
+  "en_swap": "Seeing this, a learned noble disciple grows disillusioned with pleasant, painful, and neither painful nor pleasant feelings.",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "mn76:13.7",
+  "en_words": "pain",
+  "en_swap": "All sentient beings, all living creatures, all beings, all souls lack control, power, and energy. Molded by destiny, circumstance, and nature, they experience pleasure and pain in the six classes of rebirth.’",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "mn88:10.8",
+  "en_words": "suffering",
+  "en_swap": "“Behavior that has a painful result.”",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast"
+ },
+ {
+  "id": "mn101:22.5",
+  "en_words": "pain",
+  "en_swap": "If sentient beings experience pleasure and pain because of God Almighty’s creation,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "mn102:16.16",
+  "en_words": "suffering",
+  "en_swap": "or experience neither happiness nor pain. It’s simply not possible for them to have personal knowledge of this that is pure and bright, apart from faith, endorsement, oral transmission, reasoned train of thought, or acceptance of a view after deliberation.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "mn109:12.7",
+  "en_words": "suffering",
+  "en_swap": "That form is impermanent, liable to pain, and perishable: this is its drawback.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "mn137:15.2",
+  "en_words": "suffering",
+  "en_swap": "When you’ve understood the impermanence of sights—their perishing, fading away, and cessation—equanimity arises as you truly understand through right understanding that both formerly and now all those sights are impermanent, liable to pain, and perishable.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "mn138:15.1",
+  "en_words": "pain, pain",
+  "en_swap": "Furthermore, with the giving up of pleasure and pain and the disappearance of former happiness and sadness, a mendicant enters and remains in the fourth absorption, without pleasure or pain, with pure equanimity and mindfulness.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "mn140:24.3",
+  "en_words": "neutral",
+  "en_swap": "If they feel a neither painful nor pleasant feeling, they feel it detached.",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "mn141:10.2",
+  "en_words": "suffering",
+  "en_swap": "Rebirth is liable to pain; old age is liable to pain; death is liable to pain; sorrow, lamentation, pain, sadness, and distress are liable to pain; not getting what you wish for is liable to pain. In brief, the five grasping aggregates are liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "mn149:9.1",
+  "en_words": "painful, neutral",
+  "en_swap": "When you do truly know and see the eye, sights, eye consciousness, eye contact, and what is felt as pleasant, painful, or neither painful nor pleasant that arises dependent on eye contact, you’re not aroused by these things.",
+  "register": "pain",
+  "fits": true,
+  "flag": "neutral→"
+ },
+ {
+  "id": "pli-tv-bi-vb-pc34:1.11.1",
+  "en_words": "suffering",
+  "en_swap": "‘If a nun neither nurses a disciple in pain, nor makes any effort to have someone else nurse her, she commits an offense entailing confession.’”",
+  "register": "pain",
+  "fits": true,
+  "flag": "recast"
+ },
+ {
+  "id": "pli-tv-bu-vb-pc68:1.44",
+  "en_words": "suffering",
+  "en_swap": "similar to a snake’s head; they are liable to much pain and discomfort, and the trouble with them is huge, and so their drawbacks are greater.",
+  "register": "mixed",
+  "fits": true,
+  "flag": "recast"
+ },
+ {
+  "id": "pli-tv-bu-vb-ss5:1.3.18",
+  "en_words": "",
+  "en_swap": "A second time the girl sent the same message to her mother.",
+  "register": "",
+  "fits": null,
+  "flag": "no English word for this dukkha"
+ },
+ {
+  "id": "pli-tv-kd1:6.42.3",
+  "en_words": "suffering",
+  "en_swap": "“Is what is impermanent liable to pain or happiness?”—",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "pli-tv-kd1:15.3.2",
+  "en_words": "",
+  "en_swap": "When the dragon saw that the Buddha had entered, he was displeased and emitted smoke.",
+  "register": "",
+  "fits": null,
+  "flag": "no English word for dukkhī (only dummano 'displeased')"
+ },
+ {
+  "id": "pli-tv-kd11:32.2.7",
+  "en_words": "suffering",
+  "en_swap": "The Buddha has said that the enjoyment provided by worldly pleasures is small, whereas they are liable to much pain and discomfort, and the trouble with them is huge, and so their drawbacks are greater.",
+  "register": "mixed",
+  "fits": true,
+  "flag": "recast"
+ },
+ {
+  "id": "sn1.31:15.4",
+  "en_words": "suffering",
+  "en_swap": "you’re released from all pain.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn1.38:5.3",
+  "en_words": "painful",
+  "en_swap": "And as a boss bull, he endures painful physical feelings … unbothered.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn3.2:2.5",
+  "en_words": "",
+  "en_swap": "and delusion.",
+  "register": "",
+  "fits": null,
+  "flag": "no English word for this dukkha"
+ },
+ {
+  "id": "sn3.15:8.4",
+  "en_words": "suffering",
+  "en_swap": "they fall into pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn3.18:6.1",
+  "en_words": "pain",
+  "en_swap": "For, by relying on me as a good friend, sentient beings who are liable to rebirth, old age, and death, to sorrow, lamentation, pain, sadness, and distress are freed from all these things.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn4.6:7.1",
+  "en_words": "miserable",
+  "en_swap": "Then Māra the Wicked, thinking, “The Buddha knows me! The Holy One knows me!” in pain and sad, vanished right there.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn4.7:4.1",
+  "en_words": "",
+  "en_swap": "Then Māra … vanished right there.",
+  "register": "",
+  "fits": null,
+  "flag": "no English word for this dukkha; dukkha only in BJT (dukkha_not_in_main)"
+ },
+ {
+  "id": "sn4.11:4.1",
+  "en_words": "miserable",
+  "en_swap": "Then Māra the Wicked, thinking, “The Buddha knows me! The Holy One knows me!” in pain and sad, vanished right there.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn4.13:6.1",
+  "en_words": "miserable",
+  "en_swap": "Then Māra the Wicked, thinking, “The Buddha knows me! The Holy One knows me!” in pain and sad, vanished right there.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn5.2:6.1",
+  "en_words": "miserable",
+  "en_swap": "Then Māra the Wicked, thinking, “The nun Somā knows me!” in pain and sad, vanished right there.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn5.6:6.1",
+  "en_words": "miserable",
+  "en_swap": "Then Māra the Wicked, thinking, “The nun Cālā knows me!” in pain and sad, vanished right there.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn5.8:6.1",
+  "en_words": "miserable",
+  "en_swap": "Then Māra the Wicked, thinking, “The nun Sīsupacālā knows me!” in pain and sad, vanished right there.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn5.10:6.4",
+  "en_words": "suffering",
+  "en_swap": "naught but pain ceases.”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn8.10:5.2",
+  "en_words": "",
+  "en_swap": "revere Gotama,",
+  "register": "",
+  "fits": null,
+  "flag": "no English word for this dukkha"
+ },
+ {
+  "id": "sn10.7:5.2",
+  "en_words": "suffering",
+  "en_swap": "dear as they are, can free you from pain;",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn12.18:3.4",
+  "en_words": "",
+  "en_swap": "“Worthy Gotama, when asked these questions, you say ‘not so’.",
+  "register": "",
+  "fits": null,
+  "flag": "no English word for this dukkha (merged line)"
+ },
+ {
+  "id": "sn12.25:13.1",
+  "en_words": "",
+  "en_swap": "Or else one instigates the choice without deliberation …",
+  "register": "",
+  "fits": null,
+  "flag": "no English word for this dukkha (merged line)"
+ },
+ {
+  "id": "sn12.32:12.10",
+  "en_words": "suffering",
+  "en_swap": "and what’s impermanent is liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn12.66:14.2",
+  "en_words": "suffering",
+  "en_swap": "There are ascetics and brahmins in the present who see the things that seem nice and pleasant in the world as impermanent, as liable to pain, as not-self, as diseased, and as dangerous.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn12.70:15.27",
+  "en_words": "suffering",
+  "en_swap": "“But if it’s impermanent, is it liable to pain or happiness?”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn14.34:2.4",
+  "en_words": "",
+  "en_swap": "If the air element …",
+  "register": "",
+  "fits": null,
+  "flag": "no English word for this dukkha (merged line)"
+ },
+ {
+  "id": "sn18.1:3.11",
+  "en_words": "suffering",
+  "en_swap": "“But if it’s impermanent, is it liable to pain or happiness?”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn18.11:1.9",
+  "en_words": "suffering",
+  "en_swap": "“But if it’s impermanent, liable to pain, and perishable, is it fit to be regarded thus:",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.10:1.2",
+  "en_words": "suffering",
+  "en_swap": "“Mendicants, form of the past and future is liable to pain,",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.13:1.2",
+  "en_words": "suffering",
+  "en_swap": "“Mendicants, form, feeling, perception, choices, and consciousness are liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.19:1.2",
+  "en_words": "suffering",
+  "en_swap": "“Mendicants, form is liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.26:1.20",
+  "en_words": "suffering",
+  "en_swap": "That consciousness is impermanent, liable to pain, and perishable: this is its drawback.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.29:1.7",
+  "en_words": "suffering",
+  "en_swap": "consciousness, you take pleasure in pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.43:3.8",
+  "en_words": "suffering",
+  "en_swap": "consciousness—its perishing, fading away, and cessation—and you truly see with right understanding that all consciousness, whether past or present, is impermanent, liable to pain, and perishable.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.46:1.3",
+  "en_words": "suffering",
+  "en_swap": "What’s impermanent is liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.55:8.6",
+  "en_words": "suffering, suffering",
+  "en_swap": "They truly understand form … feeling … perception … choices … consciousness—which is liable to pain—as liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.57:3.3",
+  "en_words": "suffering",
+  "en_swap": "That form is impermanent, liable to pain, and perishable: this is its drawback.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.59:6.6",
+  "en_words": "suffering",
+  "en_swap": "“But if it’s impermanent, liable to pain, and perishable, is it fit to be regarded thus:",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.60:9.4",
+  "en_words": "painful, pain",
+  "en_swap": "But because form is liable to pain—soaked and steeped in pain and not steeped in pleasure—sentient beings do grow disillusioned with it.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.67:2.6",
+  "en_words": "suffering",
+  "en_swap": "Consciousness is liable to pain; I should give up desire for it.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.76:1.10",
+  "en_words": "suffering",
+  "en_swap": "What’s impermanent is liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.77:1.3",
+  "en_words": "suffering",
+  "en_swap": "What’s impermanent is liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.79:11.16",
+  "en_words": "suffering",
+  "en_swap": "“But if it’s impermanent, liable to pain, and perishable, is it fit to be regarded thus:",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.82:10.13",
+  "en_words": "suffering",
+  "en_swap": "That consciousness is impermanent, liable to pain, and perishable: this is its drawback.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.85:17.1",
+  "en_words": "suffering, suffering",
+  "en_swap": "They don’t truly understand form—which is liable to pain—as liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.86:7.6",
+  "en_words": "suffering",
+  "en_swap": "“But if it’s impermanent, liable to pain, and perishable, is it fit to be regarded thus:",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.87:1.5",
+  "en_words": "suffering",
+  "en_swap": "‘Sir, the mendicant Vakkali is sick, in pain, gravely ill. He bows with his head to your feet.’",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.87:8.33",
+  "en_words": "suffering",
+  "en_swap": "I’m certain that what is impermanent is liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.88:1.10",
+  "en_words": "",
+  "en_swap": "“Yes, reverend,” those monks replied. They did as he asked.",
+  "register": "",
+  "fits": null,
+  "flag": "no English word for this dukkha (merged line)"
+ },
+ {
+  "id": "sn22.94:3.4",
+  "en_words": "suffering",
+  "en_swap": "Consciousness that is impermanent, liable to pain, and perishable.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.122:1.7",
+  "en_words": "suffering",
+  "en_swap": "An ethical mendicant should rationally apply the mind to these five grasping aggregates as impermanent, as liable to pain, as diseased, as a boil, as a dart, as gloom, as an affliction, as alien, as breaking apart, as empty, as not-self.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.122:5.2",
+  "en_words": "suffering",
+  "en_swap": "“Reverend Koṭṭhita, a perfected one should also rationally apply the mind to the five grasping aggregates as impermanent, as liable to pain, as diseased, as a boil, as a dart, as gloom, as an affliction, as alien, as breaking apart, as empty, as not-self.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.150:1.21",
+  "en_words": "suffering",
+  "en_swap": "“But if it’s impermanent, is it liable to pain or happiness?”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.152:2.16",
+  "en_words": "suffering",
+  "en_swap": "“But by not grasping what’s impermanent, liable to pain, and perishable, would the view arise:",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.153:1.15",
+  "en_words": "suffering",
+  "en_swap": "“But if it’s impermanent, is it liable to pain or happiness?”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.154:1.22",
+  "en_words": "suffering",
+  "en_swap": "“But by not grasping what’s impermanent, liable to pain, and perishable, would wrong view arise?”",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn22.157:1.14",
+  "en_words": "",
+  "en_swap": "“No, sir.” …",
+  "register": "",
+  "fits": null,
+  "flag": "no English word for this dukkha (merged line)"
+ },
+ {
+  "id": "sn22.159:2.16",
+  "en_words": "suffering",
+  "en_swap": "“But if it’s impermanent, liable to pain, and perishable, is it fit to be regarded thus:",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ },
+ {
+  "id": "sn23.15:1.5",
+  "en_words": "suffering",
+  "en_swap": "“Rādha, form, feeling, perception, choices, and consciousness are liable to pain.",
+  "register": "pain",
+  "fits": true,
+  "flag": ""
+ }
+]
