@@ -1,0 +1,1715 @@
+{
+ "_about": "Pali lines where dukkha stands in another edition (SR, BJT, VRI, MS05, PTS) but not in MS, the text the translations follow; scripts: forms by rule, owner 2026-12-23",
+ "lines": {
+  "an10.92:6.17": {
+   "edition": "SR",
+   "dukkha_in": "SR, BJT, PTS",
+   "words": [
+    "sokaparidevadukkhadomanassupāyāsā"
+   ],
+   "pali_edition": "avijjāya tveva asesavirāganirodhā saṃkhāranirodho saṃkhāranirodhā viññāṇanirodho viññāṇanirodhā nāmarūpanirodho nāmarūpanirodhā saḷāyatananirodho saḷāyatananirodhā phassanirodho phassanirodhā vedanānirodho vedanānirodhā taṇhānirodho taṇhānirodhā upādānanirodho upādānanirodhā bhavanirodho bhavanirodhā jātinirodho jātinirodhā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā nirujjhanti",
+   "en_term": "pain"
+  },
+  "an3.74:3.1": {
+   "edition": "VRI",
+   "dukkha_in": "VRI",
+   "words": [
+    "dukkhassa",
+    "adukkhamasukhaṁ"
+   ],
+   "pali_edition": "‘‘Sa kho so, abhaya, bhikkhu evaṃ sīlasampanno vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ upasampajja viharati. Vitakkavicārānaṃ vūpasamā ajjhattaṃ sampasādanaṃ cetaso ekodibhāvaṃ avitakkaṃ avicāraṃ samādhijaṃ pītisukhaṃ dutiyaṃ jhānaṃ upasampajja viharati. Pītiyā ca virāgā upekkhako ca viharati sato ca sampajāno, sukhañca kāyena paṭisaṃvedeti yaṃ taṃ ariyā ācikkhanti – ‘upekkhako satimā sukhavihārī’ti tatiyaṃ jhānaṃ upasampajja viharati. Sukhassa ca pahānā dukkhassa ca pahānā, pubbeva somanassadomanassānaṃ atthaṅgamā adukkhamasukhaṃ upekkhāsatipārisuddhiṃ catutthaṃ jhānaṃ upasampajja viharati.",
+   "en_term": "pain, neither painful nor pleasant"
+  },
+  "an4.163:5.2": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "dukkhassa"
+   ],
+   "pali_edition": "idha bhikkhave bhikkhu vivicceva kāmehi …pe… paṭhamaṃ jhānaṃ upasampajja viharati vitakkavicārānaṃ vūpasamā …pe… dutiyaṃ jhānaṃ upasampajja viharati pītiyā ca virāgā …pe… tatiyaṃ jhānaṃ upasampajja viharati sukhassa ca pahānā dukkhassa ca pahānā …pe… catutthaṃ jhānaṃ upasampajja viharati",
+   "en_term": "pain"
+  },
+  "an4.169:4.2": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "dukkhassa"
+   ],
+   "pali_edition": "idha bhikkhave bhikkhu vivicceva kāmehi …pe… paṭhamaṃ jhānaṃ upasampajja viharati vitakkavicārānaṃ vūpasamā …pe… dutiyaṃ jhānaṃ upasampajja viharati pītiyā ca virāgā …pe… tatiyaṃ jhānaṃ upasampajja viharati sukhassa ca pahānā dukkhassa ca pahānā …pe… catutthaṃ jhānaṃ upasampajja viharati",
+   "en_term": "pain"
+  },
+  "an4.169:5.5": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "dukkhassa"
+   ],
+   "pali_edition": "tassimāni pañcindriyāni adhimattāni pātubhavanti saddhindriyaṃ viriyindriyaṃ satindriyaṃ samādhindriyaṃ paññindriyaṃ so imesaṃ pañcannaṃ indriyānaṃ adhimattattā diṭṭheva dhamme asaṃkhāraparinibbāyī hoti evaṃ kho bhikkhave puggalo diṭṭheva dhamme asaṃkhāraparinibbāyī hoti. kathañca bhikkhave puggalo kāyassa bhedā asaṃkhāraparinibbāyī hoti idha bhikkhave bhikkhu vivicceva kāmehi …pe… paṭhamaṃ jhānaṃ upasampajja viharati vitakkavicārānaṃ vūpasamā …pe… dutiyaṃ jhānaṃ upasampajja viharati pītiyā ca virāgā …pe… tatiyaṃ jhānaṃ upasampajja viharati sukhassa ca pahānā dukkhassa ca pahānā …pe… catutthaṃ jhānaṃ upasampajja viharati so imāni pañca sekkhabalāni upanissāya viharati saddhābalaṃ hirībalaṃ ottappabalaṃ viriyabalaṃ paññābalaṃ tassimāni pañcindriyāni mudūni pātubhavanti saddhindriyaṃ viriyindriyaṃ satindriyaṃ samādhindriyaṃ paññindriyaṃ",
+   "en_term": "pain"
+  },
+  "an4.198:14.1": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "evaṁsukhadukkhapaṭisaṁvedī"
+   ],
+   "pali_edition": "so evaṃ samāhite citte parisuddhe pariyodāte anaṅgaṇe vigatupakkilese mudubhūte kammaniye ṭhite āneñjappatte pubbenivāsānussatiñāṇāya cittaṃ abhininnāmeti so anekavihitaṃ pubbenivāsaṃ anussarati seyyathīdaṃ ekaṃpi jātiṃ dvepi jātiyo tissopi jātiyo catassopi jātiyo pañcapi jātiyo dasapi jātiyo vīsaṃpi jātiyo tiṃsaṃpi jātiyo cattāḷīsaṃpi jātiyo paññāsaṃpi jātiyo jātisataṃpi jātisahassaṃpi jātisatasahassaṃpi anekepi saṃvaṭṭakappe anekepi vivaṭṭakappe anekepi saṃvaṭṭavivaṭṭakappe amutrāsiṃ evaṃnāmo evaṃgotto evaṃvaṇṇo evamāhāro evaṃsukhadukkhapaṭisaṃvedī evamāyupariyanto so tato cuto amutra udapādiṃ tatrāpāsiṃ evaṃnāmo evaṃgotto evaṃvaṇṇo evamāhāro evaṃsukhadukkhapaṭisaṃvedī evamāyupariyanto so tato cuto idhūpapannoti iti sākāraṃ sauddesaṃ anekavihitaṃ pubbenivāsaṃ anussarati so evaṃ samāhite citte parisuddhe pariyodāte anaṅgaṇe vigatupakkilese mudubhūte kammaniye ṭhite āneñjappatte",
+   "en_term": "pleasure and pain"
+  },
+  "an4.41:2.2": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "dukkhassa",
+    "adukkhamasukhaṁ"
+   ],
+   "pali_edition": "idha bhikkhave bhikkhu vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ upasampajja viharati vitakkavicārānaṃ vūpasamā ajjhattaṃ sampasādanaṃ cetaso ekodibhāvaṃ avitakkaṃ avicāraṃ samādhijaṃ pītisukhaṃ dutiyaṃ jhānaṃ upasampajja viharati pītiyā ca virāgā upekkhako ca viharati sato ca sampajāno sukhañca kāyena paṭisaṃvedeti yantaṃ ariyā ācikkhanti upekkhako satimā sukhavihārīti tatiyaṃ jhānaṃ upasampajja viharati sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṃ atthaṅgamā adukkhamasukhaṃ upekkhāsatipārisuddhiṃ catutthaṃ jhānaṃ upasampajja viharati",
+   "en_term": "pain, neither painful nor pleasant"
+  },
+  "an5.28:5.1": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "dukkhassa"
+   ],
+   "pali_edition": "puna caparaṃ bhikkhave bhikkhu sukhassa ca pahānā dukkhassa ca pahānā …pe… catutthaṃ jhānaṃ upasampajja viharati",
+   "en_term": "pain"
+  },
+  "an5.75:15.8": {
+   "edition": "VRI",
+   "dukkha_in": "VRI",
+   "words": [
+    "dukkhassa",
+    "adukkhamasukhaṁ"
+   ],
+   "pali_edition": "vivicceva kāmehi…pe… pītiyā ca virāgā upekkhako ca viharati sato sampajāno, sukhañca kāyena paṭisaṃvedeti yaṃ taṃ ariyā ācikkhanti – ‘upekkhako satimā sukhavihārī’ti tatiyaṃ jhānaṃ upasampajja viharati. Sukhassa ca pahānā dukkhassa ca pahānā, pubbeva somanassadomanassānaṃ atthaṅgamā adukkhamasukhaṃ upekkhāsatipārisuddhiṃ",
+   "en_term": "pain, neither painful nor pleasant"
+  },
+  "an6.2:4.1": {
+   "edition": "SR",
+   "dukkha_in": "SR, BJT, PTS",
+   "words": [
+    "evaṁsukhadukkhappaṭisaṁvedī",
+    "sukhadukkhapaṭisaṁvedī"
+   ],
+   "pali_edition": "anekavihitaṃ pubbenivāsaṃ anussarati seyyathīdaṃ ekaṃpi jātiṃ dvepi jātiyo tissopi jātiyo catassopi jātiyo pañcapi jātiyo dasapi jātiyo vīsampi jātiyo tiṃsampi jātiyo cattāḷīsampi jātiyo paññāsampi jātiyo jātisatampi jātisahassampi jātisatasahassampi anekepi saṃvaṭṭakappe anekepi vivaṭṭakappe anekepi saṃvaṭṭavivaṭṭakappe amutrāsiṃ evaṃnāmo evaṃgotto evaṃvaṇṇo evamāhāro evaṃsukhadukkhappaṭisaṃvedī evamāyupariyanto so tato cuto amutra udapādiṃ tatrapāsiṃ evaṃnāmo evaṃgotto evaṃvaṇṇo evamāhāro evaṃsukhadukkhappaṭisaṃvedī evamāyupariyanto so tato cuto idhūpapannoti iti sākāraṃ sauddesaṃ anekavihitaṃ pubbenivāsaṃ anussarati.",
+   "en_term": "pleasure and pain"
+  },
+  "an6.45:12.2": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "evaṁdukkhaṁ"
+   ],
+   "pali_edition": "nāhaṃ bhikkhave aññaṃ ekaṃ bandhanaṃ samanupassāmi evaṃdāruṇaṃ evaṃdukkhaṃ evaṃantarāyakaraṃ anuttarassa yogakkhemassa adhigamāya yathayidaṃ bhikkhave nirayabandhanaṃ vā tiracchānayonibandhanaṃ vāti.",
+   "en_term": "pain"
+  },
+  "an9.34:5.1": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhassa"
+   ],
+   "pali_edition": "puna caparaṃ āvuso, bhikkhu sukhassa ca pahānā dukkhassa ca pahānā …pe… catutthaṃ jhānaṃ upasampajja viharati,",
+   "en_term": "pain"
+  },
+  "an9.36:5.2": {
+   "edition": "VRI",
+   "dukkha_in": "VRI",
+   "words": [
+    "dukkhassa",
+    "adukkhamasukhaṁ"
+   ],
+   "pali_edition": "evamevaṃ kho, bhikkhave, bhikkhu sukhassa ca pahānā, dukkhassa ca pahānā, pubbeva somanassadomanassānaṃ atthaṅgamā adukkhamasukhaṃ upekkhāsatipārisuddhiṃ catutthaṃ jhānaṃ upasampajja viharati.",
+   "en_term": "pain, neither painful nor pleasant"
+  },
+  "dn10:2.31.3": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "evaṁsukhadukkhapaṭisaṁvedī"
+   ],
+   "pali_edition": "so anekavihitaṃ pubbenivāsaṃ anussarati. seyyathidaṃ: ekampi jātiṃ dve’pi jātiyo tisso’pi jātiyo catasso’pi jātiyo pañca’pi jātiyo dasa’pi jātiyo vīsampi jātiyo tiṃsampi jātiyo cattārīsampi jātiyo paññāsampi jātiyo jātisatampi jātisahassampi jātisatasahassampi aneke’pi saṃvaṭṭakappe aneke’pi vivaṭṭakappe aneke’pi saṃvaṭṭavivaṭṭakappe ‘amutrāsiṃ evaṃnāmo evaṃgotto evaṃvaṇṇo evamāhāro evaṃsukhadukkhapaṭisaṃvedī evamāyupariyanto- so tato cuto amutra uppādiṃ. tatrāpāsiṃ evannāmo evaṃgotto evaṃvaṇṇo evamāhāro evaṃsukhadukkhapaṭisaṃvedī evamāyupariyanto. so tato cuto idhūpapanno’ti. iti sākāraṃ sauddesaṃ anekavihitaṃ pubbenivāsaṃ anussarati. yampi māṇava, bhikkhu evaṃ samāhite citte parisuddhe …pe… anekavihitaṃ pubbenivāsaṃ anussarati.",
+   "en_term": "pleasure and pain"
+  },
+  "dn11:9-66.6": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhassa",
+    "adukkhamasukhaṁ"
+   ],
+   "pali_edition": "tatiyaṃ jhānaṃ upasampajja viharati. so imameva kāyaṃ nippītikena sukhena abhisandeti parisandeti paripūreti parippharati. nāssa kiñci sabbāvato kāyassa nippītikena sukhena apphuṭaṃ hoti. seyyathāpi kevaḍḍha, uppaliniyaṃ vā paduminiyaṃ vā puṇḍarīkiniyaṃ vā appekaccāni uppalāni vā padumāni vā puṇḍarīkāni vā udake jātāni udake saṃvaddhāni udakānuggatāni antonimuggaposīni, tāni yāva caggā yāva ca mūlā sītena vārinā abhissannāni parissannāni paripūrāni paripphuṭāni, nāssā kiñci sabbāvataṃ uppalānaṃ vā padumānaṃ vā puṇḍarīkānaṃ vā sītena vārinā apphuṭaṃ assa, evameva kho kevaḍḍha, bhikkhu imameva kāyaṃ nippītikena sukhena abhisandeti parisandeti paripūreti parippharati. nāssa kiñci sabbāvato kāyassa nippītikena sukhena apphuṭaṃ hoti. puna caparaṃ kevaḍḍha, bhikkhu sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṃ atthaṅgamā adukkhamasukhaṃ upekkhāsatipārisuddhiṃ",
+   "en_term": "pain, neither painful nor pleasant"
+  },
+  "dn12:20-55.1": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhito",
+    "dukkhassa",
+    "adukkhamasukhaṁ"
+   ],
+   "pali_edition": "idha lohicca, tathāgato loke uppajjati arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṃ buddho bhagavā. so imaṃ lokaṃ sadevakaṃ samārakaṃ sabrahmakaṃ sassamaṇabrāhmaṇiṃ pajaṃ sadevamanussaṃ sayaṃ abhiññā sacchikatvā pavedeti. so dhammaṃ deseti ādikalyāṇaṃ majjhekalyāṇaṃ pariyosānakalyāṇaṃ sātthaṃ sabyañjanaṃ kevalaparipuṇṇaṃ parisuddhaṃ brahmacariyaṃ pakāseti. taṃ dhammaṃ suṇāti gahapati vā gahapatiputto vā aññatarasmiṃ vā kule paccājāto. so taṃ dhammaṃ sutvā tathāgate saddhaṃ paṭilabhati. so tena saddhāpaṭilābhena samannāgato iti paṭisaṃcikkhati: “sambādho gharāvāso rajāpatho. abbhokāso pabbajjā. nayidaṃ sukaraṃ agāraṃ ajjhāvasatā ekantaparipuṇṇaṃ ekantaparisuddhaṃ saṅkhalikhitaṃ brahmacariyaṃ carituṃ. yannūnāhaṃ kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṃ pabbajeyya”nti. so aparena samayena appaṃ vā bhogakkhandhaṃ pahāya mahantaṃ vā bhogakkhandhaṃ pahāya appaṃ vā ñātiparivaṭṭaṃ pahāya mahantaṃ vā ñātiparivaṭṭaṃ pahāya kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṃ pabbajati. so evaṃ pabbajito samāno pātimokkhasaṃvarasaṃvuto viharati ācāragocarasampanno aṇumattesu vajjesu bhayadassāvī, samādāya sikkhati sikkhāpadesu kāyakammena samannāgato kusalena, parisuddhājīvo sīlasampanno indriyesu guttadvāro bhojane mattaññū satisampajaññena samannāgato santuṭṭho. kathañca lohicca, bhikkhu sīlasampanno hoti? idha lohicca bhikkhu pāṇātipātaṃ pahāya pāṇātipātā paṭivirato hoti nihitadaṇḍo nihitasattho lajjī dayāpanno sabbapāṇabhūtahitānukampī viharati. idampi’ssa hoti sīlasmiṃ. adinnādānaṃ pahāya adinnādānā paṭivirato hoti dinnādāyī dinnapāṭikaṅkhī athenena sucibhūtena attanā viharati. idampi’ssa hoti sīlasmiṃ. abrahmacariyaṃ pahāya brahmacārī hoti ārācārī virato methunā gāmadhammā. idampi’ssa hoti sīlasmiṃ. musāvādaṃ pahāya musāvādā paṭivirato hoti saccavādī saccasandho theto paccayiko avisaṃvādako lokassa. idampi’ssa hoti sīlasmiṃ. pisuṇaṃ vācaṃ pahāya pisuṇāya vācāya paṭivirato hoti: ito sutvā na amutra akkhātā imesaṃ bhedāya, amutra vā sutvā na imesaṃ akkhātā amūsaṃ bhedāya; iti bhinnānaṃ vā sandhātā, saṃhitānaṃ vā anuppadātā, samaggārāmo samaggarato samagganandī samaggakaraṇiṃ vācaṃ bhāsitā hoti. idampi’ssa hoti sīlasmiṃ. pharusaṃ vācaṃ pahāya pharusāya vācāya paṭivirato hoti. yā sā vācā neḷā kaṇṇasukhā pemanīyā hadayaṅgamā porī bahujanakantā bahujanamanāpā, tathārūpiṃ vācaṃ bhāsitā hoti. idampi’ssa hoti sīlasmiṃ. samphappalāpaṃ pahāya samphappalāpā paṭivirato hoti kālavādī bhūtavādī atthavādī dhammavādī vinayavādī. nidhānavatiṃ vācaṃ bhāsitā hoti kālena sāpadesaṃ pariyantavatiṃ atthasañhitaṃ. idampi’ssa hoti sīlasmiṃ. so bījagāmabhūtagāmasamārambhā paṭivirato hoti. ekabhattiko hoti rattūparato paṭivirato vikālabhojanā. naccagītavāditavisūkadassanā paṭivirato hoti. mālāgandhavilepanadhāraṇamaṇḍanavibhūsanaṭṭhānā paṭivirato hoti. uccāsayanamahāsayanā paṭivirato hoti. jātarūparajatapaṭiggahaṇā paṭivirato hoti. āmakadhaññapaṭiggahaṇā paṭivirato hoti. āmakamaṃsapaṭiggahaṇā paṭivirato hoti. itthikumārikapaṭiggahaṇā paṭivirato hoti. dāsidāsapaṭiggahaṇā paṭivirato hoti - ajeḷakapaṭiggahaṇā paṭivirato hoti. kukkuṭasūkarapaṭiggahaṇā paṭivirato hoti. hatthigavāssavaḷavāpaṭiggahaṇā paṭivirato hoti. khettavatthupaṭiggahaṇā paṭivirato hoti. dūteyyapahiṇagamanānuyogā paṭivirato hoti. kayavikkayā paṭivirato hoti. tulākūṭakaṃsakūṭamānakūṭā paṭivirato hoti. ukkoṭanavañcananikatisāciyogā paṭivirato hoti. chedanavadhabandhanaviparāmosaālopasahasākārā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpaṃ bījagāmabhūtagāmasamārambhaṃ anuyuttā viharanti, seyyathidaṃ: mūlabījaṃ khandhabījaṃ phalubījaṃ aggabījaṃ bījabījameva pañcamaṃ. iti vā iti evarūpā bījagāmabhūtagāmasamārambhā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpaṃ sannidhikāraparibhogaṃ anuyuttā viharanti, seyyathidaṃ: annasannidhiṃ pānasannidhiṃ vatthasannidhiṃ yānasannidhiṃ sayanasannidhiṃ gandhasannidhiṃ āmisasannidhiṃ. iti vā iti evarūpā sannidhikāraparibhogā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpaṃ visūkadassanaṃ anuyuttā viharanti, seyyathidaṃ: naccaṃ gītaṃ vāditaṃ pekkhaṃ akkhānaṃ pāṇissaraṃ vetālaṃ kumbhathūnaṃ sobhanakaṃ caṇḍālaṃ vaṃsaṃ dhopanakaṃ hatthiyuddhaṃ assayuddhaṃ mahisayuddhaṃ usabhayuddhaṃ ajayuddhaṃ meṇḍayuddhaṃ kukkuṭayuddhaṃ vaṭṭakayuddhaṃ daṇḍayuddhaṃ muṭṭhiyuddhaṃ nibbuddhaṃ uyyodhikaṃ balaggaṃ senābyūhaṃ aṇīkadassanaṃ. iti vā iti evarūpā visūkadassanā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpaṃ jūtappamādaṭṭhānānuyogaṃ anuyuttā viharanti, seyyathidaṃ: aṭṭhapadaṃ dasapadaṃ ākāsaṃ parihārapathaṃ santikaṃ khalikaṃ ghaṭikaṃ salākāhatthaṃ akkhaṃ paṅgacīraṃ vaṅkakaṃ mokkhacikaṃ ciṅgulakaṃ pattāḷhakaṃ rathakaṃ dhanukaṃ akkharikaṃ manesikaṃ yathāvajjaṃ. iti vā iti evarūpā jūtappamādaṭṭhānānuyogā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpaṃ uccāsayanamahāsayanaṃ anuyuttā viharanti, seyyathidaṃ: āsandiṃ pallaṅkaṃ gonakaṃ cittakaṃ paṭikaṃ paṭalikaṃ tūlikaṃ vikatikaṃ uddalomiṃ ekantalomiṃ kaṭṭhissaṃ koseyyaṃ kuttakaṃ hatthattharaṃ assattharaṃ rathattharaṃ ajinappaveṇiṃ kādalimigapavarapaccattharaṇaṃ sauttaracchadaṃ ubhatolohitakūpadhānaṃ iti vā iti evarūpā uccāsayanamahāsayanā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpaṃ maṇḍanavibhūsanaṭṭhānānuyogaṃ anuyuttā viharanti, seyyathīdaṃ: ucchādanaṃ parimaddanaṃ nahāpanaṃ sambāhanaṃ ādāsaṃ añjanaṃ mālāvilepanaṃ mukhacuṇṇakaṃ mukhalepanaṃ hatthabandhaṃ sikhābandhaṃ daṇḍakaṃ nāḷikaṃ khaggaṃ chattaṃ citrūpāhanaṃ uṇhīsaṃ maṇiṃ vāḷavījaniṃ odātāni vatthāni dīghadasāni. iti vā iti evarūpā maṇḍanavibhūsanaṭṭhānānuyogā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpaṃ tiracchānakathaṃ anuyuttā viharanti, seyyathidaṃ: rājakathaṃ corakathaṃ mahāmattakathaṃ senākathaṃ bhayakathaṃ yuddhakathaṃ annakathaṃ pānakathaṃ vatthakathaṃ sayanakathaṃ mālākathaṃ gandhakathaṃ ñātikathaṃ yānakathaṃ gāmakathaṃ nigamakathaṃ nagarakathaṃ janapadakathaṃ itthikathaṃ purisakathaṃ [kumārakathaṃ kumārikathaṃ] sūrakathaṃ visikhākathaṃ kumbhaṭṭhānakathaṃ pubbapetakathaṃ nānattakathaṃ lokakkhāyikaṃ samuddakkhāyikaṃ itibhavābhavakathaṃ. iti vā iti evarūpāya tiracchānakathāya paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpaṃ viggāhikakathaṃ anuyuttā viharanti, seyyathīdaṃ: na tvaṃ imaṃ dhammavinayaṃ ājānāsi. ahaṃ imaṃ dhammavinayaṃ ājānāmi. kiṃ tvaṃ imaṃ dhammavinayaṃ ājānissasi? micchāpaṭipanno tvamasi. ahamasmi sammāpaṭipanno. sahitaṃ me, asahitaṃ te. pure vacanīyaṃ pacchā avaca. pacchā vacanīyaṃ pure avaca. āciṇṇaṃ te viparāvattaṃ āropito te vādo. niggahīto tvamasi. cara vādappamokkhāya. nibbeṭhehi vā sace pahosīti. iti vā iti evarūpāya viggāhikakathāya paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpaṃ dūteyyapahiṇagamanānuyogamanuyuttā viharanti, seyyathidaṃ: raññaṃ rājamahāmattānaṃ khattiyānaṃ brāhmaṇānaṃ gahapatikānaṃ kumārānaṃ “idha gaccha amutrāgaccha. idaṃ hara. amutra idaṃ āharā”ti. iti vā iti evarūpā dūteyyapahiṇagamanānuyogā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te kuhakā ca honti lapakā ca nemittikā ca nippesikā ca lābhena ca lābhaṃ nijigiṃsitāro. iti vā iti evarūpā kuhanalapanā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpāya tiracchānavijjāya micchājīvena jīvikaṃ kappenti, seyyathidaṃ: aṅgaṃ nimittaṃ uppātaṃ supinaṃ lakkhaṇaṃ mūsikacchinnaṃ aggihomaṃ dabbihomaṃ thusahomaṃ kaṇahomaṃ taṇḍulahomaṃ sappihomaṃ telahomaṃ mukhahomaṃ lohitahomaṃ aṅgavijjā vatthuvijjā khattavijjā sivavijjā bhūtavijjā bhūrivijjā ahivijjā visavijjā vicchikavijjā mūsikavijjā sakuṇavijjā vāyasavijjā pakkajjhānaṃ saraparittānaṃ migapakkhaṃ. iti vā iti evarūpāya tiracchānavijjāya micchājīvā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpāya tiracchānavijjāya micchājīvena jīvikaṃ kappenti, seyyathidaṃ: maṇilakkhaṇaṃ vatthalakkhaṇaṃ daṇḍalakkhaṇaṃ asilakkhaṇaṃ usulakkhaṇaṃ dhanulakkhaṇaṃ āvudhalakkhaṇaṃ itthilakkhaṇaṃ purisalakkhaṇaṃ kumāralakkhaṇaṃ kumārilakkhaṇaṃ dāsalakkhaṇaṃ dāsilakkhaṇaṃ hatthilakkhaṇaṃ assalakkhaṇaṃ mahisalakkhaṇaṃ usabhalakkhaṇaṃ golakkhaṇaṃ ajalakkhaṇaṃ meṇḍalakkhaṇaṃ kukkuṭalakkhaṇaṃ vaṭṭakalakkhaṇaṃ godhālakkhaṇaṃ kaṇṇikālakkhaṇaṃ kacchapalakkhaṇaṃ migalakkhaṇaṃ. iti vā iti evarūpāya tiracchānavijjāya micchājīvā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpāya tiracchānavijjāya micchājīvena jīvikaṃ kappenti seyyathidaṃ: “raññaṃ niyyānaṃ bhavissati. raññaṃ aniyyānaṃ bhavissati. abbhantarānaṃ raññaṃ upayānaṃ bhavissati. bāhirānaṃ raññaṃ apayānaṃ bhavissati. bāhirānaṃ raññaṃ upayānaṃ bhavissati. abbhantarānaṃ raññaṃ apayānaṃ bhavissati. abbhantarānaṃ raññaṃ jayo bhavissati. bāhirānaṃ raññaṃ parājayo bhavissati. bāhirānaṃ raññaṃ jayo bhavissati. abbhantarānaṃ raññaṃ parājayo bhavissati. iti imassa jayo bhavissati. imassa parājayo bhavissati.” iti vā iti evarūpāya tiracchānavijjāya micchājīvā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpāya tiracchānavijjāya micchājīvena jīvikaṃ kappenti. seyyathīdaṃ: “candaggāho bhavissati. suriyaggāho bhavissati. nakkhattaggāho bhavissati. candimasuriyānaṃ pathagamanaṃ bhavissati. candimasuriyānaṃ uppathagamanaṃ bhavissati. nakkhattānaṃ pathagamanaṃ bhavissati. nakkhattānaṃ uppathagamanaṃ bhavissati. ukkāpāto bhavissati. disāḍāho bhavissati. bhūmicālo bhavissati. devadundubhi bhavissati. candimasuriyanakkhattānaṃ uggamanaṃ ogamanaṃ saṃkilesaṃ vodānaṃ bhavissati. evaṃvipāko candaggāho bhavissati. evaṃvipāko suriyaggāho bhavissati. evaṃvipāko nakkhattaggāho bhavissati. evaṃvipākaṃ candimasuriyānaṃ pathagamanaṃ bhavissati. evaṃvipākaṃ candimasuriyānaṃ uppathagamanaṃ bhavissati. evaṃvipākaṃ nakkhattānaṃ pathagamanaṃ bhavissati. evaṃvipākaṃ nakkhattānaṃ uppathagamanaṃ bhavissati. evaṃvipāko ukkāpāto bhavissati. evaṃvipāko disāḍāho bhavissati. evaṃvipāko bhūmicālo bhavissati. evaṃvipāko devadundubhi bhavissati. evaṃvipākaṃ candimasuriyanakkhattānaṃ uggamanaṃ ogamanaṃ saṅkilesaṃ vodānaṃ bhavissati.” iti vā iti evarūpāya tiracchānavijjāya micchājīvā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpāya tiracchānavijjāya micchājīvena jīvikaṃ kappenti. seyyathidaṃ: “subbuṭṭhikā bhavissati. dubbuṭṭhikā bhavissati. subhikkhaṃ bhavissati. dubbhikkhaṃ bhavissati. khemaṃ bhavissati. bhayaṃ bhavissati. rogo bhavissati. ārogyaṃ bhavissati. muddā gaṇanā saṃkhānaṃ kāveyyaṃ lokāyataṃ.” iti vā iti evarūpāya tiracchānavijjāya micchājīvena paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpāya tiracchānavijjāya micchājīvena jīvikaṃ kappenti. seyyathidaṃ: āvāhanaṃ vivāhanaṃ saṃvadanaṃ vivadanaṃ saṃkiraṇaṃ vikiraṇaṃ subhagakaraṇaṃ dubbhagakaraṇaṃ viruddhagabbhakaraṇaṃ jivhānitthambhanaṃ hanusaṃhananaṃ hatthābhijappanaṃ hanujappanaṃ kaṇṇajappanaṃ ādāsapañhaṃ kumāripañhaṃ devapañhaṃ ādiccupaṭṭhānaṃ mahatupaṭṭhānaṃ abbhujjalanaṃ sirivhāyanaṃ. iti vā iti evarūpāya tiracchānavijjāya micchājīvā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpāya tiracchānavijjāya micchājīvena jīvikaṃ kappenti. seyyathidaṃ: santikammaṃ paṇidhikammaṃ bhūtakammaṃ bhūrikammaṃ vassakammaṃ vossakammaṃ vatthukammaṃ vatthuparikiraṇaṃ ācamanaṃ nahāpanaṃ juhanaṃ vamanaṃ virecanaṃ uddhavirecanaṃ adhovirecanaṃ sīsavirecanaṃ kaṇṇatelaṃ nettatappanaṃ natthukammaṃ añjanaṃ paccañjanaṃ sālākiyaṃ sallakattiyaṃ dārakatikicchā mūlabhesajjānaṃ anuppadānaṃ osadhīnaṃ paṭimokkho. iti vā iti evarūpāya tiracchānavijjāya micchājīvā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. sa kho so lohicca, bhikkhu evaṃ sīlasampanno na kutoci bhayaṃ samanupassati yadidaṃ sīlasaṃvarato. seyyathāpi māṇava, khattiyo muddhāvasitto nihatapaccāmitto na kutoci bhayaṃ samanupassati yadidaṃ paccatthikato. evameva kho lohicca, bhikkhu evaṃ sīlasampanno na kutoci bhayaṃ samanupassati yadidaṃ sīlasaṃvarato. so iminā ariyena sīlakkhandhena samannāgato ajjhattaṃ anavajjasukhaṃ paṭisaṃvedeti. evaṃ kho lohicca, bhikkhu sīlasampanno hoti. kathañca lohicca, bhikkhu indriyesu guttadvāro hoti? idha lohicca, bhikkhu cakkhunā rūpaṃ disvā na nimittaggāhī hoti nānubyañjanaggāhī. yatvādhikaraṇametaṃ cakkhundriyaṃ asaṃvutaṃ viharantaṃ abhijjhā domanassā pāpakā akusalā dhammā anvāssaveyyuṃ, tassa saṃvarāya paṭipajjati. rakkhati cakkhundriyaṃ. cakkhundriye saṃvaraṃ āpajjati. sotena saddaṃ sutvā …pe… ghānena gandhaṃ ghāyitvā …pe… jivhāya rasaṃ sāyitvā …pe… kāyena phoṭṭhabbaṃ phusitvā …pe… manasā dhammaṃ viññāya na nimittaggāhī hoti nānubyañjanaggāhī. yatvādhikaraṇametaṃ manindriyaṃ asaṃvutaṃ viharantaṃ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṃ, tassa saṃvarāya paṭipajjati. rakkhati manindriyaṃ. manindriye saṃvaraṃ āpajjati. so iminā ariyena indriyasaṃvarena samannāgato ajjhattaṃ abyāsekasukhaṃ paṭisaṃvedeti. evaṃ kho lohicca, bhikkhu indriyesu guttadvāro hoti. kathañca lohicca, bhikkhu satisampajaññena samannāgato hoti? idha lohicca, bhikkhu abhikkante paṭikkante sampajānakārī hoti. ālokite vilokite sampajānakārī hoti. sammiñjite pasārite sampajānakārī hoti. saṅghāṭipattacīvaradhāraṇe sampajānakārī hoti. asite pīte khāyite sāyite sampajānakārī hoti. uccārapassāvakamme sampajānakārī hoti. gate ṭhite nisinne sutte jāgarite bhāsite tuṇhībhāve sampajānakārī hoti. evaṃ kho lohicca, bhikkhu satisampajaññena samannāgato hoti. kathañca lohicca, bhikkhu santuṭṭho hoti? idha lohicca, bhikkhu santuṭṭho hoti kāyaparihāriyena cīvarena kucchiparihāriyena piṇḍapātena. so yena yeneva pakkamati samādāyeva pakkamati. seyyathāpi lohicca, pakkhī sakuṇo yena yeneva ḍeti sapattabhāro’va ḍeti, evameva kho lohicca, bhikkhu santuṭṭho hoti kāyaparihāriyena cīvarena kucchiparihāriyena piṇḍapātena. so yena yeneva pakkamati samādāyeva pakkamati. evaṃ kho lohicca, bhikkhu santuṭṭho hoti. so iminā ca ariyena sīlakkhandhena samannāgato iminā ca ariyena indriyasaṃvarena samannāgato iminā ca ariyena satisampajaññena samannāgato imāya ca ariyāya santuṭṭhiyā samannāgato vivittaṃ senāsanaṃ bhajati araññaṃ rukkhamūlaṃ pabbataṃ kandaraṃ giriguhaṃ susānaṃ vanapatthaṃ abbhokāsaṃ palālapuñjaṃ. so pacchābhattaṃ piṇḍapātapaṭikkanto nisīdati pallaṅkaṃ ābhujitvā ujuṃ kāyaṃ paṇidhāya parimukhaṃ satiṃ upaṭṭhapetvā. so abhijjhaṃ loke pahāya vigatābhijjhena cetasā viharati. abhijjhāya cittaṃ parisodheti. byāpādapadosaṃ pahāya abyāpannacitto viharati sabbapāṇabhūtahitānukampī. byāpādapadosā cittaṃ parisodheti. thinamiddhaṃ pahāya vigatathinamiddho viharati ālokasaññī sato sampajāno thinamiddhā cittaṃ parisodheti. uddhaccakukkuccaṃ pahāya anuddhato viharati ajjhattaṃ vūpasantacitto. uddhaccakukkuccā cittaṃ parisodheti. vicikicchaṃ pahāya tiṇṇavicikiccho viharati akathaṃkathī kusalesu dhammesu. vicikicchāya cittaṃ parisodheti. seyyathāpi lohicca, puriso iṇaṃ ādāya kammante payojeyya, tassa te kammantā samijjheyyuṃ, so yāni ca porāṇāni iṇamūlāni tāni ca byantīkareyya, siyā cassa uttariṃ avasiṭṭhaṃ dārabharaṇāya, tassa evamassa: “ahaṃ kho pubbe iṇaṃ ādāya kammante payojesiṃ. tassa me te kammantā samijjhiṃsu. so’haṃ yāni ca porāṇāni iṇamūlāni tāni ca byantīakāsiṃ. atthi ca me uttariṃ avasiṭṭhaṃ dārabharaṇāyā”ti. so tato nidānaṃ labhetha pāmojjaṃ, adhigaccheyya somanassaṃ- seyyathāpi lohicca, puriso ābādhiko assa dukkhito bāḷhagilāno, bhattaṃ cassa nacchādeyya, na cassa kāye balamattā, so aparena samayena tamhā ābādhā mucceyya, bhattañcassa chādeyya, siyā cassa kāye balamattā, tassa evamassa: “ahaṃ kho pubbe ābādhiko ahosiṃ dukkhito bāḷhagilāno. bhattaṃ ca me nacchādesi. na cassa me āsi kāye balamattā. so’mhi etarahi tamhā ābādhā mutto bhattañca me chādeti. atthi ca me kāye balamattā”ti. so tato nidānaṃ labhetha pāmojjaṃ, adhigaccheyya somanassaṃ- seyyathāpi lohicca, puriso bandhanāgāre baddho assa, so aparena samayena tamhā bandhanāgārā mucceyya sotthinā abbayena, na cassa kiñci bhogānaṃ vayo, tassa evamassa: “ahaṃ kho pubbe bandhanāgāre baddho ahosiṃ. so’mhi etarahi tamhā bandhanāgārā mutto sotthinā abbayena. natthi ca me kiñci bhogānaṃ vayo”ti. so tato nidānaṃ labhetha pāmojjaṃ, adhigaccheyya somanassaṃ- seyyathāpi lohicca, puriso dāso assa anattādhīno parādhīno na yenakāmaṅgamo, so aparena samayena tamhā dāsabyā mucceyya attādhīno aparādhīno bhujisso yenakāmaṅgamo, tassa evamassa: “ahaṃ kho pubbe dāso ahosiṃ anattādhīno parādhīno na yenakāmaṅgamo. so’mhi etarahi tamhā dāsabyā mutto attādhīno aparādhīno bhujisso yenakāmaṅgamo’ti. so tato nidānaṃ labhetha pāmojjaṃ, adhigaccheyya somanassaṃ- seyyathāpi lohicca, puriso sadhano sabhogo kantāraddhānamaggaṃ paṭipajjeyya dubbhikkhaṃ sappaṭibhayaṃ, so aparena samayena taṃ kantāraṃ nitthareyya, sotthinā gāmantaṃ anupāpuṇeyya khemaṃ appaṭibhayaṃ, tassa evamassa: “ahaṃ kho pubbe sadhano sabhogo kantāraddhānamaggaṃ paṭipajjiṃ dubbhikkhaṃ sappaṭibhayaṃ. so’mhi etarahi taṃ kantāraṃ tiṇṇo sotthinā gāmantaṃ anuppatto khemaṃ appaṭibhaya”nti. so tato nidānaṃ labhetha pāmojjaṃ, adhigaccheyya somanassaṃ- evameva kho lohicca, bhikkhu yathā iṇaṃ yathā rogaṃ yathā bandhanāgāraṃ yathā dāsabyaṃ yathā kantāraddhānamaggaṃ, evaṃ ime pañca nīvaraṇe appahīṇe attani samanupassati. seyyathāpi lohicca ānaṇyaṃ yathā ārogyaṃ, yathā bandhanā mokkhaṃ, yathā bhujissaṃ, yathā khemantabhūmiṃ, evameva kho lohicca, bhikkhu ime pañca nīvaraṇe pahīṇe attani samanupassati. tassime pañca nīvaraṇe pahīṇe attani samanupassato pāmojjaṃ jāyati. pamuditassa pīti jāyati. pītimanassa kāyo passambhati. passaddhakāyo sukhaṃ vedeti. sukhino cittaṃ samādhiyati. so vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ upasampajja viharati. so imameva kāyaṃ vivekajena pītisukhena abhisandeti parisandeti paripūreti parippharati. nāssa kiñci sabbāvato kāyassa vivekajena pītisukhena apphuṭaṃ hoti. seyyathāpi lohicca, dakkho nhāpako vā nhāpakantevāsī vā kaṃsathāle nhānīyacuṇṇāni ākiritvā udakena paripphosakaṃ paripphosakaṃ sanneyya, sāyaṃ nhānīyapiṇḍi snehānugatā snehaparetā santarabāhirā phuṭā snehena na ca paggharaṇī, evameva kho lohicca, bhikkhu imameva kāyaṃ vivekajena pītisukhena abhisandeti parisandeti paripūreti parippharati. nāssa kiñci sabbāvato kāyassa vivekajena pītisukhena apphuṭaṃ hoti. yampi lohicca, bhikkhu vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṃ savicāraṃ vivekajaṃ pītisukhaṃ paṭhamaṃ jhānaṃ upasampajja viharati, so imameva kāyaṃ vivekajena pītisukhena abhisandeti parisandeti paripūreti parippharati. nāssa kiñci sabbāvato kāyassa vivekajena pītisukhena apphuṭaṃ hoti. idampi’ssa hoti samādhismiṃ. yasmiṃ kho lohicca, satthari sāvako evarūpaṃ uḷāraṃ visesaṃ adhigacchati ayampi kho lohicca, satthā yo loke na codanāraho yo ca panevarūpaṃ satthāraṃ codeti, sā codanā abhūtā atacchā adhammikā sāvajjā. puna caparaṃ lohicca, bhikkhu vitakkavicārānaṃ vūpasamā ajjhattaṃ sampasādanaṃ cetaso ekodibhāvaṃ avitakkaṃ avicāraṃ samādhijaṃ pītisukhaṃ dutiyaṃ jhānaṃ upasampajja viharati. so imameva kāyaṃ samādhijena pītisukhena abhisandeti parisandeti paripūreti parippharati. nāssa kiñci sabbāvato kāyassa samādhijena pītisukhena apphuṭaṃ hoti. seyyathāpi lohicca, udakarahado gambhīro ubbhidodako, tassa nevassa puratthimāya disāya udakassa āyamukhaṃ, na dakkhiṇāya disāya udakassa āyamukhaṃ, na pacchimāya disāya udakassa āyamukhaṃ, na uttarāya disāya udakassa āyamukhaṃ, devo ca na kālena kālaṃ sammā dhāraṃ anuppaveccheyya, atha kho tamhāva udakarahadā sītā vāridhārā ubbhijjitvā tameva udakarahadaṃ sītena vārinā abhisandeyya parisandeyya paripūreyya paripphareyya, nāssa kiñci sabbāvato udakarahadassa sītena vārinā apphuṭaṃ assa, evameva kho lohicca, bhikkhu imameva kāyaṃ samādhijena pītisukhena abhisandeti parisandeti paripūreti parippharati. nāssa kiñci sabbāvato kāyassa samādhijena pītisukhena apphuṭaṃ hoti. yampi lohicca, bhikkhu vitakkavicārānaṃ vūpasamā ajjhattaṃ sampasādanaṃ cetaso ekodibhāvaṃ avitakkaṃ avicāraṃ samādhijaṃ pītisukhaṃ dutiyaṃ jhānaṃ upasampajja viharati, so imameva kāyaṃ samādhijena pītisukhena abhisandeti parisandeti paripūreti parippharati. nāssa kiñci sabbāvato kāyassa samādhijena pītisukhena apphuṭaṃ hoti. idampi’ssa hoti samādhismiṃ. yasmiṃ kho lohicca, satthari sāvako evarūpaṃ uḷāraṃ visesaṃ adhigacchati ayampi kho lohicca, satthā yo loke na codanāraho yo ca panevarūpaṃ satthāraṃ codeti sā codanā abhūtā atacchā adhammikā sāvajjā. puna caparaṃ lohicca, bhikkhu pītiyā ca virāgā upekkhako ca viharati sato sampajāno sukhañca kāyena paṭisaṃvedeti. yantaṃ ariyā ācikkhanti ‘upekkhako satimā sukhavihārī’ti, taṃ tatiyaṃ jhānaṃ upasampajja viharati. so imameva kāyaṃ nippītikena sukhena abhisandeti parisandeti paripūreti parippharati. nāssa kiñci sabbāvato kāyassa nippītikena sukhena apphuṭaṃ hoti. seyyathāpi lohicca, uppaliniyaṃ vā paduminiyaṃ vā puṇḍarīkiniyaṃ vā appekaccāni uppalāni vā padumāni vā puṇḍarīkāni vā udake jātāni udake saṃvaddhāni udakānuggatāni antonimuggaposīni, tāni yāvacaggā yāva ca mūlā sītena vārinā abhissannāni parissannāni paripūrāni paripphuṭāni, nāssā kiñci sabbāvataṃ uppalānaṃ vā padumānaṃ vā puṇḍarīkānaṃ vā sītena vārinā apphuṭaṃ assa, evameva kho lohicca, bhikkhu imameva kāyaṃ nippītikena sukhena abhisandeti parisandeti paripūreti parippharati. nāssa kiñci sabbāvato kāyassa nippītikena sukhena apphuṭaṃ hoti. yampi lohicca, bhikkhu pītiyā ca virāgā upekkhako ca viharati sato sampajāno sukhañca kāyena paṭisaṃvedeti, yaṃ taṃ ariyā ācikkhanti ‘upekkhako satimā sukhavihārī’ti taṃ tatiyaṃ jhānaṃ upasampajja viharati so imameva kāyaṃ nippītikena sukhena abhisandeti parisandeti paripūreti parippharati, nāssa kiñci sabbāvato kāyassa nippītikena sukhena apphuṭaṃ hoti, idampi’ssa hoti samādhismiṃ. yasmiṃ kho lohicca, satthari sāvako evarūpaṃ uḷāraṃ visesaṃ adhigacchati, ayampi kho lohicca, satthā yo loke na codanāraho. yo ca panevarūpaṃ satthāraṃ codeti, sā codanā abhūtā atacchā adhammikā sāvajjā. puna caparaṃ lohicca, bhikkhu sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṃ atthaṅgamā adukkhamasukhaṃ upekkhāsatipārisuddhiṃ catutthaṃ jhānaṃ upasampajja viharati. so imameva kāyaṃ parisuddhena cetasā pariyodātena pharitvā nisinno hoti. nāssa kiñci sabbāvato kāyassa parisuddhena cetasā pariyodātena apphuṭaṃ hoti. seyyathāpi lohicca, puriso odātena vatthena sasīsaṃ pārupitvā nisinno assa, nāssa kiñci sabbāvato kāyassa odātena vatthena apphuṭaṃ assa, evameva kho lohicca, bhikkhu imameva kāyaṃ parisuddhena cetasā pariyodātena pharitvā nisinno hoti. nāssa kiñci sabbāvato kāyassa parisuddhena cetasā pariyodātena apphuṭaṃ hoti. yampi lohicca, bhikkhu sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṃ atthaṅgamā adukkhamasukhaṃ upekkhāsatipārisuddhiṃ catutthaṃ jhānaṃ upasampajja viharati, so imameva kāyaṃ parisuddhena cetasā pariyodātena pharitvā nisinno hoti, nāssa kiñci sabbāvato kāyassa parisuddhena cetasā pariyodātena apphuṭaṃ hoti. idampi’ssa hoti samādhismiṃ. yasmiṃ kho lohicca, satthari sāvako evarūpaṃ uḷāraṃ visesaṃ adhigacchati, ayampi kho lohicca, satthā yo loke na codanāraho. yo ca panevarūpaṃ satthāraṃ codeti, sā codanā abhūtā atacchā adhammikā sāvajjā. puna caparaṃ lohicca, so bhikkhu evaṃ samāhite citte parisuddhe pariyodāte anaṅgaṇe vigatūpakkilese mudubhūte kammaniye ṭhite āneñjappatte ñāṇadassanāya cittaṃ abhinīharati abhininnāmeti. so evaṃ pajānāti: ayaṃ kho me kāyo rūpī cātummahābhūtiko mātāpettikasambhavo odanakummāsūpacayo aniccucchādanaparimaddanabhedanaviddhaṃsanadhammo. idaṃ ca pana me viññāṇaṃ ettha sitaṃ ettha paṭibaddhanti. seyyathāpi lohicca, maṇi veḷuriyo subho jātimā aṭṭhaṃso suparikammakato accho vippasanno anāvilo sabbākārasampanno, tatrassa suttaṃ āvutaṃ nīlaṃ vā pītaṃ vā lohitaṃ vā odātaṃ vā paṇḍusuttaṃ vā. tamenaṃ cakkhumā puriso hatthe karitvā paccavekkheyya: “ayaṃ kho maṇi veḷuriyo subho jātimā aṭṭhaṃso suparikammakato accho vippasanno anāvilo sabbākārasampanno. tatridaṃ suttaṃ āvutaṃ nīlaṃ vā pītaṃ vā lohitaṃ vā odātaṃ vā paṇḍusuttaṃ vā”ti. evameva kho lohicca, bhikkhu evaṃ samāhite citte parisuddhe pariyodāte anaṅgaṇe vigatūpakkilese mudubhūte kammaniye ṭhite āneñjappatte ñāṇadassanāya cittaṃ abhinīharati abhininnāmeti. so evaṃ pajānāti: ayaṃ kho me kāyo rūpī cātummahābhūtiko mātāpettikasambhavo odanakummāsūpacayo aniccucchādanaparimaddanabhedanaviddhaṃsanadhammo. idaṃ ca pana me viññāṇaṃ ettha sitaṃ ettha paṭibaddhanti. yampi lohicca, bhikkhu evaṃ samāhite citte parisuddhe …pe…",
+   "en_term": "experiencing pain, pain, neither painful nor pleasant"
+  },
+  "dn13:40-75.3": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhito"
+   ],
+   "pali_edition": "evaṃ kho vāseṭṭha bhikkhu sīlasampanno hoti. kathañca vāseṭṭha, bhikkhu indriyesu guttadvāro hoti? idha vāseṭṭha, bhikkhu cakkhunā rūpaṃ disvā na nimittaggāhī hoti nānubyañjanaggāhī. yatvādhikaraṇametaṃ cakkhundriyaṃ asaṃvutaṃ viharantaṃ abhijjhā domanassā pāpakā akusalā dhammā anvāssaveyyuṃ, tassa saṃvarāya paṭipajjati. rakkhati cakkhundriyaṃ. cakkhundriye saṃvaraṃ āpajjati. sotena saddaṃ sutvā …pe… ghānena gandhaṃ ghāyitvā …pe… jivhāya rasaṃ sāyitvā …pe… kāyena phoṭṭhabbaṃ phusitvā …pe… manasā dhammaṃ viññāya na nimittaggāhī hoti nānubyañjanaggāhī. yatvādhikaraṇametaṃ manindriyaṃ asaṃvutaṃ viharantaṃ abhijjhā domanassā pāpakā akusalā dhammā anvāssaveyyuṃ, tassa saṃvarāya paṭipajjati. rakkhati manindriyaṃ. manindriye saṃvaraṃ āpajjati. so iminā ariyena indriyasaṃvarena samannāgato ajjhattaṃ abyāsekasukhaṃ paṭisaṃvedeti. evaṃ kho vāseṭṭha bhikkhu indriyesu guttadvāro hoti. kathañca vāseṭṭha, bhikkhu satisampajaññena samannāgato hoti? idha vāseṭṭha, bhikkhu abhikkante paṭikkante sampajānakārī hoti. ālokite vilokite sampajānakārī hoti. sammiñjite pasārite sampajānakārī hoti. saṅghāṭipattacīvaradhāraṇe sampajānakārī hoti. asite pīte khāyite sāyite sampajānakārī hoti. uccārapassāvakamme sampajānakārī hoti. gate ṭhite nisinne sutte jāgarite bhāsite tuṇhībhāve sampajānakārī hoti. evaṃ kho vāseṭṭha, bhikkhu satisampajaññena samannāgato hoti. kathañca vāseṭṭha, bhikkhu santuṭṭho hoti? idha vāseṭṭha, bhikkhu santuṭṭho hoti kāyaparihāriyena cīvarena kucchiparihāriyena piṇḍapātena. so yena yeneva pakkamati samādāyeva pakkamati. seyyathāpi vāseṭṭha pakkhī sakuṇo yena yeneva ḍeti sapattabhāro’va ḍeti, evameva kho vāseṭṭha, bhikkhu santuṭṭho hoti kāyaparihāriyena cīvarena kucchiparihāriyena piṇḍapātena. so yena yeneva pakkamati samādāyeva pakkamati. evaṃ kho vāseṭṭha, bhikkhu santuṭṭho hoti. so iminā ca ariyena sīlakkhandhena samannāgato, iminā ca ariyena indriyasaṃvarena samannāgato, iminā ca ariyena satisampajaññena samannāgato, imāya ca ariyāya santuṭṭhiyā samannāgato, vivittaṃ senāsanaṃ bhajati araññaṃ rukkhamūlaṃ pabbataṃ kandaraṃ giriguhaṃ susānaṃ vanapatthaṃ abbhokāsaṃ palālapuñjaṃ. so pacchābhattaṃ piṇḍapātapaṭikkanto nisīdati pallaṅkaṃ ābhujitvā ujuṃ kāyaṃ paṇidhāya parimukhaṃ satiṃ upaṭṭhapetvā. so abhijjhaṃ loke pahāya vigatābhijjhena cetasā viharati. abhijjhāya cittaṃ parisodheti. byāpādapadosaṃ pahāya abyāpannacitto viharati sabbapāṇabhūtahitānukampī. byāpādapadosā cittaṃ parisodheti. thinamiddhaṃ pahāya vigatathinamiddho viharati ālokasaññī sato sampajāno. thinamiddhā cittaṃ parisodheti. uddhaccakukkuccaṃ pahāya anuddhato viharati ajjhattaṃ vūpasantacitto. uddhaccakukkuccā cittaṃ parisodheti. vicikicchaṃ pahāya tiṇṇavicikiccho viharati akathaṃkathī kusalesu dhammesu. vicikicchāya cittaṃ parisodheti. seyyathāpi vāseṭṭha, puriso iṇaṃ ādāya kammante payojeyya, tassa te kammantā samijjheyyuṃ, so yāni ca porāṇāni iṇamūlāni tāni ca byantīkareyya, siyā cassa uttariṃ avasiṭṭhaṃ dārabharaṇāya, tassa evamassa: “ahaṃ kho pubbe iṇaṃ ādāya kammante payojesiṃ. tassa me te kammantā samijjhiṃsu. so’haṃ yāni ca porāṇāni iṇamūlāni tāni ca byantīakāsiṃ. atthi ca me uttariṃ avasiṭṭhaṃ dārabharaṇāyā”ti. so tato nidānaṃ labhetha pāmojjaṃ, adhigaccheyya somanassaṃ- seyyathāpi vāseṭṭha, puriso ābādhiko assa dukkhito bāḷhagilāno, bhattaṃ cassa nacchādeyya, na cassa kāye balamattā, so aparena samayena tamhā ābādhā mucceyya, bhattañcassa chādeyya, siyā cassa kāye balamattā, tassa evamassa: “ahaṃ kho pubbe ābādhiko ahosiṃ dukkhito bāḷhagilāno. bhattaṃ ca me nacchādesi. na cassa me āsi kāye balamattā. so’mhi etarahi tamhā ābādhā mutto bhattañca me chādeti. atthi ca me kāye balamattā”ti. so tato nidānaṃ labhetha pāmojjaṃ, adhigaccheyya somanassaṃ- seyyathāpi vāseṭṭha, puriso bandhanāgāre baddho assa, so aparena samayena tamhā bandhanāgārā mucceyya sotthinā abbayena, na cassa kiñci bhogānaṃ vayo, tassa evamassa: “ahaṃ kho pubbe bandhanāgāre baddho ahosiṃ. so’mhi etarahi tamhā bandhanāgārā mutto sotthinā abbayena. natthi ca me kiñci bhogānaṃ vayo”ti. so tato nidānaṃ labhetha pāmojjaṃ, adhigaccheyya somanassaṃ- seyyathāpi vāseṭṭha, puriso dāso assa anattādhīno parādhīno na yenakāmaṅgamo, so aparena samayena tamhā dāsabyā mucceyya attādhīno aparādhīno bhujisso yenakāmaṅgamo, tassa evamassa: “ahaṃ kho pubbe dāso ahosiṃ anattādhīno parādhīno na yenakāmaṅgamo. so’mhi etarahi tamhā dāsabyā mutto attādhīno aparādhīno bhujisso yenakāmaṅgamo”ti. so tato nidānaṃ labhetha pāmojjaṃ, adhigaccheyya somanassaṃ- seyyathāpi vāseṭṭha, puriso sadhano sabhogo kantāraddhānamaggaṃ paṭipajjeyya dubbhikkhaṃ sappaṭibhayaṃ, so aparena samayena taṃ kantāraṃ nitthareyya, sotthinā gāmantaṃ anupāpuṇeyya khemaṃ appaṭibhayaṃ, tassa evamassa: “ahaṃ kho pubbe sadhano sabhogo kantāraddhānamaggaṃ paṭipajjiṃ dubbhikkhaṃ sappaṭibhayaṃ. so’mhi etarahi taṃ kantāraṃ tiṇṇo sotthinā gāmantaṃ anuppatto khemaṃ appaṭibhaya”nti. so tato nidānaṃ labhetha pāmojjaṃ, adhigaccheyya somanassaṃ- evameva kho vāseṭṭha, bhikkhu yathā iṇaṃ yathā rogaṃ yathā bandhanāgāraṃ yathā dāsabyaṃ yathā kantāraddhānamaggaṃ, evaṃ ime pañca nīvaraṇe appahīṇe attani samanupassati. seyyathāpi vāseṭṭha, ānaṇyaṃ, yathā ārogyaṃ, yathā bandhanā mokkhaṃ, yathā bhujissaṃ, yathā khemantabhūmiṃ. evameva kho vāseṭṭha, bhikkhu ime pañca nīvaraṇe pahīṇe attani samanupassati.",
+   "en_term": "experiencing pain"
+  },
+  "dn27:29.2": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "sukhadukkhapaṭisaṁvedī"
+   ],
+   "pali_edition": "brāhmaṇopi kho vāseṭṭhā kāyena dvayakārī vācāya dvayakārī manasā dvayakārī vimissadiṭṭhiko vimissakammasamādāno vimissakammasamādānahetu kāyassa bhedā paraṃ maraṇā sukhadukkhapaṭisaṃvedī hoti.",
+   "en_term": "pleasure and pain"
+  },
+  "dn27:29.3": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "sukhadukkhapaṭisaṁvedī"
+   ],
+   "pali_edition": "vessopi kho vāseṭṭhā kāyena dvayakārī vācāya dvayakārī manasā dvayakārī vimissadiṭṭhiko vimissakammasamādāno vimissakammasamādānahetu kāyassa bhedā paraṃ maraṇā sukhadukkhapaṭisaṃvedī hoti.",
+   "en_term": "pleasure and pain"
+  },
+  "dn27:29.4": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "sukhadukkhapaṭisaṁvedī"
+   ],
+   "pali_edition": "suddopi kho vāseṭṭhā kāyena dvayakārī vācāya dvayakārī manasā dvayakārī vimissadiṭṭhiko vimissakammasamādāno vimissakammasamādānahetu kāyassa bhedā paraṃ maraṇā sukhadukkhapaṭisaṃvedī hoti.",
+   "en_term": "pleasure and pain"
+  },
+  "dn33:3.2.76": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "dukkhassa",
+    "adukkhamasukhaṁ"
+   ],
+   "pali_edition": "sukhassa ca pahānā dukkhassa ca pahānā pubbe va somanassadomanassānaṃ atthaṅgamā adukkhamasukhaṃ upekkhāsatipārisuddhiṃ catutthajjhānaṃ upasampajja viharati",
+   "en_term": "pain, neither painful nor pleasant"
+  },
+  "dn34:2.2.71": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "dukkhassa",
+    "adukkhamasukhaṁ"
+   ],
+   "pali_edition": "sukhassa ca pahānā dukkhassa ca pahānā pubbe va somanassadomanassānaṃ atthaṅgamā adukkhamasukhaṃ upekkhāsatipārisuddhiṃ catutthajjhānaṃ upasampajja viharati",
+   "en_term": "pain, neither painful nor pleasant"
+  },
+  "dn34:2.3.32": {
+   "edition": "SR",
+   "dukkha_in": "SR, BJT",
+   "words": [
+    "sammādukkhakkhayagāminiyā"
+   ],
+   "pali_edition": "yaṃpāvuso bhikkhu paññavā hoti …pe… sammādukkhakkhayagāminiyā",
+   "en_term": "the ending of pain"
+  },
+  "dn3:2.2.7": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhito"
+   ],
+   "pali_edition": "so tena saddhāpaṭilābhena samannāgato iti paṭisaṃcikkhati: “sambādho gharāvāso rajopatho abbhokāso pabbajjā. nayidaṃ sukaraṃ agāraṃ ajjhāvasatā ekantaparipuṇṇaṃ ekantaparisuddhaṃ saṃkhalikhitaṃ brahmacariyaṃ carituṃ, yannūnāhaṃ kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṃ pabbajeyya”nti. so aparena samayena appaṃ vā bhogakkhandhaṃ pahāya mahantaṃ vā bhogakkhandhaṃ pahāya appaṃ vā ñātiparivaṭṭaṃ pahāya mahantaṃ vā ñātiparivaṭṭaṃ pahāya kesamassuṃ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṃ pabbajati. so evaṃ pabbajito samāno pātimokkhasaṃvarasaṃvuto viharati ācāragocarasampanno aṇumattesu vajjesu bhayadassāvī. samādāya sikkhati sikkhāpadesu kāyakammavacīkammena samannāgato kusalena, parisuddhājīvo sīlasampanno indriyesu guttadvāro bhojane mattaññū satisampajaññena samannāgato santuṭṭho. kathañca ambaṭṭha, bhikkhu sīlasampanno hoti? idha ambaṭṭha, bhikkhu pāṇātipātaṃ pahāya pāṇātipātā paṭivirato hoti nihitadaṇḍo nihitasattho lajjī dayāpanno sabbapāṇabhūtahitānukampī viharati. idampi’ssa hoti sīlasmiṃ. adinnādānaṃ pahāya adinnādānā paṭivirato hoti. dinnādāyī dinnapāṭikaṅkhī athenena sucibhūtena attanā viharati. idampi’ssa hoti sīlasmiṃ. abrahmacariyaṃ pahāya brahmacārī hoti ārācārī virato methunā gāmadhammā. idampi’ssa hoti sīlasmiṃ. musāvādaṃ pahāya musāvādā paṭivirato hoti saccavādī saccasandho theto paccayiko avisaṃvādako lokassa. idampi’ssa hoti sīlasmiṃ. pisuṇaṃ vācaṃ pahāya pisuṇāya vācāya paṭivirato hoti, ito sutvā na amutra akkhātā imesaṃ bhedāya. amutra vā sutvā na imesaṃ akkhātā amūsaṃ bhedāya. iti bhinnānaṃ vā sandhātā saṃhitānaṃ vā anuppadātā samaggārāmo samaggarato samagganandī samaggakaraṇiṃ vācaṃ bhāsitā hoti. idampi’ssa hoti sīlasmiṃ. pharusaṃ vācaṃ pahāya pharusāya vācāya paṭivirato hoti. yā sā vācā nelā kaṇṇasukhā pemanīyā hadayaṅgamā porī bahujanakantā bahujanamanāpā tathārūpiṃ vācaṃ bhāsitā hoti. idampi’ssa hoti sīlasmiṃ. samphappalāpaṃ pahāya samphappalāpā paṭivirato hoti. kālavādī bhūtavādī atthavādī dhammavādī vinayavādī nidhānavatiṃ vācaṃ bhāsitā hoti kālena sāpadesaṃ pariyantavatiṃ atthasañhitaṃ idampi’ssa hoti sīlasmiṃ. bījagāmabhūtagāmasamārambhā paṭivirato hoti. ekabhattiko hoti rattūparato paṭivirato vikālabhojanā. naccagītavāditavisūkadassanā paṭivirato hoti. mālāgandhavilepanadhāraṇamaṇḍanavibhūsanaṭṭhānā paṭivirato hoti. uccāsayanamahāsayanā paṭivirato hoti. jātarūparajatapaṭiggahaṇā paṭivirato hoti. āmakadhaññapaṭiggahaṇā paṭivirato hoti. āmakamaṃsapaṭiggahaṇā paṭivirato hoti. itthikumārikapaṭiggahaṇā paṭivirato hoti. dāsidāsapaṭiggahaṇā paṭivirato hoti. ajeḷakapaṭiggahaṇā paṭivirato hoti. kukkuṭasūkarapaṭiggahaṇā paṭivirato hoti. hatthigavāssavaḷavapaṭiggahaṇā paṭivirato hoti. khettavatthupaṭiggahaṇā paṭivirato hoti. dūteyyapahiṇagamanānuyogā paṭivirato hoti. kayavikkayā paṭivirato hoti. tulākūṭakaṃsakūṭamānakūṭā paṭivirato hoti. ukkoṭanavañcananikatisāciyogā paṭivirato hoti. chedanavadhabandhanaviparāmosaālopasahasākārā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpaṃ bījagāmabhūtagāmasamārambhaṃ anuyuttā viharanti, seyyathīdaṃ: mūlabījaṃ khandhabījaṃ phaḷubījaṃ aggabījaṃ bījabījameva pañcamaṃ. iti evarūpā bījagāmabhūtagāmasamārambhā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpaṃ sannidhikāraparibhogaṃ anuyuttā viharanti, seyyathīdaṃ: annasannidhiṃ pānasannidhiṃ vatthasannidhiṃ yānasannidhiṃ sayanasannidhiṃ gandhasannidhiṃ āmisasannidhiṃ. iti vā iti evarūpā sannidhikāraparibhogā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpaṃ visūkadassanaṃ anuyuttā viharanti, seyyathīdaṃ: naccaṃ gītaṃ vāditaṃ pekkhaṃ akkhānaṃ pāṇissaraṃ vetālaṃ kumbhathūnaṃ sobhanagarakaṃ caṇḍālaṃ vaṃsaṃ dhovanaṃ hatthiyuddhaṃ assayuddhaṃ mahisayuddhaṃ usabhayuddhaṃ ajayuddhaṃ meṇḍayuddhaṃ kukkuṭayuddhaṃ vaṭṭakayuddhaṃ daṇḍayuddhaṃ muṭṭhiyuddhaṃ nibbuddhaṃ uyyodhikaṃ balaggaṃ senābyūhaṃ aṇīkadassanaṃ. iti vā iti evarūpā visūkadassanā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpaṃ jūtappamādaṭṭhānānuyogaṃ anuyuttā viharanti, seyyathīdaṃ: aṭṭhapadaṃ dasapadaṃ ākāsaṃ parihārapathaṃ santikaṃ khalikaṃ ghaṭikaṃ salākahatthaṃ akkhaṃ paṅgacīraṃ vaṅkakaṃ mokkhacikaṃ ciṅgulakaṃ pattāḷhakaṃ rathakaṃ dhanukaṃ akkharikaṃ manesikaṃ yathāvajjaṃ iti vā iti evarūpā jūtappamādaṭṭhānānuyogā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpaṃ uccāsayanamahāsayanaṃ anuyuttā viharanti, seyyathīdaṃ: āsandiṃ pallaṅkaṃ gonakaṃ cittakaṃ paṭikaṃ paṭalikaṃ tūlikaṃ vikatikaṃ uddalomiṃ ekantalomiṃ kaṭṭhissaṃ koseyyaṃ kuttakaṃ hatthattharaṃ assattharaṃ rathattharaṃ ajinappaveṇiṃ kādalimigapavarapaccattharaṇaṃ sauttaracchadaṃ ubhatolohitakūpadhānaṃ - iti vā iti evarūpā uccāsayanamahāsayanā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpaṃ maṇḍanavibhūsanaṭṭhānānuyogaṃ anuyuttā viharanti, seyyathīdaṃ: ucchādanaṃ parimaddanaṃ nahāpanaṃ sambāhanaṃ ādāsaṃ añjanaṃ mālāvilepanaṃ mukhacuṇṇakaṃ mukhālepanaṃ hatthabandhaṃ sikhābandhaṃ daṇḍakaṃ nāḷikaṃ khaggaṃ chattaṃ citrūpāhanaṃ uṇhīsaṃ maṇiṃ vāḷavījaniṃ odātāni vatthāni dīghadasāni. iti vā iti evarūpā maṇḍanavibhūsanaṭṭhānānuyogā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpaṃ tiracchānakathaṃ anuyuttā viharanti, seyyathīdaṃ: rājakathaṃ corakathaṃ mahāmattakathaṃ senākathaṃ bhayakathaṃ yuddhakathaṃ annakathaṃ pānakathaṃ vatthakathaṃ sayanakathaṃ mālākathaṃ gandhakathaṃ ñātikathaṃ yānakathaṃ gāmakathaṃ nigamakathaṃ nagarakathaṃ janapadakathaṃ itthikathaṃ purisakathaṃ kumārakathaṃ kumārikathaṃ sūrakathaṃ visikhākathaṃ kumbhaṭṭhānakathaṃ pubbapetakathaṃ nānattakathaṃ lokakkhāyikaṃ samuddakkhāyikaṃ itibhavābhavakathaṃ. iti vā iti evarūpāya tiracchānakathāya paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpaṃ viggāhikakathaṃ anuyuttā viharanti, seyyathīdaṃ: na tvaṃ imaṃ dhammavinayaṃ ājānāsi. ahaṃ imaṃ dhammavinayaṃ ājānāmi. kiṃ tvaṃ imaṃ dhammavinayaṃ ājānissasi? micchāpaṭipanno tvamasi, ahamasmi sammāpaṭipanno. sahitamme asahitante pure vacanīyaṃ pacchā avaca, pacchāvacanīyaṃ pure avaca. āciṇṇaṃ te viparāvattaṃ. āropito te vādo niggahito’si. cara vādappamokkhāya. nibbeṭhehi vā sace pahosīti. iti vā iti evarūpāya viggāhikakathāya paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpaṃ dūteyyapahiṇagamanānuyogamanuyuttā viharanti, seyyathīdaṃ: raññaṃ rājamahāmattānaṃ khattiyānaṃ brāhmaṇānaṃ gahapatikānaṃ kumārānaṃ: idha gaccha, amutrāgaccha, idaṃ hara, amutra idaṃ āharāti. iti vā iti evarūpā dūteyyapahiṇagamanānuyogā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te kuhakā ca honti lapakā ca nemittikā ca nippesikā ca lābhena lābhaṃ nijigiṃsitāro ca. iti vā iti evarūpā kuhanalapanā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpāya tiracchānavijjāya micchājīvena jīvikaṃ kappenti seyyathīdaṃ: aṅgaṃ nimittaṃ uppādaṃ supinaṃ lakkhaṇaṃ mūsikacchinnaṃ aggihomaṃ dabbihomaṃ thusahomaṃ kaṇahomaṃ taṇḍulahomaṃ sappihomaṃ telahomaṃ mukhahomaṃ lohitahomaṃ aṅgavijjā vatthuvijjā khattavijjā sivavijjā bhūtavijjā bhūrivijjā ahivijjā visavijjā vicchikavijjā mūsikavijjā sakuṇavijjā vāyasavijjā pakkajjhānaṃ saraparittānaṃ migacakkaṃ. iti vā iti evarūpāya tiracchānavijjāya micchājīvā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpāya tiracchānavijjāya micchājīvena jīvikaṃ kappenti seyyathīdaṃ: maṇilakkhaṇaṃ vatthalakkhaṇaṃ daṇḍalakkhaṇaṃ asilakkhaṇaṃ usulakkhaṇaṃ dhanulakkhaṇaṃ āvudhalakkhaṇaṃ itthilakkhaṇaṃ purisalakkhaṇaṃ kumāralakkhaṇaṃ kumārilakkhaṇaṃ dāsalakkhaṇaṃ dāsilakkhaṇaṃ hatthilakkhaṇaṃ assalakkhaṇaṃ mahisalakkhaṇaṃ usabhalakkhaṇaṃ golakkhaṇaṃ ajalakkhaṇaṃ meṇḍalakkhaṇaṃ kukkuṭalakkhaṇaṃ vaṭṭakalakkhaṇaṃ godhālakkhaṇaṃ kaṇṇikālakkhaṇaṃ kacchapalakkhaṇaṃ migalakkhaṇaṃ. iti vā iti evarūpāya tiracchānavijjāya micchājīvā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpāya tiracchānavijjāya micchājīvena jīvikaṃ kappenti seyyathīdaṃ: raññaṃ niyyānaṃ bhavissati, raññaṃ aniyyānaṃ bhavissati. abbhantarānaṃ raññaṃ upayānaṃ bhavissati, bāhirānaṃ raññaṃ apayānaṃ bhavissati. bāhirānaṃ raññaṃ upayānaṃ bhavissati, abbhantarānaṃ raññaṃ apayānaṃ bhavissati. abbhantarānaṃ raññaṃ jayo bhavissati, bāhirānaṃ raññaṃ parājayo bhavissati. bāhirānaṃ raññaṃ jayo bhavissati, abbhantarānaṃ raññaṃ parājayo bhavissati. iti imassa jayo bhavissati, imassa parājayo bhavissati. iti vā iti evarūpāya tiracchānavijjāya micchājīvā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpāya tiracchānavijjāya micchājīvena jīvikaṃ kappenti seyyathīdaṃ: candaggāho bhavissati suriyaggāho bhavissati nakkhattaggāho bhavissati. candimasuriyānaṃ pathagamanaṃ bhavissati candimasuriyānaṃ uppathagamanaṃ bhavissati nakkhattānaṃ pathagamanaṃ bhavissati nakkhattānaṃ uppathagamanaṃ bhavissati. ukkāpāto bhavissati. disāḍāho bhavissati. bhūmicālo bhavissati. evaṃvipāko devadundubhi bhavissati. evaṃvipākaṃ candimasuriyanakkhattānaṃ uggamanaṃ ogamanaṃ saṃkilesaṃ vodānaṃ bhavissati. evaṃvipāko candaggāho bhavissati. evaṃvipāko suriyaggāho bhavissati. evaṃvipāko nakkhattaggāho bhavissati. evaṃvipākaṃ candimasuriyānaṃ pathagamanaṃ bhavissati. evaṃvipākaṃ candimasuriyānaṃ uppathagamanaṃ bhavissati. evaṃvipākaṃ nakkhattānaṃ pathagamanaṃ bhavissati. evaṃvipāko ukkāpāto bhavissati. evaṃvipāko disāḍāho bhavissati. evaṃvipāko bhūmicālo bhavissati. evaṃvipāko devadundubhi bhavissati. evaṃvipākaṃ candimasuriyanakkhattānaṃ uggamanaṃ ogamanaṃ saṅkileso vodānaṃ bhavissati. iti vā iti evarūpāya tiracchānavijjāya micchājīvā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpāya tiracchānavijjāya micchājīvena jīvikaṃ kappenti seyyathīdaṃ: subbuṭṭhikā bhavissati dubbuṭṭhikā bhavissati subhikkhaṃ bhavissati dubbhikkhaṃ bhavissati. khemaṃ bhavissati bhayaṃ bhavissati. rogo bhavissati ārogyaṃ bhavissati. muddā gaṇanā saṃkhānaṃ kāveyyaṃ lokāyataṃ. iti vā iti evarūpāya tiracchānavijjāya micchājīvā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpāya tiracchānavijjāya micchājīvena jīvikaṃ kappenti seyyathīdaṃ: āvāhanaṃ vivāhanaṃ saṃvadanaṃ vivadanaṃ saṃkiraṇaṃ vikiraṇaṃ subhagakaraṇaṃ dubbhagakaraṇaṃ viruddhagabbhakaraṇaṃ jivhānitthambhanaṃ hanusaṃhananaṃ hatthābhijappanaṃ hanujappanaṃ kaṇṇajappanaṃ ādāsapañhaṃ kumāripañhaṃ devapañhaṃ ādiccupaṭṭhānaṃ mahatupaṭṭhānaṃ abbhujjalanaṃ sirivhāyanaṃ. iti vā iti evarūpāya tiracchānavijjāya micchājīvā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. yathā vā paneke bhonto samaṇabrāhmaṇā saddhādeyyāni bhojanāni bhuñjitvā te evarūpāya tiracchānavijjāya micchājīvena jīvikaṃ kappenti - seyyathīdaṃ: santikammaṃ paṇidhikammaṃ bhūrikammaṃ vassakammaṃ vossakammaṃ vatthukammaṃ vatthuparikiraṇaṃ ācamanaṃ nahāpanaṃ juhanaṃ vamanaṃ virecanaṃ uddhavirecanaṃ adhovirecanaṃ sīsavirecanaṃ kaṇṇatelaṃ nettatappanaṃ natthukammaṃ añjanaṃ paccañjanaṃ sālākiyaṃ sallakattiyaṃ dārakatikicchā mūlabhesajjānaṃ anuppadānaṃ osadhīnaṃ paṭimokkho. iti vā iti evarūpāya tiracchānavijjāya micchājīvā paṭivirato hoti. idampi’ssa hoti sīlasmiṃ. atha kho so ambaṭṭha, bhikkhu evaṃ sīlasampanno na kutoci bhayaṃ samanupassati yadidaṃ sīlasaṃvarato. seyyathāpi ambaṭṭha khattiyo muddhāvasitto nihatapaccāmitto na kutoci bhayaṃ samanupassati yadidaṃ paccatthikato, evameva kho ambaṭṭha, bhikkhu evaṃ sīlasampanno na kutoci bhayaṃ samanupassati yadidaṃ sīlasaṃvarato. so iminā ariyena sīlakkhandhena samannāgato ajjhattaṃ anavajjasukhaṃ paṭisaṃvedeti. evaṃ kho ambaṭṭha, bhikkhu sīlasampanno hoti. kathañca ambaṭṭha, bhikkhu indriyesu guttadvāro hoti? idha ambaṭṭha bhikkhu cakkhunā rūpaṃ disvā na nimittaggāhī hoti nānubyañjanaggāhī. yatvādhikaraṇamenaṃ cakkhundriyaṃ asaṃvutaṃ viharantaṃ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṃ tassa saṃvarāya paṭipajjati rakkhati cakkhundriyaṃ, cakkhundriye saṃvaraṃ āpajjati. sotena saddaṃ sutvā …pe… ghānena gandhaṃ ghāyitvā …pe… jivhāya rasaṃ sāyitvā …pe… kāyena phoṭṭhabbaṃ phusitvā …pe… manasā dhammaṃ viññāya na nimittaggāhī hoti nānubyañjanaggāhī. yatvādhikaraṇamenaṃ manindriyaṃ asaṃvutaṃ viharantaṃ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṃ, tassa saṃvarāya paṭipajjati rakkhati manindriyaṃ. manindriye saṃvaraṃ āpajjati. so iminā ariyena indriyasaṃvarena samannāgato ajjhattaṃ abyāsekasukhaṃ paṭisaṃvedeti. evaṃ kho ambaṭṭha, bhikkhu indriyesu guttadvāro hoti. kathañca ambaṭṭha, bhikkhu satisampajaññena samannāgato hoti? idha ambaṭṭha, bhikkhu abhikkante paṭikkante sampajānakārī hoti, ālokite vilokite sampajānakārī hoti, samiñjite pasārite sampajānakārī hoti, saṅghāṭipattacīvaradhāraṇe sampajānakārī hoti, asite pīte khāyite sāyite sampajānakārī hoti, uccārapassāvakamme sampajānakārī hoti, gate ṭhite nisinne sutte jāgarite bhāsite tuṇhībhāve sampajānakārī hoti. evaṃ kho ambaṭṭha, bhikkhu satisampajaññena samannāgato hoti. kathañca ambaṭṭha, bhikkhu santuṭṭho hoti? idha ambaṭṭha, bhikkhu santuṭṭho hoti kāyaparihārikena cīvarena kucchiparihārikena piṇḍapātena. so yena yeneva pakkamati samādāyeva pakkamati. seyyathāpi ambaṭṭha, pakkhī sakuṇo yena yeneva ḍeti sapattabhāro’va ḍeti, evameva kho ambaṭṭha, bhikkhu santuṭṭho hoti kāyaparihārikena cīvarena kucchiparihārikena piṇḍapātena. so yena yeneva pakkamati samādāyeva pakkamati. evaṃ kho ambaṭṭha, bhikkhu santuṭṭho hoti. so iminā ca ariyena sīlakkhandhena samannāgato iminā ca ariyena indriyasaṃvarena samannāgato iminā ca ariyena satisampajaññena samannāgato imāya ca ariyāya santuṭṭhiyā samannāgato vivittaṃ senāsanaṃ bhajati araññaṃ rukkhamūlaṃ pabbataṃ kandaraṃ giriguhaṃ susānaṃ vanapatthaṃ abbhokāsaṃ palālapuñjaṃ. so pacchābhattaṃ piṇḍapātapaṭikkanto nisīdati pallaṅkaṃ ābhujitvā ujuṃ kāyaṃ paṇidhāya parimukhaṃ satiṃ upaṭṭhapetvā. so abhijjhaṃ loke pahāya vigatābhijjhena cetasā viharati abhijjhāya cittaṃ parisodheti. byāpādapadosaṃ pahāya abyāpannacitto viharati sabbapāṇabhūtahitānukampī, byāpādapadosā cittaṃ parisodheti. thīnamiddhaṃ pahāya vigatathīnamiddho viharati ālokasaññī sato sampajāno, thīnamiddhā cittaṃ parisodheti. uddhaccakukkuccaṃ pahāya anuddhato viharati ajjhattaṃ vūpasantacitto, uddhaccakukkuccā cittaṃ parisodheti. vicikicchaṃ pahāya tiṇṇavicikiccho viharati akathaṃkathī kusalesu dhammesu, vicikicchāya cittaṃ parisodheti. seyyathāpi ambaṭṭha, puriso iṇaṃ ādāya kammante payojeyya tassa te kammantā samijjheyyuṃ, so yāni ca porāṇāni iṇamūlāni tāni ca byantīkareyya, siyā cassa uttariṃ avasiṭṭhaṃ dārabharaṇāya, tassa evamassa: ‘ahaṃ kho pubbe iṇaṃ ādāya kammante payojesiṃ tassa me te kammantā samijjhiṃsu so’haṃ yāni ca porāṇāni iṇamūlāni tāni ca byantīakāsiṃ. atthi ca me uttariṃ avasiṭṭhaṃ dārabharaṇāyā’ti. so tatonidānaṃ labhetha pāmojjaṃ, adhigaccheyya somanassaṃ. seyyathāpi ambaṭṭha, puriso ābādhiko assa dukkhito bāḷhagilāno, bhattaṃ cassa nacchādeyya, na cassa kāye balamattā. so aparena samayena tamhā ābādhā mucceyya bhattañcassa chādeyya siyā cassa kāye balamattā. tassa evamassa: ‘ahaṃ kho pubbe ābādhiko ahosiṃ dukkhito bāḷhagilāno bhattaṃ me nacchādesi na cassa me āsi kāye balamattā. so’mhi etarahi tamhā ābādhā mutto bhattañca me chādeti atthi ca me kāye balamattā’ti, so tatonidānaṃ labhetha pāmojjaṃ adhigaccheyya somanassaṃ. seyyathāpi ambaṭṭha, puriso bandhanāgāre baddho assa, so aparena samayena tamhā bandhanāgārā mucceyya sotthinā abbayena, na cassa kiñci bhogānaṃ vayo. tassa evamassa: ‘ahaṃ kho pubbe bandhanāgāre baddho ahosiṃ. so’mhi etarahi tamhā bandhanāgārā mutto sotthinā abbayena. natthi ca me kiñci bhogānaṃ vayo’ti. so tatonidānaṃ labhetha pāmojjaṃ adhigaccheyya somanassaṃ. seyyathāpi ambaṭṭha, puriso dāso assa anattādhīno parādhīno na yenakāmaṅgamo. so aparena samayena tamhā dāsabyā mucceyya attādhīno aparādhīno bhujisso yenakāmaṅgamo. tassa evamassa: ‘ahaṃ kho pubbe dāso ahosiṃ anattādhīno parādhīno na yenakāmaṅgamo. so’mhi etarahi tamhā dāsabyā mutto attādhīno aparādhīno bhujisso yenakāmaṅgamo’ti. so tatonidānaṃ labhetha pāmojjaṃ, adhigaccheyya somanassaṃ. seyyathāpi ambaṭṭha, puriso sadhano sabhogo kantāraddhānamaggaṃ paṭipajjeyya dubbhikkhaṃ sappaṭibhayaṃ. so aparena samayena taṃ kantāraṃ nitthareyya sotthinā gāmantaṃ anupāpuṇeyya khemaṃ appaṭibhayaṃ. tassa evamassa: ‘ahaṃ kho pubbe sadhano sabhogo kantāraddhānamaggaṃ paṭipajjiṃ dubbhikkhaṃ sappaṭibhayaṃ. so’mhi etarahi taṃ kantāraṃ tiṇṇo sotthinā gāmantaṃ anuppatto khemaṃ appaṭibhaya’nti. so tato nidānaṃ labhetha pāmojjaṃ adhigaccheyya somanassaṃ. evameva kho ambaṭṭha, bhikkhu yathā iṇaṃ yathā rogaṃ yathā bandhanāgāraṃ yathā dāsabyaṃ yathā kantāraddhānamaggaṃ evaṃ ime pañcanīvaraṇe appahīne attani samanupassati. seyyathāpi ambaṭṭha ānaṇyaṃ yathā ārogyaṃ yathā bandhanā mokkhaṃ yathā bhujissaṃ yathā khemantabhūmiṃ, evameva kho ambaṭṭha, bhikkhu ime pañcanīvaraṇe pahīne attani samanupassati. tassime pañcanīvaraṇe pahīṇe attani samanupassato pāmojjaṃ jāyati, pamuditassa pīti jāyati, pītimanassa kāyo passambhati, passaddhakāyo sukhaṃ vedeti, sukhino cittaṃ samādhiyati.",
+   "en_term": "experiencing pain"
+  },
+  "dn5:27.9": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhassa",
+    "adukkhamasukhaṁ"
+   ],
+   "pali_edition": "tatiyaṃ jhānaṃ upasampajja viharati. so imameva kāyaṃ nippītikena sukhena abhisanneti parisanneti paripūreti parippharati. nāssa kiñci sabbāvato kāyassa nippītikena sukhena apphuṭaṃ hoti. seyyathāpi brāhmaṇa, uppaliniyaṃ vā paduminiyaṃ vā puṇḍarīkiniyaṃ vā appekaccāni uppalāni vā padumāni vā puṇḍarīkāni vā udake jātāni udake saṃvaddhāni udakānuggatāni antonimuggaposīni, tāni yāva caggā yāva ca mūlā sītena vārinā abhisannāni parisannāni paripūrāni paripphuṭāni. nāssa kiñci sabbāvataṃ uppalānaṃ vā padumānaṃ vā puṇḍarīkānaṃ vā sītena vārinā apphuṭaṃ assa. evameva kho brāhmaṇa, bhikkhu imameva kāyaṃ nippītikena sukhena abhisanneti parisanneti paripūreti parippharati. nāssa kiñci sabbāvato kāyassa nippītikena sukhena apphuṭaṃ hoti. ayaṃ kho brāhmaṇa, yañño purimehi yaññehi appaṭṭhataro ca appasamārambhataro ca mahapphalataro ca mahānisaṃsataro ca. puna caparaṃ brāhmaṇa, bhikkhu sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṃ atthaṅgamā adukkhamasukhaṃ upekkhāsatipārisuddhiṃ",
+   "en_term": "pain, neither painful nor pleasant"
+  },
+  "dn7:3.2": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhassa"
+   ],
+   "pali_edition": "tatiyaṃ jhānaṃ upasampajja viharati. …pe… nāssa kiñci sabbāvato kāyassa nippītikena sukhena apphuṭaṃ hoti. yo nu kho āvuso, bhikkhu evaṃ jānāti evaṃ passati, kallaṃ nu kho tassetaṃ vacanāya ‘taṃ jīvaṃ taṃ sarīranti’vā ‘aññaṃ jīvaṃ aññaṃ sarīranti’vā?ti. “yo so āvuso, bhikkhu evaṃ jānāti evaṃ passati, kallaṃ tassetaṃ vacanāya ‘taṃ jīvaṃ taṃ sarīranti’vā ‘aññaṃ jīvaṃ aññaṃ sarīranti’vā”ti. ahaṃ kho panetaṃ āvuso, evaṃ jānāmi evaṃ passāmi. atha ca panāhaṃ na vadāmi ‘taṃ jīvaṃ taṃ sarīranti’vā ‘aññaṃ jīvaṃ aññaṃ sarīranti’vāti. puna caparaṃ āvuso, bhikkhu sukhassa ca pahānā dukkhassa ca pahānā …pe…",
+   "en_term": "pain"
+  },
+  "dn7:4.8": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhanti"
+   ],
+   "pali_edition": "‘taṃ jīvaṃ taṃ sarīranti’vā ‘aññaṃ jīvaṃ aññaṃ sarīranti’vāti. puna caparaṃ āvuso, bhikkhu evaṃ samāhite citte …pe… āsavānaṃ khayañāṇāya cittaṃ abhinīharati abhininnāmeti. so idaṃ dukkhanti yathābhūtaṃ pajānāti.",
+   "en_term": "pain"
+  },
+  "dn8:19.10": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhito"
+   ],
+   "pali_edition": "ayaṃ kho kassapa sīlasampadā …pe… kathañca kassapa, bhikkhu indriyesu guttadvāro hoti? idha kassapa bhikkhu cakkhunā rūpaṃ disvā nimittaggāhī hoti nānubyañjanaggāhī …pe… cakkhundriye saṃvaraṃ āpajjati. sotena saddaṃ sutvā …pe… ghānena gandhaṃ ghāyitvā …pe… jivhāya rasaṃ sāyitvā …pe… kāyena phoṭṭhabbaṃ phusitvā …pe… manasā dhammaṃ viññāya na nimittaggāhī hoti nānubyañjanaggāhī …pe… manindriye saṃvaraṃ āpajjati. so iminā ariyena indriyasaṃvarena samannāgato ajjhattaṃ abyāsekasukhaṃ paṭisaṃvedeti. evaṃ kho kassapa bhikkhu indriyesu guttadvāro hoti. kathañca kassapa, bhikkhu satisampajaññena samannāgato hoti? idha kassapa bhikkhu abhikkante paṭikkante sampajānakārī hoti. …pe… gate ṭhite nisinne sutte jāgarite bhāsite tuṇhībhāve sampajānakārī hoti. evaṃ kho kassapa bhikkhu satisampajaññena samannāgato hoti. kathañca āvuso, bhikkhu santuṭṭho hoti? idhāvuso bhikkhu santuṭṭho hoti kāyapārihārikena cīvarena …pe… kucchipārihārikena piṇḍapātena. so yena yeneva pakkamati samādāyeva pakkamati. evaṃ kho āvuso bhikkhu santuṭṭho hoti. so iminā ariyena sīlakkhandhena samannāgato, iminā’ca ariyena indriyasaṃvarena samannāgato iminā’ca ariyena satisampajaññena samannāgato imāya ca ariyāya santuṭṭhiyā samannāgato vivittaṃ senāsanaṃ bhajati araññaṃ rukkhamūlaṃ pabbataṃ kandaraṃ giriguhaṃ susānaṃ vanapatthaṃ abbhokāsaṃ palālapuñjaṃ. so pacchābhattaṃ piṇḍapātapaṭikkanto nisīdati pallaṅkaṃ ābhujitvā ujuṃ kāyaṃ paṇidhāya parimukhaṃ satiṃ upaṭṭhapetvā. so loke abhijjhaṃ pahāya vigatābhijjhena cetasā viharati. abhijjhāya cittaṃ parisodheti …pe… vyāpādapadosaṃ pahāya avyāpannacitto viharati …pe… thīnamiddhaṃ pahāya vigatathīnamiddho viharati …pe… uddhaccakukkuccaṃ pahāya anuddhato viharati …pe… vicikicchaṃ pahāya tiṇṇavicikiccho viharati. akathaṃkathī kusalesu dhammesu, vicikicchāya cittaṃ parisodheti. seyyathāpi āvuso, puriso iṇaṃ ādāya kammante payojeyya. tassa te kammantā samijjheyyuṃ …pe… so tato nidānaṃ labhetha pāmojjaṃ, adhigaccheyya somanassaṃ. seyyathāpi āvuso puriso ābādhiko assa dukkhito …pe… so aparena samayena tamhā ābādhā mucceyya …pe… so tato nidānaṃ labhetha pāmojjaṃ, adhigaccheyya somanassaṃ. seyyathāpi āvuso puriso bandhanāgāre baddho assa, so aparena samayena tamhā bandhanā mucceyya …pe… so tato nidānaṃ labhetha pāmojjaṃ, adhigaccheyya somanassaṃ. seyyathāpi āvuso puriso dāso assa anattādhīno …pe… so aparena samayena tamhā dāsavyā mucceyya …pe… so tato nidānaṃ labhetha pāmojjaṃ, adhigaccheyya somanassaṃ. seyyathāpi āvuso, puriso sadhano sabhogo kantāraddhānamaggaṃ paṭipajjeyya …pe… so aparena samayena taṃ kantāraṃ nitthareyya …pe… so tato nidānaṃ labhetha pāmojjaṃ, adhigaccheyya somanassaṃ. evameva kho āvuso, bhikkhu yathā iṇaṃ yathā rogaṃ yathā bandhanāgāraṃ yathā dāsavyaṃ yathā kantāraddhānamaggaṃ ime pañcanīvaraṇe appahīṇe attani samanupassati. seyyathāpi āvuso, ānaṇyaṃ yathā ārogyaṃ yathā bandhanamokkhaṃ yathā bhujissaṃ yathā khemabhūmiṃ, evameva kho āvuso, bhikkhu ime pañcanīvaraṇe pahīṇe attani samanupassati. tassime pañcanīvaraṇe pahīṇe attani samanupassato pāmojjaṃ jāyati. pamuditassa pīti jāyati. pītimanassa kāyo passambhati. passaddhakāyo sukhaṃ vedeti. sukhino cittaṃ samādhiyati. so vivicceva kāmehi vivicca akusalehi dhammehi …pe…",
+   "en_term": "experiencing pain"
+  },
+  "dhp290:4": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "paradukkhūpadānena"
+   ],
+   "pali_edition": "sampassaṃ vipulaṃ sukhaṃ. 2.(291) paradukkhūpadānena",
+   "en_term": "pain"
+  },
+  "pv42:11.1": {
+   "edition": "PTS",
+   "dukkha_in": "PTS",
+   "words": [
+    "bahudukkhāni"
+   ],
+   "pali_edition": "So tattha bahudukkhāni",
+   "en_term": "many pains"
+  },
+  "thag16.2:15.2": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkho"
+   ],
+   "pali_edition": "so dukkho so vicakkhaṇo,",
+   "en_term": "painful"
+  },
+  "ud6.6:21.2": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "sukhadukkhaṁ"
+   ],
+   "pali_edition": "sassato attā ca loko ca idameva saccaṃ mogha maññanti santi paneke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino asassato attā ca loko ca idameva saccaṃ moghamaññanti santeke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino sassato ca asassato ca attā ca loko ca idameva saccaṃ moghamaññanti santi paneke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino neva sassato nāsassato attā ca loko ca idameva saccaṃ moghamaññanti santeke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino sayaṅkato paraṅkato sayaṅkato ca paraṅkato ca asayaṅkāro ca aparaṅkāro ca adhiccasamuppanno attā ca loko ca idameva saccaṃ moghamaññanti santeke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino sassataṃ sukhadukkhaṃ attā ca loko ca idameva saccaṃ moghamaññanti santi paneke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino asassataṃ sukhadukkhaṃ attā ca loko ca idameva saccaṃ moghamaññanti santeke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino sassataṃ ca asassataṃ ca sukhadukkhaṃ attā ca loko ca idameva saccaṃ moghamaññanti santi paneke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino neva sassataṃ nāsassataṃ sukhadukkhaṃ attā ca loko ca idameva saccaṃ moghamaññanti santeke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino sayaṅkataṃ sukhadukkhaṃ attā ca loko ca idameva saccaṃ moghamaññanti santi paneke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino paraṅkataṃ sukhadukkhaṃ attā ca loko ca idameva saccaṃ moghamaññanti santeke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino sayaṅkataṃ ca paraṅkataṃ ca sukhadukkhaṃ attā ca loko ca idameva saccaṃ moghamaññanti santi paneke samaṇabrāhmaṇā evaṃvādino evaṃdiṭṭhino sayaṅkāraṃ ca paraṅkāraṃ ca adhiccasamuppannaṃ sukhadukkhaṃ attā ca loko ca idameva saccaṃ moghamaññanti",
+   "en_term": "pleasure and pain"
+  },
+  "mn100:31-33.3": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "dukkhassa",
+    "adukkhamasukhaṁ"
+   ],
+   "pali_edition": "tatiyaṃ jhānaṃ upasampajja vihāsiṃ sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṃ atthaṅgamā adukkhamasukhaṃ upekkhāsatipārisuddhiṃ",
+   "en_term": "pain, neither painful nor pleasant"
+  },
+  "mn107:10.5": {
+   "edition": "BJT",
+   "dukkha_in": "BJT, PTS",
+   "words": [
+    "dukkhassa",
+    "adukkhamasukhaṁ"
+   ],
+   "pali_edition": "sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṃ atthaṅgamā adukkhamasukhaṃ upekkhāsatipārisuddhiṃ catutthaṃ jhānaṃ upasampajja viharati.",
+   "en_term": "pain, neither painful nor pleasant"
+  },
+  "mn108:27.4": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhassa",
+    "adukkhaṁ"
+   ],
+   "pali_edition": "tatiyaṃ jhānaṃ upasampajja viharati. sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṃ atthaṅgamā adukkhaṃ asukhaṃ upekkhāsatipārisuddhiṃ",
+   "en_term": "pain, neither painful nor pleasant"
+  },
+  "mn109:12.10": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "dukkhā"
+   ],
+   "pali_edition": "saññaṃ paṭicca uppajjati sukhaṃ somanassaṃ ayaṃ saññāya assādo yā saññā aniccā dukkhā vipariṇāmadhammā ayaṃ saññāya ādīnavo yo saññāya chandarāgavinayo chandarāgappahānaṃ idaṃ saññāya nissaraṇaṃ yañca bhikkhu",
+   "en_term": "liable to pain"
+  },
+  "mn109:12.11": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "dukkhā"
+   ],
+   "pali_edition": "saṅkhāre paṭicca uppajjati sukhaṃ somanassaṃ ayaṃ saṅkhāresu assādo ye saṅkhārā aniccā dukkhā vipariṇāmadhammā ayaṃ saṅkhāresu ādīnavo yo saṅkhāresu chandarāgavinayo chandarāgappahānaṃ idaṃ saṅkhāresu nissaraṇaṃ yañca bhikkhu",
+   "en_term": "liable to pain"
+  },
+  "mn112:18.4": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhassa",
+    "adukkhamasukhaṁ"
+   ],
+   "pali_edition": "tatiyaṃ jhānaṃ upasampajja vihāsiṃ. sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṃ atthaṅgamā adukkhamasukhaṃ upekkhāsatipārisuddhiṃ",
+   "en_term": "pain, neither painful nor pleasant"
+  },
+  "mn119:21.1": {
+   "edition": "BJT",
+   "dukkha_in": "BJT, PTS",
+   "words": [
+    "dukkhassa",
+    "adukkhaṁ"
+   ],
+   "pali_edition": "puna caparaṃ bhikkhave, bhikkhu sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṃ atthaṅgamā adukkhaṃ asukhaṃ upekkhāsatipārisuddhiṃ catutthaṃ jhānaṃ upasampajja viharati.",
+   "en_term": "pain, neither painful nor pleasant"
+  },
+  "mn130:13.1": {
+   "edition": "BJT",
+   "dukkha_in": "BJT, PTS",
+   "words": [
+    "dukkhā"
+   ],
+   "pali_edition": "tamenaṃ bhikkhave, nirayapālā rathe yojetvā ādittāya paṭhaviyā sampajjalitāya sajotibhūtāya sārentipi paccāsārentipi. so tattha dukkhā …pe…",
+   "en_term": "painful"
+  },
+  "mn130:14.1": {
+   "edition": "BJT",
+   "dukkha_in": "BJT, PTS",
+   "words": [
+    "dukkhā"
+   ],
+   "pali_edition": "tamenaṃ bhikkhave, nirayapālā mahantaṃ aṅgārapabbataṃ ādittaṃ sampajjalitaṃ sajotibhūtaṃ āropentipi oropentipi. so tattha dukkhā …pe…",
+   "en_term": "painful"
+  },
+  "mn146:21.2": {
+   "edition": "SR",
+   "dukkha_in": "SR, BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "aniccaṃ bhante. yampanāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti. dukkhaṃ bhante. yampanāniccaṃ dukkhaṃ vipariṇāmadhammaṃ kallaṃ nu taṃ samanupassituṃ etaṃ mama esohamasmi eso me attāti. no hetaṃ bhante. taṃ kissa hetu. pubbeva no hetaṃ bhante yathābhūtaṃ sammappaññāya sudiṭṭhaṃ itipi me cha viññāṇakāyā aniccāti. sādhu sādhu bhaginiyo evaṃ hetaṃ bhaginiyo hoti ariyasāvakassa yathābhūtaṃ sammappaññāya passato.",
+   "en_term": "painful"
+  },
+  "mn14:17.5": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "dukkhāya"
+   ],
+   "pali_edition": "atthi kho bho niganthā pubbe pāpakammaṃ kataṃ taṃ imāya dukkhāya dukkarakārikāya nijjaretha",
+   "en_term": "painful"
+  },
+  "mn19:18.2": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "evaṁsukhadukkhapaṭisaṁvedī"
+   ],
+   "pali_edition": "so anekavihitaṃ pubbenivāsaṃ anussarāmi. seyyathidaṃ: ekampi jātiṃ dvepi jātiyo tissopi jātiyo catassopi jātiyo pañcapi jātiyo dasapi jātiyo vīsatimpi jātiyo tiṃsampi jātiyo cattārīsampi jātiyo paññāsampi jātiyo jātisatampi jātisahassampi jātisatasahassampi, anekepi saṃvaṭṭakappe anekepi vivaṭṭakappe anekepi saṃvaṭṭavivaṭṭakappe “amutrāsiṃ evannāmo evaṃgotto evaṃvaṇṇo evamāhāro evaṃsukhadukkhapaṭisaṃvedī evamāyupariyanto. so tato cuto amutra uppādiṃ. tatrāpāsiṃ evannāmo evaṃgotto evaṃvaṇṇo evamāhāro evaṃsukhadukkhapaṭisaṃvedī evamāyupariyanto. so tato cuto idhūpapanno”ti. iti sākāraṃ sauddesaṃ anekavihitaṃ pubbenivāsaṃ anussarāmi.",
+   "en_term": "pleasure and pain"
+  },
+  "mn22:3.9": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "bahudukkhā"
+   ],
+   "pali_edition": "aṭṭhikaṅkhalūpamā kāmā vuttā bhagavatā bahudukkhā bahūpāyāsā ādīnavo ettha bhiyyo",
+   "en_term": "liable to much pain and discomfort"
+  },
+  "mn22:3.36": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "bahudukkhā"
+   ],
+   "pali_edition": "aṭṭhikaṅkhalūpamā kāmā vuttā bhagavatā bahudukkhā bahūpāyāsā ādīnavo ettha bhiyyo …pe…",
+   "en_term": "liable to much pain and discomfort"
+  },
+  "mn22:8.7": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "bahudukkhā"
+   ],
+   "pali_edition": "aṭṭhikaṅkhalūpamā kāmā vuttā bhagavatā bahudukkhā bahūpāyāsā ādīnavo ettha bhiyyo …pe…",
+   "en_term": "liable to much pain and discomfort"
+  },
+  "mn22:8.12": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "bahudukkhā"
+   ],
+   "pali_edition": "aṭṭhikaṅkhalūpamā kāmā vuttā mayā bahudukkhā bahūpāyāsā ādīnavo ettha bhiyyo …pe…",
+   "en_term": "liable to much pain and discomfort"
+  },
+  "mn27:23.2": {
+   "edition": "BJT",
+   "dukkha_in": "BJT, PTS",
+   "words": [
+    "evaṁsukhadukkhapaṭisaṁvedī",
+    "sukhadukkhapaṭisaṁvedī"
+   ],
+   "pali_edition": "so anekavihitaṃ pubbenivāsaṃ anussarati: seyyathidaṃ – ekampi jātiṃ dvepi jātiyo tissopi jātiyo catassopi jātiyo pañcapi jātiyo dasapi jātiyo vīsatimpi jātiyo tiṃsampi jātiyo cattārīsampi jātiyo paññāsampi jātiyo jātisatampi jātisahassampi jātisatasahassampi, anekepi saṃvaṭṭakappe anekepi vivaṭṭa kappe anekepi saṃvaṭṭavivaṭṭakappe; ‘amutrāsiṃ evaṃnāmo evaṃgotto evaṃvaṇṇo evamāhāro evaṃsukhadukkhapaṭisaṃvedī evamāyupariyanto so tato cuto amutra upapādiṃ, tatrāpāsiṃ evaṃnāmo evaṃgotto evaṃvaṇṇo evamāhāro evaṃsukhadukkhapaṭisaṃvedī evamāyupariyanto, so tato cuto idhūpapanno’ti. iti sākāraṃ sauddesaṃ anekavihitaṃ pubbenivāsaṃ anussarati;",
+   "en_term": "pleasure and pain"
+  },
+  "mn30:11.2": {
+   "edition": "BJT",
+   "dukkha_in": "BJT, PTS",
+   "words": [
+    "dukkhehi",
+    "dukkhotiṇṇo",
+    "dukkhapareto",
+    "dukkhakkhandhassa"
+   ],
+   "pali_edition": "otiṇṇomhi jātiyā jarāmaraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi, dukkhotiṇṇo dukkhapareto, appevanāma imassa kevalassa dukkhakkhandhassa",
+   "en_term": "pain, swamped by pain, mired in pain, mass of pain"
+  },
+  "mn36:38.2": {
+   "edition": "BJT",
+   "dukkha_in": "BJT, PTS",
+   "words": [
+    "evaṁsukhadukkhapaṭisaṁvedī",
+    "sukhadukkhapaṭisaṁvedī"
+   ],
+   "pali_edition": "so anekavihitaṃ pubbenivāsaṃ anussarāmi seyyathidaṃ:- “ekampi jātiṃ dvepi jātiyo tissopi jātiyo catassopi jātiyo pañcapi jātiyo dasapi jātiyo vīsatimpi jātiyo tiṃsampi jātiyo cattārīsampi jātiyo paññāsampi jātiyo jātisatampi jātisahassampi jātisatasahassampi, anekepi saṃvaṭṭakappe anekepi vivaṭṭakappe anekepi saṃvaṭṭavivaṭṭakappe, “amutrāsiṃ evaṃnāmo evaṃvaṇṇo evamāhāro evaṃsukhadukkhapaṭisaṃvedī evamāyupariyanto. so tato cuto amutra upapādiṃ. tatrāpāsiṃ evaṃnāmo evaṃgotto evaṃ vaṇṇo evamāhāro evaṃsukhadukkhapaṭisaṃvedī evamāyupariyanto. so tato cuto idhūpapanno”ti – iti sākāraṃ sauddesaṃ anekavihitaṃ pubbenivāsaṃ anussarāmi.",
+   "en_term": "pleasure and pain"
+  },
+  "mn38:39.4": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhassaca"
+   ],
+   "pali_edition": "tatiyaṃ jhānaṃ upasampajja viharati. sukhassaca pahānā dukkhassaca pahānā …pe…",
+   "en_term": "pain"
+  },
+  "mn39:19.2": {
+   "edition": "BJT",
+   "dukkha_in": "BJT, PTS",
+   "words": [
+    "evaṁsukhadukkhapaṭisaṁvedī",
+    "sukhadukkhapaṭisaṁvedī"
+   ],
+   "pali_edition": "so anekavihitaṃ pubbenivāsaṃ anussarati. seyyathidaṃ: ekampi jātiṃ dvepi jātiyo tissopi jātiyo catassopi jātiyo pañcapi jātiyo dasapi jātiyo vīsatimpi jātiyo tiṃsampi jātiyo cattārīsampi jātiyo paññāsampi jātiyo jātisatampi jātisahassampi jātisatasahassampi, anekepi saṃvaṭṭakappe anekepi vivaṭṭakappe anekepi saṃvaṭṭavivaṭṭakappe ‘amutrāsiṃ evannāmo evaṅgotto evaṃvaṇṇo evamāhāro evaṃsukhadukkhapaṭisaṃvedī evamāyupariyanto. so tato cuto amutra upapādiṃ. tatrāpāsiṃ evannāmo evaṃgotto evaṃvaṇṇo evamāhāro evaṃsukhadukkhapaṭisaṃvedī evamāyupariyanto. so tato cuto idhūpapanno’ti. iti sākāraṃ sauddesaṃ anekavihitaṃ pubbenivāsaṃ anussarati.",
+   "en_term": "pleasure and pain"
+  },
+  "mn45:7.7": {
+   "edition": "BJT",
+   "dukkha_in": "BJT, PTS",
+   "words": [
+    "dukkhassa",
+    "adukkhaṁ"
+   ],
+   "pali_edition": "tatiyaṃ jhānaṃ upasampajja viharati. sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassa domanassānaṃ atthaṅgamā adukkhaṃ asukhaṃ upekkhā satipārisuddhiṃ",
+   "en_term": "pain, neither painful nor pleasant"
+  },
+  "mn52:7.1": {
+   "edition": "PTS",
+   "dukkha_in": "PTS",
+   "words": [
+    "dukkhassa"
+   ],
+   "pali_edition": "Puna ca paraṃ gahapati bhikkhu sukhassa ca pahānā dukkhassa ca pahānā --pe-- catutthaṃ jhānaṃ upasampajja viharati.",
+   "en_term": "pain"
+  },
+  "mn59:10.4": {
+   "edition": "BJT",
+   "dukkha_in": "BJT, PTS",
+   "words": [
+    "dukkhassa",
+    "adukkhaṁ"
+   ],
+   "pali_edition": "idhānanda, bhikkhu sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṃ atthaṅgamā adukkhaṃ asukhaṃ upekkhāsatipārisuddhiṃ catutthaṃ jhānaṃ upasampajja viharati.",
+   "en_term": "pain, neither painful nor pleasant"
+  },
+  "mn63:6.11": {
+   "edition": "BJT",
+   "dukkha_in": "BJT, PTS",
+   "words": [
+    "sokaparidevadukkhadomanassupāyāsā"
+   ],
+   "pali_edition": "taṃ jīvaṃ taṃ sarīranti māluṅkyaputta, diṭṭhiyā sati aññaṃ jīvaṃ aññaṃ sarīranti vā diṭṭhiyā sati attheva jāti, atthi jarā, atthi maraṇaṃ, santi sokaparidevadukkhadomanassupāyāsā yesāhaṃ diṭṭheva dhamme",
+   "en_term": "pain"
+  },
+  "mn63:6.15": {
+   "edition": "BJT",
+   "dukkha_in": "BJT, PTS",
+   "words": [
+    "sokaparidevadukkhadomanassupāyāsā"
+   ],
+   "pali_edition": "hoti tathāgato parammaraṇāti mālukyaputta, diṭṭhiyā sati. na hoti tathāgato parammaraṇāti vā diṭṭhiyā sati attheva jāti atthi jarā, atthi maraṇaṃ, santi sokaparidevadukkhadomanassupāyāsā.",
+   "en_term": "pain"
+  },
+  "mn63:6.19": {
+   "edition": "SR",
+   "dukkha_in": "SR, BJT, PTS",
+   "words": [
+    "dukkha",
+    "sokaparidevadukkhadomanassupāyāsā"
+   ],
+   "pali_edition": "hoti ca na ca hoti tathāgato parammaraṇāti māluṅkyaputta diṭṭhiyā sati neva hoti na na hoti tathāgato parammaraṇāti vā diṭṭhiyā sati attheva jāti atthi jarā atthi maraṇaṃ santi soka parideva dukkha domanassu pāyāsā",
+   "en_term": "pain"
+  },
+  "mn66:25.1": {
+   "edition": "BJT",
+   "dukkha_in": "BJT, PTS",
+   "words": [
+    "dukkhassa"
+   ],
+   "pali_edition": "idhudāyi bhikkhu sukhassa ca pahānā dukkhassa ca pahānā …pe… catutthaṃ jhānaṃ upasampajja viharati.",
+   "en_term": "pain"
+  },
+  "mn76:46.1": {
+   "edition": "SR",
+   "dukkha_in": "SR, BJT",
+   "words": [
+    "dukkhassa"
+   ],
+   "pali_edition": "puna caparaṃ sandaka bhikkhu sukhassa ca pahānā dukkhassa ca pahānā …pe… catutthaṃ jhānaṃ upasampajja viharati.",
+   "en_term": "pain"
+  },
+  "mn9:18.2": {
+   "edition": "BJT",
+   "dukkha_in": "BJT, PTS",
+   "words": [
+    "dukkhanirodhagāminī"
+   ],
+   "pali_edition": "ayameva ariyo aṭṭhaṅgiko maggo dukkhanirodhagāminī paṭipadā - seyyathidaṃ:",
+   "en_term": "the cessation of pain"
+  },
+  "sn12.42:2.6": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "yaṃ bhikkhave surāmerayamajjapamādaṭṭhāyī …pe… [bhayaṃ veraṃ pasavati …pe… dukkhaṃ domanassaṃ vedayati, surāmerayamajjapamādaṭṭhānā paṭiviratassa evaṃ taṃ bhayaṃ veraṃ vūpasantaṃ hoti]",
+   "en_term": "pain"
+  },
+  "sn12.45:3.2": {
+   "edition": "PTS",
+   "dukkha_in": "PTS",
+   "words": [
+    "dukkhakkhandhassa"
+   ],
+   "pali_edition": "Ghānañca paṭicca gandhe ca || pe|| || 6 Jivhaṃ ca paṭicca rase ca || pe|| || 7 Kāyaṃ ca paṭicca poṭṭhabbe ca || pe|| || 8 Manañca paṭicca dhamme ca uppajjati manoviññāṇaṃ || tiṇṇaṃ saṅgatiphasso || phassapaccayā vedanā || vedanāpaccayā taṇhā || taṇhāpaccayā upādānam || pe|| || Evam etassa kevalassa dukkhakkhandhassa samudayo hoti || || 9 Cakkhuṃ ca paṭicca rūpe ca uppajjati cakkhuviññāṇaṃ || tiṇṇaṃ saṅgatiphasso || phassapaccayā vedanā || vedanāpaccayā taṇhā || tassā yeva taṇhāya || asesavirāganirodhā upādānanirodhe || upādānanirodhā bhavanirodho || pe || || Evam etassa kevalassa dukkhakkhandhassa nirodho hoti || pe|| || 10 Sotañca paṭicca sadde ca || pe|| || 11 Ghānañca paṭicca || pe|| || 12",
+   "en_term": "mass of pain"
+  },
+  "sn12.51:10.1": {
+   "edition": "PTS",
+   "dukkha_in": "PTS",
+   "words": [
+    "dukkhaṁ",
+    "adukkham"
+   ],
+   "pali_edition": "So sukham ce vedanaṃ vedayati || sā aniccāti pajānāti || anajjhositā ti pajānāti || anabhinanditāti pajānāti || || Dukkhaṃ ce vedanam vedayati || sa aniccā ti pajānāti || anajjhositāti pajānāti || anabhinanditā ti pajānāti || || Adukkham",
+   "en_term": "pain, neither painful nor pleasant"
+  },
+  "sn12.66:9.11": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ",
+    "dukkhehi",
+    "dukkhasmāti"
+   ],
+   "pali_edition": "evameva kho bhikkhave, ye hi ke ci atītamaddhānaṃ samaṇā vā brāhmaṇā vā yaṃ loke piyarūpaṃ sātarūpaṃ, taṃ niccato addakkhuṃ, sukhato addakkhuṃ, attato addakkhuṃ, ārogyato addakkhuṃ, khemato addakkhuṃ. te taṇhaṃ vaḍḍhesuṃ. ye taṇhaṃ …pe… ye dukkhaṃ vaḍḍhesuṃ. te na parimucciṃsu jātiyā jarāmaraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi. na parimucciṃsu dukkhasmāti vadāmi. ye hi ke ci bhikkhave,",
+   "en_term": "pain"
+  },
+  "sn12.66:14.1": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhasmāti"
+   ],
+   "pali_edition": "yepi hi ke ci bhikkhave, anāgatamaddhānaṃ samaṇā vā brāhmaṇā vā yaṃ loke piyarūpaṃ sātarūpaṃ, taṃ aniccato dakkhinti …pe… te parimuccissanti jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi, parimuccissanti dukkhasmāti vadāmi. yepi hi keci bhikkhave,",
+   "en_term": "pain"
+  },
+  "sn15.14:1.5": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "anamataggoyaṃ bhikkhave, saṃsāro. …pe… [evaṃ dīgharattaṃ vo bhikkhave, dukkhaṃ paccanubhūtaṃ …pe… yāvañcidaṃ bhikkhave, alameva sabbasaṅkhāresu nibbindituṃ,",
+   "en_term": "pain"
+  },
+  "sn18.10:1.9": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "aniccaṃ bhante. yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti. dukkhaṃ bhante. yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ kallaṃ nu taṃ samanupassituṃ etaṃ mama esohamasmi eso me attāti. no hetaṃ bhante.",
+   "en_term": "painful"
+  },
+  "sn22.117:2.4": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhasmāti"
+   ],
+   "pali_edition": "na vedanaṃ attato samanupassati …pe… na vedanāya vā attānaṃ. ayaṃ vuccati bhikkhave, sutavā ariyasāvako na vedanābandhanabaddho na santarabāhirabandhanabaddho tīradassī pāradassī. parimutto so dukkhasmāti vadāmi.",
+   "en_term": "pain"
+  },
+  "sn22.117:2.6": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhasmāti"
+   ],
+   "pali_edition": "na saṅkhāre attato samanupassati …pe… na saṅkhāresu vā attānaṃ. ayaṃ vuccati bhikkhave, sutavā ariyasāvako na saṅkhārabandhanabaddho na santarabāhirabandhanabaddho tīradassī pāradassī. parimutto so dukkhasmāti vadāmi.",
+   "en_term": "pain"
+  },
+  "sn22.122:2.3": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhato"
+   ],
+   "pali_edition": "ṭhānaṃ kho panetaṃ āvuso, vijjati yaṃ sotāpanno bhikkhu ime pañcupādānakkhandhe aniccato dukkhato …pe… anattato yoniso manasikaronto sakadāgāmiphalaṃ sacchikareyyāti.",
+   "en_term": "as liable to pain"
+  },
+  "sn22.122:3.2": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhato"
+   ],
+   "pali_edition": "sakadāgāmināpi kho āvuso koṭṭhita, bhikkhunā ime pañcupādānakkhandhā aniccato dukkhato …pe… anattato yoniso manasikātabbā.",
+   "en_term": "as liable to pain"
+  },
+  "sn22.122:3.3": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhato"
+   ],
+   "pali_edition": "ṭhānaṃ kho panetaṃ āvuso vijjati yaṃ sakadāgāmī bhikkhu ime pañcupādānakkhandhe aniccato dukkhato …pe… anattato yoniso manasikaronto anāgāmiphalaṃ sacchikareyyāti.",
+   "en_term": "as liable to pain"
+  },
+  "sn22.122:4.2": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhato"
+   ],
+   "pali_edition": "anāgāmināpi kho āvuso koṭṭhita, bhikkhunā ime pañcupādānakkhandhā aniccato dukkhato …pe… anattato yoniso manasikātabbā.",
+   "en_term": "as liable to pain"
+  },
+  "sn22.123:2.2": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhato"
+   ],
+   "pali_edition": "sutavatāvuso koṭṭhita, bhikkhunā pañcupādānakkhandhā aniccato dukkhato rogato gaṇḍato sallato aghato ābādhato parato palokato suññato anattato yoniso manasikātabbā.",
+   "en_term": "as liable to pain"
+  },
+  "sn22.123:2.5": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhato"
+   ],
+   "pali_edition": "sutavatāvuso koṭṭhita, bhikkhunā ime pañcupādānakkhandhā aniccato dukkhato …pe… anattato yoniso manasikātabbā.",
+   "en_term": "as liable to pain"
+  },
+  "sn22.123:2.6": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhato"
+   ],
+   "pali_edition": "ṭhānaṃ kho panetaṃ āvuso vijjati yaṃ sutavā bhikkhu ime pañcupādānakkhandhe aniccato dukkhato …pe… anattato yoniso manasikaronto sotāpattiphalaṃ sacchikareyyāti.",
+   "en_term": "as liable to pain"
+  },
+  "sn22.147:1.7": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhehi"
+   ],
+   "pali_edition": "viññāṇe aniccānupassī vihareyya. so rūpe aniccānupassī viharanto vedanāya …pe… saññāya …pe… saṅkhāresu …pe… viññāṇe aniccānupassī viharanto rūpaṃ parijānāti, vedanaṃ …pe… saññaṃ …pe… saṅkhāre …pe… viññāṇaṃ parijānāti. so rūpaṃ parijānaṃ vedanaṃ …pe… saññaṃ …pe… saṅkhāre …pe… viññāṇaṃ parijānaṃ parimuccati rūpamhā parimuccati vedanāya, parimuccati saññāya, parimuccati saṅkhārehi, parimuccati viññāṇamhā, parimuccati jātiyā jarāmaraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi,",
+   "en_term": "pain"
+  },
+  "sn22.154:1.12": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti? dukkhaṃ bhante, yaṃ panāniccaṃ, dukkhaṃ, viparināmadhammaṃ",
+   "en_term": "painful"
+  },
+  "sn22.155:1.12": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti? dukkhaṃ bhante, yaṃ panāniccaṃ dukkhaṃ viparināmadhammaṃ",
+   "en_term": "painful"
+  },
+  "sn22.155:1.20": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti? dukkhaṃ bhante, yaṃ panāniccaṃ dukkhaṃ viparināmadhammaṃ",
+   "en_term": "painful"
+  },
+  "sn22.156:1.12": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti? dukkhaṃ bhante, yaṃ panāniccaṃ dukkhaṃ viparināmadhammaṃ",
+   "en_term": "painful"
+  },
+  "sn22.156:1.20": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti? dukkhaṃ bhante, yaṃ panāniccaṃ dukkhaṃ viparināmadhammaṃ",
+   "en_term": "painful"
+  },
+  "sn22.157:1.12": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti? dukkhaṃ bhante, yaṃ panāniccaṃ dukkhaṃ viparināmadhammaṃ",
+   "en_term": "painful"
+  },
+  "sn22.157:1.14": {
+   "edition": "SR",
+   "dukkha_in": "SR, BJT",
+   "words": [
+    "dukkhaṁ",
+    "dukkhuṁ"
+   ],
+   "pali_edition": "no hetaṃ bhante. vedanā …pe… saññā. saṅkhārā. viññāṇaṃ niccaṃ vā aniccaṃ vāti. aniccaṃ bhante. yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti. dukkhaṃ bhante. yaṃ panāniccaṃ dukkhuṃ vipariṇāmadhammaṃ api nu taṃ anupādāya uppajjeyyuṃ saññojanābhinivesavinibandhāti. no hetaṃ bhante.",
+   "en_term": "painful, liable to pain"
+  },
+  "sn22.158:1.12": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti? dukkhaṃ bhante, yaṃ panāniccaṃ dukkhaṃ viparināmadhammaṃ",
+   "en_term": "painful"
+  },
+  "sn22.43:2.8": {
+   "edition": "SR",
+   "dukkha_in": "SR, BJT, VRI",
+   "words": [
+    "sokaparidevadukkhadomanassupāyāsā"
+   ],
+   "pali_edition": "tassa vedanāvipariṇāmaññathābhāvā uppajjanti sokaparidevadukkhadomanassupāyāsā.",
+   "en_term": "pain"
+  },
+  "sn22.43:2.10": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "sokaparidevadukkhadomanassupāyāsā"
+   ],
+   "pali_edition": "saṅkhāre attato samanupassati, saṅkhāravantānaṃ vā attānaṃ, attani vā saṅkhāre, saṅkhāresu vā attānaṃ. tassa te saṅkhārā vipariṇamanti, aññathā honti. tassa saṅkhāravipariṇāmaññathābhāvā uppajjanti sokaparidevadukkhadomanassupāyāsā.",
+   "en_term": "pain"
+  },
+  "sn22.49:2.9": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhāya"
+   ],
+   "pali_edition": "aniccāya saññāya dukkhāya vipariṇāmadhammāya …pe…",
+   "en_term": "liable to pain"
+  },
+  "sn22.49:3.5": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhāya"
+   ],
+   "pali_edition": "aniccāya vedanāya dukkhāya vipariṇāmadhammāya …pe…",
+   "en_term": "liable to pain"
+  },
+  "sn22.5:4.3": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "sokaparidevadukkhadomanassupāyāsā",
+    "dukkhakkhandhassa"
+   ],
+   "pali_edition": "saṅkhāre abhinandati abhivadati ajjhosāya tiṭṭhati. tassa saṃkhāre abhinandato abhivadato ajjhosāya tiṭṭhato uppajjati nandī. yā saṅkhāresu nandī tadupādānaṃ. tassupādānapaccayā bhavo, bhavapaccayā jāti, jātipaccayā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā sambhavanti. evametassa kevalassa dukkhakkhandhassa samudayo hoti.",
+   "en_term": "pain, mass of pain"
+  },
+  "sn22.5:8.5": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "sokaparidevadukkhadomanassupāyāsā"
+   ],
+   "pali_edition": "upādānanirodhā bhavanirodho, bhavanirodhā jātinirodho, jātinirodhā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā nirujjhanti.",
+   "en_term": "pain"
+  },
+  "sn22.6:1.5": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "sokaparidevadukkhadomanassupāyāsā",
+    "dukkhakkhandhassa"
+   ],
+   "pali_edition": "rūpassa samudayañca atthagamañca, vedanāya samudayañca atthagamañca, saññāya samudayañca atthagamañca, saṅkhārānaṃ samudayañca atthagamañca, viññāṇassa samudayañca atthagamañca” ko ca bhikkhave, rūpassa samudayo, ko vedanāya samudayo, ko saññāya samudayo, ko saṅkhārānaṃ samudayo, ko viññāṇassa samudayo: idha bhikkhave, bhikkhu abhinandati abhivadati ajjhosāya tiṭṭhati. kiñca abhinandati abhivadati ajjhosāya tiṭṭhati: rūpaṃ abhinandati abhivadati ajjhosāya tiṭṭhati. tassa rūpaṃ abhinandato abhivadato ajjhosāya tiṭṭhato uppajjati nandī. yā rūpe nandī tadupādānaṃ. tassupādānapaccayā bhavo, bhavapaccayā jāti, jātipaccayā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā sambhavanti. evametassa kevalassa dukkhakkhandhassa samudayo hoti. vedanaṃ abhinandati …pe…",
+   "en_term": "pain, mass of pain"
+  },
+  "sn22.82:10.9": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhā"
+   ],
+   "pali_edition": "yaṃ vedanaṃ paṭicca uppajjati sukhaṃ somanassaṃ ayaṃ vedanāya assādo. yā vedanā aniccā dukkhā vipariṇāmadhammā ayaṃ vedanāya ādīnavo. yo vedanāya chandarāga vinayo chandarāgappahānaṃ, idaṃ vedanāya nissaraṇaṃ,",
+   "en_term": "liable to pain"
+  },
+  "sn22.82:10.11": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhā"
+   ],
+   "pali_edition": "ye saṅkhāre paṭicca uppajjati sukhaṃ somanassaṃ ayaṃ saṅkhārānaṃ assādo. ye saṅkhārā aniccā dukkhā vipariṇāmadhammā, ayaṃ saṅkhārānaṃ ādīnavo. yo saṅkhāresu chandarāgavinayo chandarāgappahānaṃ idaṃ saṅkhārānaṃ nissaraṇaṃ,",
+   "en_term": "liable to pain"
+  },
+  "sn22.83:4.8": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "aniccaṃ āvuso. yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti? dukkhaṃ āvuso. yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ kallaṃ nu taṃ samanupassituṃ etaṃ mama, esohamasmi, eso me attāti? no hetaṃ āvuso.",
+   "en_term": "painful"
+  },
+  "sn22.86:7.13": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "aniccaṃ bhante. yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vā’ti? dukkhaṃ bhante. yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ kallannu taṃ samanupassituṃ “etaṃ mama eso’hamasmi, eso me attā”ti? no hetaṃ bhante.",
+   "en_term": "painful"
+  },
+  "sn22.88:1.10": {
+   "edition": "SR",
+   "dukkha_in": "SR, BJT",
+   "words": [
+    "dukkhito"
+   ],
+   "pali_edition": "assaji bhante bhikkhu ābādhiko dukkhito bāḷhagilāno so bhagavato pāde sirasā vandati evañca vadeti",
+   "en_term": "experiencing pain"
+  },
+  "sn22.88:2.8": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhā"
+   ],
+   "pali_edition": "“kacci te assaji khamanīyaṃ? kacci yāpanīyaṃ? kacci dukkhā vedanā paṭikkamanti no abhikkamanti? paṭikkamosānaṃ paññāyati no abhikkamo’ti?",
+   "en_term": "painful"
+  },
+  "sn22.88:3.1": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhā"
+   ],
+   "pali_edition": "na me bhante, khamanīyaṃ, na yāpanīyaṃ, bāḷhā me dukkhā vedanā abhikkamanti no paṭikkamanti, abhikkamosānaṃ paññāyati, no paṭikkamoti.",
+   "en_term": "painful"
+  },
+  "sn22.88:4.8": {
+   "edition": "PTS",
+   "dukkha_in": "PTS",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "So sukhaṃ ce vedanaṃ vediyati sā aniccāti pajānāti || anajjhositā ti pajānāti || anabhinanditāti pajānāti || || Dukkhaṃ ce vedanaṃ vediyati sā aniccāti pajānāti || || anajjhositāti pajānāti || anabhinanditā ti pajānāti || ||",
+   "en_term": "pain"
+  },
+  "sn22.89:1.9": {
+   "edition": "SR",
+   "dukkha_in": "SR, BJT",
+   "words": [
+    "dukkhā"
+   ],
+   "pali_edition": "kacci te āvuso khamanīyaṃ kacci yāpanīyaṃ kacci dukkhā vedanā paṭikkamanti no abhikkamanti paṭikkamosānaṃ paññāyati no abhikkamoti.",
+   "en_term": "painful"
+  },
+  "sn22.89:1.10": {
+   "edition": "SR",
+   "dukkha_in": "SR, BJT",
+   "words": [
+    "dukkhā"
+   ],
+   "pali_edition": "na me āvuso khamanīyaṃ na yāpanīyaṃ bāḷhā me dukkhā vedanā abhikkamanti no paṭikkamanti abhikkamosānaṃ paññāyati no paṭikkamoti.",
+   "en_term": "painful"
+  },
+  "sn22.89:2.3": {
+   "edition": "SR",
+   "dukkha_in": "SR, BJT",
+   "words": [
+    "dukkhā"
+   ],
+   "pali_edition": "na me āvuso khamanīyaṃ na yāpanīyaṃ bāḷhā me dukkhā vedanā abhikkamanti no paṭikkamanti abhikkamosānaṃ paññāyati no paṭikkamoti.",
+   "en_term": "painful"
+  },
+  "sn22.90:9.14": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "jarāmaraṇaṁsokaparidevadukkhadomanassupāyāsā"
+   ],
+   "pali_edition": "saṅkhārapaccayā viññāṇaṃ, viññāṇapaccayā nāmarūpaṃ, nāmarūpapaccayā saḷāyatanaṃ, saḷāyatanapaccayā phasso, phassapaccayā vedanā, vedanāpaccayā taṇhā, taṇhāpaccayā upādānaṃ, upādānapaccayā bhavo, bhavapaccayā jāti, jātipaccayā jarāmaraṇaṃsokaparidevadukkhadomanassupāyāsā sambhavanti,",
+   "en_term": "pain"
+  },
+  "sn22.94:3.3": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhā"
+   ],
+   "pali_edition": "vedanā aniccā dukkhā viparināmadhammaṃ atthisammatā loke paṇḍitānaṃ ahampi taṃ atthīti vadāmi, saññā …pe… saṅkhārā aniccā dukkhā vipariṇāmadhammā atthisammatā loke paṇḍitānaṃ ahampi taṃ atthīti vadāmi,",
+   "en_term": "liable to pain"
+  },
+  "sn24.10:2.3": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "aniccaṃ bhante …pe…. dukkhaṃ viparināmadhammaṃ",
+   "en_term": "liable to pain"
+  },
+  "sn24.10:2.8": {
+   "edition": "BJT",
+   "dukkha_in": "BJT, PTS",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "aniccaṃ bhante …pe…. dukkhaṃ viparināmadhammaṃ",
+   "en_term": "liable to pain"
+  },
+  "sn24.11:1.4": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "bhagavammūlakā no bhante, dhammā …pe…. rūpe kho bhikkhave, sati rūpaṃ upādāya rūpaṃ abhinivissa evaṃ diṭṭhi uppajjati “antavā loko”ti. vedanāya sati …pe… saññāya sati …pe… saṅkhāresu sati …pe… viññāṇe sati viññāṇaṃ upādāya viññāṇaṃ abhinivissa evaṃ diṭṭhi uppajjati : antavā loko’ti. taṃ kiṃ maññatha bhikkhave, rūpaṃ niccaṃ vā aniccaṃ vāti? aniccaṃ bhante, …pe…. dukkhaṃ viparināmadhammaṃ api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya “antavā loko”ti? no hetaṃ bhante. vedanā …pe… saññā …pe… saṅkhārā …pe… viññāṇaṃ …pe… yampidaṃ diṭṭhaṃ sutaṃ mutaṃ viññātaṃ pattaṃ pariyesitaṃ anuvicaritaṃ manasā, tampi niccaṃ vā aniccaṃ vāti …pe… dukkhaṃ viparināmadhammaṃ api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya : “antavā loko”ti? no hetaṃ bhante. yato kho bhikkhave, ariyasāvakassa …pe… ayaṃ vuccati bhikkhave ariyasāvako sotāpanno avinipātadhammo",
+   "en_term": "liable to pain"
+  },
+  "sn24.12:1.4": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "bhagavammūlakā no bhante, dhammā …pe… rūpe kho bhikkhave, sati …pe… vedanāya sati …pe… saññāya sati …pe… saṅkhāresu sati …pe… viññāṇe sati viññāṇaṃ upādāya viññāṇaṃ abhinivissa evaṃ diṭṭhi uppajjati : “anantavā loko”ti. taṃ kiṃ maññatha bhikkhave, rūpaṃ niccaṃ vā aniccaṃ vāti? aniccaṃ bhante, …pe…. dukkhaṃ viparināmadhammaṃ, api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya “anantavā loko”ti? no hetaṃ bhante. vedanā …pe… saññā …pe… saṅkhārā …pe… viññāṇaṃ …pe… yampidaṃ diṭṭhaṃ sutaṃ mutaṃ viññātaṃ pattaṃ pariyesitaṃ anuvicaritaṃ manasā, tampi niccaṃ vā aniccaṃ vāti ? …pe… dukkhaṃ viparināmadhammaṃ api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya : “anantavā loko”ti? no hetaṃ bhante. yato kho bhikkhave, ariyasāvakassa …pe…",
+   "en_term": "liable to pain"
+  },
+  "sn24.15:1.4": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "bhagavammūlakā no bhante, dhammā …pe… rūpe kho bhikkhave, sati rūpaṃ upādāya rūpaṃ abhinivissa evaṃ diṭṭhi uppajjati : “hoti tathāgato parammaraṇā”ti. vedanāya sati …pe… saññāya sati …pe… saṅkhāresu sati …pe… viññāṇe sati viññāṇaṃ upādāya viññāṇaṃ abhinivissa evaṃ diṭṭhi uppajjati : “hoti tathāgato parammaraṇā”ti. taṃ kiṃ maññatha bhikkhave, rūpaṃ niccaṃ vā aniccaṃ vāti? …pe… dukkhaṃ viparināmadhammaṃ, api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya: “hoti tathāgato parammaraṇā”ti? no hetaṃ bhante. vedanā …pe… saññā …pe… saṅkhārā …pe… viññāṇaṃ …pe… yampidaṃ diṭṭhaṃ sutaṃ mutaṃ viññātaṃ pattaṃ pariyesitaṃ anuvicaritaṃ manasā, tampi niccaṃ vā aniccaṃ vāti …pe… dukkhaṃ viparināmadhammaṃ api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya : “hoti tathāgato parammaraṇā”ti? no hetaṃ bhante. yato kho bhikkhave, ariyasāvakassa …pe…",
+   "en_term": "liable to pain"
+  },
+  "sn24.16:1.4": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "bhagavammūlakā no bhante, dhammā …pe…. rūpe kho bhikkhave, sati rūpaṃ upādāya rūpaṃ abhinivissa evaṃ diṭṭhi uppajjati : “na hoti tathāgato parammaraṇā”ti. vedanāya sati …pe… saññāya sati …pe… saṅkhāresu sati …pe… viññāṇe sati viññāṇaṃ upādāya viññāṇaṃ abhinivissa evaṃ diṭṭhi uppajjati : “na hoti tathāgato parammaraṇā”ti. taṃ kiṃ maññatha bhikkhave, rūpaṃ niccaṃ vā aniccaṃ vāti? …pe… dukkhaṃ viparināmadhammaṃ, api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya: “na hoti tathāgato parammaraṇā”ti? no hetaṃ bhante. vedanā …pe… saññā …pe… saṅkhārā …pe… viññāṇaṃ …pe… yampidaṃ diṭṭhaṃ sutaṃ mutaṃ viññātaṃ pattaṃ pariyesitaṃ anuvicaritaṃ manasā, tampi niccaṃ vā aniccaṃ vāti …pe… dukkhaṃ viparināmadhammaṃ api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya : “na hoti tathāgato parammaraṇā”ti? no hetaṃ bhante. yato kho bhikkhave, ariyasāvakassa …pe…",
+   "en_term": "liable to pain"
+  },
+  "sn24.17:1.4": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "bhagavammūlakā no bhante, dhammā …pe…. rūpe kho bhikkhave, sati …pe… vedanāya sati …pe… saññāya sati …pe… saṅkhāresu sati …pe… viññāṇe sati viññāṇaṃ upādāya viññāṇaṃ abhinivissa evaṃ diṭṭhi uppajjati : “hoti ca na ca hoti tathāgato parammaraṇā”ti. taṃ kiṃ maññatha bhikkhave, rūpaṃ niccaṃ vā aniccaṃ vāti? aniccaṃ bhante …pe… dukkhaṃ viparināmadhammaṃ, api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya: “hoti ca na ca hoti tathāgato parammaraṇā”ti? no hetaṃ bhante. vedanā …pe… saññā …pe… saṅkhārā …pe… viññāṇaṃ …pe… yampidaṃ diṭṭhaṃ sutaṃ mutaṃ viññātaṃ pattaṃ pariyesitaṃ anuvicaritaṃ manasā, tampi niccaṃ vā aniccaṃ vāti …pe… dukkhaṃ viparināmadhammaṃ api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya : “hoti ca na ca hoti tathāgato parammaraṇā”ti. no hetaṃ bhante. yato kho bhikkhave, ariyasāvakassa …pe…",
+   "en_term": "liable to pain"
+  },
+  "sn24.18:3.3": {
+   "edition": "BJT",
+   "dukkha_in": "BJT, PTS",
+   "words": [
+    "dukkhaṁ",
+    "dukkham"
+   ],
+   "pali_edition": "aniccaṃ bhante …pe…. dukkhaṃ",
+   "en_term": "pain"
+  },
+  "sn24.19:3.3": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "aniccaṃ bhante. yaṃ panāniccaṃ taṃ dukkhaṃ vā taṃ sukhaṃ vāti? dukkhaṃ bhante. yaṃ panāniccaṃ dukkhaṃ viparināmadhammaṃ,",
+   "en_term": "painful"
+  },
+  "sn24.2:2.3": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "aniccaṃ bhante, yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti? dukkhaṃ bhante, yaṃ panāniccaṃ dukkhaṃ viparināmadhammaṃ api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya: “etaṃ mama, esohamasmi, eso me attā”ti? no hetaṃ bhante,",
+   "en_term": "painful"
+  },
+  "sn24.2:2.8": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "aniccaṃ bhante, yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti? dukkhaṃ bhante, yaṃ panāniccaṃ dukkhaṃ viparināmadhammaṃ",
+   "en_term": "painful"
+  },
+  "sn24.37:3.8": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "“vedanā …pe… “saññā …pe… “saṅkhārā …pe… “viññāṇaṃ niccaṃ vā aniccaṃ vā”ti …pe… dukkhaṃ viparināmadhammaṃ api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya “rūpī attā hoti arogo parammaraṇā”ti?",
+   "en_term": "liable to pain"
+  },
+  "sn24.3:3.3": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "aniccaṃ bhante, yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti? dukkhaṃ bhante, yaṃ panāniccaṃ dukkhaṃ viparināmadhammaṃ",
+   "en_term": "painful"
+  },
+  "sn24.3:3.12": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "aniccaṃ bhante, yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti? dukkhaṃ bhante, yaṃ panāniccaṃ dukkhaṃ viparināmadhammaṃ",
+   "en_term": "painful"
+  },
+  "sn24.3:3.18": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "aniccaṃ bhante, yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti? dukkhaṃ bhante, yaṃ panāniccaṃ dukkhaṃ viparināmadhammaṃ",
+   "en_term": "painful"
+  },
+  "sn24.40:1.1": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "ekantadukkhī",
+    "sukhadukkhī",
+    "adukkhamasukhī"
+   ],
+   "pali_edition": "sāvatthiyaṃ: …pe… “nevarūpī nārūpī attā hoti arogo parammaraṇā”ti. 3. 2. 23. ekantasukhī attā suttaṃ sāvatthiyaṃ: …pe… “ekantasukhī attā hoti arogo parammaraṇā”ti. 3. 2. 24. ekantadukkhī attā suttaṃ sāvatthiyaṃ: …pe… “ekantadukkhī attā hoti arogo parammaraṇā”ti. 3. 2. 25. sukhadukkhī attā suttaṃ sāvatthiyaṃ: …pe… “sukhadukkhī attā hoti arogo parammaraṇā”ti. 3. 2. 26. adukkhamasukhī attā suttaṃ sāvatthiyaṃ: …pe… “adukkhamasukhī attā hoti arogo parammaraṇā”ti. bhagavammūlakā no bhante, dhammā …pe… rūpe kho bhikkhave, sati rūpaṃ upādāya, rūpaṃ abhinivissa evaṃ diṭṭhi uppajjati : “adukkhamasukhī attā hoti arogo parammaraṇā”ti. vedanāya sati …pe… saññāya sati …pe… saṅkhāresu sati …pe… viññāṇe sati viññāṇaṃ upādāya viññāṇaṃ abhinivissa evaṃ diṭṭhi uppajjati : “adukkhamasukhī attā hoti arogo parammaraṇā”’ti. taṃ kiṃ maññatha bhikkhave, rūpaṃ niccaṃ vā aniccaṃ vāti …pe… viparināmadhammaṃ, api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya : “adukkhamasukhī attā hoti arogo parammaraṇā”ti. no hetaṃ bhante, vedanā …pe… saññā …pe… saṅkhārā …pe… viññāṇaṃ niccaṃ vā aniccaṃ vāti …pe… viparināmadhammaṃ api nu taṃ anupādāya evaṃ diṭṭhi uppajjeyya : “adukkhamasukhī attā hoti arogo parammaraṇā”ti. no hetaṃ bhante. iti kho bhikkhave, dukkhe sati dukkhaṃ upādāya dukkhaṃ abhinivissa evaṃ diṭṭhi uppajjati : “adukkhamasukhī attā hoti arogo parammaraṇā”ti. …pe… gamanavaggo dutiyo. tatruddānaṃ: vātaṃ etaṃ mama so attā no ca me siyā, natthi karato hetucca mahādiṭṭhena aṭṭhamaṃ. sassato asassato ceva antā nantā ca vuccati, taṃ jīvaṃ aññaṃ jīvaṃ ca tathāgatena cattāro. rūpī attā yathā hoti arūpī ca tathā paraṃ, rūpī cārūpī ca attā neva rūpī nārūpī ca,",
+   "en_term": "experiencing only pain, pleasure and pain, neither painful nor pleasant"
+  },
+  "sn24.4:3.3": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "aniccaṃ bhante, yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti? dukkhaṃ bhante, yaṃ panāniccaṃ dukkhaṃ viparināmadhammaṃ",
+   "en_term": "painful"
+  },
+  "sn24.4:3.16": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "aniccaṃ bhante, yaṃ panāniccaṃ taṃ dukkhaṃ vā sukhaṃ vāti? dukkhaṃ bhante, yaṃ panāniccaṃ dukkhaṃ viparināmadhammaṃ",
+   "en_term": "painful"
+  },
+  "sn24.5:3.3": {
+   "edition": "SR",
+   "dukkha_in": "SR, BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "aniccaṃ bhante. yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ",
+   "en_term": "painful"
+  },
+  "sn24.5:3.11": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "viññāṇaṃ niccaṃ vā aniccaṃ vā ti? aniccaṃ bhante, “yaṃ panā’niccaṃ dukkhaṃ vā taṃ sukhaṃ vāti?",
+   "en_term": "painful"
+  },
+  "sn24.5:3.12": {
+   "edition": "PTS",
+   "dukkha_in": "BJT, PTS",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "Aniccam bhante || pe || || Dukkhaṃ vipariṇāmadhammam",
+   "en_term": "liable to pain"
+  },
+  "sn24.5:3.18": {
+   "edition": "BJT",
+   "dukkha_in": "BJT, PTS",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "aniccaṃ bhante, …pe… dukkhaṃ viparināmadhammaṃ",
+   "en_term": "liable to pain"
+  },
+  "sn24.6:3.18": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "aniccaṃ bhante …pe… yaṃ panāniccaṃ dukkhaṃ viparināmadhammaṃ",
+   "en_term": "painful"
+  },
+  "sn24.7:3.3": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "aniccaṃ bhante, …pe… yaṃ panāniccaṃ dukkhaṃ",
+   "en_term": "painful"
+  },
+  "sn24.7:3.18": {
+   "edition": "BJT",
+   "dukkha_in": "BJT, PTS",
+   "words": [
+    "dukkhaṁ",
+    "dukkham"
+   ],
+   "pali_edition": "aniccaṃ bhante …pe… yaṃ panāniccaṃ dukkhaṃ viparināmadhammaṃ",
+   "en_term": "painful, liable to pain"
+  },
+  "sn24.8:3.5": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhāya",
+    "sukhadukkhāya",
+    "dukkhe",
+    "dukkhassantaṁ",
+    "sukhadukkhe"
+   ],
+   "pali_edition": "“sattime kāyā akaṭā akaṭavidhā animmitā animmātā vañjhā kūṭaṭṭhā esikaṭṭhāyiṭṭhitā, te na iñjanti na viparinamanti na aññamaññaṃ byābādhenti, nālaṃ aññamaññassa sukhāya vā dukkhāya vā, sukhadukkhāya vā, katame satta : paṭhavīkāyo, āpokāyo, tejokāyo, vāyokāyo, sukhe, dukkhe, jīve. sattime kāyā akaṭā akaṭavidhā animmitā animmātā vañjhā kūṭaṭṭhā esikaṭṭhāyiṭṭhitā, te na iñjanti, na viparinamanti, na aññamaññaṃ byābādhenti, nālaṃ aññamaññassa sukhāya vā dukkhāya vā sukhadukkhāya vā. yopi tiṇhena satthena sīsaṃ chindati, na koci kañci jīvitā voropeti, sattannaṃtveva kāyānamantarena satthaṃ vivaramanupavisati. cuddasa kho panimāni yonippamukhasatasahassāni saṭṭhi ca satāni cha ca satāni pañca ca kammuno satāni ca pañca ca kammāni, tīṇi ca kammāni, kamme ca aḍḍhakamme ca, dvaṭṭhipaṭipadā dvaṭṭhantarakappā chaḷabhijātiyo. aṭṭhapurisabhūmiyo, ekūnapaññāsa ājīvasate, paribbājakasate, ekūnapaññāsa nāgāvāsasate, vīse indriya sate, tiṃse nirayasate, chattiṃsa rajodhātuyo, sattasaññīgabbhā, satta asaññīgabbhā, satta nigaṇṭhigabbhā, satta dibbā, satta mānusā, satta pisācā, satta sarā, satta pavudhā, satta ca pavudhasatāni, satta papātā, satta ca papātasatāni satta supinā, satta ca supinasatāni cullāsīti mahākappuno satasahassāni yāni bāle ca paṇḍite ca sandhāvitvā dukkhassantaṃ karissanti. tattha natthi: “imināhaṃ sīlena vā vatena vā tapena vā brahmacariyena vā aparipakkaṃ vā kammaṃ paripācessāmi paripakkaṃ vā kammaṃ phussa phussa byantīkarissāmī”ti hevaṃ natthi: doṇamite sukhadukkhe pariyantakaṭe saṃsāre. natthi hāyanavaḍḍhane. natthi ukkaṃsāvakaṃse. seyyathā’pi nāma suttaguḷe khitte nibbeṭhiyamānameva paleti, evameva bāle ca paṇḍite ca nibbeṭhiyamānā",
+   "en_term": "pain, pleasure and pain"
+  },
+  "sn24.8:3.9": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "aniccaṃ bhante …pe…. dukkhaṃ viparināmadhammaṃ",
+   "en_term": "liable to pain"
+  },
+  "sn24.9:3.3": {
+   "edition": "BJT",
+   "dukkha_in": "BJT, PTS",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "aniccaṃ bhante …pe…. dukkhaṃ",
+   "en_term": "pain"
+  },
+  "sn26.5:2.1": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "dukkhasseso"
+   ],
+   "pali_edition": "yo manosamphassajāya vedanāya uppādo ṭhiti abhinibbatti pātubhāvo dukkhasseso uppādo rogānaṃ ṭhiti",
+   "en_term": "pain"
+  },
+  "sn35.11:1.4": {
+   "edition": "BJT",
+   "dukkha_in": "BJT, PTS",
+   "words": [
+    "dukkhā"
+   ],
+   "pali_edition": "anāgate rūpe nābhinandati paccuppannānaṃ rūpānaṃ nibbidāya virāgāya nirodhāya paṭipanno hoti, saddā …pe… gandhā …pe… rasā …pe… phoṭṭhabbā …pe… dhammā dukkhā atītānāgatā. ko pana vādo paccuppannānaṃ, evaṃ passaṃ bhikkhave, sutavā ariyasāvako atītesu dhammesu anapekho hoti, anāgate dhamme nābhinandati, paccuppannānaṃ dhammānaṃ nibbidāya virāgāya nirodhāya paṭipanno hotīti.",
+   "en_term": "liable to pain"
+  },
+  "sn35.152:2.10": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "tassa pariññāya bhagavati brahmacariyaṃ vussati. sotaṃ dukkhaṃ …pe… ghānaṃ dukkhaṃ …pe…",
+   "en_term": "liable to pain"
+  },
+  "sn35.19:1.3": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhasmāti"
+   ],
+   "pali_edition": "yo sotaṃ abhinandati, dukkhaṃ so abhinandati. yo dukkhaṃ abhinandati, aparimutto so dukkhasmāti vadāmi.",
+   "en_term": "pain"
+  },
+  "sn35.19:1.4": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhasmāti"
+   ],
+   "pali_edition": "yo ghānaṃ abhinandati, dukkhaṃ so abhinandati. yo dukkhaṃ abhinandati, aparimutto so dukkhasmāti vadāmi.",
+   "en_term": "pain"
+  },
+  "sn35.19:1.7": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhasmāti"
+   ],
+   "pali_edition": "yo kāyaṃ abhinandati, dukkhaṃ so abhinandati. yo dukkhaṃ abhinandati, aparimutto so dukkhasmāti vadāmi.",
+   "en_term": "pain"
+  },
+  "sn35.19:2.3": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhasmāti"
+   ],
+   "pali_edition": "yo sotaṃ nābhinandati, dukkhaṃ so nābhinandati. yo dukkhaṃ nābhinandati, parimutto so dukkhasmāti vadāmi.",
+   "en_term": "pain"
+  },
+  "sn35.19:2.4": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhasmāti"
+   ],
+   "pali_edition": "yo ghānaṃ nābhinandati, dukkhaṃ so nābhinandati. yo dukkhaṃ nābhinandati, parimutto so dukkhasmāti vadāmi.",
+   "en_term": "pain"
+  },
+  "sn35.19:2.7": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhasmāti"
+   ],
+   "pali_edition": "yo kāyaṃ nābhinandati, dukkhaṃ so nābhinandati. yo dukkhaṃ nābhinandati, parimutto so dukkhasmāti vadāmi.",
+   "en_term": "pain"
+  },
+  "sn35.21:2.2": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhasseso"
+   ],
+   "pali_edition": "yo sotassa nirodho vūpasamo atthagamo. dukkhasseso nirodho, rogānaṃ vūpasamo, jarāmaraṇassa atthagamo.",
+   "en_term": "pain"
+  },
+  "sn35.224:1.1": {
+   "edition": "PTS",
+   "dukkha_in": "PTS",
+   "words": [
+    "dukkho"
+   ],
+   "pali_edition": "bhikkhave anattā || || Sotaṃ || || Ghānaṃ || || Jivhā || || Kāyo || || Mano dukkho || || 9",
+   "en_term": "liable to pain"
+  },
+  "sn35.236:2.6": {
+   "edition": "SR",
+   "dukkha_in": "SR, BJT",
+   "words": [
+    "sukhadukkhaṁ",
+    "dukkhaṁ"
+   ],
+   "pali_edition": "jivhāya asati jivhāsamphassapaccayā nuppajjati ajjhattaṃ sukhadukkhaṃ …pe…",
+   "en_term": "pleasure and pain, pain"
+  },
+  "sn35.32:9.1": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "anicco bhante. yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti? dukkhaṃ bhante. yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ kallannu taṃ samanupassituṃ “etaṃ mama eso’hamasmi, eso me attā”ti? no hetaṃ bhante.",
+   "en_term": "painful"
+  },
+  "sn35.32:16.1": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "jivhā niccā vā aniccā vā ti? aniccā bhante. yaṃ panāniccaṃ dukkhaṃ vā taṃ sukhaṃ vāti?",
+   "en_term": "painful"
+  },
+  "sn35.32:19.1": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "dukkhaṃ bhante. yaṃ panāniccaṃ dukkhaṃ vipariṇāmadhammaṃ kallannu taṃ samanupassituṃ: “etaṃ mama, eso’hamasmi, eso me attā”ti? no hetaṃ bhante. kāyo …pe…",
+   "en_term": "Painful"
+  },
+  "sn35.75:3.1": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhā"
+   ],
+   "pali_edition": "na me bhante, khamanīyaṃ, na yāpanīyaṃ, bāḷhā me dukkhā vedanā abhikkamanti no paṭikkamanti, abhikkamosānaṃ paññāyati no paṭikkamoti. kacci te bhikkhu na kiñci kukkuccaṃ, na koci vippaṭisāroti. taggha me bhante, anappakaṃ kukkuccaṃ, anappako vippaṭisāroti. kacci pana tvaṃ bhikkhu attā sīlato na upavadatīti.",
+   "en_term": "painful"
+  },
+  "sn35.75:17.1": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ",
+    "adukkhamasukhaṁ"
+   ],
+   "pali_edition": "evaṃ passaṃ bhikkhu sutavā ariyasāvako cakkhusmimpi nibbindati, rūpesupi nibbindati, cakkhuviññāṇepi nibbindati, cakkhusamphassepi nibbindati, yampidaṃ cakkhusamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā tasmimpi nibbindati …pe…",
+   "en_term": "painful, neither painful nor pleasant"
+  },
+  "sn35.78:1.7": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ",
+    "adukkhamasukhaṁ"
+   ],
+   "pali_edition": "yampidaṃ cakkhusamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā tampi anattā. tatra te chando pahātabbo …pe… jivhā anattā, tatra te chando pahātabbo. rasā …pe… jivhā viññāṇaṃ …pe… jivhāsamphasso …pe… yampidaṃ jivhāsamphassapaccayā uppajjati vedayitaṃ sukhaṃ vā dukkhaṃ vā adukkhamasukhaṃ vā, tampi …pe…",
+   "en_term": "painful, neither painful nor pleasant"
+  },
+  "sn35.81:2.7": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkho"
+   ],
+   "pali_edition": "rūpā …pe… cakkhusamphasso dukkho. tassa pariññāya bhagavati brahmacariyaṃ vussati.",
+   "en_term": "liable to pain"
+  },
+  "sn36.11:2.9": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhasminti"
+   ],
+   "pali_edition": "taṃ kho panetaṃ bhikkhu mayā saṅkhārānaññeva khayadhammataṃ sandhāya bhāsitaṃ: yaṃ kiñci vedayitaṃ taṃ dukkhasminti. taṃ kho panetaṃ bhikkhu mayā saṅkhārānaññeva",
+   "en_term": "what’s liable to pain"
+  },
+  "sn4.3:4.1": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhī"
+   ],
+   "pali_edition": "atha kho māro pāpimā jānāti maṃ bhagavā jānāti maṃ sugatoti dukkhī dummano tatthevantaradhāyīti.",
+   "en_term": "experiencing pain"
+  },
+  "sn4.4:5.1": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhī"
+   ],
+   "pali_edition": "atha kho māro pāpimā jānāti maṃ bhagavā, jānāti maṃ sugatoti dukkhī dummano tatthevantaradhāyīti.",
+   "en_term": "experiencing pain"
+  },
+  "sn4.5:5.1": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhī"
+   ],
+   "pali_edition": "atha kho māro pāpimā jānāti maṃ bhagavā, jānāti maṃ sugatoti dukkhī dummano tatthevantaradhāyīti.",
+   "en_term": "experiencing pain"
+  },
+  "sn4.7:4.1": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhī"
+   ],
+   "pali_edition": "atha kho māro pāpimā jānāti maṃ bhagavā, jānāti maṃ sugatoti dukkhī dummano tatthevantaradhāyīti.",
+   "en_term": "experiencing pain"
+  },
+  "sn41.8:3.7": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhassaca",
+    "adukkhaṁ"
+   ],
+   "pali_edition": "ahaṃ kho bhante yāvadeva ākaṅkhāmi sukhassa ca pahānā dukkhassaca pahānā pubbeva somanassadomanassānaṃ atthagamā adukkhaṃ asukhaṃ upekkhāsatipārisuddhiṃ catutthaṃ jhānaṃ upasampajja viharāmi.",
+   "en_term": "pain, neither painful nor pleasant"
+  },
+  "sn55.28:4.5": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkha"
+   ],
+   "pali_edition": "yadidaṃ avijjāpaccayā saṅkhārā, saṅkhārapaccayā viññāṇaṃ, viññāṇapaccayā nāmarūpaṃ nāmarūpapaccayā saḷāyatanaṃ, saḷāyatanapaccayā phasso, phassapaccayā vedanā, vedanā paccayā taṇhā, taṇhāpaccayā upādānaṃ, upādānapaccayā bhavo, bhavapaccayā jāti, jātipaccayā jarāmaraṇaṃ soka parideva dukkha domanassupāyāsā sambhavanti.",
+   "en_term": "pain"
+  },
+  "sn56.43:3.4": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "sokaparidevadukkhadomanassupāyāsasaṁvattanikesu",
+    "sokaparidevadukkhadomanassupāyāsasaṁvattanikepi"
+   ],
+   "pali_edition": "abhiratā …pe… sokaparidevadukkhadomanassupāyāsasaṃvattanikesu saṅkhāresu abhiratā jātisaṃvattanikepi saṅkhāre abhisaṅkharonti …pe… sokaparidevadukkhadomanassupāyāsasaṃvattanikepi saṅkhāre abhisaṅkharonti. te jātisaṃvattanikepi saṅkhāre abhisaṅkharitvā …pe… sokaparidevadukkhadomanassupāyāsasaṃvattanikepi saṅkhāre",
+   "en_term": "pain"
+  },
+  "sn56.46:3.3": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "sokaparidevadukkhadomanassupāyāsasaṁvattanikesu"
+   ],
+   "pali_edition": "te jātisaṃvattanikesu saṅkhāresu abhiramanti …pe… sokaparidevadukkhadomanassupāyāsasaṃvattanikesu saṅkhāresu abhiramanti. te jātisaṃvattanikesu saṅkhāresu",
+   "en_term": "pain"
+  },
+  "sn56.46:3.4": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "sokaparidevadukkhadomanassupāyāsasaṁvattanikesu",
+    "sokaparidevadukkhadomanassupāyāsasaṁvattanikepi"
+   ],
+   "pali_edition": "abhiratā …pe… sokaparidevadukkhadomanassupāyāsasaṃvattanikesu saṅkhāresu abhiratā jātisaṃvattanikepi saṅkhāre abhisaṅkharonti …pe… sokaparidevadukkhadomanassupāyāsasaṃvattanikepi saṅkhāre abhisaṅkharonti. te jātisaṃvattanikepi saṅkhāre abhisaṅkharitvā …pe… sokaparidevadukkhadomanassupāyāsasaṃvattanikepi saṅkhāre",
+   "en_term": "pain"
+  },
+  "pli-tv-bu-vb-pc51:1.15": {
+   "edition": "SR",
+   "dukkha_in": "SR, BJT",
+   "words": [
+    "dukkhī"
+   ],
+   "pali_edition": "addasā kho so nāgo āyasmantaṃ sāgataṃ paviṭṭhaṃ disvāna dukkhī dummano padhūpāsi.",
+   "en_term": "experiencing pain"
+  },
+  "pli-tv-kd11:32.2.9": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "bahudukkhā"
+   ],
+   "pali_edition": "maṃsapesūpamā kāmā vuttā bhagavatā bahudukkhā bahūpāyāsā, ādīnavo ettha bhiyyo.",
+   "en_term": "liable to much pain and discomfort"
+  },
+  "pli-tv-kd11:32.2.10": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "bahudukkhā"
+   ],
+   "pali_edition": "tiṇukkūpamā kāmā vuttā bhagavatā bahudukkhā bahūpāyāsā, ādīnavo ettha bhiyyo.",
+   "en_term": "liable to much pain and discomfort"
+  },
+  "pli-tv-kd11:32.2.11": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "bahudukkhā"
+   ],
+   "pali_edition": "aṅgārakāsūpamā kāmā vuttā bhagavatā bahudukkhā bahūpāyāsā, ādīnavo ettha bhiyyo.",
+   "en_term": "liable to much pain and discomfort"
+  },
+  "pli-tv-kd11:32.2.12": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "bahudukkhā"
+   ],
+   "pali_edition": "supiṇakūpamā kāmā vuttā bhagavatā bahudukkhā bahūpāyāsā, ādīnavo ettha bhiyyo.",
+   "en_term": "liable to much pain and discomfort"
+  },
+  "pli-tv-kd11:32.2.13": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "bahudukkhā"
+   ],
+   "pali_edition": "yācitakūpamā kāmā vuttā bhagavatā bahudukkhā bahūpāyāsā, ādīnavo ettha bhiyyo.",
+   "en_term": "liable to much pain and discomfort"
+  },
+  "pli-tv-kd11:32.2.14": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "bahudukkhā"
+   ],
+   "pali_edition": "rukkhaphalūpamā kāmā vuttā bhagavatā bahudukkhā bahūpāyāsā, ādīnavo ettha bhiyyo.",
+   "en_term": "liable to much pain and discomfort"
+  },
+  "pli-tv-kd11:32.2.15": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "bahudukkhā"
+   ],
+   "pali_edition": "asisūnūpamā kāmā vuttā bhagavatā bahudukkhā bahūpāyāsā, ādīnavo ettha bhiyyo.",
+   "en_term": "liable to much pain and discomfort"
+  },
+  "pli-tv-kd11:32.2.16": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "bahudukkhā"
+   ],
+   "pali_edition": "sattisūlūpamā kāmā vuttā bhagavatā bahudukkhā bahūpāyāsā, ādīnavo ettha bhiyyo.",
+   "en_term": "liable to much pain and discomfort"
+  },
+  "pli-tv-kd11:32.3.11": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "bahudukkhā"
+   ],
+   "pali_edition": "maṃsapesūpamā kāmā vuttā mayā bahudukkhā bahūpāyāsā, ādīnavo ettha bhiyyo.",
+   "en_term": "liable to much pain and discomfort"
+  },
+  "pli-tv-kd11:32.3.12": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "bahudukkhā"
+   ],
+   "pali_edition": "tiṇukkūpamā kāmā vuttā mayā bahudukkhā bahūpāyāsā, ādīnavo ettha bhiyyo.",
+   "en_term": "liable to much pain and discomfort"
+  },
+  "pli-tv-kd11:32.3.13": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "bahudukkhā"
+   ],
+   "pali_edition": "aṅgārakāsūpamā kāmā vuttā mayā bahudukkhā bahūpāyāsā, ādīnavo ettha bhiyyo.",
+   "en_term": "liable to much pain and discomfort"
+  },
+  "pli-tv-kd11:32.3.14": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "bahudukkhā"
+   ],
+   "pali_edition": "supiṇakūpamā kāmā vuttā mayā bahudukkhā bahūpāyāsā, ādīnavo ettha bhiyyo.",
+   "en_term": "liable to much pain and discomfort"
+  },
+  "pli-tv-kd11:32.3.15": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "bahudukkhā"
+   ],
+   "pali_edition": "yācitakūpamā kāmā vuttā mayā bahudukkhā bahūpāyāsā, ādīnavo ettha bhiyyo.",
+   "en_term": "liable to much pain and discomfort"
+  },
+  "pli-tv-kd11:32.3.16": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "bahudukkhā"
+   ],
+   "pali_edition": "rukkhaphalūpamā kāmā vuttā mayā bahudukkhā bahūpāyāsā, ādīnavo ettha bhiyyo.",
+   "en_term": "liable to much pain and discomfort"
+  },
+  "pli-tv-kd11:32.3.17": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "bahudukkhā"
+   ],
+   "pali_edition": "asisūnūpamā kāmā vuttā mayā bahudukkhā bahūpāyāsā, ādīnavo ettha bhiyyo.",
+   "en_term": "liable to much pain and discomfort"
+  },
+  "pli-tv-kd11:32.3.18": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "bahudukkhā"
+   ],
+   "pali_edition": "sattisūlūpamā kāmā vuttā mayā bahudukkhā bahūpāyāsā, ādīnavo ettha bhiyyo.",
+   "en_term": "liable to much pain and discomfort"
+  },
+  "pli-tv-kd1:1.4.2": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "sokaparidevadukkhadomanassupāyāsā"
+   ],
+   "pali_edition": "avijjāpaccayā saṅkhārā saṅkhārapaccayā viññāṇaṃ viññāṇapaccayā nāmarūpaṃ nāmarūpapaccayā saḷāyatanaṃ saḷāyatanapaccayā phasso phassapaccayā vedanā vedanāpaccayā taṇhā taṇhāpaccayā upādānaṃ upādānapaccayā bhavo bhavapaccayā jāti jātipaccayā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā sambhavanti",
+   "en_term": "pain"
+  },
+  "pli-tv-kd1:1.6.2": {
+   "edition": "SR",
+   "dukkha_in": "SR",
+   "words": [
+    "sokaparidevadukkhadomanassupāyāsā"
+   ],
+   "pali_edition": "avijjāpaccayā saṅkhārā saṅkhārapaccayā viññāṇaṃ viññāṇapaccayā nāmarūpaṃ nāmarūpapaccayā saḷāyatanaṃ saḷāyatanapaccayā phasso phassapaccayā vedanā vedanāpaccayā taṇhā taṇhāpaccayā upādānaṃ upādānapaccayā bhavo bhavapaccayā jāti jātipaccayā jarāmaraṇaṃ sokaparidevadukkhadomanassupāyāsā sambhavanti",
+   "en_term": "pain"
+  },
+  "pli-tv-kd1:15.3.2": {
+   "edition": "SR",
+   "dukkha_in": "SR, PTS",
+   "words": [
+    "dukkhī"
+   ],
+   "pali_edition": "athakho so nāgo addasa bhagavantaṃ paviṭṭhaṃ disvāna dukkhī dummano padhūpāsi.",
+   "en_term": "experiencing pain"
+  },
+  "pli-tv-kd1:15.4.2": {
+   "edition": "BJT",
+   "dukkha_in": "BJT",
+   "words": [
+    "dukkhaṁ"
+   ],
+   "pali_edition": "atha kho so nāgo dukkhaṃ asahamāno pajjali.",
+   "en_term": "pain"
+  }
+ }
+}

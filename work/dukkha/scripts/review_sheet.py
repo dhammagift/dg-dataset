@@ -16,6 +16,7 @@ E = {}
 for f in glob.glob(f'{H}/edited/*+edited+o/**/*.json', recursive=True): E.update(json.load(open(f)))
 A = {json.loads(l)['id']: json.loads(l) for l in open(f'{H}/edited/annotations.jsonl')}
 T = json.load(open(f'{H}/edited/terms.json'))
+OE = json.load(open(f'{H}/edited/other_editions.json'))['lines']  # dukkha in another edition only
 DK = re.compile(r'\S*du(?:k)?kh\S*', re.I)
 NOTDK = re.compile(r'^u?dukkhal|^dukkham(aṁ|āni)$', re.I)  # udukkhala mortar / hinge, dukkhama hard to endure
 PF = re.compile(r'pain|discomfort|uncomfortabl', re.I)
@@ -47,12 +48,15 @@ for s_, (tr_, _) in O.items(): STR.setdefault(s_.split(':')[0], tr_)
 out = []
 for k in R:
     moved = k in E and k in O and E[k].strip() != O[k][1] and not DK.search(R[k])
-    if not moved and (not DK.search(R[k]) or (k not in E and k not in T)): continue
+    if not moved and k not in OE and (not DK.search(R[k]) or (k not in E and k not in T)): continue
     su = k.split(':')[0]
     tr, orig = O.get(k) or (STR.get(su, ''), ''); ed = E.get(k, '').strip() or orig; words = ', '.join(dict.fromkeys(m.group(0).strip('“”‘’—,.;:?!') for m in DK.finditer(R[k]))); dk = dwords(R[k])
     page = pos[k][0]  # a range sutta (sn35.33-42) scrolls to the line only from its own page with the full segment id
     link = (f'https://test.dhamma.gift/{page}?lang=en&translators=en_{tr}%2Bedited%2Bo#' + (k.split(':')[1] if page == su else k)) if tr else ''
-    if not dk and not moved: st, form, sub = 'not dukkha (another word)', '', orig
+    if k in OE:  # the translation follows MS, which has no dukkha here: the form is shown as for term-only rows
+        o = OE[k]; st, form = 'term only: dukkha in another edition, not in the SuttaCentral text', o['en_term']
+        words = ', '.join(f"{w} ({o['edition']})" for w in o['words']); sub = f'{ed} [{show(form)}]' if ed else show(form)
+    elif not dk and not moved: st, form, sub = 'not dukkha (another word)', '', orig
     elif k in T:
         e = T[k]
         if e.get('not_dukkha'): st, form = 'not dukkha (another word)', ''
@@ -70,7 +74,7 @@ for k in R:
     else:
         st, form, sub = 'unchanged: the translation already fits', '', orig
     a = A.get(k, {}); res = '' if st.startswith(('not dukkha', 'term only')) else a.get('result', 'passed')
-    out.append((k, link, R[k].strip(), words, tr, orig, sub, st, form, ctx(k, -1), ctx(k, 1), ', '.join(a.get('change_type', [])) if ed != orig else '', res))
+    out.append((k, link, R[k].strip() + (f"  [{OE[k]['edition']}: {OE[k]['pali_edition'].strip()}]" if k in OE else ''), words, tr, orig, sub, st, form, ctx(k, -1), ctx(k, 1), ', '.join(a.get('change_type', [])) if ed != orig else '', res))
 out.sort(key=lambda r: key(r[0]))
 w = csv.writer(open(sys.argv[1], 'w', newline=''))
 w.writerow(['ref', 'link', 'pali', 'dukkha words', 'translator', 'translation (original)', 'translation (substituted)',

@@ -220,3 +220,6 @@ behind it (same line, neighbouring verse line, or the abbreviated formula) is no
 - "Dukkhino cittaṁ na samādhiyati": "experiencing pain–discomfort" in SN 35.97 and SN 55.40 alike: what is felt is
   not specified.
 - Headings: translated where the Pali title has dukkha, left where it has none.
+- dukkha in another edition only (SR, BJT, VRI, PTS; mostly a spelled-out …pe…): in the table, status "term only:
+  dukkha in another edition", the form as for term-only rows (scripts/other_editions.py, edited/other_editions.json).
+  Not substituted where no edition has dukkha (the translator's own 'suffering'): listed in checks/suffering_left.csv.
