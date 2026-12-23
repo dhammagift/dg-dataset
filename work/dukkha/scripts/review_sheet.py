@@ -50,7 +50,8 @@ for k in R:
     if not moved and (not DK.search(R[k]) or (k not in E and k not in T)): continue
     su = k.split(':')[0]
     tr, orig = O.get(k) or (STR.get(su, ''), ''); ed = E.get(k, '').strip() or orig; words = ', '.join(dict.fromkeys(m.group(0).strip('“”‘’—,.;:?!') for m in DK.finditer(R[k]))); dk = dwords(R[k])
-    link = f'https://test.dhamma.gift/{su}?lang=en&translators=en_{tr}%2Bedited%2Bo#{k.split(":")[1]}' if tr else ''
+    page = pos[k][0]  # a range sutta (sn35.33-42) scrolls to the line only from its own page with the full segment id
+    link = (f'https://test.dhamma.gift/{page}?lang=en&translators=en_{tr}%2Bedited%2Bo#' + (k.split(':')[1] if page == su else k)) if tr else ''
     if not dk and not moved: st, form, sub = 'not dukkha (another word)', '', orig
     elif k in T:
         e = T[k]
