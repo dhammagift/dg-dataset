@@ -1,0 +1,1225 @@
+[
+{
+"id": "dn10:2.34.2#1",
+"also": [],
+"n": 1,
+"pali": "So idaṁ dukkhanti yathābhūtaṁ pajānāti, ayaṁ dukkhasamudayoti yathābhūtaṁ pajānāti, ayaṁ dukkhanirodhoti yathābhūtaṁ pajānāti, ayaṁ dukkhanirodhagāminī paṭipadāti yathābhūtaṁ pajānāti;",
+"en_original": "They truly understand: ‘This is suffering’ … ‘This is the origin of suffering’ … ‘This is the cessation of suffering’ … ‘This is the practice that leads to the cessation of suffering’.",
+"en_edited": "They truly understand: ‘This is pain’ … ‘This is the origin of pain’ … ‘This is the cessation of pain’ … ‘This is the practice that leads to the cessation of pain’.",
+"prev": {
+"pali": "So evaṁ samāhite citte parisuddhe pariyodāte anaṅgaṇe vigatūpakkilese mudubhūte kammaniye ṭhite āneñjappatte āsavānaṁ khayañāṇāya cittaṁ abhinīharati abhininnāmeti. ",
+"en": "When their mind has become immersed in samādhi like this—purified, bright, flawless, rid of corruptions, pliable, workable, steady, and imperturbable—they project it and extend it toward knowledge of the ending of defilements."
+},
+"next": {
+"pali": "ime āsavāti yathābhūtaṁ pajānāti, ayaṁ āsavasamudayoti yathābhūtaṁ pajānāti, ayaṁ āsavanirodhoti yathābhūtaṁ pajānāti, ayaṁ āsavanirodhagāminī paṭipadāti yathābhūtaṁ pajānāti. ",
+"en": "They truly understand: ‘These are defilements’ … ‘This is the origin of defilements’ … ‘This is the cessation of defilements’ … ‘This is the practice that leads to the cessation of defilements’."
+}
+},
+{
+"id": "dn34:2.3.31#6",
+"also": [],
+"n": 1,
+"pali": "Puna caparaṁ, āvuso, bhikkhu paññavā hoti udayatthagāminiyā paññāya samannāgato, ariyāya nibbedhikāya sammā dukkhakkhayagāminiyā.",
+"en_original": "Furthermore, a mendicant is wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of suffering.",
+"en_edited": "Furthermore, a mendicant is wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of pain.",
+"prev": {
+"pali": "ayampi dhammo nāthakaraṇo. ",
+"en": "This too is a quality that serves as protector."
+},
+"next": {
+"pali": "Yaṁpāvuso, bhikkhu …pe… ",
+"en": ""
+}
+},
+{
+"id": "mn14:8.3#11",
+"also": [
+"mn14:9.7",
+"mn14:10.4",
+"mn14:11.4",
+"mn14:12.4",
+"mn14:13.5"
+],
+"n": 6,
+"pali": "Ayampi, mahānāma, kāmānaṁ ādīnavo sandiṭṭhiko dukkhakkhandho kāmahetu kāmanidānaṁ kāmādhikaraṇaṁ kāmānameva hetu.",
+"en_original": "This too is a drawback of sensual pleasures apparent in the present life, a mass of suffering caused by sensual pleasures.",
+"en_edited": "This too is a drawback of sensual pleasures apparent in the present life, a mass of pain caused by sensual pleasures.",
+"prev": {
+"pali": "so socati kilamati paridevati urattāḷiṁ kandati sammohaṁ āpajjati ‘moghaṁ vata me uṭṭhānaṁ, aphalo vata me vāyāmo’ti. ",
+"en": "If this happens, they sorrow and wail and lament, beating their breast and falling into confusion, saying: ‘Oh, my hard work is wasted. My efforts are fruitless!’"
+},
+"next": {
+"pali": "Tassa ce, mahānāma, kulaputtassa evaṁ uṭṭhahato ghaṭato vāyamato te bhogā abhinipphajjanti. ",
+"en": "That gentleman might try hard, strive, and make an effort, and succeed in accruing riches."
+}
+},
+{
+"id": "mn35:20.9#16",
+"also": [
+"mn35:20.20",
+"mn109:15.6",
+"mn109:16.9",
+"mn146:6.6",
+"mn146:6.22",
+"mn146:8.21",
+"mn147:2.11",
+"mn147:3.14",
+"mn147:3.22",
+"mn147:3.30",
+"mn147:4-8.13",
+"mn147:4-8.27",
+"mn147:4-8.34",
+"sn12.70:15.6",
+"sn12.70:15.13",
+"sn12.70:15.29",
+"sn18.1:2.6",
+"sn18.1:3.13",
+"sn18.11:1.9",
+"sn18.11:1.20",
+"sn22.59:6.6",
+"sn22.59:6.16",
+"sn22.79:11.6",
+"sn22.79:11.16",
+"sn22.82:14.11",
+"sn22.87:4.6",
+"sn22.159:2.6",
+"sn22.159:2.16",
+"sn24.71:2.13",
+"sn24.71:2.23",
+"sn24.96:3.6",
+"sn24.96:3.16",
+"sn35.32:6.1",
+"sn35.32:14.1",
+"sn35.32:26.1",
+"sn35.62:6.1",
+"sn35.62:18.1",
+"sn35.73:7.1",
+"sn35.73:13.1",
+"sn35.74:18.1",
+"sn35.75:15.1",
+"sn35.86:6.1",
+"sn35.86:14.1",
+"sn35.86:22.1",
+"sn35.89:6.1",
+"sn35.89:13.1",
+"sn35.121:7.1",
+"sn35.121:19.1",
+"sn35.121:49.1",
+"sn35.150:5.1",
+"sn35.150:13.1",
+"sn44.2:7.1",
+"sn44.2:13.1"
+],
+"n": 54,
+"pali": "“Yaṁ panāniccaṁ dukkhaṁ vipariṇāmadhammaṁ, kallaṁ nu taṁ samanupassituṁ:",
+"en_original": "“But if it’s impermanent, suffering, and perishable, is it fit to be regarded thus:",
+"en_edited": "“But if it’s impermanent, painful, and perishable, is it fit to be regarded thus:",
+"prev": {
+"pali": "“Dukkhaṁ, bho gotama”. ",
+"en": "“Suffering.”"
+},
+"next": {
+"pali": "‘etaṁ mama, esohamasmi, eso me attā’”ti? ",
+"en": "‘This is mine, I am this, this is my self’?”"
+}
+},
+{
+"id": "mn56:18.4#21",
+"also": [
+"mn91:36.5",
+"an8.21:4.5",
+"an8.22:4.5",
+"ud5.3:4.9"
+],
+"n": 5,
+"pali": "dukkhaṁ, samudayaṁ, nirodhaṁ, maggaṁ.",
+"en_original": "suffering, its origin, its cessation, and the path.",
+"en_edited": "pain, its origin, its cessation, and the path.",
+"prev": {
+"pali": "Yadā bhagavā aññāsi upāliṁ gahapatiṁ kallacittaṁ muducittaṁ vinīvaraṇacittaṁ udaggacittaṁ pasannacittaṁ, atha yā buddhānaṁ sāmukkaṁsikā dhammadesanā taṁ pakāsesi—",
+"en": "And when he knew that Upāli’s mind was ready, pliable, rid of hindrances, elated, and confident he revealed the special teaching of the Buddhas:"
+},
+"next": {
+"pali": "Seyyathāpi nāma suddhaṁ vatthaṁ apagatakāḷakaṁ sammadeva rajanaṁ paṭiggaṇheyya; ",
+"en": "Just as a clean cloth rid of stains would properly absorb dye,"
+}
+},
+{
+"id": "mn67:16.3#26",
+"also": [
+"mn67:17.3",
+"mn67:18.3",
+"mn67:19.3"
+],
+"n": 4,
+"pali": "‘otiṇṇomhi jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi dukkhotiṇṇo dukkhapareto;",
+"en_original": "‘I’m swamped by rebirth, old age, and death; by sorrow, lamentation, pain, sadness, and distress. I’m swamped by suffering, mired in suffering.",
+"en_edited": "‘I’m swamped by rebirth, old age, and death; by sorrow, lamentation, pain, sadness, and distress. I’m swamped by pain, mired in pain.",
+"prev": {
+"pali": "Idha, bhikkhave, ekacco kulaputto saddhā agārasmā anagāriyaṁ pabbajito hoti: ",
+"en": "It’s when a gentleman has gone forth out of faith from the lay life to homelessness, thinking:"
+},
+"next": {
+"pali": "appeva nāma imassa kevalassa dukkhakkhandhassa antakiriyā paññāyethā’ti. ",
+"en": "Hopefully I can make an end to this entire mass of suffering.’"
+}
+},
+{
+"id": "mn77:14.3#31",
+"also": [],
+"n": 1,
+"pali": "dukkhanirodhaṁ …",
+"en_original": "the cessation of suffering,",
+"en_edited": "the cessation of pain,",
+"prev": {
+"pali": "te maṁ dukkhasamudayaṁ … ",
+"en": "They ask how the noble truths of the origin of suffering,"
+},
+"next": {
+"pali": "dukkhanirodhagāminiṁ paṭipadaṁ ariyasaccaṁ pucchanti, tesāhaṁ dukkhanirodhagāminiṁ paṭipadaṁ ariyasaccaṁ puṭṭho byākaromi, tesāhaṁ cittaṁ ārādhemi pañhassa veyyākaraṇena. ",
+"en": "and the practice that leads to the cessation of suffering apply to the suffering  in which they are swamped and mired. And I provide them with satisfying answers to their questions."
+}
+},
+{
+"id": "mn85:58.8#36",
+"also": [],
+"n": 1,
+"pali": "paññavā hoti udayatthagāminiyā paññāya samannāgato ariyāya nibbedhikāya sammādukkhakkhayagāminiyā.",
+"en_original": "They’re wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of suffering.",
+"en_edited": "They’re wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of pain.",
+"prev": {
+"pali": "āraddhavīriyo viharati akusalānaṁ dhammānaṁ pahānāya kusalānaṁ dhammānaṁ upasampadāya, thāmavā daḷhaparakkamo anikkhittadhuro kusalesu dhammesu; ",
+"en": "They live with energy roused up for giving up unskillful qualities and embracing skillful qualities. They’re strong, staunchly vigorous, not slacking off when it comes to developing skillful qualities."
+},
+"next": {
+"pali": "Imāni kho, rājakumāra, pañca padhāniyaṅgāni. ",
+"en": "These are the five factors that support meditation."
+}
+},
+{
+"id": "thig6.7:5.4#902",
+"also": [],
+"n": 1,
+"pali": "dukkhassantaṁ karissasi.",
+"en_original": "you’ll make an end to suffering.",
+"en_edited": "you’ll make an end to pleasure.",
+"prev": {
+"pali": "Saṁyojanāni chetvāna, ",
+"en": "having cut the fetters,"
+},
+"next": {
+"pali": "Khepetvā jātisaṁsāraṁ, ",
+"en": "Having wiped out transmigration,"
+}
+},
+{
+"id": "mn101:10.8#41",
+"also": [],
+"n": 1,
+"pali": "āyatiṁ anavassavā kammakkhayo; kammakkhayā dukkhakkhayo; dukkhakkhayā vedanākkhayo; vedanākkhayā sabbaṁ dukkhaṁ nijjiṇṇaṁ bhavissatī”ti.",
+"en_original": "With no future consequence, deeds end. With the ending of deeds, suffering ends. With the ending of suffering, feeling ends. And with the ending of feeling, all suffering will have been worn away.”",
+"en_edited": "With no future consequence, deeds end. With the ending of deeds, pain ends. With the ending of pain, feeling ends. And with the ending of feeling, all pain will have been worn away.”",
+"prev": {
+"pali": "Iti purāṇānaṁ kammānaṁ tapasā byantībhāvā, navānaṁ kammānaṁ akaraṇā, āyatiṁ anavassavo; ",
+"en": "So, due to eliminating past deeds by fervent mortification, and not doing any new deeds, there’s nothing to come up in the future."
+},
+"next": {
+"pali": "Tañca panamhākaṁ ruccati ceva khamati ca, tena camhā attamanā’ti. ",
+"en": "We endorse and accept this, and we are satisfied with it.’"
+}
+},
+{
+"id": "mn105:30.5#46",
+"also": [],
+"n": 1,
+"pali": "‘imināhaṁ daṭṭho maraṇaṁ vā nigacchāmi maraṇamattaṁ vā dukkhan’”ti?",
+"en_original": "it would result in death or deadly suffering?”",
+"en_edited": "it would result in death or deadly pain?”",
+"prev": {
+"pali": "api nu so puriso amussa āsīvisassa ghoravisassa hatthaṁ vā aṅguṭṭhaṁ vā dajjā yaṁ jaññā: ",
+"en": "Would that person give that lethal viper their hand or finger if they knew that"
+},
+"next": {
+"pali": "“No hetaṁ, bhante”. ",
+"en": "“No, sir.”"
+}
+},
+{
+"id": "mn141:3.1#51",
+"also": [
+"mn141:9.1"
+],
+"n": 2,
+"pali": "Dukkhassa ariyasaccassa ācikkhanā desanā paññāpanā paṭṭhapanā vivaraṇā vibhajanā uttānīkammaṁ, dukkhasamudayassa ariyasaccassa ācikkhanā desanā paññāpanā paṭṭhapanā vivaraṇā vibhajanā uttānīkammaṁ, dukkhanirodhassa ariyasaccassa ācikkhanā desanā paññāpanā paṭṭhapanā vivaraṇā vibhajanā uttānīkammaṁ, dukkhanirodhagāminiyā paṭipadāya ariyasaccassa ācikkhanā desanā paññāpanā paṭṭhapanā vivaraṇā vibhajanā uttānīkammaṁ.",
+"en_original": "The noble truths of suffering, the origin of suffering, the cessation of suffering, and the practice that leads to the cessation of suffering.",
+"en_edited": "The noble truths of pain, the origin of pain, the cessation of pain, and the practice that leads to the cessation of pain.",
+"prev": {
+"pali": "Katamesaṁ catunnaṁ? ",
+"en": "What four?"
+},
+"next": {
+"pali": "Tathāgatena, bhikkhave, arahatā sammāsambuddhena bārāṇasiyaṁ isipatane migadāye anuttaraṁ dhammacakkaṁ pavattitaṁ appaṭivattiyaṁ samaṇena vā brāhmaṇena vā devena vā mārena vā brahmunā vā kenaci vā lokasmiṁ, yadidaṁ—",
+"en": "Near Varanasi, in the deer park at Isipatana, the Realized One, the perfected one, the fully awakened Buddha rolled forth the supreme Wheel of Dhamma. And that wheel cannot be rolled back by any ascetic or brahmin or god or Māra or divinity or by anyone in the world."
+}
+},
+{
+"id": "mn141:20.4#56",
+"also": [],
+"n": 1,
+"pali": "Idaṁ vuccatāvuso: ‘dukkhaṁ ariyasaccaṁ’.",
+"en_original": "This is called the noble truth of suffering.",
+"en_edited": "This is called the noble truth of pain.",
+"prev": {
+"pali": "Ime vuccantāvuso: ‘saṅkhittena pañcupādānakkhandhā dukkhā’. ",
+"en": "This is called ‘in brief, the five grasping aggregates are suffering’."
+},
+"next": {
+"pali": "Katamañcāvuso, dukkhasamudayaṁ ariyasaccaṁ? ",
+"en": "And what is the noble truth of the origin of suffering?"
+}
+},
+{
+"id": "mn141:23.1#61",
+"also": [],
+"n": 1,
+"pali": "Katamañcāvuso, dukkhanirodhagāminī paṭipadā ariyasaccaṁ?",
+"en_original": "And what is the noble truth of the practice that leads to the cessation of suffering?",
+"en_edited": "And what is the noble truth of the practice that leads to the cessation of pain?",
+"prev": {
+"pali": "idaṁ vuccatāvuso: ‘dukkhanirodhaṁ ariyasaccaṁ’. ",
+"en": "This is called the noble truth of the cessation of suffering."
+},
+"next": {
+"pali": "Ayameva ariyo aṭṭhaṅgiko maggo, seyyathidaṁ—",
+"en": "It is simply this noble eightfold path, that is:"
+}
+},
+{
+"id": "sn1.31:15.4#66",
+"also": [
+"sn2.21:9.4",
+"sn7.11:7.4"
+],
+"n": 3,
+"pali": "sabbadukkhā pamuccatī”ti.",
+"en_original": "you’re released from all suffering.”",
+"en_edited": "you’re released from all pain.”",
+"prev": {
+"pali": "Sataṁ saddhammamaññāya, ",
+"en": "Understanding the true teaching of the good,"
+},
+"next": {
+"pali": "Idamavoca bhagavā. ",
+"en": "That is what the Buddha said."
+}
+},
+{
+"id": "sn12.3:3.4#71",
+"also": [
+"sn12.10:7.3",
+"sn12.44:4.7",
+"sn12.44:5.10",
+"sn12.45:4.6",
+"sn12.55:3.4",
+"sn12.57:3.3",
+"sn12.58:3.3",
+"sn12.59:3.3",
+"sn12.60:5.4",
+"sn12.65:6.7",
+"sn22.5:8.6",
+"sn22.5:11.4",
+"sn35.107:2.17"
+],
+"n": 14,
+"pali": "evametassa kevalassa dukkhakkhandhassa nirodho hoti.",
+"en_original": "That is how this entire mass of suffering ceases.",
+"en_edited": "That is how this entire mass of pain ceases.",
+"prev": {
+"pali": "saṅkhāranirodhā viññāṇanirodho …pe… ",
+"en": "When choices cease, consciousness ceases. …"
+},
+"next": {
+"pali": "Ayaṁ vuccati, bhikkhave, sammāpaṭipadā”ti. ",
+"en": "This is called the right practice.”"
+}
+},
+{
+"id": "sn12.19:6.6#76",
+"also": [
+"an8.6:6.7"
+],
+"n": 2,
+"pali": "‘Parimuccati dukkhasmā’ti vadāmi.",
+"en_original": "They’re freed from suffering, I say.",
+"en_edited": "They’re freed from pain, I say.",
+"prev": {
+"pali": "So akāyūpago samāno parimuccati jātiyā jarāmaraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi. ",
+"en": "Not passing on to another body, they’re freed from rebirth, old age, and death, from sorrow, lamentation, pain, sadness, and distress."
+},
+"next": {
+"pali": "Ayaṁ kho, bhikkhave, viseso, ayaṁ adhippayāso, idaṁ nānākaraṇaṁ paṇḍitassa bālena yadidaṁ brahmacariyavāso”ti. ",
+"en": "This is the difference here between the foolish and the astute, that is, leading the spiritual life.”"
+}
+},
+{
+"id": "sn12.26:5.4#81",
+"also": [],
+"n": 1,
+"pali": "yepi te samaṇabrāhmaṇā asayaṅkāraṁ aparaṅkāraṁ adhiccasamuppannaṁ dukkhaṁ paññapenti, te vata aññatra phassā paṭisaṁvedissantīti netaṁ ṭhānaṁ vijjatī”ti.",
+"en_original": "In the case of those who assert that suffering arises anomalously, not made by oneself or another, it’s impossible that they will experience that without contact.”",
+"en_edited": "In the case of those who assert that pain arises anomalously, not made by oneself or another, it’s impossible that they will experience that without contact.”",
+"prev": {
+"pali": "yepi te …pe… ",
+"en": ""
+},
+"next": {
+"pali": "Chaṭṭhaṁ. ",
+"en": ""
+}
+},
+{
+"id": "sn12.62:3.8#86",
+"also": [],
+"n": 1,
+"pali": "Adukkhamasukhavedaniyaṁ, bhikkhave, phassaṁ paṭicca uppajjati adukkhamasukhavedanā.",
+"en_original": "Neutral feeling arises dependent on a contact to be experienced as neutral.",
+"en_edited": "Neither-painful-nor-pleasant feeling arises dependent on a contact to be experienced as neither painful nor pleasant.",
+"prev": {
+"pali": "Tasseva dukkhavedaniyassa phassassa nirodhā yaṁ tajjaṁ vedayitaṁ dukkhavedaniyaṁ phassaṁ paṭicca uppannā dukkhavedanā sā nirujjhati sā vūpasammati. ",
+"en": "With the cessation of that contact to be experienced as painful, the corresponding painful feeling ceases and stops."
+},
+"next": {
+"pali": "Tasseva adukkhamasukhavedaniyassa phassassa nirodhā yaṁ tajjaṁ vedayitaṁ adukkhamasukhavedaniyaṁ phassaṁ paṭicca uppannā adukkhamasukhavedanā sā nirujjhati sā vūpasammati. ",
+"en": "With the cessation of that contact to be experienced as neutral, the corresponding neutral feeling ceases and stops."
+}
+},
+{
+"id": "sn12.66:14.2#91",
+"also": [],
+"n": 1,
+"pali": "etarahi samaṇā vā brāhmaṇā vā yaṁ loke piyarūpaṁ sātarūpaṁ taṁ aniccato passanti dukkhato passanti anattato passanti rogato passanti bhayato passanti,",
+"en_original": "There are ascetics and brahmins in the present who see the things that seem nice and pleasant in the world as impermanent, as suffering, as not-self, as diseased, and as dangerous.",
+"en_edited": "There are ascetics and brahmins in the present who see the things that seem nice and pleasant in the world as impermanent, as liable to pain, as not-self, as diseased, and as dangerous.",
+"prev": {
+"pali": "Yepi hi keci, bhikkhave, anāgatamaddhānaṁ …pe… ",
+"en": "There will be ascetics and brahmins in the future …"
+},
+"next": {
+"pali": "te taṇhaṁ pajahanti. ",
+"en": "They give up craving."
+}
+},
+{
+"id": "sn22.26:1.10#96",
+"also": [],
+"n": 1,
+"pali": "Yaṁ rūpaṁ aniccaṁ dukkhaṁ vipariṇāmadhammaṁ, ayaṁ rūpassa ādīnavo.",
+"en_original": "That form is impermanent, suffering, and perishable: this is its drawback.",
+"en_edited": "That form is impermanent, liable to pain, and perishable: this is its drawback.",
+"prev": {
+"pali": "‘yaṁ kho rūpaṁ paṭicca uppajjati sukhaṁ somanassaṁ, ayaṁ rūpassa assādo. ",
+"en": "‘The pleasure and happiness that arise from form: this is its gratification."
+},
+"next": {
+"pali": "Yo rūpasmiṁ chandarāgavinayo chandarāgappahānaṁ, idaṁ rūpassa nissaraṇaṁ. ",
+"en": "Removing and giving up desire and greed for form: this is its escape."
+}
+},
+{
+"id": "sn22.79:3.4#101",
+"also": [],
+"n": 1,
+"pali": "Sukhampi vedayati, dukkhampi vedayati, adukkhamasukhampi vedayati.",
+"en_original": "It feels pleasure, pain, and neutral.",
+"en_edited": "It feels pleasure, pain, and neither pain nor pleasure.",
+"prev": {
+"pali": "Kiñca vedayati? ",
+"en": "And what does it feel?"
+},
+"next": {
+"pali": "Vedayatīti kho, bhikkhave, tasmā ‘vedanā’ti vuccati. ",
+"en": "It feels; that’s why it’s called ‘feeling’."
+}
+},
+{
+"id": "sn22.85:24.5#106",
+"also": [],
+"n": 1,
+"pali": "dukkhaṁ viññāṇaṁ ‘dukkhaṁ viññāṇan’ti yathābhūtaṁ pajānāti.",
+"en_original": "consciousness—which is suffering—as suffering.",
+"en_edited": "consciousness—which is liable to pain—as liable to pain.",
+"prev": {
+"pali": "dukkhe saṅkhāre … ",
+"en": "choices …"
+},
+"next": {
+"pali": "Anattaṁ rūpaṁ ‘anattā rūpan’ti yathābhūtaṁ pajānāti. ",
+"en": "They truly understand form—which is not-self—as not-self."
+}
+},
+{
+"id": "sn22.97:5.3#111",
+"also": [],
+"n": 1,
+"pali": "Yasmā ca kho, bhikkhu, ettakampi viññāṇaṁ natthi niccaṁ dhuvaṁ sassataṁ avipariṇāmadhammaṁ, tasmā brahmacariyavāso paññāyati sammā dukkhakkhayāya.",
+"en_original": "But since there isn’t, this living of the spiritual life for the complete ending of suffering is found.",
+"en_edited": "But since there isn’t, this living of the spiritual life for the complete ending of pain is found.",
+"prev": {
+"pali": "Ettakampi kho, bhikkhu, viññāṇaṁ abhavissa niccaṁ dhuvaṁ sassataṁ avipariṇāmadhammaṁ, na yidaṁ brahmacariyavāso paññāyetha sammā dukkhakkhayāya. ",
+"en": "If there were, this living of the spiritual life for the complete ending of suffering would not be found."
+},
+"next": {
+"pali": "Taṁ kiṁ maññasi, bhikkhu, ",
+"en": "What do you think, mendicant?"
+}
+},
+{
+"id": "sn22.104:1.12#116",
+"also": [
+"an6.63:43.1"
+],
+"n": 2,
+"pali": "Katamo ca, bhikkhave, dukkhanirodho?",
+"en_original": "And what is the cessation of suffering?",
+"en_edited": "And what is the cessation of pain?",
+"prev": {
+"pali": "ayaṁ vuccati, bhikkhave, dukkhasamudayo. ",
+"en": "This is called the origin of suffering."
+},
+"next": {
+"pali": "Yo tassāyeva taṇhāya asesavirāganirodho cāgo paṭinissaggo mutti anālayo—",
+"en": "It’s the fading away and cessation of that very same craving with no residue left behind; giving it away, letting it go, releasing it, and not clinging to it."
+}
+},
+{
+"id": "sn24.8:1.11#121",
+"also": [],
+"n": 1,
+"pali": "Cuddasa kho panimāni yonipamukhasatasahassāni saṭṭhi ca satāni cha ca satāni pañca ca kammuno satāni pañca ca kammāni, tīṇi ca kammāni, kamme ca aḍḍhakamme ca dvaṭṭhipaṭipadā, dvaṭṭhantarakappā, chaḷābhijātiyo, aṭṭha purisabhūmiyo, ekūnapaññāsa ājīvakasate, ekūnapaññāsa paribbājakasate, ekūnapaññāsa nāgavāsasate, vīse indriyasate, tiṁse nirayasate, chattiṁsarajodhātuyo, satta saññīgabbhā, satta asaññīgabbhā, satta nigaṇṭhigabbhā, satta devā, satta mānusā, satta pesācā, satta sarā, satta pavuṭā, satta papātā, satta ca papātasatāni, satta supinā, satta supinasatāni, cullāsīti mahākappino satasahassāni, yāni bāle ca paṇḍite ca sandhāvitvā saṁsaritvā dukkhassantaṁ karissanti.",
+"en_original": "There are 1.4 million main wombs, and 6,000, and 600; 500 deeds, and five, and three; deeds and half-deeds; 62 paths of practice, 62 sub-eons, six classes of rebirth, and eight stages in a person’s life; 4,900 Ājīvaka ascetics, 4,900 wanderers, and 4,900 dragon abodes; 2,000 lordships, 3,000 hells, and 36 realms of dusky sky; seven percipient embryos, seven non-percipient embryos, seven knotless embryos, seven gods, seven mental heavens, seven goblins, seven streams, seven castoff incarnations and 700 castoff incarnations, seven downfalls and 700 downfalls, seven dreams and 700 dreams, and 8.4 million great eons—through all of which the foolish and the astute transmigrate before making an end of suffering.",
+"en_edited": "There are 1.4 million main wombs, and 6,000, and 600; 500 deeds, and five, and three; deeds and half-deeds; 62 paths of practice, 62 sub-eons, six classes of rebirth, and eight stages in a person’s life; 4,900 Ājīvaka ascetics, 4,900 wanderers, and 4,900 dragon abodes; 2,000 lordships, 3,000 hells, and 36 realms of dusky sky; seven percipient embryos, seven non-percipient embryos, seven knotless embryos, seven gods, seven mental heavens, seven goblins, seven streams, seven castoff incarnations and 700 castoff incarnations, seven downfalls and 700 downfalls, seven dreams and 700 dreams, and 8.4 million great eons—through all of which the foolish and the astute transmigrate before making an end of pain.",
+"prev": {
+"pali": "sattannaṁ tveva kāyānamantarena satthaṁ vivaramanupavisati. ",
+"en": "The sword simply passes through the gap between the seven substances."
+},
+"next": {
+"pali": "Tattha natthi imināhaṁ sīlena vā vatena vā tapena vā brahmacariyena vā aparipakkaṁ vā kammaṁ paripācessāmi; ",
+"en": "And here there is no such thing as this: “By this precept or observance or fervent austerity or spiritual practice I shall force unripened deeds to bear their fruit, or eliminate old deeds by experiencing their results little by little”—for that cannot be."
+}
+},
+{
+"id": "sn24.19:3.17#126",
+"also": [],
+"n": 1,
+"pali": "“Iti kho, bhikkhave, dukkhe sati, dukkhaṁ upādāya, dukkhaṁ abhinivissa evaṁ diṭṭhi uppajjeyya:",
+"en_original": "“And so, when suffering exists, because of grasping suffering and insisting on suffering, the view arises:",
+"en_edited": "“And so, when pain exists, because of grasping pain and insisting on pain, the view arises:",
+"prev": {
+"pali": "“No hetaṁ, bhante”. ",
+"en": "“No, sir.”"
+},
+"next": {
+"pali": "‘na vātā vāyanti, na najjo sandanti, na gabbhiniyo vijāyanti, na candimasūriyā udenti vā apenti vā, esikaṭṭhāyiṭṭhitā’”ti. ",
+"en": "‘Winds don’t blow; rivers don’t flow; pregnant women don’t give birth; the moon and stars neither rise nor set, but stand firm like a pillar.’”"
+}
+},
+{
+"id": "sn35.19:2.9#131",
+"also": [],
+"n": 1,
+"pali": "Yo dukkhaṁ nābhinandati, ‘parimutto so dukkhasmā’ti vadāmi.”",
+"en_original": "If you don’t take pleasure in suffering, you’re free from suffering, I say.”",
+"en_edited": "If you don’t take pleasure in what’s liable to pain, you’re free from pain, I say.”",
+"prev": {
+"pali": "yo manaṁ nābhinandati, dukkhaṁ so nābhinandati. ",
+"en": "mind, you don’t take pleasure in suffering."
+},
+"next": {
+"pali": "Sattamaṁ. ",
+"en": ""
+}
+},
+{
+"id": "sn35.27:1.7#136",
+"also": [],
+"n": 1,
+"pali": "idaṁ kho, bhikkhave, sabbaṁ anabhijānaṁ aparijānaṁ avirājayaṁ appajahaṁ abhabbo dukkhakkhayāya.",
+"en_original": "This is the all, without directly knowing and completely understanding which, without dispassion for it and giving it up, you can’t end suffering.",
+"en_edited": "This is the all, without directly knowing and completely understanding which, without dispassion for it and giving it up, you can’t end pain.",
+"prev": {
+"pali": "yo ca mano, ye ca dhammā, yañca manoviññāṇaṁ, ye ca manoviññāṇaviññātabbā dhammā—",
+"en": "The mind, ideas, mind consciousness, and things knowable by mind consciousness."
+},
+"next": {
+"pali": "Sabbaṁ, bhikkhave, abhijānaṁ parijānaṁ virājayaṁ pajahaṁ bhabbo dukkhakkhayāya. ",
+"en": "By directly knowing and completely understanding the all, having dispassion for it and giving it up, you can end suffering."
+}
+},
+{
+"id": "sn35.62:14.9#141",
+"also": [],
+"n": 1,
+"pali": "yampidaṁ manosamphassapaccayā uppajjati vedayitaṁ sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā, tampi niccaṁ vā aniccaṁ vā”ti?",
+"en_original": "The pleasant, painful, or neutral feeling that arises dependent on mind contact: is that permanent or impermanent?”",
+"en_edited": "The pleasant, painful, or neither-painful-nor-pleasant feeling that arises dependent on mind contact: is that permanent or impermanent?”",
+"prev": {
+"pali": "manosamphasso … ",
+"en": "mind contact …"
+},
+"next": {
+"pali": "“Aniccaṁ, bhante”. ",
+"en": "“Impermanent, sir.”"
+}
+},
+{
+"id": "sn35.27:2.1#903",
+"also": [],
+"n": 1,
+"pali": "Sabbaṁ, bhikkhave, abhijānaṁ parijānaṁ virājayaṁ pajahaṁ bhabbo dukkhakkhayāya.",
+"en_original": "By directly knowing and completely understanding the all, having dispassion for it and giving it up, you can end suffering.",
+"en_edited": "By directly knowing and completely understanding the all, having dispassion for it and giving it up, you can end pleasure.",
+"prev": {
+"pali": "idaṁ kho, bhikkhave, sabbaṁ anabhijānaṁ aparijānaṁ avirājayaṁ appajahaṁ abhabbo dukkhakkhayāya. ",
+"en": "This is the all, without directly knowing and completely understanding which, without dispassion for it and giving it up, you can’t end suffering."
+},
+"next": {
+"pali": "Kiñca, bhikkhave, sabbaṁ abhijānaṁ parijānaṁ virājayaṁ pajahaṁ bhabbo dukkhakkhayāya? ",
+"en": "And what is the all, directly knowing and completely understanding which, having dispassion for it and giving it up, you can end suffering?"
+}
+},
+{
+"id": "sn35.79:6.4#146",
+"also": [],
+"n": 1,
+"pali": "yampidaṁ manosamphassapaccayā uppajjati vedayitaṁ sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā tampi aniccato jānato passato bhikkhuno avijjā pahīyati, vijjā uppajjati.",
+"en_original": "And also knowing and seeing the pleasant, painful, or neutral feeling that arises dependent on mind contact as impermanent, ignorance is given up and knowledge arises.",
+"en_edited": "And also knowing and seeing the pleasant, painful, or neither-painful-nor-pleasant feeling that arises dependent on mind contact as impermanent, ignorance is given up and knowledge arises.",
+"prev": {
+"pali": "manaṁ aniccato jānato passato bhikkhuno avijjā pahīyati, vijjā uppajjati. Dhamme … manoviññāṇaṁ … manosamphassaṁ … ",
+"en": "Knowing and seeing the mind, ideas, mind consciousness, and mind contact as impermanent, ignorance is given up and knowledge arises."
+},
+"next": {
+"pali": "Evaṁ kho, bhikkhu, jānato evaṁ passato bhikkhuno avijjā pahīyati, vijjā uppajjatī”ti. ",
+"en": "That’s how a mendicant knows and sees so as to give up ignorance and give rise to knowledge.”"
+}
+},
+{
+"id": "sn35.88:3.6#151",
+"also": [],
+"n": 1,
+"pali": "‘Nandinirodhā dukkhanirodho, puṇṇā’ti vadāmi.",
+"en_original": "When relishing ceases, suffering ceases, I say.",
+"en_edited": "When relishing ceases, pain ceases, I say.",
+"prev": {
+"pali": "Tañce bhikkhu nābhinandati nābhivadati nājjhosāya tiṭṭhati, tassa taṁ anabhinandato anabhivadato anajjhosāya tiṭṭhato nirujjhati nandī. ",
+"en": "If a mendicant doesn’t approve, welcome, and keep clinging to them, relishing ceases."
+},
+"next": {
+"pali": "Iminā tvaṁ, puṇṇa, mayā saṅkhittena ovādena ovadito katamasmiṁ janapade viharissasī”ti? ",
+"en": "Puṇṇa, now that I’ve given you this brief advice, what country will you live in?”"
+}
+},
+{
+"id": "sn35.105:7.1#156",
+"also": [
+"sn35.105:19.1"
+],
+"n": 2,
+"pali": "“Yaṁ panāniccaṁ dukkhaṁ vipariṇāmadhammaṁ, api nu taṁ anupādāya uppajjeyya ajjhattaṁ sukhaṁ dukkhan”ti?",
+"en_original": "“But by not grasping what’s impermanent, suffering, and perishable, would pleasure and pain arise in oneself?”",
+"en_edited": "“But by not grasping what’s impermanent, painful, and perishable, would pleasure and pain arise in oneself?”",
+"prev": {
+"pali": "“Dukkhaṁ, bhante”. ",
+"en": "“Suffering, sir.”"
+},
+"next": {
+"pali": "“No hetaṁ, bhante” …pe…. ",
+"en": "“No, sir.” …"
+}
+},
+{
+"id": "sn35.151:6.8#161",
+"also": [],
+"n": 1,
+"pali": "Anācariyakaṁ santevāsiko, bhikkhave, bhikkhu sācariyako dukkhaṁ, na phāsu viharati.",
+"en_original": "A mendicant who lives with a resident pupil and a teaching master lives in suffering and discomfort.",
+"en_edited": "A mendicant who lives with a resident pupil and a teaching master lives in discomfort, not at ease.",
+"prev": {
+"pali": "Anantevāsikamidaṁ, bhikkhave, brahmacariyaṁ vussati. ",
+"en": "This spiritual life is lived without a resident pupil and without a teaching master."
+},
+"next": {
+"pali": "Anantevāsiko, bhikkhave, bhikkhu anācariyako sukhaṁ phāsu viharatī”ti. ",
+"en": "A mendicant who lives without a resident pupil and a teaching master lives in happiness and comfort.”"
+}
+},
+{
+"id": "sn35.171-173:1.2#166",
+"also": [
+"sn35.180-182:1.2"
+],
+"n": 2,
+"pali": "Kiñca, bhikkhave, dukkhaṁ?",
+"en_original": "And what is suffering?",
+"en_edited": "And what is liable to pain?",
+"prev": {
+"pali": "“Yaṁ, bhikkhave, dukkhaṁ, tatra vo chando pahātabbo, rāgo pahātabbo, chandarāgo pahātabbo. ",
+"en": "“Mendicants, you should give up desire … greed … desire and greed for what is suffering."
+},
+"next": {
+"pali": "Cakkhu, bhikkhave, dukkhaṁ; tatra vo chando pahātabbo, rāgo pahātabbo, chandarāgo pahātabbo …pe… ",
+"en": "The eye, ear, nose,"
+}
+},
+{
+"id": "sn35.223:0.3#171",
+"also": [],
+"n": 1,
+"pali": "Ajjhattāyatanadukkhasutta",
+"en_original": "The Interior as Suffering",
+"en_edited": "The Interior as Liable to Pain",
+"prev": {
+"pali": "17. Saṭṭhipeyyālavagga ",
+"en": "17. Sixty Abbreviated Texts"
+},
+"next": {
+"pali": "“Cakkhu, bhikkhave, dukkhaṁ …pe… jivhā dukkhā …pe… mano dukkho. ",
+"en": "“Mendicants, the eye, ear, nose, tongue, body, and mind are suffering."
+}
+},
+{
+"id": "sn36.6:3.17#176",
+"also": [],
+"n": 1,
+"pali": "Adukkhamasukhañce vedanaṁ vedayati, visaññutto naṁ vedayati.",
+"en_original": "If they feel a neutral feeling, they feel it detached.",
+"en_edited": "If they feel a neither-painful-nor-pleasant feeling, they feel it detached.",
+"prev": {
+"pali": "Dukkhañce vedanaṁ vedayati, visaññutto naṁ vedayati. ",
+"en": "If they feel a painful feeling, they feel it detached."
+},
+"next": {
+"pali": "Ayaṁ vuccati, bhikkhave, ‘sutavā ariyasāvako visaññutto jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi, visaññutto dukkhasmā’ti vadāmi. ",
+"en": "They’re called a learned noble disciple who is detached from rebirth, old age, and death, from sorrow, lamentation, pain, sadness, and distress. They are detached from suffering, I say."
+}
+},
+{
+"id": "sn36.10:1.9#181",
+"also": [],
+"n": 1,
+"pali": "Tasseva adukkhamasukhavedaniyassa phassassa nirodhā, yaṁ tajjaṁ vedayitaṁ adukkhamasukhavedaniyaṁ phassaṁ paṭicca uppannā adukkhamasukhā vedanā, sā nirujjhati, sā vūpasammati.",
+"en_original": "With the cessation of that contact to be experienced as neutral, the corresponding neutral feeling ceases and stops.",
+"en_edited": "With the cessation of that contact to be experienced as neither painful nor pleasant, the corresponding neither-painful-nor-pleasant feeling ceases and stops.",
+"prev": {
+"pali": "Adukkhamasukhavedaniyaṁ, bhikkhave, phassaṁ paṭicca uppajjati adukkhamasukhā vedanā. ",
+"en": "Neutral feeling arises dependent on a contact to be experienced as neutral."
+},
+"next": {
+"pali": "Seyyathāpi, bhikkhave, dvinnaṁ kaṭṭhānaṁ saṅghaṭṭanasamodhānā usmā jāyati, tejo abhinibbattati. Tesaṁyeva kaṭṭhānaṁ nānābhāvā vinikkhepā, yā tajjā usmā, sā nirujjhati, sā vūpasammati. ",
+"en": "When you rub two sticks together, heat is generated and fire is produced. But when you part the sticks and lay them aside, any corresponding heat ceases and stops."
+}
+},
+{
+"id": "sn36.15:1.12#186",
+"also": [
+"sn36.17:1.12"
+],
+"n": 2,
+"pali": "Yaṁ vedanā aniccā dukkhā vipariṇāmadhammā, ayaṁ vedanāya ādīnavo.",
+"en_original": "That feeling is impermanent, suffering, and perishable: this is its drawback.",
+"en_edited": "That feeling is impermanent, liable to pain, and perishable: this is its drawback.",
+"prev": {
+"pali": "Yaṁ vedanaṁ paṭicca uppajjati sukhaṁ somanassaṁ, ayaṁ vedanāya assādo. ",
+"en": "The pleasure and happiness that arise from feeling: this is its gratification."
+},
+"next": {
+"pali": "Yo vedanāya chandarāgavinayo chandarāgappahānaṁ, idaṁ vedanāya nissaraṇaṁ. ",
+"en": "Removing and giving up desire and greed for feeling: this is its escape."
+}
+},
+{
+"id": "sn45.8:3.2#191",
+"also": [],
+"n": 1,
+"pali": "Yaṁ kho, bhikkhave, dukkhe ñāṇaṁ, dukkhasamudaye ñāṇaṁ, dukkhanirodhe ñāṇaṁ, dukkhanirodhagāminiyā paṭipadāya ñāṇaṁ—",
+"en_original": "Knowing about suffering, the origin of suffering, the cessation of suffering, and the practice that leads to the cessation of suffering.",
+"en_edited": "Knowing about pain, the origin of pain, the cessation of pain, and the practice that leads to the cessation of pain.",
+"prev": {
+"pali": "Katamā ca, bhikkhave, sammādiṭṭhi? ",
+"en": "And what is right view?"
+},
+"next": {
+"pali": "ayaṁ vuccati, bhikkhave, sammādiṭṭhi. ",
+"en": "This is called right view."
+}
+},
+{
+"id": "sn52.2:1.3#196",
+"also": [],
+"n": 1,
+"pali": "“yesaṁ kesañci cattāro satipaṭṭhānā viraddhā, viraddho tesaṁ ariyo maggo sammā dukkhakkhayagāmī;",
+"en_original": "“Whoever has missed out on these four kinds of mindfulness meditation has missed out on the noble path to the complete ending of suffering.",
+"en_edited": "“Whoever has missed out on these four kinds of mindfulness meditation has missed out on the noble path to the complete ending of pain.",
+"prev": {
+"pali": "Atha kho āyasmato anuruddhassa rahogatassa paṭisallīnassa evaṁ cetaso parivitakko udapādi: ",
+"en": "Then as Anuruddha was in private retreat this thought came to his mind:"
+},
+"next": {
+"pali": "yesaṁ kesañci cattāro satipaṭṭhānā āraddhā, āraddho tesaṁ ariyo maggo sammā dukkhakkhayagāmī”ti. ",
+"en": "Whoever has undertaken these four kinds of mindfulness meditation has undertaken the noble path to the complete ending of suffering.”"
+}
+},
+{
+"id": "sn56.3:2.2#201",
+"also": [],
+"n": 1,
+"pali": "Dukkhassa ariyasaccassa dukkhasamudayassa ariyasaccassa dukkhanirodhassa ariyasaccassa dukkhanirodhagāminiyā paṭipadāya ariyasaccassa.",
+"en_original": "The noble truths of suffering, the origin of suffering, the cessation of suffering, and the practice that leads to the cessation of suffering.",
+"en_edited": "The noble truths of pain, the origin of pain, the cessation of pain, and the practice that leads to the cessation of pain.",
+"prev": {
+"pali": "Katamesaṁ catunnaṁ? ",
+"en": "What four?"
+},
+"next": {
+"pali": "Ye hi keci, bhikkhave, atītamaddhānaṁ kulaputtā sammā agārasmā anagāriyaṁ pabbajiṁsu …pe… ",
+"en": "Whatever gentlemen—past,"
+}
+},
+{
+"id": "sn56.13:5.4#206",
+"also": [],
+"n": 1,
+"pali": "idaṁ vuccati, bhikkhave, dukkhanirodhagāminī paṭipadā ariyasaccaṁ.",
+"en_original": "This is called the noble truth of the practice that leads to the cessation of suffering.",
+"en_edited": "This is called the noble truth of the practice that leads to the cessation of pain.",
+"prev": {
+"pali": "sammādiṭṭhi …pe… sammāsamādhi—",
+"en": "right view, right purpose, right speech, right action, right livelihood, right effort, right mindfulness, and right immersion."
+},
+"next": {
+"pali": "Imāni kho, bhikkhave, cattāri ariyasaccāni. ",
+"en": "These are the four noble truths."
+}
+},
+{
+"id": "sn56.15:2.6#211",
+"also": [],
+"n": 1,
+"pali": "dukkhanirodhagāminī paṭipadā kho, bhikkhu, mayā catutthaṁ ariyasaccaṁ desitaṁ, tathā naṁ dhārehi.",
+"en_original": "and the practice that leads to the cessation of suffering is the fourth.",
+"en_edited": "and the practice that leads to the cessation of pain is the fourth.",
+"prev": {
+"pali": "dukkhanirodhaṁ kho, bhikkhu, mayā tatiyaṁ ariyasaccaṁ desitaṁ, tathā naṁ dhārehi; ",
+"en": "the cessation of suffering is the third;"
+},
+"next": {
+"pali": "Evaṁ kho, bhikkhu, dhārehi mayā cattāri ariyasaccāni desitānīti. ",
+"en": "That’s how you should remember the four noble truths as I’ve taught them."
+}
+},
+{
+"id": "sn56.21:2.3#216",
+"also": [],
+"n": 1,
+"pali": "Dukkhasamudayassa ariyasaccassa …pe…",
+"en_original": "the origin of suffering,",
+"en_edited": "the origin of pain,",
+"prev": {
+"pali": "Dukkhassa, bhikkhave, ariyasaccassa ananubodhā appaṭivedhā evamidaṁ dīghamaddhānaṁ sandhāvitaṁ saṁsaritaṁ mamañceva tumhākañca. ",
+"en": "The noble truths of suffering,"
+},
+"next": {
+"pali": "dukkhanirodhassa ariyasaccassa …pe… ",
+"en": "the cessation of suffering,"
+}
+},
+{
+"id": "sn56.22:7.2#221",
+"also": [],
+"n": 1,
+"pali": "dukkhūpasamagāminaṁ;",
+"en_original": "that leads to the stilling of suffering.",
+"en_edited": "that leads to the stilling of pain.",
+"prev": {
+"pali": "Tañca maggaṁ pajānanti, ",
+"en": "And they understand the path"
+},
+"next": {
+"pali": "Cetovimuttisampannā, ",
+"en": "They’re endowed with the heart’s release,"
+}
+},
+{
+"id": "sn56.32:4.5#226",
+"also": [
+"sn56.44:3.2",
+"sn56.44:4.5"
+],
+"n": 3,
+"pali": "‘ahaṁ dukkhaṁ ariyasaccaṁ yathābhūtaṁ abhisamecca …pe… dukkhanirodhagāminiṁ paṭipadaṁ ariyasaccaṁ yathābhūtaṁ abhisamecca sammā dukkhassantaṁ karissāmī’ti—",
+"en_original": "‘After truly comprehending the noble truths of suffering, its origin, its cessation, and the path, I will completely make an end of suffering.’",
+"en_edited": "‘After truly comprehending the noble truths of pain, its origin, its cessation, and the path, I will completely make an end of pain.’",
+"prev": {
+"pali": "evameva kho, bhikkhave, yo evaṁ vadeyya: ",
+"en": "In the same way, suppose someone were to say:"
+},
+"next": {
+"pali": "ṭhānametaṁ vijjati. ",
+"en": "That is possible."
+}
+},
+{
+"id": "sn56.42:3.6#231",
+"also": [
+"sn56.43:4.6",
+"sn56.46:4.6"
+],
+"n": 3,
+"pali": "‘Parimuccanti dukkhasmā’ti vadāmi.",
+"en_original": "They’re freed from suffering, I say.",
+"en_edited": "They’re freed from pain, I say.",
+"prev": {
+"pali": "Te parimuccanti jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi. ",
+"en": "They’re freed from rebirth, old age, and death, from sorrow, lamentation, pain, sadness, and distress."
+},
+"next": {
+"pali": "Tasmātiha, bhikkhave, ‘idaṁ dukkhan’ti yogo karaṇīyo …pe… ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yogo karaṇīyo”ti. ",
+"en": "That’s why you should practice meditation …”"
+}
+},
+{
+"id": "snp1.4:9.4#236",
+"also": [],
+"n": 1,
+"pali": "Sabbadukkhā pamuccatī”ti.",
+"en_original": "you’re released from all suffering.”",
+"en_edited": "you’re released from all pain.”",
+"prev": {
+"pali": "Etaṁ kasiṁ kasitvāna, ",
+"en": "When you finish this farming"
+},
+"next": {
+"pali": "Atha kho kasibhāradvājo brāhmaṇo mahatiyā kaṁsapātiyā pāyasaṁ vaḍḍhetvā bhagavato upanāmesi: ",
+"en": "Then Bhāradvāja the Farmer poured milk-rice in a large bronze cup and presented it to the Buddha:"
+}
+},
+{
+"id": "snp3.12:25.2#241",
+"also": [],
+"n": 1,
+"pali": "Adukkhamasukhaṁ saha;",
+"en_original": "as well as what’s neutral,",
+"en_edited": "as well as what’s neither painful nor pleasant,",
+"prev": {
+"pali": "“Sukhaṁ vā yadi vā dukkhaṁ, ",
+"en": "“Whether it’s pleasant or painful,"
+},
+"next": {
+"pali": "Ajjhattañca bahiddhā ca, ",
+"en": "whatever there is that is felt"
+}
+},
+{
+"id": "an3.40:2.6#246",
+"also": [],
+"n": 1,
+"pali": "Appeva nāma imassa kevalassa dukkhakkhandhassa antakiriyā paññāyethā’ti.",
+"en_original": "And I thought, “Hopefully I can make an end to this entire mass of suffering.”",
+"en_edited": "And I thought, “Hopefully I can make an end to this entire mass of pain.”",
+"prev": {
+"pali": "Api ca khomhi otiṇṇo jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi, dukkhotiṇṇo dukkhapareto. ",
+"en": "But I was swamped by rebirth, old age, and death, by sorrow, lamentation, pain, sadness, and distress. I was swamped by suffering, mired in suffering."
+},
+"next": {
+"pali": "Ahañceva kho pana evaṁ pabbajito samāno kāmavitakkaṁ vā vitakkeyyaṁ, byāpādavitakkaṁ vā vitakkeyyaṁ, vihiṁsāvitakkaṁ vā vitakkeyyaṁ, mahā kho panāyaṁ lokasannivāso. ",
+"en": "And now, since I’ve now gone forth, I might have sensual, malicious, or cruel thoughts. But the population of the world is large,"
+}
+},
+{
+"id": "an3.89:4.2#251",
+"also": [
+"an9.22:5.2",
+"an9.22:6.2"
+],
+"n": 3,
+"pali": "Idha, bhikkhave, bhikkhu ‘idaṁ dukkhan’ti yathābhūtaṁ pajānāti …pe… ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yathābhūtaṁ pajānāti.",
+"en_original": "They truly understand: ‘This is suffering’ … ‘This is the origin of suffering’ … ‘This is the cessation of suffering’ … ‘This is the practice that leads to the cessation of suffering’.",
+"en_edited": "They truly understand: ‘This is pain’ … ‘This is the origin of pain’ … ‘This is the cessation of pain’ … ‘This is the practice that leads to the cessation of pain’.",
+"prev": {
+"pali": "Katamā ca, bhikkhave, adhipaññāsikkhā? ",
+"en": "And what is the training in the higher wisdom?"
+},
+"next": {
+"pali": "Ayaṁ vuccati, bhikkhave, adhipaññāsikkhā. ",
+"en": "This is called the training in the higher wisdom."
+}
+},
+{
+"id": "an3.140:4.2#256",
+"also": [
+"an3.140:5.2",
+"an3.140:6.2"
+],
+"n": 3,
+"pali": "Idha, bhikkhave, bhikkhu ‘idaṁ dukkhan’ti yathābhūtaṁ pajānāti …pe… ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yathābhūtaṁ pajānāti.",
+"en_original": "It’s when a mendicant truly understands: ‘This is suffering’ … ‘This is the origin of suffering’ … ‘This is the cessation of suffering’ … ‘This is the practice that leads to the cessation of suffering’.",
+"en_edited": "It’s when a mendicant truly understands: ‘This is pain’ … ‘This is the origin of pain’ … ‘This is the cessation of pain’ … ‘This is the practice that leads to the cessation of pain’.",
+"prev": {
+"pali": "Kathañca, bhikkhave, purisakhaḷuṅko javasampanno hoti; na vaṇṇasampanno na ārohapariṇāhasampanno? ",
+"en": "And how is a wild person fast, but not beautiful or well proportioned?"
+},
+"next": {
+"pali": "Idamassa javasmiṁ vadāmi. ",
+"en": "This is how they’re fast, I say."
+}
+},
+{
+"id": "an4.124:1.4#261",
+"also": [
+"an4.124:2.2",
+"an9.36:2.4",
+"an9.36:3.3"
+],
+"n": 4,
+"pali": "So yadeva tattha hoti rūpagataṁ vedanāgataṁ saññāgataṁ saṅkhāragataṁ viññāṇagataṁ, te dhamme aniccato dukkhato rogato gaṇḍato sallato aghato ābādhato parato palokato suññato anattato samanupassati.",
+"en_original": "They contemplate the phenomena there—included in form, feeling, perception, choices, and consciousness—as impermanent, as suffering, as diseased, as a boil, as a dart, as gloom, as an affliction, as alien, as breaking apart, as empty, as not-self.",
+"en_edited": "They contemplate the phenomena there—included in form, feeling, perception, choices, and consciousness—as impermanent, as liable to pain, as diseased, as a boil, as a dart, as gloom, as an affliction, as alien, as breaking apart, as empty, as not-self.",
+"prev": {
+"pali": "Idha, bhikkhave, ekacco puggalo vivicceva kāmehi …pe… paṭhamaṁ jhānaṁ upasampajja viharati. ",
+"en": "Take an individual who, quite secluded from sensual pleasures, secluded from unskillful qualities, enters and remains in the first absorption …"
+},
+"next": {
+"pali": "So kāyassa bhedā paraṁ maraṇā suddhāvāsānaṁ devānaṁ sahabyataṁ upapajjati. ",
+"en": "When their body breaks up, after death, they’re reborn in the company of the gods of the pure abodes."
+}
+},
+{
+"id": "an4.193:7.4#266",
+"also": [],
+"n": 1,
+"pali": "‘ime dhammā akusalā, ime dhammā sāvajjā, ime dhammā viññugarahitā, ime dhammā samattā samādinnā ahitāya dukkhāya saṁvattantīti, atha tumhe, bhaddiya, pajaheyyāthā’ti,",
+"en_original": "“These things are unskillful, blameworthy, criticized by sensible people, and when you undertake them, they lead to harm and suffering”, then you should give them up.’",
+"en_edited": "“These things are unskillful, blameworthy, criticized by sensible people, and when you undertake them, they lead to harm and pain”, then you should give them up.’",
+"prev": {
+"pali": "Yadā tumhe, bhaddiya, attanāva jāneyyātha: ",
+"en": "But when you know for yourselves:"
+},
+"next": {
+"pali": "iti yaṁ taṁ vuttaṁ idametaṁ paṭicca vuttaṁ. ",
+"en": "That’s what I said, and this is why I said it."
+}
+},
+{
+"id": "an5.53:1.10#271",
+"also": [
+"an5.136:3.7",
+"an10.11:2.7"
+],
+"n": 3,
+"pali": "paññavā hoti, udayatthagāminiyā paññāya samannāgato ariyāya nibbedhikāya sammā dukkhakkhayagāminiyā.",
+"en_original": "They’re wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of suffering.",
+"en_edited": "They’re wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of pain.",
+"prev": {
+"pali": "āraddhavīriyo viharati akusalānaṁ dhammānaṁ pahānāya kusalānaṁ dhammānaṁ upasampadāya, thāmavā daḷhaparakkamo anikkhittadhuro kusalesu dhammesu; ",
+"en": "They live with energy roused up for giving up unskillful qualities and embracing skillful qualities. They’re strong, staunchly vigorous, not slacking off when it comes to developing skillful qualities."
+},
+"next": {
+"pali": "Imāni kho, bhikkhave, pañca padhāniyaṅgānī”ti. ",
+"en": "These are the five factors that support meditation.”"
+}
+},
+{
+"id": "an6.18:4.15#276",
+"also": [],
+"n": 1,
+"pali": "Tañhi tassa, bhikkhave, hoti dīgharattaṁ ahitāya dukkhāya.",
+"en_original": "This will be for their lasting harm and suffering.",
+"en_edited": "This will be for their lasting harm and pain.",
+"prev": {
+"pali": "Ko pana vādo yaṁ manussabhūtaṁ vajjhaṁ vadhāyupanītaṁ pāpakena manasānupekkhati. ",
+"en": "How much worse is someone who regards human beings brought to the slaughter with bad intentions!"
+},
+"next": {
+"pali": "Kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjatī”ti. ",
+"en": "When their body breaks up, after death, they’re reborn in a place of loss, a bad place, the underworld, hell.”"
+}
+},
+{
+"id": "an6.61:12.6#281",
+"also": [],
+"n": 1,
+"pali": "Ettāvatā kho, bhikkhave, bhikkhu abhiññeyyaṁ abhijānāti, pariññeyyaṁ parijānāti, abhiññeyyaṁ abhijānanto pariññeyyaṁ parijānanto diṭṭheva dhamme dukkhassantakaro hotī”ti.",
+"en_original": "That’s how a mendicant directly knows what should be directly known and completely understands what should be completely understood. Knowing and understanding thus they make an end of suffering in this very life.”",
+"en_edited": "That’s how a mendicant directly knows what should be directly known and completely understands what should be completely understood. Knowing and understanding thus they make an end of pain in this very life.”",
+"prev": {
+"pali": "taṇhā hi naṁ sibbati tassa tasseva bhavassa abhinibbattiyā. ",
+"en": "for craving weaves one to being regenerated in one state of existence or another."
+},
+"next": {
+"pali": "Sattamaṁ. ",
+"en": ""
+}
+},
+{
+"id": "an7.74:10.2#286",
+"also": [],
+"n": 1,
+"pali": "‘appakaṁ jīvitaṁ manussānaṁ parittaṁ lahukaṁ bahudukkhaṁ bahupāyāsaṁ mantāyaṁ boddhabbaṁ, kattabbaṁ kusalaṁ, caritabbaṁ brahmacariyaṁ, natthi jātassa amaraṇan’ti.",
+"en_original": "‘Life as a human is short, brief, and fleeting, full of suffering and distress. Be thoughtful and wake up! Do what’s good and lead the spiritual life, for no one born can escape death.’",
+"en_edited": "‘Life as a human is short, brief, and fleeting, liable to much pain and distress. Be thoughtful and wake up! Do what’s good and lead the spiritual life, for no one born can escape death.’",
+"prev": {
+"pali": "Etarahi taṁ, bhikkhave, sammā vadamāno vadeyya: ",
+"en": "These days it’d be right to say:"
+},
+"next": {
+"pali": "Etarahi, bhikkhave, yo ciraṁ jīvati so vassasataṁ appaṁ vā bhiyyo. ",
+"en": "For these days a long life is a hundred years or a little more."
+}
+},
+{
+"id": "an8.50:10.2#291",
+"also": [],
+"n": 1,
+"pali": "Idha, bhikkhave, mātugāmo paññavā hoti …pe…",
+"en_original": "It’s when a lady is wise. She has the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of suffering.",
+"en_edited": "It’s when a lady is wise. She has the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of pain.",
+"prev": {
+"pali": "Kathañca, bhikkhave, mātugāmo paññāsampanno hoti? ",
+"en": "And how is a lady accomplished in wisdom?"
+},
+"next": {
+"pali": "evaṁ kho, bhikkhave, mātugāmo paññāsampanno hoti. ",
+"en": "That’s how a lady is accomplished in wisdom."
+}
+},
+{
+"id": "an9.1:9.1#296",
+"also": [],
+"n": 1,
+"pali": "Puna caparaṁ, āvuso, bhikkhu paññavā hoti udayatthagāminiyā paññāya samannāgato ariyāya nibbedhikāya sammā dukkhakkhayagāminiyā.",
+"en_original": "Furthermore, a mendicant is wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of suffering.",
+"en_edited": "Furthermore, a mendicant is wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of pain.",
+"prev": {
+"pali": "Sambodhipakkhikānaṁ, āvuso, dhammānaṁ ayaṁ catutthī upanisā bhāvanāya. ",
+"en": "This is the fourth vital condition for the development of the qualities on the same side as awakening."
+},
+"next": {
+"pali": "Sambodhipakkhikānaṁ, āvuso, dhammānaṁ ayaṁ pañcamī upanisā bhāvanāya’. ",
+"en": "This is the fifth vital condition for the development of the qualities on the same side as awakening.’"
+}
+},
+{
+"id": "an10.17:10.1#301",
+"also": [
+"an10.18:11.1"
+],
+"n": 2,
+"pali": "Puna caparaṁ, bhikkhave, bhikkhu paññavā hoti udayatthagāminiyā paññāya samannāgato ariyāya nibbedhikāya sammā dukkhakkhayagāminiyā.",
+"en_original": "Furthermore, a mendicant is wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of suffering.",
+"en_edited": "Furthermore, a mendicant is wise. They have the wisdom of arising and passing away which is noble, penetrative, and leads to the complete ending of pain.",
+"prev": {
+"pali": "ayampi dhammo nāthakaraṇo. ",
+"en": "This too is a quality that serves as protector."
+},
+"next": {
+"pali": "Yampi, bhikkhave, bhikkhu paññavā hoti udayatthagāminiyā paññāya samannāgato ariyāya nibbedhikāya sammā dukkhakkhayagāminiyā, ",
+"en": ""
+}
+},
+{
+"id": "an10.104:2.5#306",
+"also": [],
+"n": 1,
+"pali": "yañca manokammaṁ yathādiṭṭhi samattaṁ samādinnaṁ yā ca cetanā yā ca patthanā yo ca paṇidhi ye ca saṅkhārā, sabbe te dhammā aniṭṭhāya akantāya amanāpāya ahitāya dukkhāya saṁvattanti.",
+"en_original": "Whatever bodily, verbal, or mental deeds they undertake in line with that view, their intentions, aims, wishes, and choices all lead to what is unlikable, undesirable, disagreeable, harmful, and suffering.",
+"en_edited": "Whatever bodily, verbal, or mental deeds they undertake in line with that view, their intentions, aims, wishes, and choices all lead to what is unlikable, undesirable, disagreeable, harmful, and painful.",
+"prev": {
+"pali": "Evamevaṁ kho, bhikkhave, micchādiṭṭhikassa purisapuggalassa micchāsaṅkappassa micchāvācassa micchākammantassa micchāājīvassa micchāvāyāmassa micchāsatissa micchāsamādhissa micchāñāṇissa micchāvimuttissa yañceva kāyakammaṁ yathādiṭṭhi samattaṁ samādinnaṁ yañca vacīkammaṁ … ",
+"en": "In the same way, consider an individual who has wrong view, purpose, speech, action, livelihood, effort, mindfulness, immersion, knowledge, and freedom."
+},
+"next": {
+"pali": "Taṁ kissa hetu? ",
+"en": "Why is that?"
+}
+},
+{
+"id": "ud5.4:5.3#311",
+"also": [],
+"n": 1,
+"pali": "Na vo dukkhā pamutyatthi,",
+"en_original": "you won’t be freed from suffering,",
+"en_edited": "you won’t be freed from pain,",
+"prev": {
+"pali": "karissatha karotha vā; ",
+"en": "now or in the future,"
+},
+"next": {
+"pali": "upeccapi palāyatan”ti. ",
+"en": "though you fly away and flee.”"
+}
+},
+{
+"id": "iti103:2.1#316",
+"also": [],
+"n": 1,
+"pali": "“Ye hi keci, bhikkhave, samaṇā vā brāhmaṇā vā ‘idaṁ dukkhan’ti yathābhūtaṁ nappajānanti; ‘ayaṁ dukkhasamudayo’ti yathābhūtaṁ nappajānanti; ‘ayaṁ dukkhanirodho’ti yathābhūtaṁ nappajānanti; ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yathābhūtaṁ nappajānanti—",
+"en_original": "“Mendicants, there are ascetics and brahmins who don’t truly understand about suffering, its origin, its cessation, and the path.",
+"en_edited": "“Mendicants, there are ascetics and brahmins who don’t truly understand about pain, its origin, its cessation, and the path.",
+"prev": {
+"pali": "Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: ",
+"en": "This was said by the Buddha, the Perfected One: that is what I heard."
+},
+"next": {
+"pali": "na me te, bhikkhave, samaṇā vā brāhmaṇā vā samaṇesu vā samaṇasammatā brāhmaṇesu vā brāhmaṇasammatā, na ca panete āyasmanto sāmaññatthaṁ vā brahmaññatthaṁ vā diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharanti. ",
+"en": "I don’t deem them as true ascetics and brahmins. Those venerables don’t realize the goal of life as an ascetic or brahmin, and don’t live having realized it with their own insight in this very life."
+}
+},
+{
+"id": "thag15.1:5.1#321",
+"also": [],
+"n": 1,
+"pali": "Sabbe saṅkhārā dukkhāti,",
+"en_original": "All conditions are suffering—",
+"en_edited": "All conditions are liable to pain—",
+"prev": {
+"pali": "esa maggo visuddhiyā. ",
+"en": "this is the path to purity."
+},
+"next": {
+"pali": "yadā paññāya passati; ",
+"en": "when this is seen with wisdom"
+}
+},
+{
+"id": "pli-tv-bu-vb-pj4:1.2.24#326",
+"also": [],
+"n": 1,
+"pali": "Tatonidānañhi, moghapurisā, maraṇaṁ vā nigaccheyya maraṇamattaṁ vā dukkhaṁ,",
+"en_original": "For although it might cause death or death-like suffering,",
+"en_edited": "For although it might cause death or death-like pain,",
+"prev": {
+"pali": "Taṁ kissa hetu? ",
+"en": "Why is that?"
+},
+"next": {
+"pali": "na tveva tappaccayā kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjeyya. ",
+"en": "it would not cause you to be reborn in a bad destination."
+}
+},
+{
+"id": "pli-tv-pvr4:15.7#331",
+"also": [],
+"n": 1,
+"pali": "Yo so hoti vivādo bahujanāhitāya bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṁ.",
+"en_original": "Disputes are unbeneficial and a cause of unhappiness for humanity; they are harmful, detrimental, and a cause of suffering for gods and humans.",
+"en_edited": "Disputes are unbeneficial and a cause of unpleasantness for humanity; they are harmful, detrimental, and a cause of pain for gods and humans.",
+"prev": {
+"pali": "sikkhāya na paripūrakārī, so saṅghe vivādaṁ janeti. ",
+"en": "creates disputes in the Sangha."
+},
+"next": {
+"pali": "Evarūpañce tumhe vivādamūlaṁ ajjhattaṁ vā bahiddhā vā samanupasseyyātha tatra tumhe tasseva pāpakassa vivādamūlassa pahānāya vāyameyyātha. ",
+"en": "When you see such a root of disputes either in yourself or in others, you should make an effort to get rid of it."
+}
+}
+]

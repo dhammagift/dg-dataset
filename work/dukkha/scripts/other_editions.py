@@ -32,7 +32,7 @@ def real(r):
 m=[r for r in S if r['kind']=='dukkha' and r['id'] not in D]
 keep=[(r,real(r)) for r in m]; keep=[(r,x) for r,x in keep if x]
 
-RULES=[(r'dukkhanti yathābhūtaṁ', 'pain'),(r'adukkhaṁ asukhaṁ', 'neither painful nor pleasant'),(r'(paridevehi|parideva) dukkh', 'pain'),
+RULES=[(r'evaṁdukkhaṁ', 'painful'),(r'^pe dukkhaṁ$', 'painful'),(r'dukkhanti yathābhūtaṁ', 'pain'),(r'adukkhaṁ asukhaṁ', 'neither painful nor pleasant'),(r'(paridevehi|parideva) dukkh', 'pain'),
  (r'dukkhotiṇṇo|dukkhapareto', 'swamped by pain, mired in pain'),(r'dukkhakkhandh', 'mass of pain'),(r'dukkhasmā', 'pain'),
  (r'taṁ dukkhaṁ vā|panāniccaṁ dukkhaṁ', 'painful'),(r'dukkhāya vā|sukhe dukkhe', 'pain'),(r'dukkhassantaṁ', 'pain'),
  (r'dhammā dukkhā', 'liable to pain'),(r'sukhaṁ dukkhaṁ', 'pain'),(r'samphasso dukkho', 'liable to pain')]+[(r'\bdukkhaṁ (bhante|āvuso)$|^(ti|vāti) dukkhaṁ (bhante|āvuso)', 'Painful'),(r'pahānā dukkhass', 'pain'),
@@ -43,10 +43,10 @@ RULES=[(r'dukkhanti yathābhūtaṁ', 'pain'),(r'adukkhaṁ asukhaṁ', 'neither
  (r'sukhadukkh', 'pleasure and pain'),(r'ekantadukkhī', 'experiencing only pain'),(r'tattha bahudukkhāni', 'many pains'),
  (r'(sotaṁ|mano) dukkh', 'liable to pain'),(r'dukkhindriy', 'the faculty of pain'),(r'dukkhanirodhagāminī', 'the cessation of pain'),
  (r'dukkhakkhay', 'the ending of pain'),(r'dukkhasseso', 'pain'),(r'dukkhavedanīy', 'to be experienced as painful'),
- (r'(sukhañca|ahitāya|dukkhe ca|dukkhena ca|paccanubhūtaṁ|vaḍḍh|asahamāno|domanassaṁ|^pe dukkh|pajānāti dukkhaṁ|navamaṁ dukkhaṁ|paradukkh|evaṁdukkhaṁ)', 'pain'),
- (r'(saññāya|vedanāya) dukkhāya', 'painful'),(r'bhikkhave dukkhā atītānāgatā|aniccā dukkhā', 'liable to pain'),(r'so dukkho so', 'painful'),
+ (r'(sukhañca|ahitāya|dukkhe ca|dukkhena ca|paccanubhūtaṁ|vaḍḍh|asahamāno|domanassaṁ|^pe dukkh|pajānāti dukkhaṁ|navamaṁ dukkhaṁ|paradukkh)', 'pain'),
+ (r'(saññāya|vedanāya) dukkhāya', 'painful'),(r'bhikkhave dukkhā atītānāgatā|aniccā dukkhā', 'liable to pain'),
  (r'dukkhasminti', 'what’s liable to pain'),(r'imāya dukkhāya', 'painful')]
-BAD=re.compile(r'dukkhiṇāya|dukkhaṭ|dve dukkhā')
+BAD=re.compile(r'dukkhiṇāya|dukkhaṭ|dve dukkhā|so dukkho so')  # BJT thag16.2 'so dukkho so vicakkhaṇo': misprint for dakkho
 out={};left=[];dropped=[]
 for r,x in keep:
     forms=[];words=[];e0=None
@@ -55,7 +55,8 @@ for r,x in keep:
         if BAD.search(key): continue
         f=next((f for rx,f in RULES if re.search(rx,key)),None)
         if f is None: left.append((r['id'],key)); continue
-        if w in words: continue
+        if re.sub('[mṃ]$','ṁ',w) in words: continue  # same word in another edition's spelling
+        w=re.sub('[mṃ]$','ṁ',w)
         words.append(w); forms.append(f); e0=e0 or e
     if not words: dropped.append(r['id']); continue
     out[r['id']]={'edition':e0,'dukkha_in':r['dukkha_in'],'words':words,'pali_edition':r['editions'][e0],'en_term':', '.join(dict.fromkeys(forms))}

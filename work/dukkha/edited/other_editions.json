@@ -102,7 +102,7 @@
     "evaṁdukkhaṁ"
    ],
    "pali_edition": "nāhaṃ bhikkhave aññaṃ ekaṃ bandhanaṃ samanupassāmi evaṃdāruṇaṃ evaṃdukkhaṃ evaṃantarāyakaraṃ anuttarassa yogakkhemassa adhigamāya yathayidaṃ bhikkhave nirayabandhanaṃ vā tiracchānayonibandhanaṃ vāti.",
-   "en_term": "pain"
+   "en_term": "painful"
   },
   "an9.34:5.1": {
    "edition": "BJT",
@@ -281,15 +281,6 @@
    ],
    "pali_edition": "So tattha bahudukkhāni",
    "en_term": "many pains"
-  },
-  "thag16.2:15.2": {
-   "edition": "BJT",
-   "dukkha_in": "BJT",
-   "words": [
-    "dukkho"
-   ],
-   "pali_edition": "so dukkho so vicakkhaṇo,",
-   "en_term": "painful"
   },
   "ud6.6:21.2": {
    "edition": "SR",
@@ -607,7 +598,7 @@
    "dukkha_in": "PTS",
    "words": [
     "dukkhaṁ",
-    "adukkham"
+    "adukkhaṁ"
    ],
    "pali_edition": "So sukham ce vedanaṃ vedayati || sā aniccāti pajānāti || anajjhositā ti pajānāti || anabhinanditāti pajānāti || || Dukkhaṃ ce vedanam vedayati || sa aniccā ti pajānāti || anajjhositāti pajānāti || anabhinanditā ti pajānāti || || Adukkham",
    "en_term": "pain, neither painful nor pleasant"
@@ -1062,11 +1053,10 @@
    "edition": "BJT",
    "dukkha_in": "BJT, PTS",
    "words": [
-    "dukkhaṁ",
-    "dukkham"
+    "dukkhaṁ"
    ],
    "pali_edition": "aniccaṃ bhante …pe…. dukkhaṃ",
-   "en_term": "pain"
+   "en_term": "painful"
   },
   "sn24.19:3.3": {
    "edition": "BJT",
@@ -1218,11 +1208,10 @@
    "edition": "BJT",
    "dukkha_in": "BJT, PTS",
    "words": [
-    "dukkhaṁ",
-    "dukkham"
+    "dukkhaṁ"
    ],
    "pali_edition": "aniccaṃ bhante …pe… yaṃ panāniccaṃ dukkhaṃ viparināmadhammaṃ",
-   "en_term": "painful, liable to pain"
+   "en_term": "painful"
   },
   "sn24.8:3.5": {
    "edition": "BJT",
@@ -1253,7 +1242,7 @@
     "dukkhaṁ"
    ],
    "pali_edition": "aniccaṃ bhante …pe…. dukkhaṃ",
-   "en_term": "pain"
+   "en_term": "painful"
   },
   "sn26.5:2.1": {
    "edition": "SR",
