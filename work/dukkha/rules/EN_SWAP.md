@@ -212,3 +212,11 @@ behind it (same line, neighbouring verse line, or the abbreviated formula) is no
   with the substitution), e.g. "Bāḷhā me dukkhā vedanā" → "pain" (as in "My pain is terrible"), "swamped by pain,
   mired in pain" (MN 30:8.2), "experiencing neither pleasure nor pain" (SN 24.96). Notes in ( ) of the form column
   are not shown in the line.
+
+## 2026-12-23 (owner)
+
+- "dukkhaṁ … viharati": adverb, "lives uncomfortably" (AN 10.17, 10.18 recast from "Living without a protector is
+  painful and uncomfortable").
+- "Dukkhino cittaṁ na samādhiyati": "experiencing pain–discomfort" in SN 35.97 and SN 55.40 alike: what is felt is
+  not specified.
+- Headings: translated where the Pali title has dukkha, left where it has none.
