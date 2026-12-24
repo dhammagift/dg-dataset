@@ -1,0 +1,4 @@
+[
+{"id": "mn148:28.1#9034", "now": "pleasant, an painful, or", "fix": "pleasant, painful, or", "why": "stray article 'an' before an adjective in the list (and 'an' before a consonant)"},
+{"id": "sn22.19:1.9#9035", "now": "is also liable to pains", "fix": "is also liable to pain", "why": "stray plural 'pains' after a singular subject; the formula is singular elsewhere"}
+]
