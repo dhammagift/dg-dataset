@@ -7,7 +7,7 @@
 4 every changed line has an annotation, and every annotation is a changed line
 5 no 'suffering' family left in a line counted as substituted / unchanged
 6 the test DB holds exactly the edited text
-7 the review sheet counts add up (passed = substituted + unchanged; empty = term only + not dukkha)"""
+7 the review sheet counts add up (passed + open + failed = substituted + unchanged; empty = term only + not dukkha)"""
 import collections, csv, json, os, re, sqlite3, subprocess, sys, tempfile
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, f'{H}/scripts')
 import audit_diff, recast_check
@@ -61,7 +61,7 @@ check('6 test DB = edited files', sorted(k for k, v in cur.items() if '-name:' n
 st = collections.Counter(r['status'] for r in rows); res = collections.Counter(r['result'] for r in rows)
 sub = sum(v for k, v in st.items() if k.startswith('substituted')); unch = sum(v for k, v in st.items() if k.startswith('unchanged'))
 empty = sum(v for k, v in st.items() if k.startswith(('term only', 'not dukkha')))
-check('7a passed = substituted + unchanged', [] if res['passed'] + res['failed'] == sub + unch else [f"passed {res['passed']} failed {res['failed']} vs {sub}+{unch}"])
+check('7a passed + open + failed = substituted + unchanged', [] if res['passed'] + res['open'] + res['failed'] == sub + unch else [f"passed {res['passed']} open {res['open']} failed {res['failed']} vs {sub}+{unch}"])
 check('7b empty result = term only + not dukkha', [] if res[''] == empty else [f"empty {res['']} vs {empty}"])
 TERM = [r for r in rows if r['status'].startswith('term only')]
 check('7d every term-only row shows the form (alone, or appended in [ ] to the translator\'s line)',
@@ -71,7 +71,7 @@ sukha_only = sum(bool(r['translation (original)']) and re.sub(r' \[[^\]]*\]$', '
 body = len(changed) - len(NAMES)
 check('7c substituted rows + term-only rows with sukha swapped = changed lines (headings apart)',
       [] if sub + sukha_only == body else [f'sheet {sub}+{sukha_only} vs changed {body}'])
-print(f"\nrows {len(rows)}; substituted {sub}; unchanged {unch}; empty {empty}; passed {res['passed']}; failed {res['failed']}; "
+print(f"\nrows {len(rows)}; substituted {sub}; unchanged {unch}; empty {empty}; passed {res['passed']}; open {res['open']}; failed {res['failed']}; "
       f"recast {sum('recast' in a['change_type'] for a in A.values())}")
 for k, v in sorted(st.items()): print(f'  {v:5}  {k}')
 sys.exit(1 if fails else 0)

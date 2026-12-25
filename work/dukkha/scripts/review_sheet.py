@@ -18,6 +18,17 @@ A = {json.loads(l)['id']: json.loads(l) for l in open(f'{H}/edited/annotations.j
 T = json.load(open(f'{H}/edited/terms.json'))
 OE = json.load(open(f'{H}/edited/other_editions.json'))['lines']  # dukkha in another edition only
 DK = re.compile(r'\S*du(?:k)?kh\S*', re.I)
+# result 'open' (owner 2026-12-25, doc 1855bUfmlBXi9YMS8sSh4DTm3YMgHDcc3FOvkYFtvd_Y section 6): the Pali line also names the
+# samudaya, nirodha, khaya or anta of dukkha itself, whose reading is not settled. R1 compound, R2 genitive + separate word.
+_L = 'a-zāīūṁṃṅñṭḍṇḷ'
+OPEN_R1 = re.compile(r'dukk?ha(samuday|nirodh|kkhay)|dukkhassant|dukkhanta(ṁ|gu)')
+OPEN_GEN = re.compile(r'dukkhass|dukkhānaṁ|dukkhakkhandhassa')
+OPEN_WORD = re.compile(rf'(^|[^{_L}])(samuday|nirodh|khay|antakiriy|antakar|antamakāsi|antagū|(antaṁ|anto|antampi|esevanto)($|[^{_L}]))')
+def is_open(pali):
+    p = pali.lower()
+    return bool(OPEN_R1.search(p) or (OPEN_GEN.search(p) and OPEN_WORD.search(p)))
+assert is_open('dukkhanirodhaṁ ariyasaccaṁ') and is_open('evametassa kevalassa dukkhakkhandhassa samudayo hoti')
+assert is_open('esevanto dukkhassā') and not is_open('jātipi dukkhā') and not is_open('dukkhante') and not is_open('dukkhassa pahānāya')
 NOTDK = re.compile(r'^u?dukkhal|^dukkham(aṁ|āni)$', re.I)  # udukkhala mortar / hinge, dukkhama hard to endure
 PF = re.compile(r'pain|discomfort|uncomfortabl', re.I)
 def dwords(t): return [w for w in dict.fromkeys(m.group(0).strip('“”‘’—,.;:?!') for m in DK.finditer(t)) if not NOTDK.search(w)]
@@ -74,7 +85,9 @@ for k in R:
     else:
         st, form, sub = 'unchanged: the translation already fits', '', orig
     a = A.get(k, {}); res = '' if st.startswith(('not dukkha', 'term only')) else a.get('result', 'passed')
-    out.append((k, link, R[k].strip() + (f"  [{OE[k]['edition']}: {OE[k]['pali_edition'].strip()}]" if k in OE else ''), words, tr, orig, sub, st, form, ctx(k, -1), ctx(k, 1), ', '.join(a.get('change_type', [])) if ed != orig else '', res))
+    pali = R[k].strip() + (f"  [{OE[k]['edition']}: {OE[k]['pali_edition'].strip()}]" if k in OE else '')
+    if res == 'passed' and is_open(pali): res = 'open'
+    out.append((k, link, pali, words, tr, orig, sub, st, form, ctx(k, -1), ctx(k, 1), ', '.join(a.get('change_type', [])) if ed != orig else '', res))
 out.sort(key=lambda r: key(r[0]))
 w = csv.writer(open(sys.argv[1], 'w', newline=''))
 w.writerow(['ref', 'link', 'pali', 'dukkha words', 'translator', 'translation (original)', 'translation (substituted)',
