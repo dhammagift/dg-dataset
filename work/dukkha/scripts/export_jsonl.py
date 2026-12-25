@@ -51,7 +51,7 @@ for r in csv.DictReader(open(os.path.join(W, 'dataset_lines.csv'), encoding='utf
         'status_detail': r['status'].split(': ', 1)[1] if ': ' in r['status'] else '',
         'change_type': [t.strip() for t in r['change type'].split(',') if t.strip()],
         'term_en': r['form required by the Pali'] if status == 'term_only' else None,
-        'result': r['result'] or None,
+        'result': r['result'].replace(' ', '_'),  # passed / open / failed / term_only / not_dukkha
     }
     out.write(json.dumps(rec, ensure_ascii=False) + '\n'); n += 1
 print(n, 'records')

@@ -20,7 +20,7 @@ Files: `dataset_lines.csv` (the reviewer sheet "lines", without the free "check"
 | translator: previous / next line | the translator's text of the neighbouring lines: where a translator merged or abbreviated a passage, the word is often there |
 | check | free column for the reviewer (sheet only) |
 | change type | for changed lines: noun, adjective:painful, adjective:liable, adjective:subject (dukkhadhamma), dukkhita, adverb, compound, abstract, neutral, register (discomfort), number (pains), sukha, recast |
-| result | passed / open / failed. Each line is assessed by itself, against the definition and the other passages of the Suttas and the Vinaya, not against the received rendering. passed: with ‘pain’ the line is true as it stands. open: the line shows a difficulty that the received rendering had concealed: it also names the samudaya, nirodha, khaya or anta of dukkha, and the reading of these other terms is not settled. failed: with ‘pain’ the line becomes meaningless, or contradicts the definition or another passage, and the Suttas and the Vinaya nowhere explain it. Empty where nothing was tested: term only, and not dukkha. |
+| result | passed / open / failed. Each line is assessed by itself, against the definition and the other passages of the Suttas and the Vinaya, not against the received rendering. passed: with ‘pain’ the line is true as it stands. open: the line shows a difficulty that the received rendering had concealed: it also names the samudaya, nirodha, khaya or anta of dukkha, and the reading of these other terms is not settled. failed: with ‘pain’ the line becomes meaningless, or contradicts the definition or another passage, and the Suttas and the Vinaya nowhere explain it. Where nothing was tested, result repeats the status: term only (no word for dukkha in the translation to substitute) or not dukkha. In data/dukkha_en.jsonl: term_only, not_dukkha. |
 
 How open is set (`is_open` in `scripts/review_sheet.py`), on the lower-cased pali column of a passed row:
 
@@ -55,7 +55,7 @@ Total: 5818 rows.
 | tested: 3164 substituted + 1137 where the translation already fitted = 4301; of them passed | 3442 |
 | open: marked automatically by the Pali line (dukkha in a compound with samudaya, nirodha, khaya or anta, or in the genitive with one of these words), 25 December 2026 | 859 |
 | failed | 0 |
-| empty (term only, not dukkha) | 1517 |
+| not tested: term only 1489, not dukkha 28 | 1517 |
 
 - How the term-only forms were tested: the 1035 distinct (Pali line, form) pairs behind the 1305 term-only rows, read the same way against the Rules; 21 deliberately broken forms mixed in, all 21 caught; 2 real errors found and fixed (Ja 480:2.1, 2.3 'liable to pain' → 'painful', rebirth and death being events; Bv 2:6.3 fixed the same way).
 - Re-check, 24 December 2026: every row not yet checked by Claude in its current form (substituted pairs, term-only and other-edition forms, the 1137 rows already fitting) read again against the Rules; 40 deliberately broken lines mixed in, all 40 caught; 3 other-edition forms corrected, 1 BJT misprint row removed (check_rerun/).

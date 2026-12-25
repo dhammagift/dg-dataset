@@ -84,7 +84,7 @@ for k in R:
         st, form, sub = 'unchanged: dukkha is rendered in a neighbouring English line', '', orig
     else:
         st, form, sub = 'unchanged: the translation already fits', '', orig
-    a = A.get(k, {}); res = '' if st.startswith(('not dukkha', 'term only')) else a.get('result', 'passed')
+    a = A.get(k, {}); res = 'not dukkha' if st.startswith('not dukkha') else 'term only' if st.startswith('term only') else a.get('result', 'passed')  # no empty result (owner 2026-12-25)
     pali = R[k].strip() + (f"  [{OE[k]['edition']}: {OE[k]['pali_edition'].strip()}]" if k in OE else '')
     if res == 'passed' and is_open(pali): res = 'open'
     out.append((k, link, pali, words, tr, orig, sub, st, form, ctx(k, -1), ctx(k, 1), ', '.join(a.get('change_type', [])) if ed != orig else '', res))

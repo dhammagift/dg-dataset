@@ -7,7 +7,7 @@
 4 every changed line has an annotation, and every annotation is a changed line
 5 no 'suffering' family left in a line counted as substituted / unchanged
 6 the test DB holds exactly the edited text
-7 the review sheet counts add up (passed + open + failed = substituted + unchanged; empty = term only + not dukkha)"""
+7 the review sheet counts add up (passed + open + failed = substituted + unchanged; result term only / not dukkha, none empty)"""
 import collections, csv, json, os, re, sqlite3, subprocess, sys, tempfile
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, f'{H}/scripts')
 import audit_diff, recast_check
@@ -62,7 +62,7 @@ st = collections.Counter(r['status'] for r in rows); res = collections.Counter(r
 sub = sum(v for k, v in st.items() if k.startswith('substituted')); unch = sum(v for k, v in st.items() if k.startswith('unchanged'))
 empty = sum(v for k, v in st.items() if k.startswith(('term only', 'not dukkha')))
 check('7a passed + open + failed = substituted + unchanged', [] if res['passed'] + res['open'] + res['failed'] == sub + unch else [f"passed {res['passed']} open {res['open']} failed {res['failed']} vs {sub}+{unch}"])
-check('7b empty result = term only + not dukkha', [] if res[''] == empty else [f"empty {res['']} vs {empty}"])
+check('7b result term only / not dukkha = status, none empty', [] if res['term only'] + res['not dukkha'] == empty and not res[''] else [f"term only {res['term only']} not dukkha {res['not dukkha']} empty {res['']} vs {empty}"])
 TERM = [r for r in rows if r['status'].startswith('term only')]
 check('7d every term-only row shows the form (alone, or appended in [ ] to the translator\'s line)',
       [r['ref'] for r in TERM if not r['form required by the Pali'] or not r['translation (substituted)'].strip()
